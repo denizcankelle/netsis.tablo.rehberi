@@ -1,0 +1,135 @@
+# Entegrasyon Modülü
+
+[← Ana sayfa](../README.md) · 5 tablo
+
+| Tablo | Açıklama | Alan |
+|---|---|---|
+| [`TBLMUHAGEC`](#tblmuhagec) | Entegrasyonda bekleyen muhasebe kayıtları | 37 |
+| [`TBLREFERANS`](#tblreferans) | İşlem tipi tanımları | 9 |
+| [`TBLFATUISK`](#tblfatuisk) | Özel kod 2'ye göre iskonto muhasebe hesapları | 12 |
+| [`TBLENTKUMULASYON`](#tblentkumulasyon) | Entegrasyonda toplulaştırılan muhasebe kodları | 17 |
+| [`TBLHESKODESLES`](#tblheskodesles) | İşlem tipine göre muhasebe hesap eşleşmeleri | 19 |
+
+## TBLMUHAGEC
+
+Entegrasyonda bekleyen muhasebe kayıtları
+
+**Birincil anahtar:** `SIRA`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
+| `MGECDK` | varchar | 2 | evet |  |  |
+| `KS_KOD` | varchar | 8 | evet |  |  |
+| `TARIH` | TDBDATETIME | 8 | evet |  | İşlem tarihi |
+| `KOD` | varchar | 35 | evet |  | Kod |
+| `ACIKLAMA` | varchar | 50 | evet |  | Açıklama |
+| `MIKTAR` | TDBFLOAT | 13 | evet |  | Miktar |
+| `TUTAR` | TDBFLOAT | 13 | evet |  | Tutar |
+| `KULL_ID` | TDBSMALLINT | 2 | evet |  |  |
+| `EVRAKTARIHI` | TDBDATETIME | 8 | evet |  |  |
+| `MUHREFKOD` | TDBREFKOD | 15 | evet |  |  |
+| `REFKOD` | varchar | 8 | evet |  |  |
+| `ENTEGREFKEY` | TDBENTKEY | 50 | evet |  |  |
+| `KAYITTIPI` | TDBBYTE | 1 | evet |  |  |
+| `DOVIZ_TIPI` | TDBBYTE | 1 | evet |  | Döviz tipi |
+| `DOVTUT` | TDBFLOAT | 13 | evet |  | Döviz tutarı |
+| `UPDATE_KODU` | char | 1 | evet |  | Güncelleme kodu |
+| `MODULCHOICE` | varchar | 30 | evet |  |  |
+| `YONTEM` | char | 1 | evet |  |  |
+| `SIRA` | TDBINTEGER | 4 | hayır | PK | Sıra numarası |
+| `PROJE_KODU` | TDBPROJEKOD | 15 | evet | FK | Proje kodu |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
+| `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
+| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
+| `ONAYTIPI` | char | 1 | hayır |  | Onay durumu |
+| `ONAYNUM` | TDBINTEGER | 4 | hayır |  | Onay numarası |
+
+Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`, `YEDEK7`, `YEDEK8`, `YEDEK9`, `YEDEK10`
+
+
+## TBLREFERANS
+
+İşlem tipi tanımları
+
+**Birincil anahtar:** `ENTEG_REF_KOD`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
+| `ENTEG_REF_KOD` | varchar | 8 | hayır | PK |  |
+| `ENTEG_ISIM` | varchar | 35 | evet |  |  |
+
+Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`
+
+
+## TBLFATUISK
+
+Özel kod 2'ye göre iskonto muhasebe hesapları
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
+| `OZELKOD2DEGERI` | char | 1 | evet |  |  |
+| `ALIS_HES_KOD_1` | TDBMUHKOD | 35 | evet |  |  |
+| `ALIS_HES_KOD_2` | TDBMUHKOD | 35 | evet |  |  |
+| `ALIS_HES_KOD_3` | TDBMUHKOD | 35 | evet |  |  |
+| `ALIS_HES_KOD_4` | TDBMUHKOD | 35 | evet |  |  |
+| `ALIS_HES_KOD_5` | TDBMUHKOD | 35 | evet |  |  |
+| `VERISK_HES_KOD_1` | TDBMUHKOD | 35 | evet |  |  |
+| `VERISK_HES_KOD_2` | TDBMUHKOD | 35 | evet |  |  |
+| `VERISK_HES_KOD_3` | TDBMUHKOD | 35 | evet |  |  |
+| `VERISK_HES_KOD_4` | TDBMUHKOD | 35 | evet |  |  |
+| `VERISK_HES_KOD_5` | TDBMUHKOD | 35 | evet |  |  |
+
+
+## TBLENTKUMULASYON
+
+Entegrasyonda toplulaştırılan muhasebe kodları
+
+**Birincil anahtar:** `ISLETME_KODU`, `MUHASEBE_KODU`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | İşletme kodu |
+| `MUHASEBE_KODU` | TDBMUHKOD | 35 | hayır | PK |  |
+| `ACIKLAMA` | varchar | 50 | evet |  | Açıklama |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
+| `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
+| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
+
+Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`, `YEDEK7`, `YEDEK8`, `YEDEK9`, `YEDEK10`
+
+
+## TBLHESKODESLES
+
+İşlem tipine göre muhasebe hesap eşleşmeleri
+
+**Birincil anahtar:** `ISLETME_KODU`, `SUBE_KODU`, `ISLEMTIPI`, `KAYNAKHESKOD`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | PK | İşletme kodu |
+| `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK | Şube kodu |
+| `KAYNAKHESKOD` | TDBMUHKOD | 35 | hayır | PK |  |
+| `ISLEMTIPI` | varchar | 8 | hayır | PK |  |
+| `HEDEFHESKOD` | TDBMUHKOD | 35 | evet |  |  |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
+| `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
+| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
+
+Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `I_YEDEK3`, `I_YEDEK4`, `F_YEDEK5`, `F_YEDEK6`, `D_YEDEK7`, `D_YEDEK8`, `V_YEDEK10`, `V_YEDEK11`
+

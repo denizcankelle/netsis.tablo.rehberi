@@ -1,1 +1,62 @@
-# Logo-Netsis-Moduller
+# Netsis Tabloları
+
+Logo Netsis veritabanındaki tablolar için modüllere ayrılmış Türkçe başvuru kaynağı. 648 tablonun alan listesi, tipleri ve anahtarları burada.
+
+> **Not:** Tablo ve alan açıklamaları yapay zekâ yardımıyla hazırlanmıştır. Bu proje Logo Yazılım'ın resmî dokümanı değildir ve hata içerebilir. Tablolar sürüme göre değişebilir; kullanmadan önce kendi veritabanınızda kontrol edin.
+
+## Modüller
+
+| Modül | Tablo sayısı |
+|---|---|
+| [Genel](moduller/01-genel.md) | 8 |
+| [Cari](moduller/02-cari.md) | 45 |
+| [Stok](moduller/03-stok.md) | 59 |
+| [Fatura ve Sipariş](moduller/04-fatura-ve-siparis.md) | 45 |
+| [Çek ve Senet](moduller/05-cek-ve-senet.md) | 27 |
+| [Kasa](moduller/06-kasa.md) | 4 |
+| [Entegrasyon](moduller/07-entegrasyon.md) | 5 |
+| [Muhasebe](moduller/08-muhasebe.md) | 42 |
+| [Banka](moduller/09-banka.md) | 45 |
+| [Üretim](moduller/10-uretim.md) | 40 |
+| [Talep ve Teklif](moduller/11-talep-ve-teklif.md) | 3 |
+| [Dizayn](moduller/12-dizayn.md) | 5 |
+| [Dekont](moduller/13-dekont.md) | 9 |
+| [Rapor](moduller/14-rapor.md) | 27 |
+| [Yardımcı Programlar](moduller/15-yardimci-programlar.md) | 20 |
+| [POS](moduller/16-pos.md) | 7 |
+| [Log](moduller/17-log.md) | 3 |
+| [Kullanıcı İşlemleri](moduller/18-kullanici-islemleri.md) | 8 |
+| [CRM](moduller/19-crm.md) | 40 |
+| [MRP](moduller/20-mrp.md) | 57 |
+| [Kalite Kontrol](moduller/21-kalite-kontrol.md) | 19 |
+| [Müstahsil](moduller/22-mustahsil.md) | 5 |
+| [Kantar](moduller/23-kantar.md) | 2 |
+| [Üretim Akış Kontrol](moduller/24-uretim-akis-kontrol.md) | 4 |
+| [İş Akış Yönetimi](moduller/25-is-akis-yonetimi.md) | 4 |
+| [Dinamik Depo](moduller/26-dinamik-depo.md) | 9 |
+| [Maliyet Muhasebesi](moduller/27-maliyet-muhasebesi.md) | 8 |
+| [Dağıtım](moduller/28-dagitim.md) | 28 |
+| [Makine Bakım](moduller/29-makine-bakim.md) | 23 |
+| [Süreç Yönetimi](moduller/30-surec-yonetimi.md) | 15 |
+| [Dış Ticaret](moduller/31-dis-ticaret.md) | 35 |
+
+Alan listesi olmayan 90 tablo: [liste](moduller/99-alan-bilgisi-olmayanlar.md)
+
+## Diğer dosyalar
+
+- [Hızlı başlangıç: en çok kullanılan tablolar](netsis/tablolar.md)
+- [Örnek sorgular](netsis/ornek-sorgular.sql)
+- [Örnek veritabanı](ornek-veritabani/kurulum.sql) (SQL Server, uydurma veri)
+
+## Okuma notları
+
+- Açıklamasının sonunda `*` olan tablolar yalnızca adına bakılarak yorumlandı.
+- Açıklaması boş alanlar henüz yazılmadı.
+- `TDB` ile başlayan tipler Netsis'in kendi tanımladığı veri tipleridir (`TDBFLOAT` sayı, `TDBDATETIME` tarih gibi).
+- Örnek sorgular yalnızca okuma yapar. `kurulum.sql` dosyasını gerçek Netsis veritabanında çalıştırmayın.
+
+## Katkı
+
+Eksik veya hatalı bir açıklama görürseniz Issue ya da Pull Request açabilirsiniz. Gerçek müşteri verisi, şifre veya bağlantı bilgisi paylaşmayın.
+
+Logo ve Netsis ilgili sahiplerinin markalarıdır.
