@@ -44,7 +44,7 @@ td code{white-space:nowrap}
 </form>
 <p id="d" role="status">Yükleniyor…</p>
 <div id="s"></div>
-<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın. <a href="https://github.com/denizcankelle/netsis-tablo-rehberi">GitHub deposu</a>, <a href="https://denizcankelle.github.io/tiger.tablo.rehberi/">Tiger tablo rehberi</a></p>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın. <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a></p>
 </main>
 <script>
 const $=i=>document.getElementById(i),SINIR=50;let V,T=[];
@@ -74,7 +74,7 @@ function ara(){
   e.innerHTML=`<summary><code>${vurgu(t.t,k)}</code> · ${kac(V.m[t.m])}<span>${vurgu(t.d,k)}</span>${ek}</summary>`;
   const ac=()=>{if(e.dataset.y)return;e.dataset.y=1;const c=document.createElement('div');c.className='ic';
    c.innerHTML=(t.a.length?`<div class="tb"><table><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th><th class="g">Uzunluk</th><th class="g">Boş</th><th>Anahtar</th></tr></thead><tbody>${t.a.map(({v})=>`<tr><td><code>${vurgu(v[0],k)}</code></td><td>${vurgu(v[5],k)}</td><td>${kac(v[1])}</td><td class="g">${kac(v[2])}</td><td class="g">${kac(v[3])}</td><td>${kac(v[4])}</td></tr>`).join('')}</tbody></table></div>`:'<p>Bu tablonun alan listesi henüz yok.</p>')+
-   `<p><a href="https://github.com/denizcankelle/netsis-tablo-rehberi/blob/main/moduller/${t.f}#${t.a.length?t.t.toLowerCase():''}">GitHub'da aç</a></p>`;
+   `<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/${t.f}#${t.a.length?t.t.toLowerCase():''}">GitHub'da aç</a></p>`;
    e.append(c)};
   e.addEventListener('toggle',()=>e.open&&ac());
   if(p===0&&k.length&&i===0){ac();e.open=true}

@@ -44,7 +44,7 @@ Alan listesi olmayan 90 tablo: [liste](moduller/99-alan-bilgisi-olmayanlar.md)
 
 ## Diğer dosyalar
 
-- [Arama sayfası](https://denizcankelle.github.io/netsis-tablo-rehberi/): tablo veya alan adı yazıp bulun
+- [Arama sayfası](https://denizcankelle.github.io/netsis.tablo.rehberi/): tablo veya alan adı yazıp bulun
 - [En çok kullanılan tablolar](netsis/tablolar.md)
 - [Hazır raporlar](netsis/raporlar/README.md): yaşlandırma, açık sipariş, stok devir hızı ve diğerleri
 - [Kod listeleri](netsis/kod-listeleri.md): belge tipi, hareket türü, kasa ve banka kodları
@@ -53,8 +53,6 @@ Alan listesi olmayan 90 tablo: [liste](moduller/99-alan-bilgisi-olmayanlar.md)
 - [Örnek sorgular](netsis/ornek-sorgular.sql)
 - [Örnek veritabanı](ornek-veritabani/kurulum.sql) (SQL Server, uydurma veri)
 - [Kendi veritabanınızla doğrulama](dogrulama/README.md)
-
-Logo Tiger kullanıyorsanız: [Tiger Tablo Rehberi](https://github.com/denizcankelle/tiger.tablo.rehberi)
 
 ## Okuma notları
 
