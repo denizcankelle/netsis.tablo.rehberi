@@ -51,7 +51,7 @@ A reference to the SQL Server database of Logo Netsis, a Turkish ERP system, org
 - [List of all tables](https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html): a separate page for each table
 - [Changes](CHANGELOG.md)
 - [Most used tables](guide/tables.md)
-- [Ready-made reports](reports/README.md): aging, open orders, stock turnover and others
+- [Ready-made reports](reports/README.md): aging, open orders, stock turnover, profitability, purchasing performance, VAT check and others
 - [Code lists](guide/code-lists.md): document type, movement type, cash and bank codes
 - [Table relationships](guide/relations.md)
 - [Common mistakes](guide/common-mistakes.md)

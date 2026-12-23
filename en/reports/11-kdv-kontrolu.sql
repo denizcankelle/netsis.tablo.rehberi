@@ -1,0 +1,28 @@
+-- VAT check: recorded VAT against the VAT calculated from base and rate
+-- Lists only rows whose difference is above TOLERANCE. An empty result means no differences.
+-- Compares the VAT of the lines (quantity x net price x rate) with the VAT on the document header; the rate is the average of the lines.
+-- Documents with an invoice-level discount or rounding also appear.
+WITH P AS (
+    SELECT CAST('2026-01-01' AS date) AS PERIOD_START, CAST('2026-12-31' AS date) AS PERIOD_END, 0.05 AS TOLERANCE
+), LINES AS (
+    SELECT h.SUBE_KODU, h.STHAR_FTIRSIP, h.FISNO, h.STHAR_ACIKLAMA AS PARTNER,
+           SUM(h.STHAR_GCMIK * h.STHAR_NF) AS TAX_BASE_AMT,
+           SUM(h.STHAR_GCMIK * h.STHAR_NF * h.STHAR_KDV) AS WEIGHTED_AMT
+    FROM TBLSTHAR h
+    WHERE h.STHAR_FTIRSIP IN ('1', '2')
+    GROUP BY h.SUBE_KODU, h.STHAR_FTIRSIP, h.FISNO, h.STHAR_ACIKLAMA
+), TAX_LINES AS (
+    SELECT f.FATIRS_NO AS DOC_NO, f.TARIH AS DOC_DATE, f.CARI_KODU AS PARTNER, s.WEIGHTED_AMT / NULLIF(s.TAX_BASE_AMT, 0) AS RATE, s.TAX_BASE_AMT, f.KDV AS VAT_AMT
+    FROM TBLFATUIRS f
+    JOIN P ON f.TARIH BETWEEN P.PERIOD_START AND P.PERIOD_END
+    JOIN LINES s ON s.FISNO = f.FATIRS_NO AND s.STHAR_FTIRSIP = f.FTIRSIP AND s.SUBE_KODU = f.SUBE_KODU AND s.PARTNER = f.CARI_KODU
+    WHERE f.FTIRSIP IN ('1', '2')
+)
+SELECT v.DOC_NO AS DOCUMENT_NO, v.DOC_DATE AS DOCUMENT_DATE, v.PARTNER AS PARTNER_CODE,
+       v.RATE AS VAT_RATE, v.TAX_BASE_AMT AS TAX_BASE, v.VAT_AMT AS RECORDED_VAT,
+       ROUND(v.TAX_BASE_AMT * v.RATE / 100, 2) AS CALCULATED_VAT,
+       ROUND(v.VAT_AMT - v.TAX_BASE_AMT * v.RATE / 100, 2) AS DIFFERENCE
+FROM TAX_LINES v
+CROSS JOIN P
+WHERE ABS(v.VAT_AMT - v.TAX_BASE_AMT * v.RATE / 100) > P.TOLERANCE
+ORDER BY DOCUMENT_DATE, DOCUMENT_NO;
