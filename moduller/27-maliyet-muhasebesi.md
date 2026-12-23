@@ -27,26 +27,26 @@ Mamul ana grupları
 | `ANAKOD` | varchar | 15 | hayır | PK | Ana grup kodu |
 | `ANAISMI` | varchar | 50 | evet |  | Ana grup adı |
 | `REFKOD` | TDBREFKOD | 15 | evet |  | Belgede referans kodu sorulsun |
-| `ISCI1KOD` | TDBMUHKOD | 35 | evet |  | 1. i̇şçilik kodu † |
-| `ISCI2KOD` | TDBMUHKOD | 35 | evet |  | 2. i̇şçilik kodu † |
-| `ENERJI1KOD` | TDBMUHKOD | 35 | evet |  | 1. enerji kodu † |
-| `ENERJI2KOD` | TDBMUHKOD | 35 | evet |  | 2. enerji kodu † |
-| `AMORTISMAN1KOD` | TDBMUHKOD | 35 | evet |  | 1. amortisman kodu † |
-| `AMORTISMAN2KOD` | TDBMUHKOD | 35 | evet |  | 2. amortisman kodu † |
-| `YARDSER1KOD` | TDBMUHKOD | 35 | evet |  | 1. yardımcı servis kodu † |
-| `YARDSER2KOD` | TDBMUHKOD | 35 | evet |  | 2. yardımcı servis kodu † |
-| `YEDPARCA1KOD` | TDBMUHKOD | 35 | evet |  | 1. yedek parça kodu † |
-| `YEDPARCA2KOD` | TDBMUHKOD | 35 | evet |  | 2. yedek parça kodu † |
-| `MALGIDER1_1KOD` | TDBMUHKOD | 35 | evet |  | 1. maliyet gideri kodu † |
-| `MALGIDER1_2KOD` | TDBMUHKOD | 35 | evet |  | 2. maliyet gideri kodu † |
-| `MALGIDER2_1KOD` | TDBMUHKOD | 35 | evet |  | 1. maliyet gideri kodu † |
-| `MALGIDER2_2KOD` | TDBMUHKOD | 35 | evet |  | 2. maliyet gideri kodu † |
-| `MALGIDER3_1KOD` | TDBMUHKOD | 35 | evet |  | 1. maliyet gideri kodu † |
-| `MALGIDER3_2KOD` | TDBMUHKOD | 35 | evet |  | 2. maliyet gideri kodu † |
-| `MALGIDER4_1KOD` | TDBMUHKOD | 35 | evet |  | 1. maliyet gideri kodu † |
-| `MALGIDER4_2KOD` | TDBMUHKOD | 35 | evet |  | 2. maliyet gideri kodu † |
-| `MALGIDER5_1KOD` | TDBMUHKOD | 35 | evet |  | 1. maliyet gideri kodu † |
-| `MALGIDER5_2KOD` | TDBMUHKOD | 35 | evet |  | 2. maliyet gideri kodu † |
+| `ISCI1KOD` | TDBMUHKOD | 35 | evet |  | 1. işçilik gider hesabı |
+| `ISCI2KOD` | TDBMUHKOD | 35 | evet |  | 2. işçilik gider hesabı |
+| `ENERJI1KOD` | TDBMUHKOD | 35 | evet |  | 1. enerji gider hesabı |
+| `ENERJI2KOD` | TDBMUHKOD | 35 | evet |  | 2. enerji gider hesabı |
+| `AMORTISMAN1KOD` | TDBMUHKOD | 35 | evet |  | 1. amortisman gider hesabı |
+| `AMORTISMAN2KOD` | TDBMUHKOD | 35 | evet |  | 2. amortisman gider hesabı |
+| `YARDSER1KOD` | TDBMUHKOD | 35 | evet |  | 1. yardımcı servis gider hesabı |
+| `YARDSER2KOD` | TDBMUHKOD | 35 | evet |  | 2. yardımcı servis gider hesabı |
+| `YEDPARCA1KOD` | TDBMUHKOD | 35 | evet |  | 1. yedek parça gider hesabı |
+| `YEDPARCA2KOD` | TDBMUHKOD | 35 | evet |  | 2. yedek parça gider hesabı |
+| `MALGIDER1_1KOD` | TDBMUHKOD | 35 | evet |  | 1. maliyet gideri hesabı |
+| `MALGIDER1_2KOD` | TDBMUHKOD | 35 | evet |  | 1. maliyet gideri hesabı |
+| `MALGIDER2_1KOD` | TDBMUHKOD | 35 | evet |  | 2. maliyet gideri hesabı |
+| `MALGIDER2_2KOD` | TDBMUHKOD | 35 | evet |  | 2. maliyet gideri hesabı |
+| `MALGIDER3_1KOD` | TDBMUHKOD | 35 | evet |  | 3. maliyet gideri hesabı |
+| `MALGIDER3_2KOD` | TDBMUHKOD | 35 | evet |  | 3. maliyet gideri hesabı |
+| `MALGIDER4_1KOD` | TDBMUHKOD | 35 | evet |  | 4. maliyet gideri hesabı |
+| `MALGIDER4_2KOD` | TDBMUHKOD | 35 | evet |  | 4. maliyet gideri hesabı |
+| `MALGIDER5_1KOD` | TDBMUHKOD | 35 | evet |  | 5. maliyet gideri hesabı |
+| `MALGIDER5_2KOD` | TDBMUHKOD | 35 | evet |  | 5. maliyet gideri hesabı |
 | `HAMMAD_SARF_ANAGR` | char | 1 | evet |  | Hammadde sarf ana grup bazında † |
 | `HAMMADDEDAGITANAH` | char | 1 | evet |  | Hammadde dağıtım anahtarı † |
 | `AMB_SARF_ANAGR` | char | 1 | evet |  | Kullanılmıyor |
@@ -151,8 +151,8 @@ Mamul grupları
 | `SATMALMALIYET` | TDBMUHKOD | 35 | evet |  | Satılan malın maliyeti hesabı |
 | `ILKMADMALZYANS` | TDBMUHKOD | 35 | evet |  | İlk madde malzeme yansıtma hesabı |
 | `AMBALAJYANS` | TDBMUHKOD | 35 | evet |  | Ambalaj yansıtma hesabı † |
-| `ISCIYANS1` | TDBMUHKOD | 35 | evet |  | 1. i̇şçilik yansıtma hesabı † |
-| `ISCIYANS2` | TDBMUHKOD | 35 | evet |  | 2. i̇şçilik yansıtma hesabı † |
+| `ISCIYANS1` | TDBMUHKOD | 35 | evet |  | 1. işçilik yansıtma hesabı † |
+| `ISCIYANS2` | TDBMUHKOD | 35 | evet |  | 2. işçilik yansıtma hesabı † |
 | `ENERJIYANS` | TDBMUHKOD | 35 | evet |  | Enerji yansıtma hesabı † |
 | `AMORTYANS` | TDBMUHKOD | 35 | evet |  | Amortisman yansıtma hesabı † |
 | `YARDSERYANS` | TDBMUHKOD | 35 | evet |  | Yardımcı servis yansıtma hesabı † |
@@ -263,7 +263,7 @@ Maliyet bilgi girişleri
 | `ORTMAL` | TDBFLOAT | 13 | evet |  | Ortalama maliyet |
 | `IADETUT` | TDBFLOAT | 13 | evet |  | İade tutarı † |
 | `YARIMSARF` | TDBFLOAT | 13 | evet |  | Yarı mamul sarfı † |
-| `ISCILIK2` | TDBFLOAT | 13 | evet |  | 2. i̇şçilik † |
+| `ISCILIK2` | TDBFLOAT | 13 | evet |  | 2. işçilik † |
 | `MALGIDER4` | TDBFLOAT | 13 | evet |  | 4. maliyet gideri † |
 | `MALGIDER5` | TDBFLOAT | 13 | evet |  | 5. maliyet gideri † |
 | `IADEMIK` | TDBFLOAT | 13 | evet |  | İade miktarı † |
