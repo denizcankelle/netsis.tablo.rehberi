@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLDAGCARIDAGITIM tablosu: Carinin dağıtım bilgileri | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLDAGCARIDAGITIM tablosu: Carinin dağıtım bilgileri. 26 alanın Türkçe açıklaması ve tipi: CARIKOD, DAGITIMAD, MERKEZCARIKOD, DAGITIMGRUPKOD, BOLGEKOD, DAGITIMSIRA.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLDAGCARIDAGITIM.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLDAGCARIDAGITIM", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLDAGCARIDAGITIM.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m27">Dağıtım</a></nav>
+<h1><code>TBLDAGCARIDAGITIM</code> tablosu</h1>
+<p>Carinin dağıtım bilgileri. Logo Netsis veritabanında, Dağıtım modülünde yer alır.</p>
+<p>Birincil anahtar: <code>CARIKOD</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>CARIKOD</code></td><td>Cari kodu</td><td>TDBCARIKOD (15)</td></tr>
+<tr><td><code>DAGITIMAD</code></td><td>Dağıtım adı</td><td>varchar (20)</td></tr>
+<tr><td><code>MERKEZCARIKOD</code></td><td>Merkez cari kodu</td><td>TDBCARIKOD (15)</td></tr>
+<tr><td><code>DAGITIMGRUPKOD</code></td><td>Dağıtım grup kodu</td><td>TDBGRUPKOD (8)</td></tr>
+<tr><td><code>BOLGEKOD</code></td><td>Bölge kodu</td><td>varchar (8)</td></tr>
+<tr><td><code>DAGITIMSIRA</code></td><td>Dağıtım sırası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>CARINOT</code></td><td>Açıklama</td><td>varchar (100)</td></tr>
+<tr><td><code>ODEMETIP</code></td><td>Ödeme tipi</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>VASITAKOD</code></td><td>Araç kodu</td><td>varchar (15)</td></tr>
+<tr><td><code>ZIYARETSIRA</code></td><td>Ziyaret sırası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>KREDIKARTINO</code></td><td>Kredi kartı numarası</td><td>varchar (25)</td></tr>
+<tr><td><code>BANKAADI</code></td><td>Banka adı</td><td>varchar (80)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>Kaydı oluşturan kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Kaydın oluşturulma tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Son düzelten kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Son düzeltme tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>C_YEDEK1</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK2</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>L_YEDEK1</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>L_YEDEK2</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>F_YEDEK1</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK2</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>D_YEDEK1</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK2</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>S_YEDEK1</code></td><td>Yedek alan</td><td>varchar (50)</td></tr>
+<tr><td><code>S_YEDEK2</code></td><td>Yedek alan</td><td>varchar (50)</td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
+<tr><td><code>IDX_TBLDAG_BKOD_SIRA</code></td><td>BOLGEKOD, DAGITIMSIRA</td></tr>
+<tr><td><code>IDX_TBLDAGCARIDAGITIM_DGGRPKOD</code></td><td>DAGITIMGRUPKOD</td></tr>
+<tr><td><code>IDX_TBLDAGCARIDAGITIM_MCKOD</code></td><td>MERKEZCARIKOD</td></tr>
+<tr><td><code>IDX_TBLDAGCARIDAGITIM_ODEMETIP</code></td><td>ODEMETIP</td></tr>
+<tr><td><code>PK_TBLDAGCARIDAGITIM</code></td><td>CARIKOD (benzersiz)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/28-dagitim.md#tbldagcaridagitim">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

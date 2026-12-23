@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLSIPDETAY tablosu: Detaylı sipariş analizi | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLSIPDETAY tablosu: Detaylı sipariş analizi. 31 alanın Türkçe açıklaması ve tipi: SUBE_KODU, STOK_KODU, CARI_KOD, SIPNO, SIPTAR, TESTAR.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLSIPDETAY.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLSIPDETAY", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLSIPDETAY.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m13">Rapor</a></nav>
+<h1><code>TBLSIPDETAY</code> tablosu</h1>
+<p>Detaylı sipariş analizi. Logo Netsis veritabanında, Rapor modülünde yer alır.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>STOK_KODU</code></td><td>Stok kodu</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>CARI_KOD</code></td><td>Cari kodu</td><td>TDBCARIKOD (15)</td></tr>
+<tr><td><code>SIPNO</code></td><td>Sipariş numarası</td><td>TDBBELGENO (15)</td></tr>
+<tr><td><code>SIPTAR</code></td><td>Sipariş tarihi †</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>TESTAR</code></td><td>Teslim tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>SIPMIK</code></td><td>Sipariş miktarı †</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>FIAT</code></td><td>Fiyat †</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>TESMIK</code></td><td>Teslim miktarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SIPTIPI</code></td><td>Sipariş tipi †</td><td>char (1)</td></tr>
+<tr><td><code>BAGTIPI</code></td><td>Bağlantı tipi †</td><td>char (1)</td></tr>
+<tr><td><code>IKINCIMIK</code></td><td>İkinci miktar</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SIPACIK</code></td><td>Sipariş açıklaması †</td><td>varchar (20)</td></tr>
+<tr><td><code>TESISIM</code></td><td>Teslim cari adı</td><td>varchar (21)</td></tr>
+<tr><td><code>TESKOD</code></td><td>Teslim cari kodu</td><td>TDBCARIKOD (15)</td></tr>
+<tr><td><code>NFIAT</code></td><td>Net fiyat</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KOD1</code></td><td>Kod 1</td><td>char (1)</td></tr>
+<tr><td><code>KOD2</code></td><td>Kod 2</td><td>char (1)</td></tr>
+<tr><td><code>DOVTIP</code></td><td>Döviz tipi</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>DOVFIAT</code></td><td>Döviz fiyatı †</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>DEPOKODU</code></td><td>Depo kodu †</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>YAPKOD</code></td><td>Esnek yapılandırma kodu</td><td>varchar (15)</td></tr>
+<tr><td><code>S_YEDEK1</code></td><td>Yedek alan</td><td>varchar (15)</td></tr>
+<tr><td><code>S_YEDEK2</code></td><td>Yedek alan</td><td>varchar (25)</td></tr>
+<tr><td><code>F_YEDEK1</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK2</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK3</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK4</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK5</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK6</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>D_YEDEK10</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
+<tr><td><code>TBLSIPDETAY_IND_1</code></td><td>SIPNO</td></tr>
+<tr><td><code>TBLSIPDETAY_IND_2</code></td><td>SUBE_KODU</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/14-rapor.md#tblsipdetay">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

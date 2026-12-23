@@ -20,7 +20,7 @@
 | [`TBLENETOZELDURUM`](#tblenetozeldurum) | e-Netsis özel durum tanımları | 20 |
 | [`TBLENETPORTLETMAS`](#tblenetportletmas) | e-Netsis portal tanımları | 18 |
 | [`TBLSMSPHONELIST`](#tblsmsphonelist) | SMS telefon listeleri * | 9 |
-| [`TBLPAKETMAS`](#tblpaketmas) | Paket (ambalaj) tanımları | 21 |
+| [`TBLPAKETMAS`](#tblpaketmas) | Paket (ambalaj) tanımları | 22 |
 | [`TBLENETPORTLETTRA`](#tblenetportlettra) | e-Netsis portal detayları * | 29 |
 | [`TBLENETSIPSABLON`](#tblenetsipsablon) | e-Netsis sipariş şablonları * | 18 |
 | [`TBLSAHAACIKLAMA`](#tblsahaaciklama) | Cari/muhasebe alan açıklamaları | 18 |
@@ -640,6 +640,7 @@ Paket (ambalaj) tanımları
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
+| `ISLETME_KODU` | TDBSMALLINT | 2 | hayır |  | İşletme kodu |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 

@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLBNKLOGTRA tablosu: Banka modülü işlem kayıtları (log) | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLBNKLOGTRA tablosu: Banka modülü işlem kayıtları (log). 92 alanın Türkçe açıklaması ve tipi: BA, ISLEMTIPI, REFERANSNO, YERTIPI, TERSKAYIT, TERSREFERANSNO.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLBNKLOGTRA.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLBNKLOGTRA", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLBNKLOGTRA.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m8">Banka</a></nav>
+<h1><code>TBLBNKLOGTRA</code> tablosu</h1>
+<p>Banka modülü işlem kayıtları (log). Logo Netsis veritabanında, Banka modülünde yer alır.</p>
+<p>Birincil anahtar: <code>REFERANSNO</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>BA</code></td><td>Borç/alacak</td><td>char (1)</td></tr>
+<tr><td><code>ISLEMTIPI</code></td><td>İşlem tipi</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>REFERANSNO</code></td><td>Referans numarası</td><td>varchar (20)</td></tr>
+<tr><td><code>YERTIPI</code></td><td>İşlemin yapıldığı yer tipi</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>TERSKAYIT</code></td><td>Ters kayıt mı</td><td>char (1)</td></tr>
+<tr><td><code>TERSREFERANSNO</code></td><td>Ters referans numarası</td><td>varchar (20)</td></tr>
+<tr><td><code>NETHESKODU</code></td><td>Banka hesap kodu</td><td>varchar (15)</td></tr>
+<tr><td><code>KARSIHESKOD</code></td><td>Karşı hesap kodu</td><td>varchar (15)</td></tr>
+<tr><td><code>KARSIBANKAKODU</code></td><td>Karşı banka kodu</td><td>varchar (10)</td></tr>
+<tr><td><code>KARSISUBEKODU</code></td><td>Karşı şube kodu</td><td>varchar (10)</td></tr>
+<tr><td><code>KARSIBANKAHESNO</code></td><td>Karşı banka hesap numarası</td><td>varchar (30)</td></tr>
+<tr><td><code>DEKONTNO</code></td><td>Dekont numarası</td><td>varchar (15)</td></tr>
+<tr><td><code>TUTAR</code></td><td>Tutar</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>DOVIZTIPI</code></td><td>Döviz tipi</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>DOVIZTUTAR</code></td><td>Döviz tutarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KARSIDOVIZTIPI</code></td><td>Gelen işlemde karşı tarafın gönderdiği dövizin tipi</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>KARSIDOVIZTUTAR</code></td><td>Gelen işlemde karşı tarafın gönderdiği döviz tutarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>GELGIDBA</code></td><td>Masrafın borç/alacak yönü</td><td>char (1)</td></tr>
+<tr><td><code>GELGIDMUHKODU</code></td><td>Masraf hesabı</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>GELGIDTUTAR</code></td><td>Masraf tutarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>GELGIDDOVIZTIPI</code></td><td>Masraf döviz tipi</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>GELGIDDOVIZTUTAR</code></td><td>Masraf döviz tutarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>GELGIDNETHESKODU</code></td><td>Masrafın yansıtılacağı banka hesabı</td><td>varchar (15)</td></tr>
+<tr><td><code>GELGIDPROJEKODU</code></td><td>Masraf proje kodu</td><td>varchar (15)</td></tr>
+<tr><td><code>GELGIDMUHREFKOD</code></td><td>Masraf muhasebe referans kodu</td><td>varchar (15)</td></tr>
+<tr><td><code>VERGIBA1</code></td><td>1. verginin borç/alacak yönü</td><td>char (1)</td></tr>
+<tr><td><code>VERGIMUHKODU1</code></td><td>1. vergi hesabı</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>VERGITUTAR1</code></td><td>1. vergi tutarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>VERGIDOVIZTIPI1</code></td><td>1. vergi döviz tipi</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>VERGIDOVIZTUTAR1</code></td><td>1. vergi döviz tutarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>VERGINETHESKODU1</code></td><td>1. verginin banka hesabı</td><td>varchar (15)</td></tr>
+<tr><td><code>VERGIPROJEKODU1</code></td><td>1. vergi proje kodu</td><td>varchar (15)</td></tr>
+<tr><td><code>VERGIMUHREFKOD1</code></td><td>1. vergi referans kodu</td><td>varchar (15)</td></tr>
+<tr><td><code>VERGIBA2</code></td><td>2. verginin borç/alacak yönü</td><td>char (1)</td></tr>
+<tr><td><code>VERGIMUHKODU2</code></td><td>2. vergi hesabı</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>VERGITUTAR2</code></td><td>2. vergi tutarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>VERGIDOVIZTIPI2</code></td><td>2. vergi döviz tipi</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>VERGIDOVIZTUTAR2</code></td><td>2. vergi döviz tutarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>VERGINETHESKODU2</code></td><td>2. verginin banka hesabı</td><td>varchar (15)</td></tr>
+<tr><td><code>VERGIPROJEKODU2</code></td><td>2. vergi proje kodu</td><td>varchar (15)</td></tr>
+<tr><td><code>VERGIMUHREFKOD2</code></td><td>2. vergi referans kodu</td><td>varchar (15)</td></tr>
+<tr><td><code>YEDMASBA1</code></td><td>1. ek masrafın borç/alacak yönü</td><td>char (1)</td></tr>
+<tr><td><code>YEDMASMUHKODU1</code></td><td>1. ek masraf hesabı</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>YEDMASTUTAR1</code></td><td>1. ek masraf tutarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YEDMASDOVIZTIPI1</code></td><td>1. ek masraf döviz tipi</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>YEDMASDOVIZTUTAR1</code></td><td>1. ek masraf döviz tutarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YEDMASNETHESKODU1</code></td><td>1. ek masrafın banka hesabı</td><td>varchar (15)</td></tr>
+<tr><td><code>YEDMASPROJEKODU1</code></td><td>1. ek masraf proje kodu</td><td>varchar (15)</td></tr>
+<tr><td><code>YEDMASMUHREFKOD1</code></td><td>1. ek masraf referans kodu</td><td>varchar (15)</td></tr>
+<tr><td><code>YEDMASBA2</code></td><td>2. ek masrafın borç/alacak yönü</td><td>char (1)</td></tr>
+<tr><td><code>YEDMASMUHKODU2</code></td><td>2. ek masraf hesabı</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>YEDMASTUTAR2</code></td><td>2. ek masraf tutarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YEDMASDOVIZTIPI2</code></td><td>2. ek masraf döviz tipi</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>YEDMASDOVIZTUTAR2</code></td><td>2. ek masraf döviz tutarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YEDMASNETHESKODU2</code></td><td>2. ek masrafın banka hesabı</td><td>varchar (15)</td></tr>
+<tr><td><code>YEDMASPROJEKODU2</code></td><td>2. ek masraf proje kodu</td><td>varchar (15)</td></tr>
+<tr><td><code>YEDMASMUHREFKOD2</code></td><td>2. ek masraf referans kodu</td><td>varchar (15)</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>BNKOPTARIH</code></td><td>Banka işlem tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>VADETARIH</code></td><td>Vade tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>EFFEKTIFTARIH</code></td><td>Efektif tarih</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>FAIZORAN</code></td><td>Faiz oranı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Açıklama</td><td>varchar (50)</td></tr>
+<tr><td><code>KARSIACIKLAMA</code></td><td>Karşı açıklaması</td><td>varchar (50)</td></tr>
+<tr><td><code>YEVACIKLAMA</code></td><td>Yevmiye açıklaması</td><td>varchar (50)</td></tr>
+<tr><td><code>ENTEGREFKEY</code></td><td>Entegrasyon referans anahtarı</td><td>TDBENTKEY (50)</td></tr>
+<tr><td><code>PROJEKODU</code></td><td>Proje kodu</td><td>TDBPROJEKOD (15)</td></tr>
+<tr><td><code>PLASIYERKODU</code></td><td>Plasiyer kodu</td><td>TDBPLASIYER (8)</td></tr>
+<tr><td><code>MUHREFKOD</code></td><td>Muhasebe referans kodu</td><td>TDBPROJEKOD (15)</td></tr>
+<tr><td><code>HESAPTIPI</code></td><td>Hesap tipi (vadesiz, vadeli, kredi vb.)</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>Kaydı oluşturan kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Kaydın oluşturulma tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>ONAYTIPI</code></td><td>Onay durumu</td><td>char (1)</td></tr>
+<tr><td><code>ONAYNUM</code></td><td>Onay numarası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>MASRAFTEKCOK</code></td><td>Masraf tek/çok ayarı</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>KAYNAK</code></td><td>Kayıt kaynağı</td><td>char+C1188 (1)</td></tr>
+<tr><td><code>YEDEK1</code></td><td>Yedek alan</td><td>varchar (15)</td></tr>
+<tr><td><code>YEDEK2</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK3</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>YEDEK4</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>YEDEK5</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>YEDEK6</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>YEDEK7</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YEDEK8</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YEDEK9</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YEDEK10</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YEDEK11</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>YEDEK12</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>YEDEK13</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>YEDEK14</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>YEDEK15</code></td><td>Yedek alan</td><td>varchar (50)</td></tr>
+<tr><td><code>YEDEK16</code></td><td>Yedek alan</td><td>varchar (50)</td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
+<tr><td><code>TBLBNKLOGTRA_IND_1</code></td><td>SUBE_KODU, ISLEMTIPI, NETHESKODU, BA</td></tr>
+<tr><td><code>TBLBNKLOGTRA_IND_2</code></td><td>SUBE_KODU</td></tr>
+<tr><td><code>TBLBNKLOGTRA_IND_3</code></td><td>ENTEGREFKEY</td></tr>
+<tr><td><code>TBLBNKLOGTRA_IND_ONUM</code></td><td>ONAYNUM</td></tr>
+<tr><td><code>TBLBNKLOGTRA_IND_OTIP</code></td><td>ONAYTIPI</td></tr>
+<tr><td><code>TBLBNKLOGTRAPK</code></td><td>REFERANSNO (benzersiz)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/09-banka.md#tblbnklogtra">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

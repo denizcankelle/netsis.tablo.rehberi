@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLSTSABIT tablosu: Stok kartları | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLSTSABIT tablosu: Stok kartları. 127 alanın Türkçe açıklaması ve tipi: SUBE_KODU, ISLETME_KODU, STOK_KODU, URETICI_KODU, STOK_ADI, GRUP_KODU.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLSTSABIT.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLSTSABIT", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLSTSABIT.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m2">Stok</a></nav>
+<h1><code>TBLSTSABIT</code> tablosu</h1>
+<p>Stok kartları. Logo Netsis veritabanında, Stok modülünde yer alır.</p>
+<p>Birincil anahtar: <code>STOK_KODU</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>ISLETME_KODU</code></td><td>İşletme kodu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>STOK_KODU</code></td><td>Stok kodu</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>URETICI_KODU</code></td><td>Üretici kodu</td><td>varchar (35)</td></tr>
+<tr><td><code>STOK_ADI</code></td><td>Stok adı</td><td>varchar (100)</td></tr>
+<tr><td><code>GRUP_KODU</code></td><td>Grup kodu</td><td>TDBGRUPKOD (8)</td></tr>
+<tr><td><code>KOD_1</code></td><td>1. rapor kodu</td><td>TDBGRUPKOD (8)</td></tr>
+<tr><td><code>KOD_2</code></td><td>2. rapor kodu</td><td>TDBGRUPKOD (8)</td></tr>
+<tr><td><code>KOD_3</code></td><td>3. rapor kodu</td><td>TDBGRUPKOD (8)</td></tr>
+<tr><td><code>KOD_4</code></td><td>4. rapor kodu</td><td>TDBGRUPKOD (8)</td></tr>
+<tr><td><code>KOD_5</code></td><td>5. rapor kodu</td><td>TDBGRUPKOD (8)</td></tr>
+<tr><td><code>SATICI_KODU</code></td><td>Satıcı cari kodu</td><td>TDBCARIKOD (15)</td></tr>
+<tr><td><code>OLCU_BR1</code></td><td>1. ölçü birimi</td><td>varchar (2)</td></tr>
+<tr><td><code>OLCU_BR2</code></td><td>2. ölçü birimi</td><td>varchar (2)</td></tr>
+<tr><td><code>PAY_1</code></td><td>2. ölçü birimi çevrim payı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>PAYDA_1</code></td><td>2. ölçü birimi çevrim paydası</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>OLCU_BR3</code></td><td>3. ölçü birimi</td><td>varchar (2)</td></tr>
+<tr><td><code>PAY2</code></td><td>3. ölçü birimi çevrim payı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>PAYDA2</code></td><td>3. ölçü birimi çevrim paydası</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>FIAT_BIRIMI</code></td><td>Fiyatın bağlı olduğu ölçü birimi</td><td>char (1)</td></tr>
+<tr><td><code>AZAMI_STOK</code></td><td>En çok stok seviyesi</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ASGARI_STOK</code></td><td>En az stok seviyesi</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>TEMIN_SURESI</code></td><td>Temin süresi</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KUL_MIK</code></td><td>Kullanım miktarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>RISK_SURESI</code></td><td>Son kullanma/risk süresi</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>ZAMAN_BIRIMI</code></td><td>Risk süresinin birimi</td><td>varchar (3)</td></tr>
+<tr><td><code>SATIS_FIAT1</code></td><td>1. satış fiyatı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SATIS_FIAT2</code></td><td>2. satış fiyatı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SATIS_FIAT3</code></td><td>3. satış fiyatı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SATIS_FIAT4</code></td><td>4. satış fiyatı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SAT_DOV_TIP</code></td><td>Satış döviz tipi</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>DOV_ALIS_FIAT</code></td><td>Dövizli alış fiyatı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>DOV_MAL_FIAT</code></td><td>Dövizli maliyet fiyatı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>DOV_SATIS_FIAT</code></td><td>Dövizli satış fiyatı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>MUH_DETAYKODU</code></td><td>Muhasebe detay kodu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>BIRIM_AGIRLIK</code></td><td>Birim ağırlık</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>NAKLIYET_TUT</code></td><td>Birim nakliye tutarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KDV_ORANI</code></td><td>KDV oranı</td><td>TDBKDVORAN (5)</td></tr>
+<tr><td><code>ALIS_DOV_TIP</code></td><td>Alış döviz tipi</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>DEPO_KODU</code></td><td>Depo kodu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>DOV_TUR</code></td><td>Kullanılmıyor</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>URET_OLCU_BR</code></td><td>Üretim ölçü birimi</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>BILESENMI</code></td><td>Üretimde bileşen mi</td><td>char (1)</td></tr>
+<tr><td><code>MAMULMU</code></td><td>Mamul mü</td><td>char (1)</td></tr>
+<tr><td><code>FORMUL_TOPLAMI</code></td><td>Reçete formül toplamı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>UPDATE_KODU</code></td><td>Güncelleme kodu</td><td>char (1)</td></tr>
+<tr><td><code>MAX_ISKONTO</code></td><td>En çok iskonto (ecza deposu)</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ECZACI_KARI</code></td><td>Eczacı kârı (ecza deposu)</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>MIKTAR</code></td><td>Miktar</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>MAL_FAZLASI</code></td><td>Kullanılmıyor</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KDV_TENZIL_ORAN</code></td><td>KDV tenzil oranı (ecza deposu)</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KILIT</code></td><td>Kilit bilgisi</td><td>char (1)</td></tr>
+<tr><td><code>ONCEKI_KOD</code></td><td>Kod değişikliğinden önceki stok kodu</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>SONRAKI_KOD</code></td><td>Kod değişikliğinden sonraki stok kodu</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>BARKOD1</code></td><td>1. barkod</td><td>varchar (35)</td></tr>
+<tr><td><code>BARKOD2</code></td><td>2. barkod</td><td>varchar (35)</td></tr>
+<tr><td><code>BARKOD3</code></td><td>3. barkod</td><td>varchar (35)</td></tr>
+<tr><td><code>ALIS_KDV_KODU</code></td><td>Alış KDV oranı</td><td>TDBKDVORAN (5)</td></tr>
+<tr><td><code>ALIS_FIAT1</code></td><td>1. alış fiyatı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ALIS_FIAT2</code></td><td>2. alış fiyatı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ALIS_FIAT3</code></td><td>3. alış fiyatı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ALIS_FIAT4</code></td><td>4. alış fiyatı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>LOT_SIZE</code></td><td>Parti büyüklüğü</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>MIN_SIP_MIKTAR</code></td><td>En az sipariş miktarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SABIT_SIP_ARALIK</code></td><td>Sabit sipariş aralığı</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>SIP_POLITIKASI</code></td><td>Sipariş politikası</td><td>char (1)</td></tr>
+<tr><td><code>OZELLIK_KODU1</code></td><td>1. özellik kodu</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>OZELLIK_KODU2</code></td><td>2. özellik kodu</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>OZELLIK_KODU3</code></td><td>3. özellik kodu</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>OZELLIK_KODU4</code></td><td>4. özellik kodu</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>OZELLIK_KODU5</code></td><td>5. özellik kodu</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>OPSIYON_KODU1</code></td><td>1. opsiyon kodu</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>OPSIYON_KODU2</code></td><td>2. opsiyon kodu</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>OPSIYON_KODU3</code></td><td>3. opsiyon kodu</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>OPSIYON_KODU4</code></td><td>4. opsiyon kodu</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>OPSIYON_KODU5</code></td><td>5. opsiyon kodu</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>BILESEN_OP_KODU</code></td><td>Bileşen opsiyon kodu</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>SIP_VER_MAL</code></td><td>Kullanılmıyor</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ELDE_BUL_MAL</code></td><td>Kullanılmıyor</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YIL_TAH_KUL_MIK</code></td><td>Kullanılmıyor</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>EKON_SIP_MIKTAR</code></td><td>Kullanılmıyor</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ESKI_RECETE</code></td><td>Kullanılmıyor</td><td>char (1)</td></tr>
+<tr><td><code>OTOMATIK_URETIM</code></td><td>Yarı mamulde otomatik reçete (E/H)</td><td>char (1)</td></tr>
+<tr><td><code>ALFKOD</code></td><td>Alışta net fiyat kodu (ecza deposu)</td><td>char (1)</td></tr>
+<tr><td><code>SAFKOD</code></td><td>Satışta net fiyat kodu (ecza deposu)</td><td>char (1)</td></tr>
+<tr><td><code>KODTURU</code></td><td>Kod türü</td><td>char (1)</td></tr>
+<tr><td><code>GIRIS_SERI</code></td><td>Girişte seri takibi</td><td>char (1)</td></tr>
+<tr><td><code>CIKIS_SERI</code></td><td>Çıkışta seri takibi</td><td>char (1)</td></tr>
+<tr><td><code>SERI_BAK</code></td><td>Seri bakiye kontrolü</td><td>char (1)</td></tr>
+<tr><td><code>SERI_MIK</code></td><td>Miktar kadar seri sorulsun</td><td>char (1)</td></tr>
+<tr><td><code>SERI_GIR_OT</code></td><td>Girişte otomatik seri</td><td>char (1)</td></tr>
+<tr><td><code>SERI_CIK_OT</code></td><td>Çıkışta otomatik seri</td><td>char (1)</td></tr>
+<tr><td><code>SERI_BASLANGIC</code></td><td>Otomatik seri başlangıcı</td><td>varchar (35)</td></tr>
+<tr><td><code>FIYATKODU</code></td><td>Fiyat kodu</td><td>TDBGRUPKOD (8)</td></tr>
+<tr><td><code>FIYATSIRASI</code></td><td>Fiyat sırası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>PLANLANACAK</code></td><td>MRP&#x27;de planlansın mı</td><td>char (1)</td></tr>
+<tr><td><code>LOT_SIZECUSTOMER</code></td><td>Kullanılmıyor</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>MIN_SIP_MIKTARCUSTOMER</code></td><td>Kullanılmıyor</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>GUMRUKTARIFEKODU</code></td><td>Gümrük tarife kodu</td><td>varchar (35)</td></tr>
+<tr><td><code>ABCKODU</code></td><td>ABC kodu</td><td>varchar (8)</td></tr>
+<tr><td><code>PERFORMANSKODU</code></td><td>Performans kodu</td><td>varchar (4)</td></tr>
+<tr><td><code>SATICISIPKILIT</code></td><td>Satıcı siparişine kapalı</td><td>char (1)</td></tr>
+<tr><td><code>MUSTERISIPKILIT</code></td><td>Müşteri siparişine kapalı</td><td>char (1)</td></tr>
+<tr><td><code>SATINALMAKILIT</code></td><td>Satın almaya kapalı</td><td>char (1)</td></tr>
+<tr><td><code>SATISKILIT</code></td><td>Satışa kapalı</td><td>char (1)</td></tr>
+<tr><td><code>EN</code></td><td>En</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>BOY</code></td><td>Boy</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>GENISLIK</code></td><td>Genişlik</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SIPLIMITVAR</code></td><td>Sipariş limiti var mı</td><td>char (1)</td></tr>
+<tr><td><code>SONSTOKKODU</code></td><td>Son geçerli stok kodu</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>ONAYTIPI</code></td><td>Onay durumu</td><td>char (1)</td></tr>
+<tr><td><code>ONAYNUM</code></td><td>Onay numarası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>FIKTIF_MAM</code></td><td>Fiktif mamul mü</td><td>char (1)</td></tr>
+<tr><td><code>YAPILANDIR</code></td><td>Esnek yapılandırma kullanılıyor mu</td><td>char (1)</td></tr>
+<tr><td><code>SBOMVARMI</code></td><td>Süper reçete var mı</td><td>char (1)</td></tr>
+<tr><td><code>BAGLISTOKKOD</code></td><td>Bağlı stok kodu</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>YAPKOD</code></td><td>Esnek yapılandırma kodu</td><td>varchar (15)</td></tr>
+<tr><td><code>S_YEDEK1</code></td><td>Yedek alan</td><td>varchar (15)</td></tr>
+<tr><td><code>S_YEDEK2</code></td><td>Yedek alan</td><td>TDBGRUPKOD (8)</td></tr>
+<tr><td><code>F_YEDEK3</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK4</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>C_YEDEK5</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK6</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>B_YEDEK7</code></td><td>Yedek alan</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>I_YEDEK8</code></td><td>Yedek alan</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>L_YEDEK9</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>D_YEDEK10</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
+<tr><td><code>TBLSTSABIT_IND_BARKD1</code></td><td>ISLETME_KODU, SUBE_KODU, BARKOD1</td></tr>
+<tr><td><code>TBLSTSABIT_IND_BARKD2</code></td><td>ISLETME_KODU, SUBE_KODU, BARKOD2</td></tr>
+<tr><td><code>TBLSTSABIT_IND_BARKD3</code></td><td>ISLETME_KODU, SUBE_KODU, BARKOD3</td></tr>
+<tr><td><code>TBLSTSABIT_IND_GRPKOD</code></td><td>ISLETME_KODU, SUBE_KODU, GRUP_KODU, STOK_KODU (benzersiz)</td></tr>
+<tr><td><code>TBLSTSABIT_IND_KOD</code></td><td>ISLETME_KODU, SUBE_KODU, STOK_KODU (benzersiz)</td></tr>
+<tr><td><code>TBLSTSABIT_IND_KOD1</code></td><td>ISLETME_KODU, SUBE_KODU, STOK_KODU, KOD_1 (benzersiz)</td></tr>
+<tr><td><code>TBLSTSABIT_IND_KOD2</code></td><td>ISLETME_KODU, SUBE_KODU, STOK_KODU, KOD_2 (benzersiz)</td></tr>
+<tr><td><code>TBLSTSABIT_IND_KOD3</code></td><td>ISLETME_KODU, SUBE_KODU, STOK_KODU, KOD_3 (benzersiz)</td></tr>
+<tr><td><code>TBLSTSABIT_IND_KOD4</code></td><td>ISLETME_KODU, SUBE_KODU, STOK_KODU, KOD_4 (benzersiz)</td></tr>
+<tr><td><code>TBLSTSABIT_IND_KOD5</code></td><td>ISLETME_KODU, SUBE_KODU, STOK_KODU, KOD_5 (benzersiz)</td></tr>
+<tr><td><code>TBLSTSABIT_IND_ONCKOD</code></td><td>ISLETME_KODU, SUBE_KODU, ONCEKI_KOD</td></tr>
+<tr><td><code>TBLSTSABIT_IND_SATKOD</code></td><td>ISLETME_KODU, SUBE_KODU, SATICI_KODU</td></tr>
+<tr><td><code>TBLSTSABIT_IND_SNRKOD</code></td><td>ISLETME_KODU, SUBE_KODU, SONRAKI_KOD</td></tr>
+<tr><td><code>TBLSTSABIT_IND_STKADI</code></td><td>ISLETME_KODU, SUBE_KODU, STOK_ADI</td></tr>
+<tr><td><code>TBLSTSABIT_IND_UPDKOD</code></td><td>ISLETME_KODU, SUBE_KODU, STOK_KODU, UPDATE_KODU (benzersiz)</td></tr>
+<tr><td><code>TBLSTSABIT_IND_WKRTIP</code></td><td>ISLETME_KODU, SUBE_KODU, ONAYTIPI</td></tr>
+<tr><td><code>TBLSTSABIT_IND_WRKON</code></td><td>ISLETME_KODU, SUBE_KODU, ONAYNUM</td></tr>
+<tr><td><code>TBLSTSABIT_PKEY</code></td><td>STOK_KODU (benzersiz)</td></tr>
+<tr><td><code>TBLSTSAIBT_IND_HACIM</code></td><td>ISLETME_KODU, SUBE_KODU, S_YEDEK2</td></tr>
+<tr><td><code>TBLSTSAIBT_IND_URTKOD</code></td><td>ISLETME_KODU, SUBE_KODU, URETICI_KODU</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/03-stok.md#tblstsabit">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

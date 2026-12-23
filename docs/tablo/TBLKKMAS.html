@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLKKMAS tablosu: Kalite kontrol başlıkları | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLKKMAS tablosu: Kalite kontrol başlıkları. 51 alanın Türkçe açıklaması ve tipi: KKNO, KKDEPKOD, KKISCI, DATYAPILDI, USKYAPILDI, REDDATYAPILDI.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLKKMAS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLKKMAS", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLKKMAS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m20">Kalite Kontrol</a></nav>
+<h1><code>TBLKKMAS</code> tablosu</h1>
+<p>Kalite kontrol başlıkları. Logo Netsis veritabanında, Kalite Kontrol modülünde yer alır.</p>
+<p>Birincil anahtar: <code>KKNO</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>KKNO</code></td><td>Kalite kontrol numarası</td><td>varchar (8)</td></tr>
+<tr><td><code>KKDEPKOD</code></td><td>Kalite departman kodu</td><td>varchar (8)</td></tr>
+<tr><td><code>KKISCI</code></td><td>Kontrolü yapan personel</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>DATYAPILDI</code></td><td>Kabul depo transferi yapıldı mı</td><td>char (1)</td></tr>
+<tr><td><code>USKYAPILDI</code></td><td>Üretim sonu kaydı yapıldı mı</td><td>char (1)</td></tr>
+<tr><td><code>REDDATYAPILDI</code></td><td>Ret depo transferi yapıldı mı</td><td>char (1)</td></tr>
+<tr><td><code>STHAR_GCMIK</code></td><td>Hareket miktarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>INCKEYNO</code></td><td>Otomatik artan kayıt numarası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>ISEMRINO</code></td><td>İş emri numarası</td><td>TDBBELGENO (15)</td></tr>
+<tr><td><code>IRSALIYENO</code></td><td>İrsaliye numarası</td><td>TDBBELGENO (15)</td></tr>
+<tr><td><code>STOKKODU</code></td><td>Stok kodu</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>STHAR_ACIKLAMA</code></td><td>Belgenin cari kodu</td><td>varchar (15)</td></tr>
+<tr><td><code>STHAR_TARIH</code></td><td>Hareket tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>STHAR_DEPO</code></td><td>Depo kodu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>STHAR_HTUR</code></td><td>Hareket türü</td><td>char (1)</td></tr>
+<tr><td><code>STHAR_GCKOD</code></td><td>Yön (G giriş, C çıkış)</td><td>char (1)</td></tr>
+<tr><td><code>STHAR_GCMIK2</code></td><td>2. miktar</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>PROJE_KODU</code></td><td>Proje kodu</td><td>TDBPROJEKOD (15)</td></tr>
+<tr><td><code>REVNO</code></td><td>Revizyon numarası</td><td>varchar (25)</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>USKDEPOKODU</code></td><td>Üretim sonu deposu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>KABULMIKTAR</code></td><td>Kabul miktarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>REDMIKTAR</code></td><td>Ret miktarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>TUM_PARTI_KABUL_RED</code></td><td>Tüm parti için kabul/ret</td><td>char (1)</td></tr>
+<tr><td><code>KABULREDKODU</code></td><td>Kabul ret kodu</td><td>varchar (2)</td></tr>
+<tr><td><code>KKBITISTARIHI</code></td><td>Kalite kontrol bitiş tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Açıklama</td><td>text (16)</td></tr>
+<tr><td><code>SERIIRSTASINDI</code></td><td>Seri irsaliyeye taşındı mı</td><td>char (1)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>Kaydı oluşturan kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Kaydın oluşturulma tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Son düzelten kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Son düzeltme tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>ACIK1</code></td><td>Açıklama 1</td><td>varchar (30)</td></tr>
+<tr><td><code>ACIK2</code></td><td>Açıklama 2</td><td>varchar (30)</td></tr>
+<tr><td><code>ACIK3</code></td><td>Açıklama 3</td><td>varchar (45)</td></tr>
+<tr><td><code>ACIK4</code></td><td>Açıklama 4</td><td>varchar (45)</td></tr>
+<tr><td><code>STOKURS_INCKEYNO</code></td><td>Üretim sonu kaydı (TBLSTOKURS.INCKEYNO)</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>HURDAMIK</code></td><td>Hurda miktarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>MYNKOD</code></td><td>Muayene kodu</td><td>varchar (8)</td></tr>
+<tr><td><code>C_YEDEK1</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK2</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>I_YEDEK3</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>I_YEDEK4</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>F_YEDEK5</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK6</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>D_YEDEK7</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK8</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>V_YEDEK10</code></td><td>Yedek alan</td><td>varchar (50)</td></tr>
+<tr><td><code>V_YEDEK11</code></td><td>Yedek alan</td><td>varchar (50)</td></tr>
+<tr><td><code>F_YEDEK7</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK8</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
+<tr><td><code>TBLKKMAS_IND_1</code></td><td>KKNO, ISEMRINO (benzersiz)</td></tr>
+<tr><td><code>TBLKKMAS_IND_2</code></td><td>KKNO, INCKEYNO (benzersiz)</td></tr>
+<tr><td><code>TBLKKMAS_IND_3</code></td><td>F_YEDEK5</td></tr>
+<tr><td><code>TBLKKMAS_IND_4</code></td><td>F_YEDEK6</td></tr>
+<tr><td><code>TBLKKMAS_IND_5</code></td><td>F_YEDEK7</td></tr>
+<tr><td><code>TBLKKMAS_IND_6</code></td><td>SUBE_KODU, KKNO (benzersiz)</td></tr>
+<tr><td><code>TBLKKMASPKEY</code></td><td>KKNO (benzersiz)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/21-kalite-kontrol.md#tblkkmas">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

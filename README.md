@@ -1,6 +1,6 @@
 # Netsis Tabloları
 
-Logo Netsis veritabanındaki tablolar için modüllere ayrılmış Türkçe başvuru kaynağı. 649 tablonun alan listesi, tipleri, anahtarları, indeksleri ve varsayılan değerleri burada.
+Logo Netsis veritabanındaki tablolar için modüllere ayrılmış Türkçe başvuru kaynağı. 648 tablonun alan listesi, tipleri, anahtarları, indeksleri ve varsayılan değerleri burada.
 
 > **Not:** Tablo ve alan açıklamaları yapay zekâ yardımıyla hazırlanmıştır. Bu proje Logo Yazılım'ın resmî dokümanı değildir ve hata içerebilir. Tablolar sürüme göre değişebilir; kullanmadan önce kendi veritabanınızda kontrol edin.
 
@@ -9,7 +9,7 @@ Logo Netsis veritabanındaki tablolar için modüllere ayrılmış Türkçe baş
 | Modül | Tablo sayısı |
 |---|---|
 | [Genel](moduller/01-genel.md) | 8 |
-| [Cari](moduller/02-cari.md) | 46 |
+| [Cari](moduller/02-cari.md) | 45 |
 | [Stok](moduller/03-stok.md) | 59 |
 | [Fatura ve Sipariş](moduller/04-fatura-ve-siparis.md) | 45 |
 | [Çek ve Senet](moduller/05-cek-ve-senet.md) | 27 |
@@ -27,7 +27,7 @@ Logo Netsis veritabanındaki tablolar için modüllere ayrılmış Türkçe baş
 | [Log](moduller/17-log.md) | 3 |
 | [Kullanıcı İşlemleri](moduller/18-kullanici-islemleri.md) | 8 |
 | [CRM](moduller/19-crm.md) | 40 |
-| [MRP](moduller/20-mrp.md) | 57 |
+| [MRP](moduller/20-mrp.md) | 56 |
 | [Kalite Kontrol](moduller/21-kalite-kontrol.md) | 19 |
 | [Müstahsil](moduller/22-mustahsil.md) | 5 |
 | [Kantar](moduller/23-kantar.md) | 2 |
@@ -38,12 +38,14 @@ Logo Netsis veritabanındaki tablolar için modüllere ayrılmış Türkçe baş
 | [Dağıtım](moduller/28-dagitim.md) | 28 |
 | [Makine Bakım](moduller/29-makine-bakim.md) | 24 |
 | [Süreç Yönetimi](moduller/30-surec-yonetimi.md) | 15 |
-| [Dış Ticaret](moduller/31-dis-ticaret.md) | 35 |
+| [Dış Ticaret](moduller/31-dis-ticaret.md) | 32 |
 
-Alan listesi olmayan 227 tablo: [liste](moduller/99-alan-bilgisi-olmayanlar.md)
+Alan listesi olmayan 228 tablo: [liste](moduller/99-alan-bilgisi-olmayanlar.md)
 
 ## Diğer dosyalar
 
+- [Bütün tabloların listesi](https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html): her tablo için ayrı sayfa
+- [Sürüm ve değişiklikler](DEGISIKLIKLER.md)
 - [Arama sayfası](https://denizcankelle.github.io/netsis.tablo.rehberi/): tablo veya alan adı yazıp bulun
 - [En çok kullanılan tablolar](netsis/tablolar.md)
 - [Hazır raporlar](netsis/raporlar/README.md): yaşlandırma, açık sipariş, stok devir hızı ve diğerleri
@@ -55,6 +57,8 @@ Alan listesi olmayan 227 tablo: [liste](moduller/99-alan-bilgisi-olmayanlar.md)
 - [Kendi veritabanınızla doğrulama](dogrulama/README.md)
 
 Diğer rehberler: [Logo Tiger](https://github.com/denizcankelle/tiger.tablo.rehberi), [SAP S/4HANA](https://github.com/denizcankelle/sap.hana.tablo.rehberi)
+
+Üç programda birden arama ve tablo karşılıkları: [ERP Tablo Rehberi](https://denizcankelle.github.io/erp.tablo.rehberi/)
 
 ## Okuma notları
 
@@ -68,7 +72,7 @@ Diğer rehberler: [Logo Tiger](https://github.com/denizcankelle/tiger.tablo.rehb
 
 ## Katkı
 
-Eksik veya hatalı bir açıklama görürseniz [düzeltme formunu](https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml) doldurun ya da Pull Request açın. Gerçek müşteri verisi, şifre veya bağlantı bilgisi paylaşmayın. Modül sayfalarını değiştirdikten sonra `python arac/veri_uret.py` komutuyla arama verisini yenileyin.
+Eksik veya hatalı bir açıklama görürseniz [düzeltme formunu](https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml) doldurun ya da Pull Request açın. Gerçek müşteri verisi, şifre veya bağlantı bilgisi paylaşmayın. Modül sayfalarını değiştirdikten sonra `python arac/veri_uret.py`, `python arac/sayfa_uret.py` ve `python arac/denetle.py` komutlarını sırayla çalıştırın; aynı denetim GitHub'da da kendiliğinden yapılır. Değişikliği [DEGISIKLIKLER.md](DEGISIKLIKLER.md) dosyasına yazın.
 
 ## Lisans
 

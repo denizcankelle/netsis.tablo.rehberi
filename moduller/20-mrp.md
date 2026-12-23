@@ -1,6 +1,6 @@
 # MRP Modülü
 
-[← Ana sayfa](../README.md) · 57 tablo
+[← Ana sayfa](../README.md) · 56 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
@@ -60,7 +60,6 @@
 | [`TBLURMSUBEDEPOFABRIKA`](#tblurmsubedepofabrika) | Üretimde fabrika–şube–depo eşleşmeleri | 17 |
 | [`TBLURETHAT`](#tblurethat) | Üretim hatları | 22 |
 | [`TBLURETOPMAKES`](#tbluretopmakes) | Operasyon ile makine eşleşmeleri | 38 |
-| [`TBLURETKAYMAMES`](#tbluretkaymames) | Kaynak ile mamul eşleşmeleri * | 0 |
 
 ## TBLOPERATIONS_KATALOG
 
@@ -2234,14 +2233,3 @@ Operasyon ile makine eşleşmeleri
 | `MAX_CALIS_KAY` | TDBINTEGER | 4 | evet |  | En çok çalışacak kaynak |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C_YEDEK4` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
-
-
-## TBLURETKAYMAMES
-
-Kaynak ile mamul eşleşmeleri *
-
-**Alanlar**
-
-| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
-|---|---|---|---|---|---|
-

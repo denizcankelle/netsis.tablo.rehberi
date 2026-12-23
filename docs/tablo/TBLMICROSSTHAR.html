@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLMICROSSTHAR tablosu: Micros stok hareketleri | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLMICROSSTHAR tablosu: Micros stok hareketleri. 10 alanın Türkçe açıklaması ve tipi: TARIH, UNITE, KASAKODU, STOKKODU, MIKTAR, FIYAT.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLMICROSSTHAR.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLMICROSSTHAR", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLMICROSSTHAR.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m15">POS</a></nav>
+<h1><code>TBLMICROSSTHAR</code> tablosu</h1>
+<p>Micros stok hareketleri *. Logo Netsis veritabanında, POS modülünde yer alır.</p>
+<p>Birincil anahtar: <code>INCKEYNO</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>TARIH</code></td><td>İşlem tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>UNITE</code></td><td>Ünite</td><td>varchar (4)</td></tr>
+<tr><td><code>KASAKODU</code></td><td>Kasa kodu</td><td>varchar (2)</td></tr>
+<tr><td><code>STOKKODU</code></td><td>Stok kodu</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>MIKTAR</code></td><td>Miktar</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>FIYAT</code></td><td>Fiyat</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>FLAG</code></td><td>Durum işareti (varsayılan H)</td><td>char (1)</td></tr>
+<tr><td><code>SUBE</code></td><td>Şube</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>KDV</code></td><td>KDV</td><td>decimal (5)</td></tr>
+<tr><td><code>INCKEYNO</code></td><td>Otomatik artan kayıt numarası</td><td>TDBINTEGER (4)</td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
+<tr><td><code>TBLMICROSSTHAR_KEY1</code></td><td>TARIH, UNITE, KASAKODU, STOKKODU (benzersiz)</td></tr>
+<tr><td><code>TBLMICROSSTHAR_KEY2</code></td><td>STOKKODU</td></tr>
+<tr><td><code>TBLMICROSSTHAR_KEY3</code></td><td>FLAG</td></tr>
+<tr><td><code>TBLMICROSSTHAR_KEY4</code></td><td>SUBE</td></tr>
+<tr><td><code>TBLMICROSSTHAR_PKEY</code></td><td>INCKEYNO (benzersiz)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/16-pos.md#tblmicrossthar">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

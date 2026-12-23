@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLBNKODEEMIR tablosu: Banka ödeme emirleri | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLBNKODEEMIR tablosu: Banka ödeme emirleri. 29 alanın Türkçe açıklaması ve tipi: SATICI_KOD, FATNO, BANKA_KODU, TUTAR, ONAY, FATTARIH.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLBNKODEEMIR.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLBNKODEEMIR", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLBNKODEEMIR.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m8">Banka</a></nav>
+<h1><code>TBLBNKODEEMIR</code> tablosu</h1>
+<p>Banka ödeme emirleri. Logo Netsis veritabanında, Banka modülünde yer alır.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>SATICI_KOD</code></td><td>Satıcı cari kodu</td><td>TDBCARIKOD (15)</td></tr>
+<tr><td><code>FATNO</code></td><td>Fatura numarası</td><td>TDBBELGENO (15)</td></tr>
+<tr><td><code>BANKA_KODU</code></td><td>Banka hesap kodu</td><td>varchar (15)</td></tr>
+<tr><td><code>TUTAR</code></td><td>Tutar</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ONAY</code></td><td>Onay bilgisi</td><td>char (1)</td></tr>
+<tr><td><code>FATTARIH</code></td><td>Fatura tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>REFNO</code></td><td>Referans numarası</td><td>TDBREFKOD (15)</td></tr>
+<tr><td><code>ISKO_TUT</code></td><td>İskonto tutarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>CEKNO</code></td><td>Çek numarası</td><td>varchar (15)</td></tr>
+<tr><td><code>VTARIH</code></td><td>Vade tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>TIP</code></td><td>Tip</td><td>char (1)</td></tr>
+<tr><td><code>INCKEYNO</code></td><td>Otomatik artan kayıt numarası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>CH</code></td><td>Ödeme şekli (çek/havale)</td><td>char (1)</td></tr>
+<tr><td><code>PROJE_KODU</code></td><td>Proje kodu</td><td>TDBPROJEKOD (15)</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>TCMBBANKAKODU</code></td><td>TCMB banka kodu</td><td>varchar (10)</td></tr>
+<tr><td><code>TCMBSUBEKODU</code></td><td>TCMB şube kodu</td><td>varchar (10)</td></tr>
+<tr><td><code>BANKAHESNO</code></td><td>Banka hesap numarası</td><td>varchar (30)</td></tr>
+<tr><td><code>DOVIZTIPI</code></td><td>Döviz tipi</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>BNKREFKEY</code></td><td>Banka referans anahtarı</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>STATUS</code></td><td>Durum</td><td>char (1)</td></tr>
+<tr><td><code>GONDERILDI</code></td><td>Gönderildi mi</td><td>char (1)</td></tr>
+<tr><td><code>ONAYTIPI</code></td><td>Onay durumu</td><td>char (1)</td></tr>
+<tr><td><code>ONAYNUM</code></td><td>Onay numarası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>IBANNO</code></td><td>IBAN</td><td>varchar (30)</td></tr>
+<tr><td><code>DEKONTNO</code></td><td>Dekont numarası</td><td>varchar (50)</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Açıklama</td><td>varchar (100)</td></tr>
+<tr><td><code>BELGETURU</code></td><td>Belge türü</td><td>varchar (50)</td></tr>
+<tr><td><code>REFERANS</code></td><td>Referans</td><td>varchar (15)</td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
+<tr><td><code>TBLBNKODEEMIR_IND_1</code></td><td>SUBE_KODU, CH, SATICI_KOD, STATUS</td></tr>
+<tr><td><code>TBLBNKODEEMIR_IND_2</code></td><td>SUBE_KODU, CH, BANKA_KODU, STATUS</td></tr>
+<tr><td><code>TBLBNKODEEMIR_IND_3</code></td><td>INCKEYNO</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/09-banka.md#tblbnkodeemir">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

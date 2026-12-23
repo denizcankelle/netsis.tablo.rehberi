@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLISEMRI tablosu: İş emirleri | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLISEMRI tablosu: İş emirleri. 46 alanın Türkçe açıklaması ve tipi: ISEMRINO, TARIH, STOK_KODU, MIKTAR, ACIKLAMA, TESLIM_TARIHI.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLISEMRI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLISEMRI", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLISEMRI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m9">Üretim</a></nav>
+<h1><code>TBLISEMRI</code> tablosu</h1>
+<p>İş emirleri. Logo Netsis veritabanında, Üretim modülünde yer alır.</p>
+<p>Birincil anahtar: <code>ISEMRINO</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>ISEMRINO</code></td><td>İş emri numarası</td><td>TDBBELGENO (15)</td></tr>
+<tr><td><code>TARIH</code></td><td>İşlem tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>STOK_KODU</code></td><td>Stok kodu</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>MIKTAR</code></td><td>Miktar</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Açıklama</td><td>varchar (35)</td></tr>
+<tr><td><code>TESLIM_TARIHI</code></td><td>Teslim tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>SIPARIS_NO</code></td><td>Sipariş numarası</td><td>TDBBELGENO (15)</td></tr>
+<tr><td><code>KAPALI</code></td><td>Kapalı mı</td><td>char (1)</td></tr>
+<tr><td><code>PROJE_KODU</code></td><td>Proje kodu</td><td>TDBPROJEKOD (15)</td></tr>
+<tr><td><code>REVNO</code></td><td>Revizyon numarası</td><td>varchar (8)</td></tr>
+<tr><td><code>ONCELIK</code></td><td>Öncelik</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>REFISEMRINO</code></td><td>Referans iş emri numarası</td><td>TDBBELGENO (15)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>Kaydı oluşturan kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Kaydın oluşturulma tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Son düzelten kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Son düzeltme tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>YAPKOD</code></td><td>Esnek yapılandırma kodu</td><td>varchar (15)</td></tr>
+<tr><td><code>SIPKONT</code></td><td>Siparişteki satır numarası</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>TEPEMAM</code></td><td>Kullanılmıyor</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>TEPEYAPKOD</code></td><td>Kullanılmıyor</td><td>varchar (15)</td></tr>
+<tr><td><code>TEPETARIH</code></td><td>Kullanılmıyor</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>CALISMAZAMANI</code></td><td>Kullanılmıyor</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>TEPESIPNO</code></td><td>Kullanılmıyor</td><td>TDBBELGENO (15)</td></tr>
+<tr><td><code>TEPESIPKONT</code></td><td>Kullanılmıyor</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>ONAYTIPI</code></td><td>Onay durumu</td><td>char (1)</td></tr>
+<tr><td><code>ONAYNUM</code></td><td>Onay numarası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>SUBEKODU</code></td><td>Banka şube kodu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>REWORK</code></td><td>Yeniden işleme iş emri mi</td><td>char (1)</td></tr>
+<tr><td><code>DEPO_KODU</code></td><td>Depo kodu</td><td>smallint (2)</td></tr>
+<tr><td><code>SERINO</code></td><td>Seri numarası</td><td>varchar (50)</td></tr>
+<tr><td><code>FASONCARI</code></td><td>Fason carisi</td><td>varchar (15)</td></tr>
+<tr><td><code>CIKIS_DEPO_KODU</code></td><td>Çıkış depo kodu</td><td>smallint (2)</td></tr>
+<tr><td><code>ASORTIKOD</code></td><td>Asorti kodu</td><td>varchar (15)</td></tr>
+<tr><td><code>ISEMRI_SIRA</code></td><td>İş emri sırası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>USK_STATUS</code></td><td>Üretim sonu durumu</td><td>char (1)</td></tr>
+<tr><td><code>REZERVASYON_STATUS</code></td><td>Rezervasyon durumu</td><td>char (1)</td></tr>
+<tr><td><code>SIRA_ONCELIK</code></td><td>Sıra önceliği</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>USTISEMRI_ID</code></td><td>Üst iş emri numarası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>BASLAYABILECEGI_TARIH</code></td><td>En erken başlangıç tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>SERINO2</code></td><td>2. seri numarası</td><td>varchar (50)</td></tr>
+<tr><td><code>HAT_KODU</code></td><td>Hat kodu</td><td>varchar (35)</td></tr>
+<tr><td><code>YEDEK1</code></td><td>Yedek alan</td><td>varchar (80)</td></tr>
+<tr><td><code>YEDEK2</code></td><td>Yedek alan</td><td>varchar (80)</td></tr>
+<tr><td><code>YEDEK3</code></td><td>Yedek alan</td><td>varchar (80)</td></tr>
+<tr><td><code>YEDEK4</code></td><td>Yedek alan</td><td>varchar (10)</td></tr>
+<tr><td><code>YEDEK5</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
+<tr><td><code>TBLISEMRI_IDX_YAPKOD1</code></td><td>YAPKOD, STOK_KODU</td></tr>
+<tr><td><code>TBLISEMRI_IND_1</code></td><td>TARIH, ISEMRINO</td></tr>
+<tr><td><code>TBLISEMRI_IND_2</code></td><td>STOK_KODU</td></tr>
+<tr><td><code>TBLISEMRI_IND_3</code></td><td>TESLIM_TARIHI, STOK_KODU</td></tr>
+<tr><td><code>TBLISEMRI_IND_4</code></td><td>STOK_KODU, YAPKOD, TEPETARIH, TEPEMAM, TEPEYAPKOD, TEPESIPNO, TEPESIPKONT</td></tr>
+<tr><td><code>TBLISEMRI_PKEY</code></td><td>ISEMRINO (benzersiz)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/10-uretim.md#tblisemri">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

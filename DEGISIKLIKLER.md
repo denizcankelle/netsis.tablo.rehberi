@@ -1,0 +1,27 @@
+# Değişiklikler
+
+Sürüm numarası: ilk sayı yapı değişince, ikinci sayı içerik eklenince, üçüncü sayı küçük düzeltmelerde artar.
+
+## 1.3.0 (2026-12-23)
+
+- Arama sayfasına "Hazır sorgular" sekmesi ve eş anlamlı arama eklendi
+- Her tabloya ayrı bir sayfa, bütün tabloların listesi ve site haritası eklendi
+- İki modülde birden yazılan 4 tablo teke indirildi, eksik kalan 2 alan tamamlandı
+- Tiger, Netsis ve SAP için ortak arama ve karşılaştırma sitesine bağlantı verildi
+- Her değişiklikte kırık bağlantı, yinelenen tablo ve boş açıklama denetimi yapılıyor
+- Sürüm numarası ve değişiklik listesi eklendi
+
+## 1.2.0 (2026-12-23)
+
+- 1.422 alan açıklaması kaynaktan doğrulandı
+- Satış raporlarında iadeler düşüldü
+- Hata bildirme formu ve Apache 2.0 lisansı eklendi
+
+## 1.1.0 (2026-12-23)
+
+- İndeksler, varsayılan değerler ve yabancı anahtarlar eklendi
+- Karışan iki tablo ve hatalı kod açıklamaları düzeltildi
+
+## 1.0.0 (2026-12-23)
+
+- Modül sayfaları, hazır raporlar, kod listeleri, ilişki şeması, doğrulama aracı ve arama sayfası

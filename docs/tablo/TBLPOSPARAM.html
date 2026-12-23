@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLPOSPARAM tablosu: POS parametreleri | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLPOSPARAM tablosu: POS parametreleri. 117 alanın Türkçe açıklaması ve tipi: POS_TIPI, ST_FILE_NAME, POS_PATH_GID, POS_PATH_GEL, UPDATE_KODU, STKODUZ.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLPOSPARAM.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLPOSPARAM", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLPOSPARAM.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m15">POS</a></nav>
+<h1><code>TBLPOSPARAM</code> tablosu</h1>
+<p>POS parametreleri. Logo Netsis veritabanında, POS modülünde yer alır.</p>
+<p>Birincil anahtar: <code>POS_TIPI, SUBE_KODU</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>POS_TIPI</code></td><td>Kullanılan POS tipi</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>ST_FILE_NAME</code></td><td>POS&#x27;a gidecek stok dosyası</td><td>varchar (12)</td></tr>
+<tr><td><code>POS_PATH_GID</code></td><td>Giden dosya dizini</td><td>varchar (60)</td></tr>
+<tr><td><code>POS_PATH_GEL</code></td><td>Gelen dosya dizini</td><td>varchar (60)</td></tr>
+<tr><td><code>UPDATE_KODU</code></td><td>Güncelleme kodu</td><td>char (1)</td></tr>
+<tr><td><code>STKODUZ</code></td><td>Barkodsuz stok kodu uzunluğu</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>SAT_FIY_TUR</code></td><td>Gönderilecek satış fiyatı</td><td>char (1)</td></tr>
+<tr><td><code>DOV_FIY_GON</code></td><td>Döviz fiyatı gönderilsin</td><td>char (1)</td></tr>
+<tr><td><code>STKOD_BARKOD</code></td><td>Stok kodu/barkod seçimi</td><td>char (1)</td></tr>
+<tr><td><code>DEPARTMAN</code></td><td>Departman</td><td>char (1)</td></tr>
+<tr><td><code>KDV1</code></td><td>1. KDV tutarı / oranı</td><td>TDBKDVORAN (5)</td></tr>
+<tr><td><code>KDV2</code></td><td>2. KDV tutarı / oranı</td><td>TDBKDVORAN (5)</td></tr>
+<tr><td><code>KDV3</code></td><td>3. KDV tutarı / oranı</td><td>TDBKDVORAN (5)</td></tr>
+<tr><td><code>KDV4</code></td><td>4. KDV tutarı / oranı</td><td>TDBKDVORAN (5)</td></tr>
+<tr><td><code>KDV5</code></td><td>5. KDV tutarı / oranı</td><td>TDBKDVORAN (5)</td></tr>
+<tr><td><code>KDV6</code></td><td>6. KDV tutarı / oranı</td><td>TDBKDVORAN (5)</td></tr>
+<tr><td><code>KDV7</code></td><td>7. KDV tutarı / oranı</td><td>TDBKDVORAN (5)</td></tr>
+<tr><td><code>KDV8</code></td><td>8. KDV tutarı / oranı</td><td>TDBKDVORAN (5)</td></tr>
+<tr><td><code>KDV9</code></td><td>9. KDV tutarı / oranı</td><td>TDBKDVORAN (5)</td></tr>
+<tr><td><code>KDV10</code></td><td>10. KDV tutarı / oranı</td><td>TDBKDVORAN (5)</td></tr>
+<tr><td><code>ENTEGRASYON</code></td><td>Entegrasyon yapılsın</td><td>char (1)</td></tr>
+<tr><td><code>KUMULASYON</code></td><td>Toplulaştırma yapılsın</td><td>char (1)</td></tr>
+<tr><td><code>CARI_AKTARIM</code></td><td>POS’a cari aktarılsın mı</td><td>char (1)</td></tr>
+<tr><td><code>CR_PATH_GIDEN</code></td><td>Giden cari dosya dizini</td><td>varchar (25)</td></tr>
+<tr><td><code>CR_PATH_GELEN</code></td><td>Gelen cari dosya dizini</td><td>varchar (25)</td></tr>
+<tr><td><code>ODEME_TIP1</code></td><td>1. ödeme tipi</td><td>varchar (2)</td></tr>
+<tr><td><code>ODEME_CRKS1</code></td><td>1. ödeme tipinin cari/kasa türü</td><td>char (1)</td></tr>
+<tr><td><code>ODEME_KOD1</code></td><td>1. ödeme tipinin hesap kodu</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ODEME_TIP2</code></td><td>2. ödeme tipi</td><td>varchar (2)</td></tr>
+<tr><td><code>ODEME_CRKS2</code></td><td>2. ödeme tipinin cari/kasa türü</td><td>char (1)</td></tr>
+<tr><td><code>ODEME_KOD2</code></td><td>2. ödeme tipinin hesap kodu</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ODEME_TIP3</code></td><td>3. ödeme tipi</td><td>varchar (2)</td></tr>
+<tr><td><code>ODEME_CRKS3</code></td><td>3. ödeme tipinin cari/kasa türü</td><td>char (1)</td></tr>
+<tr><td><code>ODEME_KOD3</code></td><td>3. ödeme tipinin hesap kodu</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ODEME_TIP4</code></td><td>4. ödeme tipi</td><td>varchar (2)</td></tr>
+<tr><td><code>ODEME_CRKS4</code></td><td>4. ödeme tipinin cari/kasa türü</td><td>char (1)</td></tr>
+<tr><td><code>ODEME_KOD4</code></td><td>4. ödeme tipinin hesap kodu</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ODEME_TIP5</code></td><td>5. ödeme tipi</td><td>varchar (2)</td></tr>
+<tr><td><code>ODEME_CRKS5</code></td><td>5. ödeme tipinin cari/kasa türü</td><td>char (1)</td></tr>
+<tr><td><code>ODEME_KOD5</code></td><td>5. ödeme tipinin hesap kodu</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ODEME_TIP6</code></td><td>6. ödeme tipi</td><td>varchar (2)</td></tr>
+<tr><td><code>ODEME_CRKS6</code></td><td>6. ödeme tipinin cari/kasa türü</td><td>char (1)</td></tr>
+<tr><td><code>ODEME_KOD6</code></td><td>6. ödeme tipinin hesap kodu</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ODEME_TIP7</code></td><td>7. ödeme tipi</td><td>varchar (2)</td></tr>
+<tr><td><code>ODEME_CRKS7</code></td><td>7. ödeme tipinin cari/kasa türü</td><td>char (1)</td></tr>
+<tr><td><code>ODEME_KOD7</code></td><td>7. ödeme tipinin hesap kodu</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ODEME_TIP8</code></td><td>8. ödeme tipi</td><td>varchar (2)</td></tr>
+<tr><td><code>ODEME_CRKS8</code></td><td>8. ödeme tipinin cari/kasa türü</td><td>char (1)</td></tr>
+<tr><td><code>ODEME_KOD8</code></td><td>8. ödeme tipinin hesap kodu</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ODEME_TIP9</code></td><td>9. ödeme tipi</td><td>varchar (2)</td></tr>
+<tr><td><code>ODEME_CRKS9</code></td><td>9. ödeme tipinin cari/kasa türü</td><td>char (1)</td></tr>
+<tr><td><code>ODEME_KOD9</code></td><td>9. ödeme tipinin hesap kodu</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ODEME_TIP10</code></td><td>10. ödeme tipi</td><td>varchar (2)</td></tr>
+<tr><td><code>ODEME_CRKS10</code></td><td>10. ödeme tipinin cari/kasa türü</td><td>char (1)</td></tr>
+<tr><td><code>ODEME_KOD10</code></td><td>10. ödeme tipinin hesap kodu</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ODEME_TIP11</code></td><td>11. ödeme tipi</td><td>varchar (2)</td></tr>
+<tr><td><code>ODEME_CRKS11</code></td><td>11. ödeme tipinin cari/kasa türü</td><td>char (1)</td></tr>
+<tr><td><code>ODEME_KOD11</code></td><td>11. ödeme tipinin hesap kodu</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ODEME_TIP12</code></td><td>12. ödeme tipi</td><td>varchar (2)</td></tr>
+<tr><td><code>ODEME_CRKS12</code></td><td>12. ödeme tipinin cari/kasa türü</td><td>char (1)</td></tr>
+<tr><td><code>ODEME_KOD12</code></td><td>12. ödeme tipinin hesap kodu</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ODEME_TIP13</code></td><td>13. ödeme tipi</td><td>varchar (2)</td></tr>
+<tr><td><code>ODEME_CRKS13</code></td><td>13. ödeme tipinin cari/kasa türü</td><td>char (1)</td></tr>
+<tr><td><code>ODEME_KOD13</code></td><td>13. ödeme tipinin hesap kodu</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ODEME_TIP14</code></td><td>14. ödeme tipi</td><td>varchar (2)</td></tr>
+<tr><td><code>ODEME_CRKS14</code></td><td>14. ödeme tipinin cari/kasa türü</td><td>char (1)</td></tr>
+<tr><td><code>ODEME_KOD14</code></td><td>14. ödeme tipinin hesap kodu</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ODEME_TIP15</code></td><td>15. ödeme tipi</td><td>varchar (2)</td></tr>
+<tr><td><code>ODEME_CRKS15</code></td><td>15. ödeme tipinin cari/kasa türü</td><td>char (1)</td></tr>
+<tr><td><code>ODEME_KOD15</code></td><td>15. ödeme tipinin hesap kodu</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ODEME_TIP16</code></td><td>16. ödeme tipi</td><td>varchar (2)</td></tr>
+<tr><td><code>ODEME_CRKS16</code></td><td>16. ödeme tipinin cari/kasa türü</td><td>char (1)</td></tr>
+<tr><td><code>ODEME_KOD16</code></td><td>16. ödeme tipinin hesap kodu</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ODEME_TIP17</code></td><td>17. ödeme tipi</td><td>varchar (2)</td></tr>
+<tr><td><code>ODEME_CRKS17</code></td><td>17. ödeme tipinin cari/kasa türü</td><td>char (1)</td></tr>
+<tr><td><code>ODEME_KOD17</code></td><td>17. ödeme tipinin hesap kodu</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ODEME_TIP18</code></td><td>18. ödeme tipi</td><td>varchar (2)</td></tr>
+<tr><td><code>ODEME_CRKS18</code></td><td>18. ödeme tipinin cari/kasa türü</td><td>char (1)</td></tr>
+<tr><td><code>ODEME_KOD18</code></td><td>18. ödeme tipinin hesap kodu</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ODEME_TIP19</code></td><td>19. ödeme tipi</td><td>varchar (2)</td></tr>
+<tr><td><code>ODEME_CRKS19</code></td><td>19. ödeme tipinin cari/kasa türü</td><td>char (1)</td></tr>
+<tr><td><code>ODEME_KOD19</code></td><td>19. ödeme tipinin hesap kodu</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ODEME_TIP20</code></td><td>20. ödeme tipi</td><td>varchar (2)</td></tr>
+<tr><td><code>ODEME_CRKS20</code></td><td>20. ödeme tipinin cari/kasa türü</td><td>char (1)</td></tr>
+<tr><td><code>ODEME_KOD20</code></td><td>20. ödeme tipinin hesap kodu</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>KASA_KOD</code></td><td>POS’a cari aktarımında kullanılan kasa</td><td>varchar (8)</td></tr>
+<tr><td><code>YUVARLAMA</code></td><td>Yuvarlama tutarı</td><td>char (1)</td></tr>
+<tr><td><code>STATU</code></td><td>Durum</td><td>char (1)</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>IPTALLER</code></td><td>İadeler dikkate alınsın</td><td>char (1)</td></tr>
+<tr><td><code>ILKTARIH</code></td><td>Dosyadaki ilk tarih kullanılsın</td><td>char (1)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>Kaydı oluşturan kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Kaydın oluşturulma tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Son düzelten kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Son düzeltme tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>ONLTIP</code></td><td>Kullanılmıyor</td><td>varchar (1)</td></tr>
+<tr><td><code>ONLGONDMAKADI</code></td><td>Kullanılmıyor</td><td>varchar (50)</td></tr>
+<tr><td><code>ONLALDMAKADI</code></td><td>Kullanılmıyor</td><td>varchar (50)</td></tr>
+<tr><td><code>ONLALDQADI</code></td><td>Kullanılmıyor</td><td>varchar (15)</td></tr>
+<tr><td><code>ONLVTTIP</code></td><td>Kullanılmıyor</td><td>varchar (1)</td></tr>
+<tr><td><code>ONLVTISIM</code></td><td>Kullanılmıyor</td><td>varchar (80)</td></tr>
+<tr><td><code>ONLVTKULISIM</code></td><td>Kullanılmıyor</td><td>varchar (30)</td></tr>
+<tr><td><code>ONLVTSIFRE</code></td><td>Kullanılmıyor</td><td>varchar (30)</td></tr>
+<tr><td><code>VERESIYE</code></td><td>Veresiye ayarı</td><td>varchar (8)</td></tr>
+<tr><td><code>ONLINEAKTARIM</code></td><td>Online aktarım</td><td>char (1)</td></tr>
+<tr><td><code>PUANUYGULAMASI</code></td><td>Puan uygulaması</td><td>char (1)</td></tr>
+<tr><td><code>ZRAPORU</code></td><td>Z raporu entegre edilsin</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK1</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK2</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK3</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK4</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK5</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK6</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK7</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK8</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK9</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK10</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
+<tr><td><code>TBLPOSPARAM_PKEY</code></td><td>SUBE_KODU, POS_TIPI (benzersiz)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/16-pos.md#tblposparam">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

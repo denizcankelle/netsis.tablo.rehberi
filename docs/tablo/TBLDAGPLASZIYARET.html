@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLDAGPLASZIYARET tablosu: Plasiyer ziyaretleri | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLDAGPLASZIYARET tablosu: Plasiyer ziyaretleri. 25 alanın Türkçe açıklaması ve tipi: ISLETME_KODU, ZAMAN, PLASIYERKOD, CARIKOD, BARKODOKUTTUMU, NEDENKOD.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLDAGPLASZIYARET.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLDAGPLASZIYARET", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLDAGPLASZIYARET.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m27">Dağıtım</a></nav>
+<h1><code>TBLDAGPLASZIYARET</code> tablosu</h1>
+<p>Plasiyer ziyaretleri. Logo Netsis veritabanında, Dağıtım modülünde yer alır.</p>
+<p>Birincil anahtar: <code>ZAMAN, PLASIYERKOD, CARIKOD</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>ISLETME_KODU</code></td><td>İşletme kodu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>ZAMAN</code></td><td>Zaman</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>PLASIYERKOD</code></td><td>Plasiyer kodu</td><td>TDBPLASIYER (8)</td></tr>
+<tr><td><code>CARIKOD</code></td><td>Cari kodu</td><td>TDBCARIKOD (15)</td></tr>
+<tr><td><code>BARKODOKUTTUMU</code></td><td>Barkod okuttu mu (1/0)</td><td>char (1)</td></tr>
+<tr><td><code>NEDENKOD</code></td><td>Sipariş alınamadıysa nedeninin kodu</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>MNOT</code></td><td>Müşteri notu</td><td>TDBMEMO (16)</td></tr>
+<tr><td><code>ZIYARETEDILDIMI</code></td><td>Ziyaret edildi mi (1/0)</td><td>char (1)</td></tr>
+<tr><td><code>SAAT</code></td><td>Saat</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>Kaydı oluşturan kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Kaydın oluşturulma tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Son düzelten kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Son düzeltme tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>ZIYARETSIRA</code></td><td>Ziyaret sırası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>DAGITIMSIRA</code></td><td>Dağıtım sırası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>C_YEDEK1</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK2</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>L_YEDEK1</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>L_YEDEK2</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>F_YEDEK1</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK2</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>D_YEDEK1</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK2</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>S_YEDEK1</code></td><td>Yedek alan</td><td>varchar (50)</td></tr>
+<tr><td><code>S_YEDEK2</code></td><td>Yedek alan</td><td>varchar (50)</td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
+<tr><td><code>PK_TBLDAGPLASZIYARET</code></td><td>ZAMAN, PLASIYERKOD, CARIKOD (benzersiz)</td></tr>
+<tr><td><code>TBLDAGPLASZIYARET_IND_1</code></td><td>ISLETME_KODU, ZAMAN, PLASIYERKOD, CARIKOD (benzersiz)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/28-dagitim.md#tbldagplasziyaret">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

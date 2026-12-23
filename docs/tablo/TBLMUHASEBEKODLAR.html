@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLMUHASEBEKODLAR tablosu: POS muhasebe kodları | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLMUHASEBEKODLAR tablosu: POS muhasebe kodları. 7 alanın Türkçe açıklaması ve tipi: ORAN, MUHKOD, KDV, YEDEK1, YEDEK2, YEDEK3.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLMUHASEBEKODLAR.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLMUHASEBEKODLAR", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLMUHASEBEKODLAR.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m15">POS</a></nav>
+<h1><code>TBLMUHASEBEKODLAR</code> tablosu</h1>
+<p>POS muhasebe kodları. Logo Netsis veritabanında, POS modülünde yer alır.</p>
+<p>Birincil anahtar: <code>ORAN, KDV</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>ORAN</code></td><td>Oran</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>MUHKOD</code></td><td>Muhasebe hesap kodu</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>KDV</code></td><td>KDV</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK1</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK2</code></td><td>Yedek alan</td><td>varchar (100)</td></tr>
+<tr><td><code>YEDEK3</code></td><td>Yedek alan</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>YEDEK4</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
+<tr><td><code>TBLMUHASEBEKODLARPKEY</code></td><td>ORAN, KDV (benzersiz)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/16-pos.md#tblmuhasebekodlar">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

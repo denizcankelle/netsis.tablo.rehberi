@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLFAIZORAN tablosu: Senet faiz oranları | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLFAIZORAN tablosu: Senet faiz oranları. 7 alanın Türkçe açıklaması ve tipi: ISLETME_KODU, SINIRAY, FAIZ, YEDEK1, YEDEK2, YEDEK3.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLFAIZORAN.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLFAIZORAN", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLFAIZORAN.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m4">Çek ve Senet</a></nav>
+<h1><code>TBLFAIZORAN</code> tablosu</h1>
+<p>Senet faiz oranları. Logo Netsis veritabanında, Çek ve Senet modülünde yer alır.</p>
+<p>Birincil anahtar: <code>ISLETME_KODU, SINIRAY</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>ISLETME_KODU</code></td><td>İşletme kodu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>SINIRAY</code></td><td>Ay sınırı</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>FAIZ</code></td><td>Aylık faiz oranı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YEDEK1</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK2</code></td><td>Yedek alan</td><td>varchar (10)</td></tr>
+<tr><td><code>YEDEK3</code></td><td>Yedek alan</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>YEDEK4</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
+<tr><td><code>TBLFAIZORAN_PKEY</code></td><td>ISLETME_KODU, SINIRAY (benzersiz)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/05-cek-ve-senet.md#tblfaizoran">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

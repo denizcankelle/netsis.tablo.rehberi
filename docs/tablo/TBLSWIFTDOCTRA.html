@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLSWIFTDOCTRA tablosu: MT940 ekstre hareketleri | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLSWIFTDOCTRA tablosu: MT940 ekstre hareketleri. 40 alanın Türkçe açıklaması ve tipi: INCKEYNO, DOSYA_ID, SIRA_NO, VALOR_TARIHI, GIRIS_TARIHI, GOSTERGE.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLSWIFTDOCTRA.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLSWIFTDOCTRA", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLSWIFTDOCTRA.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m8">Banka</a></nav>
+<h1><code>TBLSWIFTDOCTRA</code> tablosu</h1>
+<p>MT940 ekstre hareketleri. Logo Netsis veritabanında, Banka modülünde yer alır.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>INCKEYNO</code></td><td>Otomatik artan kayıt numarası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>DOSYA_ID</code></td><td>Bağlı dosya kaydı (TBLSWIFTDOCMAS.INCKEYNO)</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>SIRA_NO</code></td><td>Sıra numarası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>VALOR_TARIHI</code></td><td>Valör tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>GIRIS_TARIHI</code></td><td>Kayıt tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>GOSTERGE</code></td><td>Yön (D borç, C alacak)</td><td>varchar (1)</td></tr>
+<tr><td><code>PARA_BIRIM</code></td><td>Para birimi</td><td>varchar (1)</td></tr>
+<tr><td><code>TUTAR</code></td><td>Tutar</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>HAREKET_KODU</code></td><td>Hareket kodu</td><td>varchar (5)</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Açıklama</td><td>varchar (-1)</td></tr>
+<tr><td><code>AKTARILDI</code></td><td>Aktarıldı mı (1/0)</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>AKTARIM_TARIH</code></td><td>Aktarım tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>KURAL_KODU</code></td><td>Kural kodu (TBLSWIFTKURAL.KURAL_KODU)</td><td>varchar (15)</td></tr>
+<tr><td><code>ALACAK_NETHESKODU</code></td><td>Alacak banka hesap kodu †</td><td>varchar (15)</td></tr>
+<tr><td><code>BORC_NETHESKODU</code></td><td>Borç banka hesap kodu †</td><td>varchar (15)</td></tr>
+<tr><td><code>ANALIZ_KODU</code></td><td>Analiz kodu †</td><td>varchar (35)</td></tr>
+<tr><td><code>BELGE_TIPI</code></td><td>Belge tipi</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>ISLEM_TIPI</code></td><td>İşlem tipi</td><td>char (1)</td></tr>
+<tr><td><code>KOD</code></td><td>Kod</td><td>varchar (35)</td></tr>
+<tr><td><code>METIN</code></td><td>Metin †</td><td>varchar (500)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>Kaydı oluşturan kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Kaydın oluşturulma tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Son düzelten kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Son düzeltme tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>BELGENO</code></td><td>Belge numarası</td><td>varchar (20)</td></tr>
+<tr><td><code>KURAL_AMACI</code></td><td>Bilgi amaçlı mı (1: evet)</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>C_YEDEK1</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK2</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>I_YEDEK1</code></td><td>Yedek alan</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>I_YEDEK2</code></td><td>Yedek alan</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>I_YEDEK3</code></td><td>Yedek alan</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>I_YEDEK4</code></td><td>Yedek alan</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>F_YEDEK1</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK2</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK3</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK4</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>D_YEDEK1</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK2</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK3</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK4</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/09-banka.md#tblswiftdoctra">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLKKPARAM tablosu: Kalite kontrol parametreleri | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLKKPARAM tablosu: Kalite kontrol parametreleri. 27 alanın Türkçe açıklaması ve tipi: SUBE_KODU, SATINALMADAKK, URETIMDEKK, IADEDEKK, KKSERINEREDE, KAYITYAPANKUL.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLKKPARAM.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLKKPARAM", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLKKPARAM.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m20">Kalite Kontrol</a></nav>
+<h1><code>TBLKKPARAM</code> tablosu</h1>
+<p>Kalite kontrol parametreleri. Logo Netsis veritabanında, Kalite Kontrol modülünde yer alır.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>SATINALMADAKK</code></td><td>Satın almada kalite kontrol yapılsın</td><td>char (1)</td></tr>
+<tr><td><code>URETIMDEKK</code></td><td>Üretimde kalite kontrol yapılsın</td><td>char (1)</td></tr>
+<tr><td><code>IADEDEKK</code></td><td>İadede kalite kontrol yapılsın</td><td>char (1)</td></tr>
+<tr><td><code>KKSERINEREDE</code></td><td>Seri/lot giriş yeri</td><td>char (1)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>Kaydı oluşturan kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Kaydın oluşturulma tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Son düzelten kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Son düzeltme tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>MUSTAHSILKK</code></td><td>Müstahsilde kalite kontrol yapılsın</td><td>char (1)</td></tr>
+<tr><td><code>DATKK</code></td><td>Depo transferi/ambar girişinde kalite kontrol</td><td>char (1)</td></tr>
+<tr><td><code>OTODAT</code></td><td>Kapanışta otomatik depo transferi</td><td>char (1)</td></tr>
+<tr><td><code>SPC_AMOUNT</code></td><td>Kontrol grafiği süre değeri</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>SPC_RANGE</code></td><td>Kontrol grafiği süre birimi</td><td>char (1)</td></tr>
+<tr><td><code>ONDALIK_DEGER</code></td><td>Ölçüm tanımındaki ondalık değerler kullanılsın mı (E: evet)</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK1</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK2</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK3</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK4</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>I_YEDEK1</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>I_YEDEK2</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>F_YEDEK3</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK4</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>D_YEDEK5</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK6</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>V_YEDEK7</code></td><td>Yedek alan</td><td>varchar (50)</td></tr>
+<tr><td><code>V_YEDEK8</code></td><td>Yedek alan</td><td>varchar (50)</td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
+<tr><td><code>TBLKKPARAM_PKEY</code></td><td>SUBE_KODU</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/21-kalite-kontrol.md#tblkkparam">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

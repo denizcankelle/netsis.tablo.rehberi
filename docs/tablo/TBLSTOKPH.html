@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLSTOKPH tablosu: Depo bazında stok bakiyeleri (sistem günceller) | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLSTOKPH tablosu: Depo bazında stok bakiyeleri (sistem günceller). 33 alanın Türkçe açıklaması ve tipi: SUBE_KODU, STOK_KODU, DEPO_KODU, PROMOSYON_KODU, CEVRIM, KILIT.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLSTOKPH.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLSTOKPH", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLSTOKPH.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m2">Stok</a></nav>
+<h1><code>TBLSTOKPH</code> tablosu</h1>
+<p>Depo bazında stok bakiyeleri (sistem günceller). Logo Netsis veritabanında, Stok modülünde yer alır.</p>
+<p>Birincil anahtar: <code>STOK_KODU</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>STOK_KODU</code></td><td>Stok kodu</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>DEPO_KODU</code></td><td>Depo kodu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>PROMOSYON_KODU</code></td><td>Promosyon kodu</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>CEVRIM</code></td><td>Birim çevrim değeri</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KILIT</code></td><td>Kilit bilgisi</td><td>char (1)</td></tr>
+<tr><td><code>KONTROL</code></td><td>Kontrol bilgisi</td><td>char (1)</td></tr>
+<tr><td><code>TOP_GIRIS_MIK</code></td><td>Toplam giriş miktarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>TOP_GIRIS_TUT</code></td><td>Toplam giriş tutarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>TOP_CIKIS_MIK</code></td><td>Toplam çıkış miktarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>TOP_CIKIS_TUT</code></td><td>Toplam çıkış tutarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SON_GIR_BR_FIAT</code></td><td>Son giriş brüt fiyatı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SON_GIR_NET_FIAT</code></td><td>Son giriş net fiyatı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>MALIYET_TUT</code></td><td>Maliyet tutarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>STOK_DAGITIM</code></td><td>Stoktan ayrılan miktar</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>MUS_TOP_SIPARIS</code></td><td>Toplam müşteri siparişi</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>MUS_TOP_TESLIM</code></td><td>Müşteriye teslim edilen sipariş miktarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SAT_TOP_TESLIM</code></td><td>Satıcıdan teslim alınan sipariş miktarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SAT_TOP_SIPARIS</code></td><td>Toplam satıcı siparişi</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YOLMIK</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YAPKOD</code></td><td>Esnek yapılandırma kodu</td><td>varchar (15)</td></tr>
+<tr><td><code>S_YEDEK1</code></td><td>Yedek alan</td><td>varchar (8)</td></tr>
+<tr><td><code>S_YEDEK2</code></td><td>Yedek alan</td><td>varchar (8)</td></tr>
+<tr><td><code>F_YEDEK1</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK2</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK3</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK4</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>C_YEDEK1</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK2</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>B_YEDEK1</code></td><td>Yedek alan</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>I_YEDEK1</code></td><td>Yedek alan</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>L_YEDEK1</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>D_YEDEK1</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
+<tr><td><code>TBLSTOKPH_IDX_YAPKOD1</code></td><td>YAPKOD, STOK_KODU, SUBE_KODU, DEPO_KODU</td></tr>
+<tr><td><code>TBLSTOKPH_IND_1</code></td><td>SUBE_KODU, STOK_KODU, DEPO_KODU, YAPKOD, CEVRIM</td></tr>
+<tr><td><code>TBLSTOKPH_IND_2</code></td><td>SUBE_KODU, STOK_KODU, DEPO_KODU</td></tr>
+<tr><td><code>TBLSTOKPH_IND_3</code></td><td>STOK_KODU</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/03-stok.md#tblstokph">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLKUMGENEL tablosu: Sevk emri oluşturulan siparişler | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLKUMGENEL tablosu: Sevk emri oluşturulan siparişler. 8 alanın Türkçe açıklaması ve tipi: FUNCTIONID, ANAHTAR, TOPLAM1, TOPLAM2, TOPLAM3, TOPLAM4.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLKUMGENEL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLKUMGENEL", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLKUMGENEL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m3">Fatura ve Sipariş</a></nav>
+<h1><code>TBLKUMGENEL</code> tablosu</h1>
+<p>Sevk emri oluşturulan siparişler. Logo Netsis veritabanında, Fatura ve Sipariş modülünde yer alır.</p>
+<p>Birincil anahtar: <code>FUNCTIONID, ANAHTAR</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>FUNCTIONID</code></td><td>İşlem türü (1 sevk, 3 yükleme)</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>ANAHTAR</code></td><td>Belge ve sıra numarası anahtarı</td><td>varchar (50)</td></tr>
+<tr><td><code>TOPLAM1</code></td><td>1. toplam miktar</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>TOPLAM2</code></td><td>2. toplam miktar</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>TOPLAM3</code></td><td>3. toplam miktar</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>TOPLAM4</code></td><td>4. toplam miktar</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>TOPLAM5</code></td><td>5. toplam miktar</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>TOPLAM6</code></td><td>6. toplam miktar</td><td>TDBFLOAT (13)</td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
+<tr><td><code>TBLKUMGENEL_PKEY</code></td><td>FUNCTIONID, ANAHTAR (benzersiz)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/04-fatura-ve-siparis.md#tblkumgenel">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

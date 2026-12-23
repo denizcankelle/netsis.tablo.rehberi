@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLDISTICPARAM tablosu: Dış ticaret parametreleri | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLDISTICPARAM tablosu: Dış ticaret parametreleri. 31 alanın Türkçe açıklaması ve tipi: DIS_TIC_TIPI, MASRAF_DEKONT_SERI, FAK_DEKONT_SERI, DOSYANO_PREFIX, EK_MALIYET, FOBTOCIF_ALGORITHM.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLDISTICPARAM.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLDISTICPARAM", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLDISTICPARAM.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m30">Dış Ticaret</a></nav>
+<h1><code>TBLDISTICPARAM</code> tablosu</h1>
+<p>Dış ticaret parametreleri. Logo Netsis veritabanında, Dış Ticaret modülünde yer alır.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>DIS_TIC_TIPI</code></td><td>Dış ticaret tipi (0 ihracat, 1 ithalat)</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>MASRAF_DEKONT_SERI</code></td><td>Masraf dekont serisi</td><td>varchar (2)</td></tr>
+<tr><td><code>FAK_DEKONT_SERI</code></td><td>Faktoring dekont serisi</td><td>varchar (2)</td></tr>
+<tr><td><code>DOSYANO_PREFIX</code></td><td>Dosya numarası ön eki</td><td>varchar (10)</td></tr>
+<tr><td><code>EK_MALIYET</code></td><td>Ek maliyet †</td><td>varchar (1)</td></tr>
+<tr><td><code>FOBTOCIF_ALGORITHM</code></td><td>FOB&#x27;dan CIF&#x27;e hesap yöntemi †</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>FOBTOCIF_TIPI</code></td><td>FOB&#x27;dan CIF&#x27;e hesap tipi †</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>CIFTOFOB_ALGORITHM</code></td><td>CIF&#x27;ten FOB&#x27;a hesap yöntemi †</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>CIFTOFOB_TIPI</code></td><td>CIF&#x27;ten FOB&#x27;a hesap tipi †</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>FAKTORINGVARMI</code></td><td>Faktoring kullanılsın mı (E: evet)</td><td>varchar (1)</td></tr>
+<tr><td><code>NAVMUH</code></td><td>Navlun hesap kodu</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>SIGMUH</code></td><td>Sigorta hesap kodu</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>IHRBASLANGICMODUL</code></td><td>İhracatın başlangıç belgesi</td><td>char (1)</td></tr>
+<tr><td><code>PRINTFOLDER</code></td><td>Çıktı dizini †</td><td>varchar (50)</td></tr>
+<tr><td><code>CEKITOIRS</code></td><td>Çeki listesinden irsaliye oluşturulsun</td><td>char (1)</td></tr>
+<tr><td><code>IPTALOG</code></td><td>İptal belgeleri loglansın</td><td>char (1)</td></tr>
+<tr><td><code>SEVKNOKONTROL</code></td><td>İrsaliyeler sevk kontrol numarasına göre oluşturulsun mu (E: evet)</td><td>char (1)</td></tr>
+<tr><td><code>HACIMKALEMTIP</code></td><td>Hacim kontrolünün alanı</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>CEKILISTHACIMKONTROL</code></td><td>Çeki listesinde hacim kontrolü yapılsın</td><td>char (1)</td></tr>
+<tr><td><code>SIPCEKILIST</code></td><td>Siparişten ön çeki listesi oluşturulsun</td><td>char (1)</td></tr>
+<tr><td><code>DOVIZ_TAKIP_HANGISI</code></td><td>Takip edilen döviz türü</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>DIIBBAKIYEKONT</code></td><td>DİİB bakiye kontrolü yapılsın mı (E: evet)</td><td>char (1)</td></tr>
+<tr><td><code>CEKILIST2IRSIPMAKEKUMULE</code></td><td>Çeki listesinden belge kümüle oluşturulsun</td><td>char (1)</td></tr>
+<tr><td><code>MASRAFKUMULE</code></td><td>Masraf dekontları kümüle edilsin</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK1</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK2</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK3</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK4</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK5</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK6</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/31-dis-ticaret.md#tbldisticparam">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

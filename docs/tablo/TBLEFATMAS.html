@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLEFATMAS tablosu: e-Fatura üst bilgileri | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLEFATMAS tablosu: e-Fatura üst bilgileri. 64 alanın Türkçe açıklaması ve tipi: INCKEYNO, EFATINCKEYNO, FATIRS_NO, CARIKOD, FTIRSIP, CARI_ISIM.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLEFATMAS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLEFATMAS", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLEFATMAS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m3">Fatura ve Sipariş</a></nav>
+<h1><code>TBLEFATMAS</code> tablosu</h1>
+<p>e-Fatura üst bilgileri. Logo Netsis veritabanında, Fatura ve Sipariş modülünde yer alır.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>INCKEYNO</code></td><td>Otomatik artan kayıt numarası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>EFATINCKEYNO</code></td><td>Bağlı e-fatura kaydı</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>FATIRS_NO</code></td><td>Belge numarası</td><td>varchar (17)</td></tr>
+<tr><td><code>CARIKOD</code></td><td>Cari kodu</td><td>varchar (15)</td></tr>
+<tr><td><code>FTIRSIP</code></td><td>Belge tipi (1 satış fat., 2 alış fat., 3 satış irs., 4 alış irs., 6 müşteri sip., 7 satıcı sip.)</td><td>char (1)</td></tr>
+<tr><td><code>CARI_ISIM</code></td><td>Cari adı / unvanı</td><td>varchar (100)</td></tr>
+<tr><td><code>TARIH</code></td><td>İşlem tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DOVIZTIP</code></td><td>Döviz tipi</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>DOVIZTUTAR</code></td><td>Döviz tutarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>GENELTOPLAM</code></td><td>Belge genel toplamı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>BRUTTUTAR</code></td><td>Brüt tutar</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>DOVIZBRUTTUTAR</code></td><td>Döviz brüt tutar</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KDV</code></td><td>KDV</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>DOVIZKDV</code></td><td>Döviz KDV tutarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>OTV</code></td><td>ÖTV tutarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>DOVIZOTV</code></td><td>Döviz ÖTV tutarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KDV1O</code></td><td>1. KDV oranı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KDV1T</code></td><td>1. KDV tutarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KDV2O</code></td><td>2. KDV oranı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KDV2T</code></td><td>2. KDV tutarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KDV3O</code></td><td>3. KDV oranı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KDV3T</code></td><td>3. KDV tutarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KDV4O</code></td><td>4. KDV oranı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KDV4T</code></td><td>4. KDV tutarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KDV5O</code></td><td>5. KDV oranı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KDV5T</code></td><td>5. KDV tutarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KDV6O</code></td><td>6. KDV oranı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KDV6T</code></td><td>6. KDV tutarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KDV7O</code></td><td>7. KDV oranı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KDV7T</code></td><td>7. KDV tutarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>CARI_VERGINUMARASI</code></td><td>Cari vergi numarası</td><td>varchar (15)</td></tr>
+<tr><td><code>CARI_TCKIMLIKNO</code></td><td>Cari TC kimlik numarası</td><td>varchar (15)</td></tr>
+<tr><td><code>CARI_VERGIDAIRESI</code></td><td>Cari vergi dairesi</td><td>varchar (50)</td></tr>
+<tr><td><code>CARI_ADRES</code></td><td>Adres</td><td>varchar (100)</td></tr>
+<tr><td><code>CARI_ULKEKODU</code></td><td>Cari ülke kodu</td><td>varchar (4)</td></tr>
+<tr><td><code>CARI_IL</code></td><td>İl</td><td>varchar (50)</td></tr>
+<tr><td><code>CARI_ILCE</code></td><td>İlçe</td><td>varchar (50)</td></tr>
+<tr><td><code>DURUM</code></td><td>Durum</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>UUID</code></td><td>e-Belge benzersiz numarası (ETTN)</td><td>varchar (200)</td></tr>
+<tr><td><code>SENDERNAME</code></td><td>Gönderen unvanı</td><td>varchar (200)</td></tr>
+<tr><td><code>SENDERVNO</code></td><td>Gönderen vergi numarası</td><td>varchar (50)</td></tr>
+<tr><td><code>RESPONSECODE</code></td><td>Yanıt kodu</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>PROFILEID</code></td><td>e-Fatura senaryosu (0 temel, 1 ticari)</td><td>tinyint (1)</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>SIPARISNO</code></td><td>Sipariş numarası</td><td>varchar (50)</td></tr>
+<tr><td><code>SIPARIS_TARIH</code></td><td>Sipariş tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>TIPI</code></td><td>Tip</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>OTVTIP</code></td><td>ÖTV kodu</td><td>varchar (10)</td></tr>
+<tr><td><code>TAXEXEMPTIONREASON</code></td><td>KDV istisna sebebi</td><td>varchar (500)</td></tr>
+<tr><td><code>TAXEXEMPTIONREASONCODE</code></td><td>KDV istisna kodu</td><td>int (4)</td></tr>
+<tr><td><code>PAYMENTMEANSCODE</code></td><td>Ödeme şekli kodu</td><td>varchar (5)</td></tr>
+<tr><td><code>DLVTERMSID</code></td><td>Teslim şekli kodu</td><td>varchar (5)</td></tr>
+<tr><td><code>YEDEK11</code></td><td>Yedek alan</td><td>varchar (250)</td></tr>
+<tr><td><code>YEDEK12</code></td><td>Yedek alan</td><td>varchar (250)</td></tr>
+<tr><td><code>C_YEDEK1</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK2</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>D_YEDEK1</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK2</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>F_YEDEK1</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK2</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>I_YEDEK1</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>I_YEDEK2</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>S_YEDEK1</code></td><td>Yedek alan</td><td>varchar (50)</td></tr>
+<tr><td><code>S_YEDEK2</code></td><td>Yedek alan</td><td>varchar (50)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/04-fatura-ve-siparis.md#tblefatmas">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

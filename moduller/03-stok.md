@@ -59,7 +59,7 @@
 | [`TBLHIZMETMALIYETTRA`](#tblhizmetmaliyettra) | Hizmet maliyet detayları * | 19 |
 | [`TBLHIZMETPRIMTANIM`](#tblhizmetprimtanim) | Hizmet primi tanımları | 31 |
 | [`TBLHIZMETTUTARKAPSAMMAS`](#tblhizmettutarkapsammas) | Hizmet primi kapsam tanımları * | 24 |
-| [`TBLHIZMETTUTARKAPSAMTRA`](#tblhizmettutarkapsamtra) | Hizmet primi kotaları | 5 |
+| [`TBLHIZMETTUTARKAPSAMTRA`](#tblhizmettutarkapsamtra) | Hizmet primi kotaları | 6 |
 | [`TBLASORTIMAS`](#tblasortimas) | Asorti tanımları | 21 |
 | [`TBLASORTITRA`](#tblasortitra) | Asorti detayları | 26 |
 | [`TBLFIYATLISTINFO`](#tblfiyatlistinfo) | Özellik fiyat listesi tanımları | 24 |
@@ -2498,6 +2498,7 @@ Hizmet primi kotaları
 | `ALTSINIR` | TDBFLOAT | 13 | hayır |  | Alt sınır |
 | `USTSINIR` | TDBFLOAT | 13 | hayır |  | Üst sınır |
 | `ISKONTO` | TDBFLOAT | 13 | hayır |  | İskonto oranı |
+| `GRUPHESAPSIFIRLANSIN` | char | 1 | evet |  | Grup hesabı sıfırlansın |
 
 **Yabancı anahtarlar**
 

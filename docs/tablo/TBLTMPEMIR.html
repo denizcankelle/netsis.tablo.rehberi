@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLTMPEMIR tablosu: Online ödeme emri geçici verileri | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLTMPEMIR tablosu: Online ödeme emri geçici verileri. 5 alanın Türkçe açıklaması ve tipi: ODEINCKEYNO, HARINCKEYNO, VTARIH, TUTAR, SUBE_KODU.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLTMPEMIR.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLTMPEMIR", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLTMPEMIR.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m1">Cari</a></nav>
+<h1><code>TBLTMPEMIR</code> tablosu</h1>
+<p>Online ödeme emri geçici verileri. Logo Netsis veritabanında, Cari modülünde yer alır.</p>
+<p>Birincil anahtar: <code>HARINCKEYNO</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>ODEINCKEYNO</code></td><td>Ödeme emri kayıt numarası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>HARINCKEYNO</code></td><td>Hareket kayıt numarası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>VTARIH</code></td><td>Vade tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>TUTAR</code></td><td>Tutar</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>TDBSMALLINT (2)</td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
+<tr><td><code>TBLTMPEMIR_IND1</code></td><td>SUBE_KODU, HARINCKEYNO (benzersiz)</td></tr>
+<tr><td><code>TBLTMPEMIR_IND2</code></td><td>SUBE_KODU, ODEINCKEYNO, HARINCKEYNO (benzersiz)</td></tr>
+<tr><td><code>TBLTMPEMIR_IND3</code></td><td>VTARIH</td></tr>
+<tr><td><code>TBLTMPEMIRPKEY</code></td><td>HARINCKEYNO (benzersiz)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/02-cari.md#tbltmpemir">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLCARISTOK tablosu: Cariye özel stok kodu ve planlama bilgileri | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLCARISTOK tablosu: Cariye özel stok kodu ve planlama bilgileri. 79 alanın Türkçe açıklaması ve tipi: STOK_KODU, CARI_KOD, CARISTOK_KODU, CARISTOKISMI, OLCU_BR, LOT_SIZE.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLCARISTOK.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLCARISTOK", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLCARISTOK.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m1">Cari</a></nav>
+<h1><code>TBLCARISTOK</code> tablosu</h1>
+<p>Cariye özel stok kodu ve planlama bilgileri. Logo Netsis veritabanında, Cari modülünde yer alır.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>STOK_KODU</code></td><td>Stok kodu</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>CARI_KOD</code></td><td>Cari kodu</td><td>TDBCARIKOD (15)</td></tr>
+<tr><td><code>CARISTOK_KODU</code></td><td>Carinin kullandığı stok kodu</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>CARISTOKISMI</code></td><td>Carinin kullandığı stok adı</td><td>varchar (50)</td></tr>
+<tr><td><code>OLCU_BR</code></td><td>Ölçü birimi</td><td>varchar (2)</td></tr>
+<tr><td><code>LOT_SIZE</code></td><td>Parti büyüklüğü</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>TEDARIK_SURESI</code></td><td>Tedarik süresi</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>MINSIPARISMIKTARI</code></td><td>En az sipariş miktarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KILIT</code></td><td>Kilit bilgisi</td><td>char (1)</td></tr>
+<tr><td><code>YUKLEME_PERIYOD_TIPI</code></td><td>Yükleme periyodu</td><td>char (1)</td></tr>
+<tr><td><code>YUKLEME_GUNU</code></td><td>Yükleme günü</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>NAKLIYE_SURESI</code></td><td>Nakliye süresi</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>KESINLESME_PERIYOD_TIPI</code></td><td>Kesinleşme periyodu</td><td>char (1)</td></tr>
+<tr><td><code>KESINLESME_SURESI</code></td><td>Kesinleşme süresi</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>HABER_PERIYOD_TIPI</code></td><td>Haber periyodu</td><td>char (1)</td></tr>
+<tr><td><code>PLAN_HAFTA_SAYISI</code></td><td>Planlanan hafta sayısı</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>PLAN_AY_SAYISI</code></td><td>Planlanan ay sayısı</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>DAGITIM_ORANI</code></td><td>Sipariş dağıtım oranı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SIPARIS_POLITIKA</code></td><td>Sipariş politikası (K kesikli, S sabit)</td><td>char (1)</td></tr>
+<tr><td><code>FAZTESORAN</code></td><td>Fazla teslimat oranı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>Kaydı oluşturan kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Kaydın oluşturulma tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Son düzelten kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Son düzeltme tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>SATISKDVORANI</code></td><td>Satış KDV oranı</td><td>TDBKDVORAN (5)</td></tr>
+<tr><td><code>ALISKDVORANI</code></td><td>Alış KDV oranı</td><td>TDBKDVORAN (5)</td></tr>
+<tr><td><code>INCKEYNO</code></td><td>Otomatik artan kayıt numarası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>FAZLAURORAN</code></td><td>İş emrinden fazla üretim oranı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YAPKOD</code></td><td>Esnek yapılandırma kodu</td><td>varchar (15)</td></tr>
+<tr><td><code>ABCKODU</code></td><td>ABC kodu</td><td>varchar (8)</td></tr>
+<tr><td><code>PERFORMANSKODU</code></td><td>Performans kodu</td><td>varchar (4)</td></tr>
+<tr><td><code>AZAMI_STOK</code></td><td>En çok stok seviyesi</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ASGARI_STOK</code></td><td>En az stok seviyesi</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KUL_MIK</code></td><td>Kullanım miktarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ISLETME_KODU</code></td><td>İşletme kodu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>KULL1N</code></td><td>Kullanıcı tanımlı sayısal alan 1</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KULL2N</code></td><td>Kullanıcı tanımlı sayısal alan 2</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KULL3N</code></td><td>Kullanıcı tanımlı sayısal alan 3</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KULL4N</code></td><td>Kullanıcı tanımlı sayısal alan 4</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KULL5N</code></td><td>Kullanıcı tanımlı sayısal alan 5</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KULL6N</code></td><td>Kullanıcı tanımlı sayısal alan 6</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KULL7N</code></td><td>Kullanıcı tanımlı sayısal alan 7</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KULL8N</code></td><td>Kullanıcı tanımlı sayısal alan 8</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KULL1S</code></td><td>Kullanıcı tanımlı metin alan 1</td><td>varchar (25)</td></tr>
+<tr><td><code>KULL2S</code></td><td>Kullanıcı tanımlı metin alan 2</td><td>varchar (25)</td></tr>
+<tr><td><code>KULL3S</code></td><td>Kullanıcı tanımlı metin alan 3</td><td>varchar (25)</td></tr>
+<tr><td><code>KULL4S</code></td><td>Kullanıcı tanımlı metin alan 4</td><td>varchar (25)</td></tr>
+<tr><td><code>KULL5S</code></td><td>Kullanıcı tanımlı metin alan 5</td><td>varchar (25)</td></tr>
+<tr><td><code>KULL6S</code></td><td>Kullanıcı tanımlı metin alan 6</td><td>varchar (25)</td></tr>
+<tr><td><code>KULL7S</code></td><td>Kullanıcı tanımlı metin alan 7</td><td>varchar (25)</td></tr>
+<tr><td><code>KULL8S</code></td><td>Kullanıcı tanımlı metin alan 8</td><td>varchar (25)</td></tr>
+<tr><td><code>EXTRAINFO</code></td><td>Birden çok yükleme günü bilgisi</td><td>text (16)</td></tr>
+<tr><td><code>BASTAR</code></td><td>Başlangıç tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>ONCELIK</code></td><td>Öncelik</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>SIPARISKARSILAMA</code></td><td>Sipariş karşılama (M mümkün oldukça, T tamamı)</td><td>char (1)</td></tr>
+<tr><td><code>SIPARISTAKIP</code></td><td>Sipariş takibi</td><td>char (1)</td></tr>
+<tr><td><code>PLANLAMATIPI</code></td><td>Planlama tipi</td><td>char (1)</td></tr>
+<tr><td><code>MAXSIPARISMIKTARI</code></td><td>En çok sipariş miktarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ZAMANSKALASI</code></td><td>Zaman ölçeği</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>TEDARIKCITERCIH</code></td><td>Tedarikçi tercihi</td><td>char (1)</td></tr>
+<tr><td><code>AUPSIPARISBAK</code></td><td>Ana üretim planında siparişlere bakılsın mı</td><td>char (1)</td></tr>
+<tr><td><code>MALIYET</code></td><td>Maliyet</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KAPASITEPERYOTTIPI</code></td><td>Kapasite periyodu</td><td>char (1)</td></tr>
+<tr><td><code>KAPASITE</code></td><td>Kapasite</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>TEDARIK_MIKTARI</code></td><td>Tedarik miktarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>FASON</code></td><td>Fason bilgisi</td><td>char (1)</td></tr>
+<tr><td><code>SAT_SIP_YONTEM</code></td><td>Satıcı siparişi planlama yöntemi</td><td>char (1)</td></tr>
+<tr><td><code>ISEMRI_YONTEM</code></td><td>İş emri planlama yöntemi</td><td>char (1)</td></tr>
+<tr><td><code>ORANLAMA_DONEMI</code></td><td>Dağıtım oranı değerlendirme dönemi</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>FASON_ISEMRI</code></td><td>Fason iş emri bilgisi</td><td>char (1)</td></tr>
+<tr><td><code>KABULYUZDESI</code></td><td>Kabul yüzdesi</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>REZERV_BAK_TAKIP</code></td><td>Rezerv bakiye takibi</td><td>char (1)</td></tr>
+<tr><td><code>ONEMSIZ_STOK</code></td><td>Önemsiz stok mu †</td><td>char (1)</td></tr>
+<tr><td><code>KESINLESEN_GUNCELLENMESIN</code></td><td>Kesinleşen kayıt güncellenmesin</td><td>char (1)</td></tr>
+<tr><td><code>SIPARIS_ONAYLI</code></td><td>Sipariş onaylı mı</td><td>char (1)</td></tr>
+<tr><td><code>REC_ISEM_OLUS</code></td><td>Reçeteden iş emri oluşturmaya dahil mi</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK1</code></td><td>Yedek alan</td><td>varchar (15)</td></tr>
+<tr><td><code>YEDEK2</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
+<tr><td><code>TBLCARISTOK_IDX_YAPKOD1</code></td><td>YAPKOD, STOK_KODU, CARI_KOD</td></tr>
+<tr><td><code>TBLCARISTOK_IND_1</code></td><td>CARISTOK_KODU, CARI_KOD, YAPKOD, SUBE_KODU, BASTAR (benzersiz)</td></tr>
+<tr><td><code>TBLCARISTOK_IND_2</code></td><td>STOK_KODU, CARI_KOD, YAPKOD, BASTAR, SUBE_KODU (benzersiz)</td></tr>
+<tr><td><code>TBLCARISTOK_IND_3</code></td><td>SUBE_KODU, BASTAR, STOK_KODU, YAPKOD, CARI_KOD (benzersiz)</td></tr>
+<tr><td><code>TBLCARISTOK_IND_4</code></td><td>BASTAR, SUBE_KODU, CARI_KOD, STOK_KODU, YAPKOD (benzersiz)</td></tr>
+<tr><td><code>TBLCARISTOK_PKEY</code></td><td>INCKEYNO (benzersiz)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/02-cari.md#tblcaristok">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>
