@@ -216,7 +216,7 @@ Talep/teklif parametreleri
 | `TECTEROTVKODU` | varchar | 35 | evet |  | Tecil-terkin ÖTV hesabı |
 | `BORCLUOTVKODU` | varchar | 35 | evet |  | İhraç kayıtlı fatura ÖTV borç hesabı |
 
-Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `C_YEDEK3`, `C_YEDEK4`, `C_YEDEK5`, `C_YEDEK6`, `C_YEDEK7`, `C_YEDEK8`, `C_YEDEK9`, `C_YEDEK10`, `C_YEDEK11`, `C_YEDEK12`, `C_YEDEK13`, `C_YEDEK14`, `C_YEDEK15`, `C_YEDEK16`, `C_YEDEK17`, `C_YEDEK18`, `C_YEDEK19`, `C_YEDEK20`
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C_YEDEK4` (char 1), `C_YEDEK5` (char 1), `C_YEDEK6` (char 1), `C_YEDEK7` (char 1), `C_YEDEK8` (char 1), `C_YEDEK9` (char 1), `C_YEDEK10` (char 1), `C_YEDEK11` (char 1), `C_YEDEK12` (char 1), `C_YEDEK13` (char 1), `C_YEDEK14` (char 1), `C_YEDEK15` (char 1), `C_YEDEK16` (char 1), `C_YEDEK17` (char 1), `C_YEDEK18` (char 1), `C_YEDEK19` (char 1), `C_YEDEK20` (char 1)
 
 
 ## TBLTEKLIFMAS
@@ -301,7 +301,7 @@ Talep/teklif başlıkları
 | `KOSVADEGUNU` | TDBSMALLINT | 2 | evet |  | Koşul vade günü |
 | `YAPKOD` | varchar | 15 | evet | FK | Esnek yapılandırma kodu |
 
-Yedek alanlar: `YEDEK22`, `YEDEK`, `YEDEK2`, `S_YEDEK1`, `S_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `F_YEDEK5`, `C_YEDEK6`, `B_YEDEK7`, `I_YEDEK8`, `L_YEDEK9`, `D_YEDEK10`
+Yedek alanlar: `YEDEK22` (varchar 2), `YEDEK` (char 1), `YEDEK2` (varchar 7), `S_YEDEK1` (TDBBELGENO 15), `S_YEDEK2` (varchar 8), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `F_YEDEK5` (TDBFLOAT 13), `C_YEDEK6` (char 1), `B_YEDEK7` (TDBBYTE 1), `I_YEDEK8` (TDBSMALLINT 2), `L_YEDEK9` (TDBINTEGER 4), `D_YEDEK10` (TDBDATETIME 8)
 
 
 ## TBLTEKLIFTRA
@@ -390,5 +390,5 @@ Talep/teklif satırları
 | `YAPKOD` | varchar | 15 | evet | FK | Esnek yapılandırma kodu |
 | `MAMYAPKOD` | varchar | 15 | evet |  | Mamulün yapılandırma kodu |
 
-Yedek alanlar: `S_YEDEK1`, `S_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `F_YEDEK5`, `C_YEDEK6`, `B_YEDEK7`, `I_YEDEK8`, `L_YEDEK9`, `D_YEDEK10`
+Yedek alanlar: `S_YEDEK1` (TDBREFKOD 15), `S_YEDEK2` (varchar 8), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `F_YEDEK5` (TDBFLOAT 13), `C_YEDEK6` (char 1), `B_YEDEK7` (TDBBYTE 1), `I_YEDEK8` (TDBSMALLINT 2), `L_YEDEK9` (TDBINTEGER 4), `D_YEDEK10` (TDBDATETIME 8)
 

@@ -30,7 +30,8 @@ def oku(kok=KOK):
                     h = [x.strip() for x in m.group(2).split("|")]
                     alanlar.append([m.group(1)] + (h + [""] * 5)[:5])
                 elif s.startswith("Yedek alanlar:"):
-                    alanlar += [[y, "", "", "", "", "Yedek alan"] for y in re.findall(r"`([^`]+)`", s)]
+                    alanlar += [[y, t, u, "", "", "Yedek alan"]
+                                for y, t, u in re.findall(r"`([^`]+)`(?: \((\S+?)(?: (\S+))?\))?", s)]
             sonuc.append((modul, tablo, aciklama, alanlar, dosya))
     return sonuc
 

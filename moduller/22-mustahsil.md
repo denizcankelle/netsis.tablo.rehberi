@@ -60,7 +60,7 @@ Müstahsil makbuzları
 | `PROJE_KODU` | TDBPROJEKOD | 15 | evet | FK | Proje kodu |
 | `TCNO` | varchar | 15 | evet |  | TC kimlik numarası |
 
-Yedek alanlar: `S_YEDEK1`, `S_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `F_YEDEK5`, `C_YEDEK6`, `B_YEDEK7`, `I_YEDEK8`, `L_YEDEK9`, `D_YEDEK10`
+Yedek alanlar: `S_YEDEK1` (varchar 8), `S_YEDEK2` (varchar 8), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `F_YEDEK5` (TDBFLOAT 13), `C_YEDEK6` (char 1), `B_YEDEK7` (TDBBYTE 1), `I_YEDEK8` (TDBSMALLINT 2), `L_YEDEK9` (TDBINTEGER 4), `D_YEDEK10` (TDBDATETIME 8)
 
 
 ## TBLMUSTNO
@@ -108,7 +108,7 @@ Müstahsil parametreleri
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 | `EMANETSIRANO` | char | 1 | evet |  | Emanet takibi ayarı/sıra numarası |
 
-Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`, `YEDEK7`, `YEDEK8`
+Yedek alanlar: `YEDEK1` (TDBBYTE 1), `YEDEK2` (TDBSMALLINT 2), `YEDEK3` (TDBINTEGER 4), `YEDEK4` (TDBFLOAT 13), `YEDEK5` (TDBMUHKOD 35), `YEDEK6` (char 1), `YEDEK7` (char 1), `YEDEK8` (TDBDATETIME 8)
 
 
 ## TBLTEMPBAG
@@ -128,7 +128,7 @@ Müstahsil makbuzu geçici cari verileri
 | `ADRES` | varchar | 50 | evet |  | Adres |
 | `DONEM` | varchar | 50 | evet |  | Dönem † |
 
-Yedek alanlar: `YEDEK1`, `YEDEK2`
+Yedek alanlar: `YEDEK1` (varchar 50), `YEDEK2` (varchar 50)
 
 
 ## TBLMUSTAHSIEK
@@ -147,5 +147,5 @@ Müstahsil makbuzu ek bilgileri *
 | `KES_INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Kesinti kayıt numarası |
 | `KESINTI_TUTAR` | TDBFLOAT | 13 | evet |  | Kesinti tutarı † |
 
-Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `I_YEDEK1`, `I_YEDEK2`, `I_YEDEK3`, `I_YEDEK4`, `F_YEDEK1`, `F_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `D_YEDEK1`, `D_YEDEK2`, `D_YEDEK3`, `D_YEDEK4`
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `D_YEDEK3` (TDBDATETIME 8), `D_YEDEK4` (TDBDATETIME 8)
 

@@ -67,7 +67,7 @@ Mamul ana grupları
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
-Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`, `YEDEK7`, `YEDEK8`
+Yedek alanlar: `YEDEK1` (TDBMUHKOD 35), `YEDEK2` (TDBMUHKOD 35), `YEDEK3` (TDBMUHKOD 35), `YEDEK4` (TDBMUHKOD 35), `YEDEK5` (TDBFLOAT 13), `YEDEK6` (TDBFLOAT 13), `YEDEK7` (char 1), `YEDEK8` (char 1)
 
 
 ## TBLMALISIRA
@@ -91,7 +91,7 @@ Maliyet işlem sırası
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
-Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`, `YEDEK7`, `YEDEK8`
+Yedek alanlar: `YEDEK1` (varchar 15), `YEDEK2` (varchar 15), `YEDEK3` (TDBBYTE 1), `YEDEK4` (TDBBYTE 1), `YEDEK5` (TDBSMALLINT 2), `YEDEK6` (TDBSMALLINT 2), `YEDEK7` (char 1), `YEDEK8` (char 1)
 
 
 ## TBLMALISARF
@@ -114,7 +114,7 @@ Hammadde sarfları
 | `CIKIS` | char | 1 | evet |  | Çıkış bilgisi † |
 | `CURSARFTUT` | TDBFLOAT | 13 | evet |  | Dövizli sarf tutarı † |
 
-Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`, `YEDEK7`, `YEDEK8`, `YEDEK9`, `YEDEK10`, `YEDEK11`, `YEDEK12`
+Yedek alanlar: `YEDEK1` (varchar 25), `YEDEK2` (varchar 25), `YEDEK3` (TDBFLOAT 13), `YEDEK4` (TDBFLOAT 13), `YEDEK5` (TDBFLOAT 13), `YEDEK6` (TDBFLOAT 13), `YEDEK7` (TDBFLOAT 13), `YEDEK8` (TDBFLOAT 13), `YEDEK9` (char 1), `YEDEK10` (char 1), `YEDEK11` (TDBSMALLINT 2), `YEDEK12` (TDBSMALLINT 2)
 
 
 ## TBLMALIGRUP
@@ -172,7 +172,7 @@ Mamul grupları
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 | `EXPSATMALMALIYET` | TDBMUHKOD | 35 | evet |  | Yurt dışı satılan malın maliyeti hesabı |
 
-Yedek alanlar: `BRYEDEK`, `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`, `YEDEK7`, `YEDEK8`, `YEDEK9`, `YEDEK10`, `YEDEK11`, `YEDEK12`
+Yedek alanlar: `BRYEDEK` (TDBFLOAT 13), `YEDEK1` (TDBMUHKOD 35), `YEDEK2` (TDBMUHKOD 35), `YEDEK3` (TDBMUHKOD 35), `YEDEK4` (TDBMUHKOD 35), `YEDEK5` (TDBFLOAT 13), `YEDEK6` (TDBFLOAT 13), `YEDEK7` (TDBFLOAT 13), `YEDEK8` (TDBFLOAT 13), `YEDEK9` (char 1), `YEDEK10` (char 1), `YEDEK11` (char 1), `YEDEK12` (char 1)
 
 
 ## TBLMALIPRM
@@ -213,7 +213,7 @@ Maliyet muhasebesi parametreleri
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
-Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`, `YEDEK7`, `YEDEK8`, `YEDEK9`, `YEDEK10`, `YEDEK11`, `YEDEK12`, `YEDEK13`, `YEDEK14`, `YEDEK15`
+Yedek alanlar: `YEDEK1` (TDBMUHKOD 35), `YEDEK2` (TDBMUHKOD 35), `YEDEK3` (TDBMUHKOD 35), `YEDEK4` (TDBBYTE 1), `YEDEK5` (TDBBYTE 1), `YEDEK6` (TDBSMALLINT 2), `YEDEK7` (TDBSMALLINT 2), `YEDEK8` (char 1), `YEDEK9` (char 1), `YEDEK10` (char 1), `YEDEK11` (char 1), `YEDEK12` (char 1), `YEDEK13` (char 1), `YEDEK14` (char 1), `YEDEK15` (char 1)
 
 
 ## TBLMALIYET
@@ -292,7 +292,7 @@ Maliyet bilgi girişleri
 | `CUREXPSATISTUT` | TDBFLOAT | 13 | evet |  | Dövizli ihracat satış tutarı † |
 | `EXPSATISMIK` | TDBFLOAT | 13 | evet |  | İhracat satış miktarı † |
 
-Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`, `YEDEK7`, `YEDEK8`, `YEDEK9`, `YEDEK10`, `YEDEK11`, `YEDEK12`
+Yedek alanlar: `YEDEK1` (varchar 25), `YEDEK2` (varchar 25), `YEDEK3` (TDBFLOAT 13), `YEDEK4` (TDBFLOAT 13), `YEDEK5` (TDBFLOAT 13), `YEDEK6` (TDBFLOAT 13), `YEDEK7` (TDBFLOAT 13), `YEDEK8` (TDBFLOAT 13), `YEDEK9` (char 1), `YEDEK10` (char 1), `YEDEK11` (TDBSMALLINT 2), `YEDEK12` (TDBSMALLINT 2)
 
 
 ## TBLMALITEMP

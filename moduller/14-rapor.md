@@ -53,7 +53,7 @@ Müşteri bazında mal analizi
 | `IADETUT` | TDBFLOAT | 13 | evet |  | İade tutarı † |
 | `YAPKOD` | varchar | 15 | evet |  | Esnek yapılandırma kodu |
 
-Yedek alanlar: `S_YEDEK1`, `S_YEDEK2`, `F_YEDEK1`, `F_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `F_YEDEK5`, `F_YEDEK6`
+Yedek alanlar: `S_YEDEK1` (varchar 15), `S_YEDEK2` (varchar 25), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13)
 
 
 ## TBLSATMAL
@@ -77,7 +77,7 @@ Satıcı bazında mal analizi
 | `IADETUT` | TDBFLOAT | 13 | evet |  | İade tutarı † |
 | `YAPKOD` | varchar | 15 | evet |  | Esnek yapılandırma kodu |
 
-Yedek alanlar: `S_YEDEK1`, `S_YEDEK2`, `F_YEDEK1`, `F_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `F_YEDEK5`, `F_YEDEK6`
+Yedek alanlar: `S_YEDEK1` (varchar 15), `S_YEDEK2` (varchar 25), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13)
 
 
 ## TBLSAT12
@@ -123,7 +123,7 @@ Satıcı bazında 12 aylık alış analizi
 | `DUMY` | char | 1 | evet |  | Toplam tablosuyla bağlantı alanı (1) |
 | `YAPKOD` | varchar | 15 | evet |  | Esnek yapılandırma kodu |
 
-Yedek alanlar: `F_YEDEK1`, `F_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `F_YEDEK5`, `F_YEDEK6`, `S_YEDEK1`, `S_YEDEK2`
+Yedek alanlar: `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `S_YEDEK1` (varchar 15), `S_YEDEK2` (varchar 25)
 
 
 ## TBLSAT12DUMY
@@ -172,7 +172,7 @@ Müşteri ciro analizi
 | `AY_11` | TDBFLOAT | 13 | evet |  | 11. ay tutarı |
 | `AY_12` | TDBFLOAT | 13 | evet |  | 12. ay tutarı |
 
-Yedek alanlar: `S_YEDEK1`, `S_YEDEK2`, `F_YEDEK1`, `F_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `F_YEDEK5`, `F_YEDEK6`
+Yedek alanlar: `S_YEDEK1` (varchar 15), `S_YEDEK2` (varchar 15), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13)
 
 
 ## TBLMUSDUMY
@@ -191,7 +191,7 @@ Müşteri ciro analizinin genel toplamları
 | `TOPLAM_NET` | TDBFLOAT | 13 | evet |  | Toplam net satış |
 | `TOPLAM_IADE` | TDBFLOAT | 13 | evet |  | Toplam iade |
 
-Yedek alanlar: `F_YEDEK1`, `F_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `F_YEDEK5`, `F_YEDEK6`
+Yedek alanlar: `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13)
 
 
 ## TBLSATCIRO
@@ -224,7 +224,7 @@ Satıcı ciro analizi
 | `AY_11` | TDBFLOAT | 13 | evet |  | 11. ay tutarı |
 | `AY_12` | TDBFLOAT | 13 | evet |  | 12. ay tutarı |
 
-Yedek alanlar: `F_YEDEK1`, `F_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `F_YEDEK5`, `F_YEDEK6`
+Yedek alanlar: `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13)
 
 
 ## TBLSATDUMY
@@ -243,7 +243,7 @@ Satıcı ciro analizinin genel toplamları
 | `TOPLAM_NET` | TDBFLOAT | 13 | evet |  | Toplam net satış |
 | `TOPLAM_IADE` | TDBFLOAT | 13 | evet |  | Toplam iade |
 
-Yedek alanlar: `F_YEDEK1`, `F_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `F_YEDEK5`, `F_YEDEK6`
+Yedek alanlar: `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13)
 
 
 ## TBLTIPDETAY
@@ -379,7 +379,7 @@ Detaylı sipariş analizi
 | `DEPOKODU` | TDBSMALLINT | 2 | evet |  | Depo kodu † |
 | `YAPKOD` | varchar | 15 | evet |  | Esnek yapılandırma kodu |
 
-Yedek alanlar: `S_YEDEK1`, `S_YEDEK2`, `F_YEDEK1`, `F_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `F_YEDEK5`, `F_YEDEK6`, `D_YEDEK10`
+Yedek alanlar: `S_YEDEK1` (varchar 15), `S_YEDEK2` (varchar 25), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `D_YEDEK10` (TDBDATETIME 8)
 
 
 ## TBLURETSERI
@@ -494,7 +494,7 @@ Müşteri ve mal bazında sipariş analizi
 | `STOK_MIK` | TDBFLOAT | 13 | evet |  | Teslim edilmeyen siparişin stok miktarı |
 | `YAPKOD` | varchar | 15 | evet |  | Esnek yapılandırma kodu |
 
-Yedek alanlar: `S_YEDEK1`, `S_YEDEK2`, `F_YEDEK1`, `F_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `F_YEDEK5`, `F_YEDEK6`
+Yedek alanlar: `S_YEDEK1` (varchar 15), `S_YEDEK2` (varchar 25), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13)
 
 
 ## TBLACIKREC
@@ -562,7 +562,7 @@ Açık reçete analizinin sonuçları
 | `DUMY` | char | 1 | evet |  | Toplam tablosuyla bağlantı alanı (1) |
 | `YAPKOD` | varchar | 15 | evet |  | Esnek yapılandırma kodu |
 
-Yedek alanlar: `F_YEDEK1`, `F_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `F_YEDEK5`, `F_YEDEK6`, `S_YEDEK1`, `S_YEDEK2`
+Yedek alanlar: `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `S_YEDEK1` (varchar 15), `S_YEDEK2` (varchar 25)
 
 
 ## TBLAL12DUMY
@@ -613,7 +613,7 @@ Mal/müşteri iskonto analizi
 | `IL` | varchar | 15 | evet |  | İl |
 | `YAPKOD` | varchar | 15 | evet |  | Esnek yapılandırma kodu |
 
-Yedek alanlar: `S_YEDEK1`, `S_YEDEK2`, `F_YEDEK1`, `F_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `F_YEDEK5`, `F_YEDEK6`
+Yedek alanlar: `S_YEDEK1` (varchar 15), `S_YEDEK2` (varchar 25), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13)
 
 
 ## TBLDETMAL
@@ -824,7 +824,7 @@ Finansman raporu verileri
 | `DUMY` | char | 1 | evet |  | Toplam tablosuyla bağlantı alanı (1) |
 | `YAPKOD` | varchar | 15 | evet |  | Esnek yapılandırma kodu |
 
-Yedek alanlar: `F_YEDEK1`, `F_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `F_YEDEK5`, `F_YEDEK6`, `S_YEDEK1`, `S_YEDEK2`
+Yedek alanlar: `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `S_YEDEK1` (varchar 15), `S_YEDEK2` (varchar 25)
 
 
 ## TBLMAL12DUMY
@@ -844,7 +844,7 @@ Yedek alanlar: `F_YEDEK1`, `F_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `F_YEDEK5`, `F_YE
 | `TOPCIKMIK` | TDBFLOAT | 13 | evet |  | Toplam çıkış miktarı † |
 | `TOPCIKNET` | TDBFLOAT | 13 | evet |  | Toplam net çıkış tutarı |
 
-Yedek alanlar: `F_YEDEK1`, `F_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `F_YEDEK5`, `F_YEDEK6`, `S_YEDEK1`, `S_YEDEK2`
+Yedek alanlar: `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `S_YEDEK1` (varchar 15), `S_YEDEK2` (varchar 25)
 
 
 ## TBLMALCIRO
@@ -912,7 +912,7 @@ Hammadde imalat defteri verileri
 | `CIKIS_MAMUL_ISMI` | varchar | 50 | evet |  | Çıkış mamul adı † |
 | `ACIKLAMA` | varchar | 40 | evet |  | Açıklama |
 
-Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`, `YEDEK7`, `YEDEK8`, `YEDEK9`, `YEDEK10`, `YEDEK11`, `YEDEK12`
+Yedek alanlar: `YEDEK1` (varchar 25), `YEDEK2` (varchar 25), `YEDEK3` (TDBFLOAT 13), `YEDEK4` (TDBFLOAT 13), `YEDEK5` (TDBFLOAT 13), `YEDEK6` (TDBFLOAT 13), `YEDEK7` (TDBFLOAT 13), `YEDEK8` (TDBFLOAT 13), `YEDEK9` (char 1), `YEDEK10` (char 1), `YEDEK11` (TDBSMALLINT 2), `YEDEK12` (TDBSMALLINT 2)
 
 
 ## TBLSIP12TOP

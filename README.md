@@ -40,7 +40,7 @@ Logo Netsis veritabanındaki tablolar için modüllere ayrılmış Türkçe baş
 | [Süreç Yönetimi](moduller/30-surec-yonetimi.md) | 15 |
 | [Dış Ticaret](moduller/31-dis-ticaret.md) | 35 |
 
-Alan listesi olmayan 90 tablo: [liste](moduller/99-alan-bilgisi-olmayanlar.md)
+Alan listesi olmayan 228 tablo: [liste](moduller/99-alan-bilgisi-olmayanlar.md)
 
 ## Diğer dosyalar
 

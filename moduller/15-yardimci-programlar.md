@@ -52,7 +52,7 @@ Ondalık hane ayarları
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
-Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `L_YEDEK1`, `L_YEDEK2`, `L_YEDEK3`, `L_YEDEK4`, `F_YEDEK1`, `F_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `D_YEDEK1`, `D_YEDEK2`, `D_YEDEK3`, `D_YEDEK4`, `S_YEDEK1`, `S_YEDEK2`
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 4), `L_YEDEK2` (TDBINTEGER 4), `L_YEDEK3` (TDBINTEGER 4), `L_YEDEK4` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `D_YEDEK3` (TDBDATETIME 8), `D_YEDEK4` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
 
 ## TBLSUBELER
@@ -78,7 +78,7 @@ Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `L_YEDEK1`, `L_YEDEK2`, `L_YEDEK3`, `L_YE
 | `MERKEZMI` | char | 1 | evet |  | Merkez mi † |
 | `AKTIF` | char | 1 | hayır |  | Aktiflik bilgisi |
 
-Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `C_YEDEK3`, `I_YEDEK1`, `I_YEDEK2`, `T_YEDEK1`, `F_YEDEK1`, `F_YEDEK2`, `S_YEDEK1`, `S_YEDEK2`
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `I_YEDEK1` (TDBBYTE 1), `I_YEDEK2` (TDBSMALLINT 2), `T_YEDEK1` (TDBDATETIME 8), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `S_YEDEK1` (varchar 15), `S_YEDEK2` (varchar 50)
 
 
 ## TBLPAKETDBPARAM
@@ -106,7 +106,7 @@ Diğer paketlerle veritabanı bağlantıları
 | `DUZELTMEYAPANKUL` | varchar | 20 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
-Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `C_YEDEK3`, `S_YEDEK1`, `S_YEDEK2`, `S_YEDEK3`, `I_YEDEK1`, `I_YEDEK2`, `T_YEDEK1`, `T_YEDEK2`
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `S_YEDEK1` (varchar 30), `S_YEDEK2` (varchar 30), `S_YEDEK3` (varchar 30), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `T_YEDEK1` (TDBBYTE 1), `T_YEDEK2` (TDBBYTE 1)
 
 
 ## TBLPRGPRM
@@ -128,7 +128,7 @@ SMS servisi parametreleri
 | `DUZELTMEYAPANKUL` | varchar | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | datetime | 8 | evet |  | Son düzeltme tarihi |
 
-Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`, `YEDEK7`, `YEDEK8`, `YEDEK9`, `YEDEK10`
+Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (int 4), `YEDEK4` (int 4), `YEDEK5` (float 8), `YEDEK6` (float 8), `YEDEK7` (datetime 8), `YEDEK8` (datetime 8), `YEDEK9` (varchar 50), `YEDEK10` (varchar 50)
 
 
 ## TBLPRGENETPRM
@@ -149,7 +149,7 @@ e-Netsis parametreleri
 | `DUZELTMEYAPANKUL` | varchar | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | datetime | 8 | evet |  | Son düzeltme tarihi |
 
-Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`, `YEDEK7`, `YEDEK8`, `YEDEK9`, `YEDEK10`
+Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (int 4), `YEDEK4` (int 4), `YEDEK5` (float 8), `YEDEK6` (float 8), `YEDEK7` (datetime 8), `YEDEK8` (datetime 8), `YEDEK9` (varchar 50), `YEDEK10` (varchar 50)
 
 
 ## TBLNDIBAGLANTI
@@ -173,7 +173,7 @@ NDI bağlantı tanımları
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
-Yedek alanlar: `F_YEDEK1`, `C_YEDEK1`, `S_YEDEK1`, `S_YEDEK2`, `I_YEDEK1`, `I_YEDEK2`
+Yedek alanlar: `F_YEDEK1` (TDBFLOAT 13), `C_YEDEK1` (char 1), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBSMALLINT 2)
 
 
 ## TBLSABLONMAS
@@ -204,7 +204,7 @@ Veri transfer şablonları
 | `IMEXPORTTYPE` | TDBBYTE | 1 | evet |  | Dosya tipi |
 | `EXPORTWHERE` | TDBMEMO | 16 | evet |  | Kullanılmıyor |
 
-Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`, `YEDEK7`, `YEDEK8`, `YEDEK9`, `YEDEK10`
+Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `YEDEK4` (TDBINTEGER 4), `YEDEK5` (TDBDATETIME 8), `YEDEK6` (TDBDATETIME 8), `YEDEK7` (TDBFLOAT 13), `YEDEK8` (TDBFLOAT 13), `YEDEK9` (varchar 100), `YEDEK10` (varchar 100)
 
 
 ## TBLSABLONTRA
@@ -255,7 +255,7 @@ Gönderilen SMS başlıkları
 | `DUZELTMEYAPANKUL` | varchar | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | datetime | 8 | evet |  | Son düzeltme tarihi |
 
-Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`, `YEDEK7`, `YEDEK8`, `YEDEK9`, `YEDEK10`
+Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (int 4), `YEDEK4` (int 4), `YEDEK5` (float 8), `YEDEK6` (float 8), `YEDEK7` (datetime 8), `YEDEK8` (datetime 8), `YEDEK9` (varchar 50), `YEDEK10` (varchar 50)
 
 
 ## TBLSMSTRA
@@ -280,7 +280,7 @@ SMS gönderim satırları
 | `ILETILMETARIHI` | datetime | 8 | evet |  | İletilme tarihi † |
 | `HATAKODU` | varchar | 100 | evet |  | Hata kodu † |
 
-Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `L_YEDEK1`, `L_YEDEK2`, `L_YEDEK3`, `L_YEDEK4`, `F_YEDEK1`, `F_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `D_YEDEK1`, `D_YEDEK2`, `D_YEDEK3`, `D_YEDEK4`
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 4), `L_YEDEK2` (TDBINTEGER 4), `L_YEDEK3` (TDBINTEGER 4), `L_YEDEK4` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `D_YEDEK3` (TDBDATETIME 8), `D_YEDEK4` (TDBDATETIME 8)
 
 
 ## TBLISLETMELER
@@ -297,7 +297,7 @@ Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `L_YEDEK1`, `L_YEDEK2`, `L_YEDEK3`, `L_YE
 | `ADI` | varchar | 100 | evet |  | Adı † |
 | `AKTIF` | char | 1 | hayır |  | Aktiflik bilgisi |
 
-Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `F_YEDEK1`, `F_YEDEK2`, `S_YEDEK1`
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `S_YEDEK1` (varchar 15)
 
 
 ## TBLEPOSTAKUYRUK
@@ -365,7 +365,7 @@ e-Netsis özel durum tanımları
 | `DUZELTMEYAPANKUL` | varchar | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | datetime | 8 | evet |  | Son düzeltme tarihi |
 
-Yedek alanlar: `CYEDEK1`, `CYEDEK2`, `IYEDEK3`, `IYEDEK4`, `FYEDEK5`, `FYEDEK6`, `DYEDEK7`, `DYEDEK8`, `SYEDEK9`, `SYEDEK10`
+Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK3` (int 4), `IYEDEK4` (int 4), `FYEDEK5` (float 8), `FYEDEK6` (float 8), `DYEDEK7` (datetime 8), `DYEDEK8` (datetime 8), `SYEDEK9` (varchar 50), `SYEDEK10` (varchar 50)
 
 
 ## TBLENETPORTLETMAS
@@ -387,7 +387,7 @@ e-Netsis portal tanımları
 | `DUZELTMETARIHI` | datetime | 8 | evet |  | Son düzeltme tarihi |
 | `PORTLET_TIPI` | char | 1 | evet |  | Portlet tipi |
 
-Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`, `YEDEK7`, `YEDEK8`, `YEDEK9`, `YEDEK10`
+Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (int 4), `YEDEK4` (int 4), `YEDEK5` (float 8), `YEDEK6` (float 8), `YEDEK7` (datetime 8), `YEDEK8` (datetime 8), `YEDEK9` (varchar 50), `YEDEK10` (varchar 50)
 
 
 ## TBLSMSPHONELIST
@@ -433,7 +433,7 @@ Paket (ambalaj) tanımları
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
-Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `D_YEDEK1`, `D_YEDEK2`, `F_YEDEK1`, `F_YEDEK2`, `I_YEDEK1`, `I_YEDEK2`, `S_YEDEK1`, `S_YEDEK2`
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
 
 ## TBLENETPORTLETTRA
@@ -466,7 +466,7 @@ e-Netsis portal detayları *
 | `DATA_TIPI` | tinyint | 1 | evet |  | Veri tipi |
 | `DATA_SQL_VBS` | text | 16 | evet |  | Veri sorgusu veya betiği † |
 
-Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`, `YEDEK7`, `YEDEK8`, `YEDEK9`, `YEDEK10`
+Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (int 4), `YEDEK4` (int 4), `YEDEK5` (float 8), `YEDEK6` (float 8), `YEDEK7` (datetime 8), `YEDEK8` (datetime 8), `YEDEK9` (varchar 50), `YEDEK10` (varchar 50)
 
 
 ## TBLENETSIPSABLON
@@ -488,7 +488,7 @@ e-Netsis sipariş şablonları *
 | `DUZELTMEYAPANKUL` | varchar | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | datetime | 8 | evet |  | Son düzeltme tarihi |
 
-Yedek alanlar: `CYEDEK1`, `CYEDEK2`, `IYEDEK3`, `IYEDEK4`, `FYEDEK5`, `FYEDEK6`, `DYEDEK7`, `DYEDEK8`, `SYEDEK9`, `SYEDEK10`
+Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK3` (int 4), `IYEDEK4` (int 4), `FYEDEK5` (float 8), `FYEDEK6` (float 8), `DYEDEK7` (datetime 8), `DYEDEK8` (datetime 8), `SYEDEK9` (varchar 50), `SYEDEK10` (varchar 50)
 
 
 ## TBLSAHAACIKLAMA
@@ -508,5 +508,5 @@ Cari/muhasebe alan açıklamaları
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır |  | İşletme kodu |
 
-Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `I_YEDEK1`, `I_YEDEK2`, `F_YEDEK1`, `F_YEDEK2`, `D_YEDEK1`, `D_YEDEK2`, `S_YEDEK1`, `S_YEDEK2`
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 

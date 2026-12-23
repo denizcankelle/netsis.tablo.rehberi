@@ -108,7 +108,7 @@ Belge dizaynı genel bilgileri
 | `SABLONDOSYAPATH` | varchar | 255 | evet |  | Şablon dosya yolu |
 | `BASVESAKLA` | TDBBYTE | 1 | evet |  | Basıp sakla |
 
-Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`
+Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (varchar 2), `YEDEK3` (TDBBYTE 1), `YEDEK4` (TDBBYTE 1), `YEDEK5` (TDBFLOAT 13), `YEDEK6` (TDBFLOAT 13)
 
 
 ## TBLDIZAYNKALEM
@@ -198,5 +198,5 @@ Belge dizaynı kalem alanları
 | `SQLKISIT` | TDBMEMO | 16 | evet |  | Sorgu kısıtı † |
 | `WORDKEY` | varchar | 50 | evet |  | Şablondaki alan adı |
 
-Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`, `YEDEK7`, `YEDEK8`, `YEDEK9`, `YEDEK10`, `YEDEK11`, `YEDEK12`
+Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4` (char 1), `YEDEK5` (char 1), `YEDEK6` (char 1), `YEDEK7` (TDBBYTE 1), `YEDEK8` (TDBBYTE 1), `YEDEK9` (TDBINTEGER 4), `YEDEK10` (TDBINTEGER 4), `YEDEK11` (TDBFLOAT 13), `YEDEK12` (varchar 10)
 

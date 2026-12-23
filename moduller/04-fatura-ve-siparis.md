@@ -79,7 +79,7 @@ Belge satır açıklamaları
 | `ONAYTIPI` | char | 1 | hayır |  | Onay durumu |
 | `ONAYNUM` | TDBINTEGER | 4 | hayır |  | Onay numarası |
 
-Yedek alanlar: `S_YEDEK1`, `S_YEDEK2`, `S_YEDEK3`, `S_YEDEK4`, `F_YEDEK5`, `F_YEDEK6`, `F_YEDEK7`, `F_YEDEK8`, `I_YEDEK9`, `I_YEDEK10`, `G_YEDEK11`
+Yedek alanlar: `S_YEDEK1` (varchar 8), `S_YEDEK2` (varchar 8), `S_YEDEK3` (varchar 8), `S_YEDEK4` (varchar 8), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `F_YEDEK7` (TDBFLOAT 13), `F_YEDEK8` (TDBFLOAT 13), `I_YEDEK9` (TDBSMALLINT 2), `I_YEDEK10` (TDBSMALLINT 2), `G_YEDEK11` (TDBINTEGER 4)
 
 
 ## TBLSIPAMAS
@@ -163,7 +163,7 @@ Sipariş başlıkları
 | `YAPKOD` | varchar | 15 | evet |  | Esnek yapılandırma kodu |
 | `GIB_FATIRS_NO` | varchar | 16 | evet |  | e-Belge numarası (sipariş başlığında kullanılmaz) |
 
-Yedek alanlar: `YEDEK22`, `YEDEK`, `YEDEK2`, `S_YEDEK1`, `S_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `F_YEDEK5`, `C_YEDEK6`, `B_YEDEK7`, `I_YEDEK8`, `L_YEDEK9`, `D_YEDEK10`
+Yedek alanlar: `YEDEK22` (varchar 2), `YEDEK` (char 1), `YEDEK2` (varchar 7), `S_YEDEK1` (TDBBELGENO 15), `S_YEDEK2` (varchar 8), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `F_YEDEK5` (TDBFLOAT 13), `C_YEDEK6` (char 1), `B_YEDEK7` (TDBBYTE 1), `I_YEDEK8` (TDBSMALLINT 2), `L_YEDEK9` (TDBINTEGER 4), `D_YEDEK10` (TDBDATETIME 8)
 
 
 ## TBLSEVKMAS
@@ -193,7 +193,7 @@ Sevk ve yükleme emri başlıkları
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
-Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `C_YEDEK3`, `I_YEDEK1`, `I_YEDEK2`, `I_YEDEK3`, `F_YEDEK1`, `F_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `T_YEDEK1`, `T_YEDEK2`
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `I_YEDEK1` (TDBSMALLINT 2), `I_YEDEK2` (TDBSMALLINT 2), `I_YEDEK3` (TDBSMALLINT 2), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `T_YEDEK1` (TDBDATETIME 8), `T_YEDEK2` (TDBDATETIME 8)
 
 
 ## TBLSEVKTRA
@@ -231,7 +231,7 @@ Sevk ve yükleme emri satırları
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 | `YAPKOD` | varchar | 15 | evet | FK | Esnek yapılandırma kodu |
 
-Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `I_YEDEK1`, `I_YEDEK2`, `F_YEDEK1`, `F_YEDEK2`, `F_YEDEK3`, `T_YEDEK1`
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBSMALLINT 2), `I_YEDEK2` (TDBSMALLINT 2), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `T_YEDEK1` (TDBDATETIME 8)
 
 
 ## TBLSFATUPRM
@@ -462,7 +462,7 @@ Satış faturası parametreleri
 | `IHR_OTV_HESAPLA` | char | 1 | evet |  | İhracatta ÖTV hesaplansın |
 | `IHR_OTV_HESAP_KOD2` | char | 1 | evet |  | İhracat ÖTV'sinde kullanılan özel kod |
 
-Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `C_YEDEK3`, `C_YEDEK4`, `C_YEDEK5`, `C_YEDEK6`, `C_YEDEK7`, `C_YEDEK8`, `C_YEDEK9`, `C_YEDEK10`, `C_YEDEK11`, `C_YEDEK12`, `C_YEDEK13`, `C_YEDEK14`, `C_YEDEK15`, `C_YEDEK16`, `C_YEDEK17`, `C_YEDEK18`, `C_YEDEK19`, `C_YEDEK20`
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C_YEDEK4` (char 1), `C_YEDEK5` (char 1), `C_YEDEK6` (char 1), `C_YEDEK7` (char 1), `C_YEDEK8` (char 1), `C_YEDEK9` (char 1), `C_YEDEK10` (char 1), `C_YEDEK11` (char 1), `C_YEDEK12` (char 1), `C_YEDEK13` (char 1), `C_YEDEK14` (char 1), `C_YEDEK15` (char 1), `C_YEDEK16` (char 1), `C_YEDEK17` (char 1), `C_YEDEK18` (char 1), `C_YEDEK19` (char 1), `C_YEDEK20` (char 1)
 
 
 ## TBLSIPATRA
@@ -551,7 +551,7 @@ Sipariş kalemleri
 | `YAPKOD` | varchar | 15 | evet | FK | Esnek yapılandırma kodu |
 | `MAMYAPKOD` | varchar | 15 | evet |  | Mamulün yapılandırma kodu |
 
-Yedek alanlar: `S_YEDEK1`, `S_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `F_YEDEK5`, `C_YEDEK6`, `B_YEDEK7`, `I_YEDEK8`, `L_YEDEK9`, `D_YEDEK10`
+Yedek alanlar: `S_YEDEK1` (TDBREFKOD 15), `S_YEDEK2` (varchar 8), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `F_YEDEK5` (TDBFLOAT 13), `C_YEDEK6` (char 1), `B_YEDEK7` (TDBBYTE 1), `I_YEDEK8` (TDBSMALLINT 2), `L_YEDEK9` (TDBINTEGER 4), `D_YEDEK10` (TDBDATETIME 8)
 
 
 ## TBLTAHSILAT
@@ -618,7 +618,7 @@ Nakliye kayıtları
 | `TOPLAMMALIYET` | TDBFLOAT | 13 | evet |  | Toplam maliyet |
 | `SUBE_KODU` | TDBSMALLINT | 2 | evet | FK | Şube kodu |
 
-Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `I_YEDEK3`, `I_YEDEK4`, `F_YEDEK5`, `F_YEDEK6`, `D_YEDEK7`, `D_YEDEK8`, `V_YEDEK10`, `V_YEDEK11`
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `D_YEDEK7` (TDBDATETIME 8), `D_YEDEK8` (TDBDATETIME 8), `V_YEDEK10` (varchar 50), `V_YEDEK11` (varchar 50)
 
 
 ## TBLNAKLIYEBELGELINK
@@ -636,7 +636,7 @@ Nakliyeye bağlı belgeler
 | `BELGENO` | TDBBELGENO | 15 | hayır | PK/FK | Belge numarası |
 | `CARI_KOD` | TDBCARIKOD | 15 | hayır | PK/FK | Cari kodu |
 
-Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `I_YEDEK3`, `I_YEDEK4`, `F_YEDEK5`, `F_YEDEK6`, `D_YEDEK7`, `D_YEDEK8`, `V_YEDEK10`, `V_YEDEK11`
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `D_YEDEK7` (TDBDATETIME 8), `D_YEDEK8` (TDBDATETIME 8), `V_YEDEK10` (varchar 50), `V_YEDEK11` (varchar 50)
 
 
 ## TBLKAMYONSB
@@ -669,7 +669,7 @@ Nakliye araçları
 | `BIRIMMALIYET` | TDBFLOAT | 13 | evet |  | Birim maliyet |
 | `ISTIHABADEDI` | TDBFLOAT | 13 | evet |  | Yük kapasitesi |
 
-Yedek alanlar: `C_YEDEK1`, `S_YEDEK1`, `F_YEDEK1`
+Yedek alanlar: `C_YEDEK1` (char 1), `S_YEDEK1` (varchar 8), `F_YEDEK1` (TDBFLOAT 13)
 
 
 ## TBLFATUNO
@@ -725,7 +725,7 @@ Fatura/irsaliye ek açıklamaları
 | `OKCFISTIP` | varchar | 50 | evet |  | ÖKC fiş tipi |
 | `PROFILEID` | TDBSMALLINT | 2 | evet |  | e-Fatura senaryosu (0 temel, 1 ticari) |
 
-Yedek alanlar: `S_YEDEK1`, `S_YEDEK2`, `S_YEDEK3`, `S_YEDEK4`, `F_YEDEK5`, `F_YEDEK6`, `F_YEDEK7`, `F_YEDEK8`, `I_YEDEK9`, `I_YEDEK10`, `G_YEDEK11`
+Yedek alanlar: `S_YEDEK1` (varchar 8), `S_YEDEK2` (varchar 8), `S_YEDEK3` (varchar 8), `S_YEDEK4` (varchar 8), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `F_YEDEK7` (TDBFLOAT 13), `F_YEDEK8` (TDBFLOAT 13), `I_YEDEK9` (TDBSMALLINT 2), `I_YEDEK10` (TDBSMALLINT 2), `G_YEDEK11` (TDBINTEGER 4)
 
 
 ## TBLFATUSERI
@@ -764,7 +764,7 @@ Faturanın bölünmüş vadeleri
 | `RAPOR_KODU` | varchar | 8 | evet |  | Rapor kodu |
 | `PROJE_KODU` | TDBPROJEKOD | 15 | evet |  | Proje kodu |
 
-Yedek alanlar: `F_YEDEK1`, `F_YEDEK2`, `F_YEDEK3`, `I_YEDEK4`, `I_YEDEK5`
+Yedek alanlar: `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `I_YEDEK4` (TDBSMALLINT 2), `I_YEDEK5` (TDBSMALLINT 2)
 
 
 ## TBLAFATUPRM
@@ -995,7 +995,7 @@ Alış faturası parametreleri
 | `IHR_OTV_HESAPLA` | char | 1 | evet |  | İhracatta ÖTV hesaplansın |
 | `IHR_OTV_HESAP_KOD2` | char | 1 | evet |  | İhracat ÖTV'sinde kullanılan özel kod |
 
-Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `C_YEDEK3`, `C_YEDEK4`, `C_YEDEK5`, `C_YEDEK6`, `C_YEDEK7`, `C_YEDEK8`, `C_YEDEK9`, `C_YEDEK10`, `C_YEDEK11`, `C_YEDEK12`, `C_YEDEK13`, `C_YEDEK14`, `C_YEDEK15`, `C_YEDEK16`, `C_YEDEK17`, `C_YEDEK18`, `C_YEDEK19`, `C_YEDEK20`
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C_YEDEK4` (char 1), `C_YEDEK5` (char 1), `C_YEDEK6` (char 1), `C_YEDEK7` (char 1), `C_YEDEK8` (char 1), `C_YEDEK9` (char 1), `C_YEDEK10` (char 1), `C_YEDEK11` (char 1), `C_YEDEK12` (char 1), `C_YEDEK13` (char 1), `C_YEDEK14` (char 1), `C_YEDEK15` (char 1), `C_YEDEK16` (char 1), `C_YEDEK17` (char 1), `C_YEDEK18` (char 1), `C_YEDEK19` (char 1), `C_YEDEK20` (char 1)
 
 
 ## TBLARACTIP
@@ -1013,7 +1013,7 @@ Nakliyede kullanılan araç tipleri
 | `BIRIMMALIYET` | TDBFLOAT | 13 | evet |  | Birim maliyet |
 | `ISTIHABHADDI` | TDBFLOAT | 13 | evet |  | Yük kapasitesi |
 
-Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `I_YEDEK3`, `I_YEDEK4`, `F_YEDEK5`, `F_YEDEK6`, `D_YEDEK7`, `D_YEDEK8`, `V_YEDEK10`, `V_YEDEK11`
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `D_YEDEK7` (TDBDATETIME 8), `D_YEDEK8` (TDBDATETIME 8), `V_YEDEK10` (varchar 50), `V_YEDEK11` (varchar 50)
 
 
 ## TBLKUMGENEL
@@ -1053,7 +1053,7 @@ Masraf merkezleri
 | `SATMUHKOD` | TDBMUHKOD | 35 | evet |  | Satış hesap kodu |
 | `ISLETME_KODU` | TDBSMALLINT | 2 | evet | FK | İşletme kodu |
 
-Yedek alanlar: `S_YEDEK1`, `S_YEDEK2`, `S_YEDEK3`, `S_YEDEK4`, `S_YEDEK5`
+Yedek alanlar: `S_YEDEK1` (varchar 35), `S_YEDEK2` (varchar 35), `S_YEDEK3` (varchar 35), `S_YEDEK4` (varchar 35), `S_YEDEK5` (varchar 35)
 
 
 ## TBLFATKALEMILISKI
@@ -1158,7 +1158,7 @@ Fatura ve irsaliye başlıkları
 | `KOSVADEGUNU` | TDBSMALLINT | 2 | evet |  | Koşul vade günü |
 | `YAPKOD` | varchar | 15 | evet | FK | Esnek yapılandırma kodu |
 
-Yedek alanlar: `YEDEK22`, `YEDEK`, `YEDEK2`, `S_YEDEK1`, `S_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `F_YEDEK5`, `C_YEDEK6`, `B_YEDEK7`, `I_YEDEK8`, `L_YEDEK9`, `D_YEDEK10`
+Yedek alanlar: `YEDEK22` (varchar 2), `YEDEK` (char 1), `YEDEK2` (varchar 7), `S_YEDEK1` (TDBBELGENO 15), `S_YEDEK2` (varchar 8), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `F_YEDEK5` (TDBFLOAT 13), `C_YEDEK6` (char 1), `B_YEDEK7` (TDBBYTE 1), `I_YEDEK8` (TDBSMALLINT 2), `L_YEDEK9` (TDBINTEGER 4), `D_YEDEK10` (TDBDATETIME 8)
 
 
 ## TBLFARKLITESLIM
@@ -1179,7 +1179,7 @@ Farklı teslim yerine kesilen belgeler
 | `MIKTAR` | TDBFLOAT | 13 | evet |  | Miktar |
 | `SIPARIS_NO` | TDBSTOKKOD | 35 | evet |  | Sipariş numarası |
 
-Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `C_YEDEK3`, `S_YEDEK1`, `S_YEDEK2`, `S_YEDEK3`, `F_YEDEK1`, `F_YEDEK2`, `F_YEDEK3`
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `S_YEDEK1` (varchar 20), `S_YEDEK2` (varchar 20), `S_YEDEK3` (varchar 20), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (decimal 13)
 
 
 ## TBLKALEMDETAY
@@ -1214,7 +1214,7 @@ Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `C_YEDEK3`, `S_YEDEK1`, `S_YEDEK2`, `S_YE
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
-Yedek alanlar: `C_YEDEK1`, `C_YEDEK3`, `C_YEDEK2`, `C_YEDEK4`, `B_YEDEK1`, `B_YEDEK2`, `S_YEDEK1`, `S_YEDEK2`, `S_YEDEK3`, `S_YEDEK4`, `I_YEDEK1`, `I_YEDEK2`, `I_YEDEK3`, `I_YEDEK4`, `F_YEDEK1`, `F_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `D_YEDEK1`, `D_YEDEK2`, `D_YEDEK3`, `D_YEDEK4`
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK3` (char 1), `C_YEDEK2` (char 1), `C_YEDEK4` (char 1), `B_YEDEK1` (TDBBYTE 1), `B_YEDEK2` (TDBBYTE 1), `S_YEDEK1` (varchar 255), `S_YEDEK2` (varchar 255), `S_YEDEK3` (varchar 255), `S_YEDEK4` (varchar 255), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `D_YEDEK3` (TDBDATETIME 8), `D_YEDEK4` (TDBDATETIME 8)
 
 
 ## TBLFASTREPORTDATA
@@ -1236,7 +1236,7 @@ FastReport verileri *
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
-Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `D_YEDEK1`, `D_YEDEK2`, `F_YEDEK1`, `F_YEDEK2`, `I_YEDEK1`, `I_YEDEK2`, `S_YEDEK1`, `S_YEDEK2`
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
 
 ## TBLKAMYONSOFOR
@@ -1255,7 +1255,7 @@ Araç şoförleri *
 | `EHL_TAR` | TDBDATETIME | 8 | evet |  | Ehliyet tarihi |
 | `EHL_IL` | varchar | 15 | evet |  | Ehliyetin verildiği il |
 
-Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `L_YEDEK1`, `L_YEDEK2`, `F_YEDEK1`, `F_YEDEK2`, `S_YEDEK1`, `S_YEDEK2`, `D_YEDEK1`, `D_YEDEK2`
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 4), `L_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `S_YEDEK1` (varchar 15), `S_YEDEK2` (varchar 15), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8)
 
 
 ## TBLFASTREPORTDIZAYN
@@ -1279,7 +1279,7 @@ FastReport tasarımları *
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
-Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `D_YEDEK1`, `D_YEDEK2`, `F_YEDEK1`, `F_YEDEK2`, `I_YEDEK1`, `I_YEDEK2`, `S_YEDEK1`, `S_YEDEK2`
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
 
 ## TBLEFATURA
@@ -1311,7 +1311,7 @@ e-Fatura kayıtları
 | `SENDERVNO` | varchar | 50 | evet |  | Gönderen vergi numarası |
 | `RESPONSECODE` | TDBINTEGER | 4 | evet |  | Yanıt kodu |
 
-Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`, `YEDEK7`, `YEDEK8`, `YEDEK9`, `YEDEK10`, `YEDEK11`, `YEDEK12`
+Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (int 4), `YEDEK4` (int 4), `YEDEK5` (float 8), `YEDEK6` (float 8), `YEDEK7` (datetime 8), `YEDEK8` (datetime 8), `YEDEK9` (varchar 250), `YEDEK10` (varchar 250), `YEDEK11` (varchar 250), `YEDEK12` (varchar 250)
 
 
 ## TBLEFATZARF
@@ -1341,7 +1341,7 @@ e-Fatura ve yanıt zarfları
 | `XSLTVERI` | varbinary | -1 | evet |  | XSLT görünüm verisi |
 | `XMLBYTES` | varbinary | -1 | evet |  | Zarf içeriği |
 
-Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`, `YEDEK7`, `YEDEK8`, `YEDEK9`, `YEDEK10`
+Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (int 4), `YEDEK4` (int 4), `YEDEK5` (float 8), `YEDEK6` (float 8), `YEDEK7` (datetime 8), `YEDEK8` (datetime 8), `YEDEK9` (varchar 50), `YEDEK10` (varchar 50)
 
 
 ## TBLEFATYANIT
@@ -1364,7 +1364,7 @@ e-Fatura uygulama ve sistem yanıtları
 | `DUZELTMEYAPANKUL` | varchar | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | datetime | 8 | evet |  | Son düzeltme tarihi |
 
-Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`, `YEDEK7`, `YEDEK8`, `YEDEK9`, `YEDEK10`
+Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (int 4), `YEDEK4` (int 4), `YEDEK5` (float 8), `YEDEK6` (float 8), `YEDEK7` (datetime 8), `YEDEK8` (datetime 8), `YEDEK9` (varchar 50), `YEDEK10` (varchar 50)
 
 
 ## TBLEFATMAS
@@ -1428,7 +1428,7 @@ e-Fatura üst bilgileri
 | `PAYMENTMEANSCODE` | varchar | 5 | evet |  | Ödeme şekli kodu |
 | `DLVTERMSID` | varchar | 5 | evet |  | Teslim şekli kodu |
 
-Yedek alanlar: `YEDEK11`, `YEDEK12`, `C_YEDEK1`, `C_YEDEK2`, `D_YEDEK1`, `D_YEDEK2`, `F_YEDEK1`, `F_YEDEK2`, `I_YEDEK1`, `I_YEDEK2`, `S_YEDEK1`, `S_YEDEK2`
+Yedek alanlar: `YEDEK11` (varchar 250), `YEDEK12` (varchar 250), `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
 
 ## TBLFATUIRSEK
@@ -1460,7 +1460,7 @@ Belgenin indirilecek KDV ek bilgileri
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 | `VERGI_DAIRESI` | varchar | 50 | evet |  | Vergi dairesi |
 
-Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `I_YEDEK1`, `I_YEDEK2`, `F_YEDEK1`, `F_YEDEK2`, `D_YEDEK1`, `D_YEDEK2`, `S_YEDEK1`, `S_YEDEK2`
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
 
 ## TBLEFATPRM
@@ -1513,7 +1513,7 @@ e-Arşiv faturaları
 | `RESPONSEDESC` | varchar | 1000 | evet |  | Durum açıklaması |
 | `EARSIVID` | TDBINTEGER | 4 | evet |  | e-Arşiv numarası |
 
-Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`, `YEDEK7`, `YEDEK8`, `YEDEK9`, `YEDEK10`, `YEDEK11`, `YEDEK12`
+Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (int 4), `YEDEK4` (int 4), `YEDEK5` (float 8), `YEDEK6` (float 8), `YEDEK7` (datetime 8), `YEDEK8` (datetime 8), `YEDEK9` (varchar 250), `YEDEK10` (varchar 250), `YEDEK11` (varchar 250), `YEDEK12` (varchar 250)
 
 
 ## TBLEARSIVPRM
@@ -1551,7 +1551,7 @@ e-Arşiv gönderim logları
 | `ACIKLAMA` | varchar | 4000 | hayır |  | Açıklama |
 | `KAYIT_TARIHI` | datetime | 8 | hayır |  | Kayıt tarihi |
 
-Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `D_YEDEK1`, `D_YEDEK2`, `F_YEDEK1`, `F_YEDEK2`, `I_YEDEK1`, `I_YEDEK2`, `S_YEDEK1`, `S_YEDEK2`
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (datetime 8), `D_YEDEK2` (datetime 8), `F_YEDEK1` (decimal 13), `F_YEDEK2` (decimal 13), `I_YEDEK1` (int 4), `I_YEDEK2` (int 4), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
 
 ## TBLEFATKALEM
@@ -1595,7 +1595,7 @@ e-Fatura kalemleri
 | `DLVSHPTRAMODECODE` | varchar | 10 | evet |  | Taşıma şekli kodu |
 | `DLVADDPOSTALZONE` | varchar | 10 | evet |  | Teslim adresi: posta kodu |
 
-Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `D_YEDEK1`, `D_YEDEK2`, `F_YEDEK1`, `F_YEDEK2`, `I_YEDEK1`, `I_YEDEK2`, `S_YEDEK1`, `S_YEDEK2`
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
 
 ## TBLEFATKALEMDELIVERY
@@ -1671,7 +1671,7 @@ Gelen e-fatura kısıtları
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
-Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `I_YEDEK3`, `I_YEDEK4`, `F_YEDEK5`, `F_YEDEK6`, `D_YEDEK7`, `D_YEDEK8`, `V_YEDEK10`, `V_YEDEK11`
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `D_YEDEK7` (TDBDATETIME 8), `D_YEDEK8` (TDBDATETIME 8), `V_YEDEK10` (varchar 50), `V_YEDEK11` (varchar 50)
 
 
 ## TBLEFATMASTAX
@@ -1724,7 +1724,7 @@ e-Belge özel kodları
 | `KOD` | int | 4 | hayır |  | Kod |
 | `ACIKLAMA` | varchar | 150 | evet |  | Açıklama |
 
-Yedek alanlar: `IYEDEK1`, `SYEDEK1`
+Yedek alanlar: `IYEDEK1` (int 4), `SYEDEK1` (varchar 50)
 
 
 ## TBLEFATSERI
@@ -1739,7 +1739,7 @@ e-Belge serileri ve birim kodları
 | `SERI` | varchar | 3 | hayır |  | Seri |
 | `ACIKLAMA` | varchar | 50 | evet |  | Açıklama |
 
-Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `I_YEDEK1`, `I_YEDEK2`, `F_YEDEK1`, `F_YEDEK2`, `D_YEDEK1`, `D_YEDEK2`, `S_YEDEK1`, `S_YEDEK2`
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
 
 ## TBLEFATUNO
@@ -1775,5 +1775,5 @@ Tevkifat kod ve oranları
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
-Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `I_YEDEK3`, `I_YEDEK4`, `F_YEDEK5`, `F_YEDEK6`, `D_YEDEK7`, `D_YEDEK8`, `S_YEDEK9`, `S_YEDEK10`
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `D_YEDEK7` (TDBDATETIME 8), `D_YEDEK8` (TDBDATETIME 8), `S_YEDEK9` (varchar 50), `S_YEDEK10` (varchar 50)
 
