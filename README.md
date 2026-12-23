@@ -44,9 +44,15 @@ Alan listesi olmayan 90 tablo: [liste](moduller/99-alan-bilgisi-olmayanlar.md)
 
 ## Diğer dosyalar
 
-- [Hızlı başlangıç: en çok kullanılan tablolar](netsis/tablolar.md)
+- [Arama sayfası](https://denizcankelle.github.io/netsis-tablo-rehberi/): tablo veya alan adı yazıp bulun
+- [En çok kullanılan tablolar](netsis/tablolar.md)
+- [Hazır raporlar](netsis/raporlar/README.md): yaşlandırma, açık sipariş, stok devir hızı ve diğerleri
+- [Kod listeleri](netsis/kod-listeleri.md): belge tipi, hareket türü, kasa ve banka kodları
+- [Tablo ilişki şeması](netsis/iliski-semasi.md)
+- [Sık yapılan hatalar](netsis/sik-yapilan-hatalar.md)
 - [Örnek sorgular](netsis/ornek-sorgular.sql)
 - [Örnek veritabanı](ornek-veritabani/kurulum.sql) (SQL Server, uydurma veri)
+- [Kendi veritabanınızla doğrulama](dogrulama/README.md)
 
 ## Okuma notları
 
@@ -58,6 +64,6 @@ Alan listesi olmayan 90 tablo: [liste](moduller/99-alan-bilgisi-olmayanlar.md)
 
 ## Katkı
 
-Eksik veya hatalı bir açıklama görürseniz Issue ya da Pull Request açabilirsiniz. Gerçek müşteri verisi, şifre veya bağlantı bilgisi paylaşmayın.
+Eksik veya hatalı bir açıklama görürseniz Issue ya da Pull Request açabilirsiniz. Gerçek müşteri verisi, şifre veya bağlantı bilgisi paylaşmayın. Modül sayfalarını değiştirdikten sonra `python arac/veri_uret.py` komutuyla arama verisini yenileyin.
 
 Logo ve Netsis ilgili sahiplerinin markalarıdır.

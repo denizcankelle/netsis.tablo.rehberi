@@ -1,0 +1,14 @@
+-- En çok satan ürünler (ilk 20)
+-- Tutar = miktar x net fiyat; fatura altı iskontolar dahil değildir.
+DECLARE @BASLANGIC DATE = '20260101';
+DECLARE @BITIS DATE = '20270101'; -- bu gün dahil değildir
+
+SELECT TOP 20 h.STOK_KODU, s.STOK_ADI,
+       SUM(h.STHAR_GCMIK) AS MIKTAR,
+       SUM(h.STHAR_GCMIK * h.STHAR_NF) AS TUTAR
+FROM TBLSTHAR h
+JOIN TBLSTSABIT s ON s.STOK_KODU = h.STOK_KODU
+WHERE h.STHAR_FTIRSIP = '1' AND h.STHAR_GCKOD = 'C'
+  AND h.STHAR_TARIH >= @BASLANGIC AND h.STHAR_TARIH < @BITIS
+GROUP BY h.STOK_KODU, s.STOK_ADI
+ORDER BY TUTAR DESC;
