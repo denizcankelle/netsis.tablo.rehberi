@@ -58,7 +58,7 @@ Alan listesi olmayan 228 tablo: [liste](moduller/99-alan-bilgisi-olmayanlar.md)
 
 Diğer rehberler: [Logo Tiger](https://github.com/denizcankelle/tiger.tablo.rehberi), [SAP S/4HANA](https://github.com/denizcankelle/sap.hana.tablo.rehberi)
 
-Üç programda birden arama ve tablo karşılıkları: [ERP Tablo Rehberi](https://denizcankelle.github.io/erp.tablo.rehberi/)
+On programda birden arama ve tablo karşılıkları: [ERP Tablo Rehberi](https://denizcankelle.github.io/erp.tablo.rehberi/)
 
 ## Okuma notları
 
