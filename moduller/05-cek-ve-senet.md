@@ -48,6 +48,18 @@ Kambiyo defteri: borç senetleri
 
 Yedek alanlar: `YEDEK` (varchar 25)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLKAMBBSEN_PKEY` | `SUBE_KODU` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLKAMBBSEN_FKEY1` | `SUBE_KODU` |
+
 
 ## TBLBCEK
 
@@ -104,6 +116,30 @@ Borç çekleri
 
 Yedek alanlar: `YEDEK1` (varchar 8), `YEDEK2` (varchar 8), `YEDEK3` (TDBFLOAT 13), `YEDEK4` (TDBFLOAT 13), `YEDEK5` (char 1), `YEDEK6` (char 1), `YEDEK7` (TDBBYTE 1), `YEDEK8` (TDBSMALLINT 2), `YEDEK9` (TDBINTEGER 4), `YEDEK10` (TDBDATETIME 8)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLBCEK_IND_1` | `SUBE_KODU`, `SC_NO` | evet | nonclustered |
+| `TBLBCEK_IND_2` | `SC_VERENK`, `VADETRH` | hayır | nonclustered |
+| `TBLBCEK_IND_3` | `SC_VERILENK`, `VADETRH` | hayır | nonclustered |
+| `TBLBCEK_IND_4` | `SC_VERB_NO` | hayır | nonclustered |
+| `TBLBCEK_IND_5` | `YERI`, `VADETRH` | hayır | nonclustered |
+| `TBLBCEK_IND_ONUM` | `ONAYNUM` | hayır | nonclustered |
+| `TBLBCEK_IND_OTIP` | `ONAYTIPI` | hayır | nonclustered |
+| `TBLBCEK_IND_VONUM` | `VONAYNUM` | hayır | nonclustered |
+| `TBLBCEK_IND_VOTIP` | `VONAYTIPI` | hayır | nonclustered |
+| `TBLBCEK_PKEY` | `SC_NO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLBCEK_FKEY1` | `SUBE_KODU` |
+| `TBLBCEK_FKEYPROJE` | `PROJE_KODU` |
+
+**Varsayılan değerler:** `DOVTIP` = 0, `DOVTUT` = 0, `FIRMADOVTIP` = 0, `FIRMADOVTUT` = 0, `KURFARKI` = 0, `ONAYNUM` = 0, `ONAYTIPI` = 'A', `TUTAR` = 0, `VONAYNUM` = 0, `VONAYTIPI` = 'A'
+
 
 ## TBLBCEKNO
 
@@ -120,6 +156,19 @@ Borç çeki numara değişiklikleri
 | `SIRA_NO` | varchar | 15 | evet |  | Sıra numarası |
 | `ALB_NO` | varchar | 15 | evet |  | Alındı bordro numarası |
 | `VERB_NO` | varchar | 15 | evet |  | Verildi bordro numarası |
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLBCEKNO_IND_1` | `SERI` | evet | nonclustered |
+| `TBLBCEKNO_PKEY` | `SUBE_KODU` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLBCEKNO_FKEY` | `SUBE_KODU` |
 
 
 ## TBLBCEKPAR
@@ -157,6 +206,20 @@ Borç çeki parametreleri
 
 Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4` (char 1), `YEDEK5` (char 1), `YEDEK6` (char 1), `YEDEK7` (char 1), `YEDEK8` (char 1), `YEDEK9` (char 1), `YEDEK10` (char 1)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLBCEKPAR_PKEY` | `ISLETME_KODU` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLBCEKPAR_FKEY` | `ISLETME_KODU` |
+
+**Varsayılan değerler:** `BORD_SAYUZ` = 0, `S_PORAN` = 0
+
 
 ## TBLCEKSENLOG
 
@@ -166,7 +229,7 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4`
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `TURU` | TDBBYTE | 1 | evet |  | Tür (0 Ba, 1 Bs, 2 bakiye) |
+| `TURU` | TDBBYTE | 1 | evet |  | Tür (1 müşteri çeki, 2 müşteri senedi, 3 borç çeki, 4 borç senedi) |
 | `SC_NO` | varchar | 15 | evet |  | Çek/senet numarası |
 | `SC_YERI` | char | 1 | evet |  | Bulunduğu yer |
 | `SC_SONDUR` | char | 1 | evet |  | Son durumu |
@@ -176,6 +239,15 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4`
 | `ISLEM` | TDBBYTE | 1 | evet |  | İşlem † |
 | `SC_ALB_NO` | varchar | 15 | evet |  | Alındı bordro numarası |
 | `SC_VERB_NO` | varchar | 15 | evet |  | Verildi bordro numarası |
+
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLCEKSENLOG_IND1` | `TURU`, `SC_NO`, `TARIH`, `INCKEYNO` | evet | nonclustered |
+| `TBLCEKSENLOG_PKEY` | `INCKEYNO` | evet | clustered |
 
 
 ## TBLBSEN
@@ -233,6 +305,29 @@ Borç senetleri
 
 Yedek alanlar: `YEDEK1` (varchar 8), `YEDEK2` (varchar 8), `YEDEK3` (TDBFLOAT 13), `YEDEK4` (TDBFLOAT 13), `YEDEK5` (char 1), `YEDEK6` (char 1), `YEDEK7` (TDBBYTE 1), `YEDEK8` (TDBSMALLINT 2), `YEDEK9` (TDBINTEGER 4), `YEDEK10` (TDBDATETIME 8)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLBSEN_IND_1` | `SUBE_KODU`, `SC_NO` | evet | nonclustered |
+| `TBLBSEN_IND_4` | `SC_VERILENK`, `VADETRH` | hayır | nonclustered |
+| `TBLBSEN_IND_6` | `SC_VERB_NO` | hayır | nonclustered |
+| `TBLBSEN_IND_7` | `YERI`, `VADETRH` | hayır | nonclustered |
+| `TBLBSEN_IND_ONUM` | `ONAYNUM` | hayır | nonclustered |
+| `TBLBSEN_IND_OTIP` | `ONAYTIPI` | hayır | nonclustered |
+| `TBLBSEN_IND_VONUM` | `VONAYNUM` | hayır | nonclustered |
+| `TBLBSEN_IND_VOTIP` | `VONAYTIPI` | hayır | nonclustered |
+| `TBLBSEN_PKEY` | `SC_NO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLBSEN_FKEY` | `SUBE_KODU` |
+| `TBLBSEN_FKEYPROJE` | `PROJE_KODU` |
+
+**Varsayılan değerler:** `DOVTIP` = 0, `DOVTUT` = 0, `FIRMADOVTIP` = 0, `FIRMADOVTUT` = 0, `KURFARKI` = 0, `ONAYNUM` = 0, `ONAYTIPI` = 'A', `TUTAR` = 0, `VONAYNUM` = 0, `VONAYTIPI` = 'A'
+
 
 ## TBLBSENNO
 
@@ -249,6 +344,19 @@ Borç senedi numara değişiklikleri
 | `SIRA_NO` | varchar | 15 | evet |  | Sıra numarası |
 | `ALB_NO` | varchar | 15 | evet |  | Alındı bordro numarası |
 | `VERB_NO` | varchar | 15 | evet |  | Verildi bordro numarası |
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLBSEKNO_PKEY` | `SUBE_KODU` | evet | clustered |
+| `TBLBSENNO_IND_1` | `SERI` | evet | nonclustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLBSENNO_FKEY` | `SUBE_KODU` |
 
 
 ## TBLBSENPAR
@@ -286,6 +394,20 @@ Borç senedi parametreleri
 
 Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4` (char 1), `YEDEK5` (char 1), `YEDEK6` (char 1), `YEDEK7` (char 1), `YEDEK8` (char 1), `YEDEK9` (char 1), `YEDEK10` (char 1)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLBSENPAR_PKEY` | `ISLETME_KODU` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLBSENPAR_FKEY` | `ISLETME_KODU` |
+
+**Varsayılan değerler:** `BORD_SAYUZ` = 0, `S_PORAN` = 0
+
 
 ## TBLBORDROMAS
 
@@ -308,6 +430,20 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4`
 | `MODULNO` | TDBSMALLINT | 2 | hayır | PK | Modül numarası |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C_YEDEK4` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `D_YEDEK5` (TDBDATETIME 8), `D_YEDEK6` (TDBDATETIME 8), `V_YEDEK7` (varchar 50), `V_YEDEK8` (varchar 50)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLBORDROMAS_PK` | `SUBE_KODU`, `BORDROTIP`, `BORDRONO`, `MODULNO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLBORDROMAS_FKEYPROJE` | `PROJE_KODU` |
+
+**Varsayılan değerler:** `MODULNO` = -1
 
 
 ## TBLCEKSENDEK
@@ -362,6 +498,23 @@ Dekonttan işlenen çek/senet kayıtları
 | `SC_VERB_NO` | varchar | 15 | evet |  | Verildi bordro numarası |
 | `YERI` | varchar | 25 | evet |  | Banka/ödeme yeri |
 | `TERSISLEM` | char | 1 | evet |  | Ters işlem mi |
+
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLCEKSENDEK_IND_2` | `SUBE_KODU`, `SERI_NO`, `DEKONT_NO` | evet | nonclustered |
+| `TBLCEKSENDEKPKEY` | `INCKEYNO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLCEKSENDEK_FKEY` | `SUBE_KODU` |
+
+**Varsayılan değerler:** `BANKABORCBEDELI` = 0, `DEKDOVTIPI` = 0, `DEKDOVTUT` = 0, `DEKDOVKUR` = 0, `DEKKURFARKI` = 0, `DEKTUTAR` = 0, `GENGIDMASRAFTUT` = 0, `KURFARKI` = 0, `PROTMASRAFTUT` = 0, `TAHSILMASRAFTUT` = 0, `TERSISLEM` = 'H', `TUTAR` = 0
 
 
 ## TBLMSEN
@@ -419,6 +572,32 @@ Müşteri senetleri
 
 Yedek alanlar: `YEDEK1` (varchar 8), `YEDEK2` (varchar 8), `YEDEK3` (TDBFLOAT 13), `YEDEK4` (TDBFLOAT 13), `YEDEK5` (char 1), `YEDEK6` (char 1), `YEDEK7` (TDBBYTE 1), `YEDEK8` (TDBSMALLINT 2), `YEDEK9` (TDBINTEGER 4), `YEDEK10` (TDBDATETIME 8)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLMSEN_IND_1` | `SUBE_KODU` | hayır | nonclustered |
+| `TBLMSEN_IND_2` | `VADETRH` | hayır | nonclustered |
+| `TBLMSEN_IND_3` | `SC_VERENK`, `VADETRH` | hayır | nonclustered |
+| `TBLMSEN_IND_4` | `SC_VERILENK`, `VADETRH` | hayır | nonclustered |
+| `TBLMSEN_IND_5` | `SC_ALB_NO` | hayır | nonclustered |
+| `TBLMSEN_IND_6` | `SC_VERB_NO` | hayır | nonclustered |
+| `TBLMSEN_IND_7` | `YERI`, `VADETRH` | hayır | nonclustered |
+| `TBLMSEN_IND_ONUM` | `ONAYNUM` | hayır | nonclustered |
+| `TBLMSEN_IND_OTIP` | `ONAYTIPI` | hayır | nonclustered |
+| `TBLMSEN_IND_VONUM` | `VONAYNUM` | hayır | nonclustered |
+| `TBLMSEN_IND_VOTIP` | `VONAYTIPI` | hayır | nonclustered |
+| `TBLMSEN_PKEY` | `SC_NO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLMSEN_FKEY` | `SUBE_KODU` |
+| `TBLMSEN_FKEYPROJE` | `PROJE_KODU` |
+
+**Varsayılan değerler:** `DOVTIP` = 0, `DOVTUT` = 0, `FIRMADOVTIP` = 0, `FIRMADOVTUT` = 0, `KURFARKI` = 0, `ONAYNUM` = 0, `ONAYTIPI` = 'A', `TUTAR` = 0, `VONAYNUM` = 0, `VONAYTIPI` = 'A'
+
 
 ## TBLMSENPAR
 
@@ -454,6 +633,20 @@ Müşteri senedi parametreleri
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4` (char 1), `YEDEK5` (char 1), `YEDEK6` (char 1), `YEDEK7` (char 1), `YEDEK8` (char 1), `YEDEK9` (char 1), `YEDEK10` (char 1)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLMSENPAR_PKEY` | `ISLETME_KODU` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLMSENPAR_FKEY` | `ISLETME_KODU` |
+
+**Varsayılan değerler:** `BORD_SAYUZ` = 0, `S_PORAN` = 0
 
 
 ## TBLMSENTAKPRM
@@ -494,6 +687,20 @@ Taksitli satış parametreleri
 | `NKOD` | TDBMUHKOD | 35 | evet |  | N kodu † |
 
 Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4` (char 1), `YEDEK5` (char 1), `YEDEK6` (char 1), `YEDEK7` (char 1), `YEDEK8` (TDBBYTE 1), `YEDEK9` (TDBFLOAT 13), `YEDEK10` (varchar 10)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLMSENTAKPRM_PKEY` | `ISLETME_KODU` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLMSENTAKPRM_FKEY` | `ISLETME_KODU` |
+
+**Varsayılan değerler:** `AYFAIZORAN` = 0, `BSMVORAN` = -5, `FAIZORAN` = 0, `FARKLI_PORTFOY` = 'H', `GECIKMEFAIZ` = 'H', `KKDFORAN` = -10, `KOCFINANS` = 'H', `ODEMEPLAN` = 'S', `TAHCARIKAYIT` = 'H', `TAHSILBAS` = 'H', `TAKCARIKAYIT` = 'H', `TAKSITSAY` = 0, `TAKSITTIP` = 'A', `TOLERANSGUN` = -30, `YEDEK8` = 0, `YEDEK9` = 0
 
 
 ## TBLMCEK
@@ -551,6 +758,32 @@ Müşteri çekleri
 
 Yedek alanlar: `YEDEK1` (varchar 8), `YEDEK2` (varchar 8), `YEDEK3` (TDBFLOAT 13), `YEDEK4` (TDBFLOAT 13), `YEDEK5` (char 1), `YEDEK6` (char 1), `YEDEK7` (TDBBYTE 1), `YEDEK8` (TDBSMALLINT 2), `YEDEK9` (TDBINTEGER 4), `YEDEK10` (TDBDATETIME 8)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLMCEK_IND_1` | `SUBE_KODU`, `SC_NO` | hayır | nonclustered |
+| `TBLMCEK_IND_2` | `VADETRH` | hayır | nonclustered |
+| `TBLMCEK_IND_3` | `SC_VERENK`, `VADETRH` | hayır | nonclustered |
+| `TBLMCEK_IND_4` | `SC_VERILENK`, `VADETRH` | hayır | nonclustered |
+| `TBLMCEK_IND_5` | `SC_ALB_NO` | hayır | nonclustered |
+| `TBLMCEK_IND_6` | `SC_VERB_NO` | hayır | nonclustered |
+| `TBLMCEK_IND_7` | `YERI`, `VADETRH` | hayır | nonclustered |
+| `TBLMCEK_IND_ONUM` | `ONAYNUM` | hayır | nonclustered |
+| `TBLMCEK_IND_OTIP` | `ONAYTIPI` | hayır | nonclustered |
+| `TBLMCEK_IND_VONUM` | `VONAYNUM` | hayır | nonclustered |
+| `TBLMCEK_IND_VOTIP` | `VONAYTIPI` | hayır | nonclustered |
+| `TBLMCEK_PKEY` | `SC_NO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLMCEK_FKEY` | `SUBE_KODU` |
+| `TBLMCEK_FKEYPROJE` | `PROJE_KODU` |
+
+**Varsayılan değerler:** `DOVTIP` = 0, `DOVTUT` = 0, `FIRMADOVTIP` = 0, `FIRMADOVTUT` = 0, `KURFARKI` = 0, `ONAYNUM` = 0, `ONAYTIPI` = 'A', `TUTAR` = 0, `VONAYNUM` = 0, `VONAYTIPI` = 'A'
+
 
 ## TBLMCEKNO
 
@@ -567,6 +800,19 @@ Müşteri çeki numara değişiklikleri
 | `SIRA_NO` | TDBBELGENO | 15 | evet |  | Sıra numarası |
 | `ALB_NO` | TDBBELGENO | 15 | evet |  | Alındı bordro numarası |
 | `VERB_NO` | TDBBELGENO | 15 | evet |  | Verildi bordro numarası |
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLMCEKNO_IND_1` | `SERI` | evet | nonclustered |
+| `TBLMCEKNO_PKEY` | `SUBE_KODU` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLMCEKNO_FKEY` | `SUBE_KODU` |
 
 
 ## TBLMCEKPAR
@@ -604,6 +850,20 @@ Müşteri çeki parametreleri
 
 Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4` (char 1), `YEDEK5` (char 1), `YEDEK6` (char 1), `YEDEK7` (char 1), `YEDEK8` (char 1), `YEDEK9` (char 1), `YEDEK10` (char 1)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLMCEKPAR_PKEY` | `ISLETME_KODU` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLMCEKPAR_FKEY` | `ISLETME_KODU` |
+
+**Varsayılan değerler:** `BORD_SAYUZ` = 0, `S_PORAN` = 0
+
 
 ## TBLKAMBBCEK
 
@@ -621,6 +881,18 @@ Kambiyo defteri: borç çekleri
 
 Yedek alanlar: `YEDEK` (varchar 25)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLKAMBBCEK_PKEY` | `SUBE_KODU` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLKAMBBCEK_FKEY` | `SUBE_KODU` |
+
 
 ## TBLKARALISTE
 
@@ -636,6 +908,14 @@ Müşteri çekleri kara listesi
 | `SEHIR` | varchar | 15 | evet |  | Şehir † |
 | `ACIKLAMA` | varchar | 50 | evet |  | Açıklama |
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
+
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLKARALISTE_PKEY` | `INCKEYNO` | evet | clustered |
 
 
 ## TBLKAMBMCEK
@@ -654,6 +934,18 @@ Kambiyo defteri: müşteri çekleri
 
 Yedek alanlar: `YEDEK` (varchar 25)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLKAMBMCEK_PKEY` | `SUBE_KODU` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLKAMBMCEK_FKEY1` | `SUBE_KODU` |
+
 
 ## TBLMSENNO
 
@@ -670,6 +962,19 @@ Müşteri senedi numara değişiklikleri
 | `SIRA_NO` | TDBDATETIME | 8 | evet |  | Sıra numarası |
 | `ALB_NO` | TDBDATETIME | 8 | evet |  | Alındı bordro numarası |
 | `VERB_NO` | TDBDATETIME | 8 | evet |  | Verildi bordro numarası |
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLMSENNO_IND_1` | `SERI` | evet | nonclustered |
+| `TBLMSENNO_PKEY` | `SUBE_KODU` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLMSENNO_FKEY` | `SUBE_KODU` |
 
 
 ## TBLKAMBMSEN
@@ -688,6 +993,18 @@ Kambiyo defteri: müşteri senetleri
 
 Yedek alanlar: `YEDEK` (varchar 25)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLKAMBMSEN_PKEY` | `SUBE_KODU` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLKAMBMSEN_FKEY1` | `SUBE_KODU` |
+
 
 ## TBLFAIZORAN
 
@@ -704,6 +1021,20 @@ Senet faiz oranları
 | `FAIZ` | TDBFLOAT | 13 | evet |  | Aylık faiz oranı |
 
 Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (varchar 10), `YEDEK3` (TDBSMALLINT 2), `YEDEK4` (TDBFLOAT 13)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLFAIZORAN_PKEY` | `ISLETME_KODU`, `SINIRAY` | evet |  |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLFAIZORAN_FKEY` | `ISLETME_KODU` |
+
+**Varsayılan değerler:** `YEDEK3` = 0, `YEDEK4` = 0, `FAIZ` = 0
 
 
 ## TBLMSENPARCA
@@ -742,6 +1073,24 @@ Müşteri senedi parça bilgileri *
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `D_YEDEK3` (TDBDATETIME 8), `D_YEDEK4` (TDBDATETIME 8)
 
+**Otomatik artan:** `OTOSIRANO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLMSENPARCA_IND1` | `SUBE_KODU`, `A_V`, `BORDRO_NO`, `CARI_KODU`, `PROJE_KODU` | hayır | nonclustered |
+| `TBLMSENPARCA_PKEY` | `OTOSIRANO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLMSENPARCA_FKEY2` | `PROJE_KODU` |
+| `TBLMSENPARCA_FKEY1` | `SUBE_KODU` |
+
+**Varsayılan değerler:** `DOVIZTIP` = 0, `DOVTUTAR` = 0, `ONAYNUM` = 0, `ONAYTIPI` = 'A', `VONAYNUM` = 0, `VONAYTIPI` = 'A'
+
 
 ## TBLMCEKPARCA
 
@@ -778,6 +1127,24 @@ Müşteri çeki parça bilgileri *
 | `PLASIYER_KODU` | TDBPLASIYER | 8 | evet |  | Plasiyer kodu |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `D_YEDEK3` (TDBDATETIME 8), `D_YEDEK4` (TDBDATETIME 8)
+
+**Otomatik artan:** `OTOSIRANO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLMCEKPARCA_IND1` | `SUBE_KODU`, `A_V`, `BORDRO_NO`, `CARI_KODU`, `PROJE_KODU` | hayır | nonclustered |
+| `TBLMCEKPARCA_PKEY` | `OTOSIRANO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLMCEKPARCA_FKEY1` | `SUBE_KODU` |
+| `TBLMCEKPARCA_FKEY2` | `PROJE_KODU` |
+
+**Varsayılan değerler:** `DOVIZTIP` = 0, `DOVTUTAR` = 0, `ONAYNUM` = 0, `ONAYTIPI` = 'A', `VONAYNUM` = 0, `VONAYTIPI` = 'A'
 
 
 ## TBLBCEKPARCA
@@ -816,6 +1183,24 @@ Borç çeki parça bilgileri *
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `D_YEDEK3` (TDBDATETIME 8), `D_YEDEK4` (TDBDATETIME 8)
 
+**Otomatik artan:** `OTOSIRANO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLBCEKPARCA_IND1` | `SUBE_KODU`, `A_V`, `BORDRO_NO`, `CARI_KODU`, `PROJE_KODU` | hayır | nonclustered |
+| `TBLBCEKPARCA_PKEY` | `OTOSIRANO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLBCEKPARCA_FKEY1` | `SUBE_KODU` |
+| `TBLBCEKPARCA_FKEY2` | `PROJE_KODU` |
+
+**Varsayılan değerler:** `DOVIZTIP` = 0, `DOVTUTAR` = 0, `ONAYNUM` = 0, `ONAYTIPI` = 'A', `VONAYNUM` = 0, `VONAYTIPI` = 'A'
+
 
 ## TBLBSENPARCA
 
@@ -852,6 +1237,24 @@ Borç senedi parça bilgileri *
 | `PLASIYER_KODU` | TDBPLASIYER | 8 | evet |  | Plasiyer kodu |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `D_YEDEK3` (TDBDATETIME 8), `D_YEDEK4` (TDBDATETIME 8)
+
+**Otomatik artan:** `OTOSIRANO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLBSENPARCA_IND1` | `SUBE_KODU`, `A_V`, `BORDRO_NO`, `CARI_KODU`, `PROJE_KODU` | hayır | nonclustered |
+| `TBLBSENPARCA_PKEY` | `OTOSIRANO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLBSENPARCA_FKEY1` | `SUBE_KODU` |
+| `TBLBSENPARCA_FKEY2` | `PROJE_KODU` |
+
+**Varsayılan değerler:** `ONAYNUM` = 0, `ONAYTIPI` = 'A', `VONAYNUM` = 0, `VONAYTIPI` = 'A'
 
 
 ## TBLCSISLEMTIP

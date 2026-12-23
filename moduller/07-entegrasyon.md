@@ -50,6 +50,28 @@ Entegrasyonda bekleyen muhasebe kayıtları
 
 Yedek alanlar: `YEDEK1` (varchar 15), `YEDEK2` (varchar 15), `YEDEK3` (TDBFLOAT 13), `YEDEK4` (TDBFLOAT 13), `YEDEK5` (char 1), `YEDEK6` (char 1), `YEDEK7` (TDBBYTE 1), `YEDEK8` (TDBSMALLINT 2), `YEDEK9` (TDBINTEGER 4), `YEDEK10` (TDBDATETIME 8)
 
+**Otomatik artan:** `SIRA`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLMUHAGEC_IND_1` | `SUBE_KODU`, `MGECDK`, `TARIH`, `SIRA` | evet | nonclustered |
+| `TBLMUHAGEC_IND_2` | `ENTEGREFKEY` | hayır | nonclustered |
+| `TBLMUHAGEC_IND_3` | `SUBE_KODU`, `KULL_ID`, `TARIH`, `MGECDK` | hayır | nonclustered |
+| `TBLMUHAGEC_IND_ONUM` | `ONAYNUM` | hayır | nonclustered |
+| `TBLMUHAGEC_IND_OTIP` | `ONAYTIPI` | hayır | nonclustered |
+| `TBLMUHAGECPKEY` | `SIRA` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLMUHAGEC_FKEY` | `SUBE_KODU` |
+| `TBLMUHAGEC_FKEYPROJE` | `PROJE_KODU` |
+
+**Varsayılan değerler:** `MIKTAR` = 0, `ONAYNUM` = 0, `ONAYTIPI` = 'A', `TUTAR` = 0
+
 
 ## TBLREFERANS
 
@@ -66,6 +88,21 @@ Yedek alanlar: `YEDEK1` (varchar 15), `YEDEK2` (varchar 15), `YEDEK3` (TDBFLOAT 
 | `ENTEG_ISIM` | varchar | 35 | evet |  | İşlem tipi adı |
 
 Yedek alanlar: `YEDEK1` (varchar 8), `YEDEK2` (varchar 8), `YEDEK3` (TDBFLOAT 13), `YEDEK4` (TDBFLOAT 13), `YEDEK5` (TDBSMALLINT 2), `YEDEK6` (TDBSMALLINT 2)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLEREFERANSPKEY` | `ENTEG_REF_KOD` | evet | clustered |
+| `TBLREFERANS_IND_1` | `ENTEG_REF_KOD` | evet | nonclustered |
+| `TBLREFERANS_IND_2` | `ENTEG_ISIM` | evet | nonclustered |
+| `TBLREFERANS_IND_3` | `ISLETME_KODU` | hayır | nonclustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLREFERANS_FKEY` | `ISLETME_KODU` |
 
 
 ## TBLFATUISK
@@ -89,6 +126,18 @@ Yedek alanlar: `YEDEK1` (varchar 8), `YEDEK2` (varchar 8), `YEDEK3` (TDBFLOAT 13
 | `VERISK_HES_KOD_4` | TDBMUHKOD | 35 | evet |  | 4. verilen iskonto hesap kodu |
 | `VERISK_HES_KOD_5` | TDBMUHKOD | 35 | evet |  | 5. verilen iskonto hesap kodu |
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLFATUISK_IND_1` | `SUBE_KODU`, `OZELKOD2DEGERI` | evet | nonclustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLFATUISK_FKEY` | `SUBE_KODU` |
+
 
 ## TBLENTKUMULASYON
 
@@ -109,6 +158,18 @@ Entegrasyonda toplulaştırılan muhasebe kodları
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `YEDEK4` (TDBINTEGER 4), `YEDEK5` (TDBFLOAT 13), `YEDEK6` (TDBFLOAT 13), `YEDEK7` (TDBDATETIME 8), `YEDEK8` (TDBDATETIME 8), `YEDEK9` (varchar 50), `YEDEK10` (varchar 50)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLENTKUMULASYON_PKEY` | `ISLETME_KODU`, `MUHASEBE_KODU` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLENTKUMULASYON_FKEY` | `ISLETME_KODU` |
 
 
 ## TBLHESKODESLES
@@ -132,4 +193,17 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `D_YEDEK7` (TDBDATETIME 8), `D_YEDEK8` (TDBDATETIME 8), `V_YEDEK10` (varchar 50), `V_YEDEK11` (varchar 50)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLHESKODESLES_PKEY` | `ISLETME_KODU`, `SUBE_KODU`, `ISLEMTIPI`, `KAYNAKHESKOD` | evet |  |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLHESKODESLES_FKEY` | `SUBE_KODU` |
+| `TBLHESKODESLES_FKEY1` | `ISLETME_KODU` |
 

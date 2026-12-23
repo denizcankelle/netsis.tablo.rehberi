@@ -5,8 +5,9 @@ import glob, json, os, re
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
-def oku(kok=KOK):
-    """[(modül, tablo, açıklama, [[alan, tip, uzunluk, boş, anahtar, açıklama], ...], dosya)]"""
+def oku(kok=KOK, indeks=None):
+    """[(modül, tablo, açıklama, [[alan, tip, uzunluk, boş, anahtar, açıklama], ...], dosya)]
+    indeks olarak boş bir sözlük verilirse (modül, tablo) -> [[ad, alanlar, benzersiz, tür], ...] ile doldurulur."""
     sonuc = []
     for yol in sorted(glob.glob(os.path.join(kok, "moduller", "*.md"))):
         dosya = os.path.basename(yol)
@@ -23,10 +24,18 @@ def oku(kok=KOK):
             satirlar = parca.splitlines()
             tablo = satirlar[0].strip()
             aciklama = next((s.strip() for s in satirlar[1:] if s.strip()), "")
-            alanlar = []
+            alanlar, bolum = [], ""
             for s in satirlar:
+                b = re.match(r"^\*\*([^*]+?):?\*\*", s)
+                if b:
+                    bolum = b.group(1)
+                    continue
                 m = re.match(r"^\| `([^`]+)` \| (.*) \|$", s)
-                if m:
+                if m and bolum == "İndeksler":
+                    if indeks is not None:
+                        h = [x.strip().replace("`", "") for x in m.group(2).split("|")]
+                        indeks.setdefault((modul, tablo), []).append([m.group(1)] + h)
+                elif m and bolum == "Alanlar":
                     h = [x.strip() for x in m.group(2).split("|")]
                     alanlar.append([m.group(1)] + (h + [""] * 5)[:5])
                 elif s.startswith("Yedek alanlar:"):
@@ -37,9 +46,10 @@ def oku(kok=KOK):
 
 
 if __name__ == "__main__":
-    kayitlar = oku()
+    indeks = {}
+    kayitlar = oku(indeks=indeks)
     moduller = list(dict.fromkeys(k[0] for k in kayitlar))
-    veri = {"m": moduller, "t": [[t, moduller.index(m), a, d, c] for m, t, a, c, d in kayitlar]}
+    veri = {"m": moduller, "t": [[t, moduller.index(m), a, d, c] + ([indeks[m, t]] if (m, t) in indeks else []) for m, t, a, c, d in kayitlar]}
     hedef = os.path.join(KOK, "docs", "veri.json")
     with open(hedef, "w", encoding="utf-8") as f:
         json.dump(veri, f, ensure_ascii=False, separators=(",", ":"))

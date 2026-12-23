@@ -8,7 +8,6 @@ Bu tabloların adı biliniyor, alan listesi henüz eklenmedi. Katkı bekliyoruz.
 
 | Tablo | Açıklama |
 |---|---|
-| `TBLBKMSBISSTOKTRA` | Bakım işlerinin stok satırları * |
 | `TBLCRMANKSABITEK` | Anketin kullanıcı tanımlı alanları |
 | `TBLEFATOLCUBIRIM` | e-Fatura ölçü birimi eşleşmeleri * |
 | `TBLEFATURALOG` | e-Fatura logları * |

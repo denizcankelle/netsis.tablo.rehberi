@@ -121,6 +121,20 @@ Muhasebe parametreleri
 
 Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4` (char 1), `YEDEK5` (char 1), `YEDEK6` (char 1), `YEDEK7` (char 1), `YEDEK8` (char 1), `YEDEK9` (char 1), `YEDEK10` (char 1)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLMUHAPRM_PKEY` | `ISLETME_KODU` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLMUHAPRM_FKEY` | `ISLETME_KODU` |
+
+**Varsayılan değerler:** `MAXYUVTUT` = 1, `YUVYONTEM` = 1
+
 
 ## TBLYANS600
 
@@ -137,6 +151,18 @@ Yansıtma hesapları
 | `YANSITMA_KODU` | TDBMUHKOD | 35 | evet |  | Yansıtma kodu † |
 | `KONTROL` | char | 1 | evet |  | Kontrol bilgisi |
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLYANS600_PKEY` | `ISLETME_KODU`, `MUHASEBE_KODU` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLYANS600_FKEY` | `ISLETME_KODU` |
+
 
 ## TBLYANS700
 
@@ -152,6 +178,18 @@ Gelir hesapları yansıtma tanımları
 | `MUHASEBE_KODU` | TDBMUHKOD | 35 | hayır | PK | Muhasebe hesap kodu |
 | `YANSITMA_KODU` | TDBMUHKOD | 35 | evet |  | Yansıtma kodu † |
 | `KONTROL` | char | 1 | evet |  | Kontrol bilgisi |
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLYANS700_PKEY` | `ISLETME_KODU`, `MUHASEBE_KODU` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLYANS700_FKEY` | `ISLETME_KODU` |
 
 
 ## TBLNETBIL
@@ -170,6 +208,12 @@ Gelir hesapları yansıtma tanımları
 | `DBPASSWORD` | varchar | 30 | evet |  | Önceki yıl veritabanı şifresi |
 | `DIPNOT` | varchar | 60 | evet |  | Dipnot |
 | `OLCU` | TDBBYTE | 1 | evet |  | Kullanılmıyor (0) |
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLNETBIL_PKEY` | `AY` | evet | clustered |
 
 
 ## TBLNETGEL
@@ -190,6 +234,12 @@ Gelir hesapları yansıtma tanımları
 | `OLCU` | TDBBYTE | 1 | evet |  | Kullanılmıyor (0) |
 | `KUMULE` | TDBBYTE | 1 | evet |  | Kullanılmıyor (0) |
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLNETGEL_PKEY` | `AY` | evet | clustered |
+
 
 ## TBLMUHAREF
 
@@ -209,6 +259,20 @@ Muhasebe referans kodları
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLMUHAREF_IND_1` | `ISLETME_KODU`, `SUBE_KODU`, `GRUP_KOD` | evet | nonclustered |
+| `TBLMUHAREF_PKEY` | `GRUP_KOD` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLMUHAREF_FKEY1` | `SUBE_KODU` |
+| `TBLMUHAREF_FKEY2` | `ISLETME_KODU` |
 
 
 ## TBLMUHMAS
@@ -237,6 +301,20 @@ Muhasebe fiş başlıkları
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `YEDEK1` (varchar 8), `YEDEK2` (varchar 8), `YEDEK3` (varchar 8), `YEDEK4` (TDBSMALLINT 2), `YEDEK5` (TDBSMALLINT 2), `YEDEK6` (char 1), `YEDEK7` (char 1), `YEDEK8` (TDBINTEGER 4), `YEDEK9` (TDBDATETIME 8)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLMUHMAS_IND_1` | `SUBE_KODU`, `AY_KODU`, `MAS_FISNO` | evet | nonclustered |
+| `TBLMUHMAS_IND_2` | `YEDEK8` | hayır | nonclustered |
+| `TBLMUHMAS_PKEY` | `AY_KODU`, `MAS_FISNO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLMUHMAS_FKEY` | `SUBE_KODU` |
 
 
 ## TBLMUHFIS
@@ -280,6 +358,30 @@ Muhasebe fiş satırları
 
 Yedek alanlar: `YEDEK1` (varchar 8), `YEDEK2` (varchar 8), `YEDEK3` (TDBFLOAT 13), `YEDEK4` (TDBFLOAT 13), `YEDEK5` (TDBSMALLINT 2), `YEDEK6` (TDBSMALLINT 2), `YEDEK7` (TDBINTEGER 4), `YEDEK8` (char 1), `YEDEK9` (char 1), `YEDEK10` (TDBBYTE 1), `YEDEK11` (TDBDATETIME 8)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLMUHFIS_IND_2` | `HES_KOD`, `TARIH`, `FISNO`, `SIRA` | evet | nonclustered |
+| `TBLMUHFIS_IND_3` | `AY_KODU`, `FISNO`, `BA`, `HES_KOD`, `SIRA` | evet | nonclustered |
+| `TBLMUHFIS_IND_4` | `TARIH`, `FISNO`, `BA`, `HES_KOD`, `SIRA` | evet | nonclustered |
+| `TBLMUHFIS_IND_5` | `TARIH`, `FISNO`, `SIRA` | evet | nonclustered |
+| `TBLMUHFIS_IND_6` | `ENTEGREFKEY` | hayır | nonclustered |
+| `TBLMUHFIS_IND_7` | `SUBE_KODU`, `HES_KOD` | hayır | nonclustered |
+| `TBLMUHFIS_IND_8` | `AY_KODU`, `FISNO`, `YEDEK6` | hayır | nonclustered |
+| `TBLMUHFISPKEY` | `AY_KODU`, `FISNO`, `SIRA` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLMUHFIS_FKEY` | `HESAP_KODU` ‡ |
+| `TBLMUHFIS_FKEY1` | `AY_KODU`, `MAS_FISNO` ‡ |
+| `TBLMUHFIS_FKEY2` | `SUBE_KODU` |
+| `TBLMUHFIS_FKEYPROJE` | `PROJE_KODU` |
+
+**Varsayılan değerler:** `DOVIZTUT` = 0, `FIRMADOVTUT` = 0, `HARKONTROL` = 0, `MIKTAR` = 0, `SUBELI` = 'H', `TUTAR` = 0
+
 
 ## TBLMUPLAN
 
@@ -318,6 +420,29 @@ Muhasebe hesap planı
 
 Yedek alanlar: `YEDEK1` (varchar 8), `YEDEK2` (varchar 8), `YEDEK3` (TDBFLOAT 13), `YEDEK4` (TDBFLOAT 13), `YEDEK5` (char 1), `YEDEK6` (char 1), `YEDEK7` (TDBBYTE 1), `YEDEK8` (TDBSMALLINT 2), `YEDEK9` (TDBINTEGER 4)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLMUPLAN_IND_AGM` | `ISLETME_KODU`, `SUBE_KODU`, `AGM`, `HESAP_KODU` | evet | nonclustered |
+| `TBLMUPLAN_IND_ENFFKOD` | `ISLETME_KODU`, `SUBE_KODU`, `ENF_FARK_HESKOD` | hayır | nonclustered |
+| `TBLMUPLAN_IND_GRKOD` | `ISLETME_KODU`, `SUBE_KODU`, `AGM`, `HESAP_KODU`, `HS_GRKOD` | evet | nonclustered |
+| `TBLMUPLAN_IND_HESADI` | `ISLETME_KODU`, `SUBE_KODU`, `HS_ADI` | hayır | nonclustered |
+| `TBLMUPLAN_IND_HSBLKZ` | `ISLETME_KODU`, `SUBE_KODU`, `HS_BLKZ` | evet | nonclustered |
+| `TBLMUPLAN_IND_WKRTIP` | `ISLETME_KODU`, `SUBE_KODU`, `ONAYTIPI` | hayır | nonclustered |
+| `TBLMUPLAN_IND_WRKON` | `ISLETME_KODU`, `SUBE_KODU`, `ONAYNUM` | hayır | nonclustered |
+| `TBLMUPLAN_PKEY` | `HESAP_KODU` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLMUPLAN_FKEY` | `GRUP_KOD` ‡ |
+| `TBLMUPLAN_FKEY1` | `SUBE_KODU` |
+| `TBLMUPLAN_FKEY2` | `ISLETME_KODU` |
+
+**Varsayılan değerler:** `ONAYNUM` = 0, `ONAYTIPI` = 'A'
+
 
 ## TBLMUPLANEK
 
@@ -353,6 +478,36 @@ Hesap planı ek bilgileri
 
 Yedek alanlar: `YEDEK1` (varchar 20), `YEDEK2` (varchar 20), `YEDEK3` (TDBFLOAT 13), `YEDEK4` (TDBFLOAT 13), `YEDEK5` (char 1), `YEDEK6` (char 1), `YEDEK7` (TDBBYTE 1), `YEDEK8` (TDBSMALLINT 2), `YEDEK9` (TDBINTEGER 4)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLMUPLANEK_IND_K1N` | `KULL1N`, `KOD` | evet | nonclustered |
+| `TBLMUPLANEK_IND_K1S` | `KULL1S`, `KOD` | evet | nonclustered |
+| `TBLMUPLANEK_IND_K2N` | `KULL2N`, `KOD` | evet | nonclustered |
+| `TBLMUPLANEK_IND_K2S` | `KULL2S`, `KOD` | evet | nonclustered |
+| `TBLMUPLANEK_IND_K3N` | `KULL3N`, `KOD` | evet | nonclustered |
+| `TBLMUPLANEK_IND_K3S` | `KULL3S`, `KOD` | evet | nonclustered |
+| `TBLMUPLANEK_IND_K4N` | `KULL4N`, `KOD` | evet | nonclustered |
+| `TBLMUPLANEK_IND_K4S` | `KULL4S`, `KOD` | evet | nonclustered |
+| `TBLMUPLANEK_IND_K5N` | `KULL5N`, `KOD` | evet | nonclustered |
+| `TBLMUPLANEK_IND_K5S` | `KULL5S`, `KOD` | evet | nonclustered |
+| `TBLMUPLANEK_IND_K6N` | `KULL6N`, `KOD` | evet | nonclustered |
+| `TBLMUPLANEK_IND_K6S` | `KULL6S`, `KOD` | evet | nonclustered |
+| `TBLMUPLANEK_IND_K7N` | `KULL7N`, `KOD` | evet | nonclustered |
+| `TBLMUPLANEK_IND_K7S` | `KULL7S`, `KOD` | evet | nonclustered |
+| `TBLMUPLANEK_IND_K8N` | `KULL8N`, `KOD` | evet | nonclustered |
+| `TBLMUPLANEK_IND_K8S` | `KULL8S`, `KOD` | evet | nonclustered |
+| `TBLMUPLANEK_PKEY` | `KOD` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLMUPLANEK_FKEY` | `HESAP_KODU` ‡ |
+
+**Varsayılan değerler:** `KULL1N` = 0, `KULL2N` = 0, `KULL3N` = 0, `KULL4N` = 0, `KULL5N` = 0, `KULL6N` = 0, `KULL7N` = 0, `KULL8N` = 0
+
 
 ## TBLPROJE
 
@@ -379,6 +534,20 @@ Proje kartları
 
 Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (TDBINTEGER 4), `IYEDEK2` (TDBINTEGER 4), `FYEDEK1` (TDBFLOAT 13), `FYEDEK2` (TDBFLOAT 13), `DYEDEK1` (TDBDATETIME 8), `DYEDEK2` (TDBDATETIME 8), `STRYEDEK1` (varchar 50), `STRYEDEK2` (varchar 50)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLPROJE_IND_1` | `TUR`, `PROJE_KODU` | evet | nonclustered |
+| `TBLPROJE_IND_2` | `ISLETME_KODU` | hayır | nonclustered |
+| `TBLPROJE_PKEY` | `PROJE_KODU` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLPROJE1_FKEY` | `ISLETME_KODU` |
+
 
 ## TBLPROJEEK
 
@@ -392,6 +561,19 @@ Proje ek bilgileri
 |---|---|---|---|---|---|
 | `ISLETMEKODU` | TDBSMALLINT | 2 | hayır |  | İşletme kodu |
 | `PROJEKODU` | TDBPROJEKOD | 15 | hayır | PK | Proje kodu |
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `PROJEEK_PKEY` | `PROJEKODU` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLPROJEEK_FKE1` | `ISLETME_KODU` ‡ |
+| `TBLPROJEEK_FKEY2` | `PROJE_KODU` ‡ |
 
 
 ## TBLPROJESIRKET
@@ -410,6 +592,18 @@ Projenin bağlı olduğu veritabanları
 | `YIL` | TDBSMALLINT | 2 | evet |  | Yıl † |
 
 Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (TDBINTEGER 4), `IYEDEK2` (TDBINTEGER 4), `IYEDEK3` (TDBINTEGER 4), `IYEDEK4` (TDBINTEGER 4), `FYEDEK1` (TDBFLOAT 13), `FYEDEK2` (TDBFLOAT 13), `FYEDEK3` (TDBFLOAT 13), `FYEDEK4` (TDBFLOAT 13), `DYEDEK1` (TDBDATETIME 8), `DYEDEK2` (TDBDATETIME 8), `DYEDEK3` (TDBDATETIME 8), `DYEDEK4` (TDBDATETIME 8)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLPROJESIRKET_PKEY1` | `PROJE_KODU`, `VERITABANITIP`, `VERITABANI` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLPROJESIRKET_FKEY1` | `PROJE_KODU` |
 
 
 ## TBLPROJEYENIALAN
@@ -436,6 +630,22 @@ Proje kullanıcı tanımlı alanları
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `D_YEDEK7` (TDBDATETIME 8), `D_YEDEK8` (TDBDATETIME 8), `V_YEDEK10` (varchar 50), `V_YEDEK11` (varchar 50)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLPROJEYENIALAN_IND1` | `ALANADI`, `ISLETME_KODU` | evet | nonclustered |
+| `TBLPROJEYENIALAN_IND2` | `BASLIK`, `ISLETME_KODU` | hayır | nonclustered |
+| `TBLPROJEYENIALAN_IND3` | `COMPONENTTIP`, `ISLETME_KODU` | hayır | nonclustered |
+| `TBLPROJEYENIALAN_IND4` | `ALANTIPI`, `ISLETME_KODU` | hayır | nonclustered |
+| `TBLPROJEYENIALAN_PKEY` | `ALANADI` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLPROJEYENIALAN_FKEY1` | `ISLETME_KODU` |
+
 
 ## TBLPROJEYENIALANTABLO
 
@@ -460,6 +670,22 @@ Proje ek alanlarının tablo eşleşmeleri
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `D_YEDEK7` (TDBDATETIME 8), `D_YEDEK8` (TDBDATETIME 8), `V_YEDEK10` (varchar 50), `V_YEDEK11` (varchar 50)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLPROJEYENIALANTABLO_IND1` | `TABLOADI`, `GOSTERSIRASI` | evet | nonclustered |
+| `TBLPROJEYENIALANTABLO_IND2` | `TABLOADI`, `AKTIF`, `GOSTERSIRASI` | hayır | nonclustered |
+| `TBLPROJEYENIALANTABLO_PKEY` | `TABLOADI`, `ALANADI` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLPROJEYENIALANTABLO_FKEY1` | `ALANADI` |
+
+**Varsayılan değerler:** `AKTIF` = 'H', `VTDEGISTI` = 'H', `ZORUNLU` = 'H'
+
 
 ## TBLPRJDETAYSABLON
 
@@ -481,6 +707,21 @@ Proje detay rapor şablonları
 | `RAPORKISIT` | TDBMEMO | 16 | evet |  | Rapor kısıtı † |
 
 Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (int 4), `IYEDEK2` (int 4), `FYEDEK1` (float 8), `FYEDEK2` (float 8), `DYEDEK1` (datetime 8), `DYEDEK2` (datetime 8), `SYEDEK1` (varchar 50), `SYEDEK2` (varchar 50)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `PRJDETAYSABLON_IND1` | `ISLETME_KODU`, `SUBE_KODU`, `RAPORKODU` | evet | nonclustered |
+| `PRJDETAYSABLON_IND2` | `ISLETME_KODU`, `SUBE_KODU`, `ACIKLAMA` | hayır | nonclustered |
+| `TBLPRJDETAYSABLONPKEY` | `RAPORKODU` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLPRJDETAYSABLONFKEY1` | `ISLETME_KODU` |
+| `TBLPRJDETAYSABLONFKEY2` | `SUBE_KODU` |
 
 
 ## TBLPRJKUMULETRA
@@ -511,6 +752,22 @@ Kümüle rapor şablonu detayları
 
 Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (int 4), `IYEDEK2` (int 4), `IYEDEK3` (int 4), `IYEDEK4` (int 4), `FYEDEK1` (TDBFLOAT 13), `FYEDEK2` (TDBFLOAT 13), `FYEDEK3` (TDBFLOAT 13), `FYEDEK4` (TDBFLOAT 13), `TYEDEK1` (TDBDATETIME 8), `TYEDEK2` (TDBDATETIME 8), `TYEDEK3` (TDBDATETIME 8), `TYEDEK4` (TDBDATETIME 8)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `PRJKUMULETRA_IND1` | `ISLETME_KODU`, `SUBE_KODU`, `RAPORKOD`, `SIRANO` | evet | nonclustered |
+| `PRJKUMULETRA_IND2` | `RAPORKOD`, `IOACIKLAMA` | hayır | nonclustered |
+| `TBLKUMULETRAPKEY` | `RAPORKOD`, `SIRANO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLPRJKUMULETRA_FKEY1` | `ISLETME_KODU` |
+| `TBLPRJKUMULETRA_FKEY2` | `SUBE_KODU` |
+| `TBLPRJKUMULETRAFKEY1` | `RAPORKOD` |
+
 
 ## TBLPRJKUMULEMAS
 
@@ -539,6 +796,23 @@ Proje kümüle rapor şablonları
 
 Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (int 4), `IYEDEK2` (int 4), `FYEDEK1` (float 8), `FYEDEK2` (float 8), `DYEDEK1` (datetime 8), `DYEDEK2` (datetime 8), `SYEDEK1` (varchar 50), `SYEDEK2` (varchar 50)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `PRJKUMULEMAS_IND1` | `ISLETME_KODU`, `SUBE_KODU`, `RAPORKOD` | evet | nonclustered |
+| `PRJKUMULEMAS_IND2` | `ISLETME_KODU`, `SUBE_KODU`, `ACIKLAMA` | hayır | nonclustered |
+| `PRJKUMULEMAS_PKEY` | `RAPORKOD` | evet | nonclustered |
+| `PRJPRJKUMULEMAS_IND3` | `ISLETME_KODU`, `SUBE_KODU`, `RAPORKOD`, `ACIKLAMA` | evet | nonclustered |
+| `TBLPRJKUMULEMAS_PKEY` | `RAPORKOD` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLPRJKUMULEMAS_FKEY1` | `ISLETME_KODU` |
+| `TBLPRJKUMULEMAS_FKEY2` | `SUBE_KODU` |
+
 
 ## TBLPROJEYENIALANDEGER
 
@@ -559,6 +833,19 @@ Proje ek alanlarının değerleri
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `D_YEDEK7` (TDBDATETIME 8), `D_YEDEK8` (TDBDATETIME 8), `V_YEDEK10` (varchar 50), `V_YEDEK11` (varchar 50)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLPROJEKULALANDEGER_PKEY` | `GOSTERSIRASI`, `ALANADI` | evet | clustered |
+| `TBLPROJEYENIALANDEGER_IND1` | `ALANADI`, `DEGER` | hayır | nonclustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLPROJEKULALANDEGER_FKEY1` | `ALANADI` |
 
 
 ## TBLMUHARES
@@ -669,6 +956,20 @@ Resmî yevmiye defteri basım kayıtları
 | `IASYEVMIYE12` | TDBINTEGER | 4 | evet |  | 12. ay son yevmiye numarası (IAS) |
 | `IASYEVCEKTAR12` | TDBDATETIME | 8 | evet |  | 12. ay yevmiye basım tarihi (IAS) |
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLMUHARES_PKEY` | `SUBE_KODU` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLMUHARES_FKEY` | `SUBE_KODU` |
+
+**Varsayılan değerler:** `IASKUMULEB01` = 0, `IASKUMULEA01` = 0, `IASKUMULEB02` = 0, `IASKUMULEA02` = 0, `IASKUMULEB03` = 0, `IASKUMULEA03` = 0, `IASKUMULEB04` = 0, `IASKUMULEA04` = 0, `IASKUMULEB05` = 0, `IASKUMULEA05` = 0, `IASKUMULEB06` = 0, `IASKUMULEA06` = 0, `IASKUMULEB07` = 0, `IASKUMULEA07` = 0, `IASKUMULEB08` = 0, `IASKUMULEA08` = 0, `IASKUMULEB09` = 0, `IASKUMULEA09` = 0, `IASKUMULEB10` = 0, `IASKUMULEA10` = 0, `IASKUMULEB11` = 0, `IASKUMULEA11` = 0, `IASKUMULEB12` = 0, `IASKUMULEA12` = 0, `IASYEVMIYE01` = 0, `IASYEVMIYE02` = 0, `IASYEVMIYE03` = 0, `IASYEVMIYE04` = 0, `IASYEVMIYE05` = 0, `IASYEVMIYE06` = 0, `IASYEVMIYE07` = 0, `IASYEVMIYE08` = 0, `IASYEVMIYE09` = 0, `IASYEVMIYE10` = 0, `IASYEVMIYE11` = 0, `IASYEVMIYE12` = 0, `KUMULEB01` = 0, `KUMULEA01` = 0, `KUMULEB02` = 0, `KUMULEA02` = 0, `KUMULEB03` = 0, `KUMULEA03` = 0, `KUMULEB04` = 0, `KUMULEA04` = 0, `KUMULEB05` = 0, `KUMULEA05` = 0, `KUMULEB06` = 0, `KUMULEA06` = 0, `KUMULEB07` = 0, `KUMULEA07` = 0, `KUMULEB08` = 0, `KUMULEA08` = 0, `KUMULEB09` = 0, `KUMULEA09` = 0, `KUMULEB10` = 0, `KUMULEA10` = 0, `KUMULEB11` = 0, `KUMULEA11` = 0, `KUMULEB12` = 0, `KUMULEA12` = 0, `YEVMIYE01` = 0, `YEVMIYE02` = 0, `YEVMIYE03` = 0, `YEVMIYE04` = 0, `YEVMIYE05` = 0, `YEVMIYE06` = 0, `YEVMIYE07` = 0, `YEVMIYE08` = 0, `YEVMIYE09` = 0, `YEVMIYE10` = 0, `YEVMIYE11` = 0, `YEVMIYE12` = 0
+
 
 ## TBLMUPLANSUBE
 
@@ -733,6 +1034,22 @@ Aylık mizan verileri
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `F_YEDEK5` (TDBFLOAT 13), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `I_YEDEK5` (TDBINTEGER 4)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLMUPLANSUBE_IND_1` | `HESAP_KODU` | hayır | nonclustered |
+| `TBLMUPLANSUBE_PKEY` | `SUBE_KODU`, `HESAP_KODU` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLMUPLANSUBE_FKEY` | `HESAP_KODU` |
+| `TBLMUPLANSUBE_FKEY1` | `SUBE_KODU` |
+
+**Varsayılan değerler:** `ALAY_TUT10` = 0, `ALAY_TUT11` = 0, `ALAY_TUT12` = 0, `ALAY_MIK1` = 0, `ALAY_MIK2` = 0, `ALAY_MIK3` = 0, `ALAY_MIK4` = 0, `ALAY_MIK5` = 0, `ALAY_MIK6` = 0, `ALAY_MIK7` = 0, `ALAY_MIK8` = 0, `ALAY_MIK9` = 0, `ALAY_MIK10` = 0, `ALAY_MIK11` = 0, `ALAY_MIK12` = 0, `ALAY_TUT1` = 0, `ALAY_TUT2` = 0, `ALAY_TUT3` = 0, `ALAY_TUT4` = 0, `ALAY_TUT5` = 0, `ALAY_TUT6` = 0, `ALAY_TUT7` = 0, `ALAY_TUT8` = 0, `ALAY_TUT9` = 0, `BOAY_TUT1` = 0, `BOAY_TUT2` = 0, `BOAY_TUT3` = 0, `BOAY_TUT4` = 0, `BOAY_TUT5` = 0, `BOAY_TUT6` = 0, `BOAY_TUT7` = 0, `BOAY_TUT8` = 0, `BOAY_TUT9` = 0, `BOAY_TUT10` = 0, `BOAY_TUT11` = 0, `BOAY_TUT12` = 0, `BOAY_MIK1` = 0, `BOAY_MIK2` = 0, `BOAY_MIK3` = 0, `BOAY_MIK4` = 0, `BOAY_MIK5` = 0, `BOAY_MIK6` = 0, `BOAY_MIK7` = 0, `BOAY_MIK8` = 0, `BOAY_MIK9` = 0, `BOAY_MIK10` = 0, `BOAY_MIK11` = 0, `BOAY_MIK12` = 0
+
 
 ## TBLSTOKHESDEG
 
@@ -762,6 +1079,20 @@ Düzeltilecek stok muhasebe hesapları
 
 Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `YEDEK4` (TDBINTEGER 4), `YEDEK5` (TDBFLOAT 13), `YEDEK6` (TDBFLOAT 13), `YEDEK7` (TDBFLOAT 13), `YEDEK8` (TDBFLOAT 13), `YEDEK9` (TDBDATETIME 8), `YEDEK10` (varchar 50)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLSTOKHESDEG_PKEY` | `HESAPKODU` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLSTOKHESDEG_FKEY` | `HESAP_KODU` ‡ |
+
+**Varsayılan değerler:** `AMORTISMANORAN` = 0, `AMORTISMANDURMAGUNU` = 0, `DURMAGUNU` = 0, `FINANSMANGIDERORAN` = 0, `FINANSMANGIDERDURMAGUNU` = 0, `GENURETIMGIDERORAN` = 0, `GENURETIMGIDERDURMAGUNU` = 0, `ILKMADDEORAN` = 0, `ISCILIKORAN` = 0, `ISCILIKDURMAGUNU` = 0
+
 
 ## TBLTMPDAGIT
 
@@ -787,6 +1118,20 @@ Yardımcı servis dağıtımı geçici verileri
 | `TUTARDZLT` | TDBFLOAT | 13 | evet |  | Yedek alan |
 | `FIRMADOVTUTVADE` | TDBFLOAT | 13 | evet |  | Yedek alan |
 | `FIRMADOVTUTDZLT` | TDBFLOAT | 13 | evet |  | Yedek alan |
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLTMPDAGIT_IND_1` | `SUBE_KODU`, `DAGITIMKODU`, `DAGITIMREFKOD`, `DAGITIMPROJE`, `ALACAKKODU`, `ALACAKREFKOD`, `ALACAKPROJE` | evet | nonclustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLTMPDAGIT_FKEYPROJE` | `PROJE_KODU` ‡ |
+
+**Varsayılan değerler:** `FIRMADOVTUTVADE` = 0, `FIRMADOVTUTDZLT` = 0, `FIRMADOVTUT` = 0, `TUTARVADE` = 0, `TUTARDZLT` = 0, `TUTAR` = 0
 
 
 ## TBLTMPPRJKUMULE
@@ -816,6 +1161,21 @@ Proje kümüle raporu geçici verileri
 
 Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (int 4), `IYEDEK2` (int 4), `IYEDEK3` (int 4), `IYEDEK4` (int 4), `FYEDEK1` (TDBFLOAT 13), `FYEDEK2` (TDBFLOAT 13), `FYEDEK3` (TDBFLOAT 13), `FYEDEK4` (TDBFLOAT 13), `TYEDEK1` (TDBDATETIME 8), `TYEDEK2` (TDBDATETIME 8), `TYEDEK3` (TDBDATETIME 8), `TYEDEK4` (TDBDATETIME 8)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLTMPPRJKUMULE_PKEY` | `RAPORKOD`, `SIRANO`, `VTISIM` | evet | clustered |
+| `TMPPRJKUMULE_IND1` | `ISLETME_KODU`, `SUBE_KODU`, `RAPORKOD`, `SIRANO` | hayır | nonclustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLPRJKUMULE_FKEY1` | `ISLETME_KODU` |
+| `TBLPRJKUMULE_FKEY2` | `SUBE_KODU` |
+| `TMPPRJKUMULE_FKEY1` | `RAPORKOD`, `SIRANO` |
+
 
 ## TBLMUHACIK
 
@@ -830,6 +1190,21 @@ Hazır fiş açıklamaları
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
 | `AID` | TDBINTEGER | 4 | hayır | PK | Kayıt numarası |
 | `ACIKLAMA` | varchar | 50 | evet |  | Açıklama |
+
+**Otomatik artan:** `AID`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLMUHACIK_IND_1` | `ISLETME_KODU` | hayır | nonclustered |
+| `TBLMUHACIK_PKEY` | `AID` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLMUHACIK_FKEY` | `ISLETME_KODU` |
 
 
 ## TBLMUGRUP
@@ -846,6 +1221,19 @@ Muhasebe grup kodları
 | `GRUP_KOD` | varchar | 8 | hayır | PK | Grup kodu |
 | `GRUP_ISIM` | varchar | 50 | evet |  | Grup adı |
 | `INGILIZCE_ISIM` | varchar | 50 | evet |  | İngilizce ad |
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLMUGRUP_IND_1` | `ISLETME_KODU` | hayır | nonclustered |
+| `TBLMUGRUP_PKEY` | `GRUP_KOD` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLMUGRUP_FKEY` | `ISLETME_KODU` |
 
 
 ## TBLBFORMU
@@ -872,6 +1260,25 @@ B formu satırları
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 | `TCKIMLIKNO` | varchar | 15 | evet |  | TC kimlik numarası |
+
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLBFORMU_IND_1` | `INCKEYNO` | evet | nonclustered |
+| `TBLBFORMU_IND_2` | `ISLETME_KODU`, `ALISSATIS`, `UNVAN` | evet | nonclustered |
+| `TBLBFORMU_IND_3` | `ISLETME_KODU`, `ALISSATIS`, `SIRANO` | evet | nonclustered |
+| `TBLBFORMU_PKEY` | `INCKEYNO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLBFORMU_FKEY1` | `ISLETME_KODU` |
+
+**Varsayılan değerler:** `BELGESAYISI` = 0, `SIRANO` = 0, `TUTAR` = 0
 
 
 ## TBLBFORMMAS
@@ -1015,6 +1422,19 @@ Vergi beyannamesi basım parametreleri
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 4), `L_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLBEYANBASIM_IND1` | `ISLETME_KODU`, `DUZELTMEYAPANKUL`, `L_YEDEK1`, `BEYANKOD`, `KAYITTIP`, `ALANADI`, `KAYNAKADI` | evet | nonclustered |
+| `TBLBEYANBASIM_PK1` | `ISLETME_KODU`, `BEYANKOD`, `KAYITTIP`, `ALANADI`, `KAYNAKADI` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLBEYANBASIM_FKEY` | `ISLETME_KODU` |
+
 
 ## TBLKDVBEYAN
 
@@ -1145,6 +1565,14 @@ KDV beyanı verileri *
 | `EMAIL` | varchar | 39 | evet |  | E-posta adresi |
 | `BEYAN_TCKIMLIKNO` | varchar | 11 | evet |  | Beyannamedeki TC kimlik numarası † |
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLKDVBEYAN_PKEY` | `AYKODU` | evet | clustered |
+
+**Varsayılan değerler:** `AYKODU` = 0, `BEYANNAME_KIM` = 'M', `BU_DONEM_INDIRILECEK` = 0, `D_HAV_DEMYOL_ISTISNA` = 0, `D_HAV_DEMYOL_ISTISNA_KDV` = 0, `DIPL_KURULUS_ISTISNA` = 0, `DIPL_KURULUS_ISTISNA_KDV` = 0, `IHRACAT_ISTISNA` = 0, `IHRACAT_ISTISNA_KDV` = 0, `IHRAC1_MAT` = 0, `IHRAC1_ORAN` = 0, `IHRAC1` = 0, `IHRAC2_MAT` = 0, `IHRAC2_ORAN` = 0, `IHRAC2` = 0, `IHRAC3_MAT` = 0, `IHRAC3_ORAN` = 0, `IHRAC3` = 0, `IHRAC4_MAT` = 0, `IHRAC4_ORAN` = 0, `IHRAC4` = 0, `ILAVE_KDV` = 0, `KDV1_ORAN` = 0, `KDV1_MATRAH` = 0, `KDV2_ORAN` = 0, `KDV2_MATRAH` = 0, `KDV3_ORAN` = 0, `KDV3_MATRAH` = 0, `KDV4_ORAN` = 0, `KDV4_MATRAH` = 0, `KDV5_ORAN` = 0, `KDV5_MATRAH` = 0, `KISMI_ISTISNA` = 0, `KREDIKARTMAT` = 0, `LIMAN_HAV_HIZM_IST` = 0, `LIMAN_HAV_HIZM_IST_KDV` = 0, `ONCEKI_DONEM_INDIRILECEK` = 0, `OZEL_MATRAH_DAHIL_OLMAYAN` = 0, `PETROL_ARAMA_ISTISNA` = 0, `PETROL_ARAMA_ISTISNA_KDV` = 0, `SATISTAN_IADE_INDIRILECEK` = 0, `SHURDA_TESLIM_ISTISNA` = 0, `SHURDA_TESLIM_ISTISNA_KDV` = 0, `T_IKAMET_ETM_YOLCU_IADE` = 0, `T_IKA_ETMYOLCU_ISTISNA` = 0, `T_IKA_ETMYOLCU_ISTISNA_KDV` = 0, `TES_MALLAR_ISTISNA` = 0, `TES_MALLAR_ISTISNA_KDV` = 0, `TESLIM_HIZMET` = 0, `TRAN_TASIMA_ISTISNA` = 0, `TRAN_TASIMA_ISTISNA_KDV` = 0, `KDV1` = 0, `KDV2` = 0, `KDV3` = 0, `KDV4` = 0, `KDV5` = 0
+
 
 ## TBLKDVTEVKIFATTUR
 
@@ -1158,6 +1586,12 @@ KDV tevkifat türleri *
 |---|---|---|---|---|---|
 | `TUR_KODU` | TDBSMALLINT | 2 | hayır | PK | Tür kodu † |
 | `TUR_AD` | varchar | 200 | hayır |  | Tür adı † |
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLKDVTEVKIFATTUR_PKEY` | `TUR_KODU` | evet | clustered |
 
 
 ## TBLKDVICMALPRM
@@ -1184,6 +1618,18 @@ KDV icmal parametreleri *
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C_YEDEK4` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLKDVICMALPRM_PKEY` | `ISLETME_KODU`, `MODULTIPI` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLKDVICMALPRM_FKEY1` | `ISLETME_KODU` |
+
 
 ## TBLINDKDVLOG
 
@@ -1205,6 +1651,21 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
+
+**Otomatik artan:** `INCKEY_NO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLINDKDVLOG_PKEY` | `INCKEY_NO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLINDKDVLOG_FKEY1` | `ISLETME_KODU` |
+| `TBLINDKDVLOG_FKEY2` | `SUBE_KODU` |
 
 
 ## TBLINDKDVPRM
@@ -1232,6 +1693,20 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 | `KDVLIMATRAH` | char | 1 | evet |  | KDV'li matrah † |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C_YEDEK4` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLINDKDVPRM_PKEY` | `ISLETME_KODU`, `MODULTIPI` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLINDKDVPRM_FKEY1` | `ISLETME_KODU` |
+
+**Varsayılan değerler:** `KDVLIMATRAH` = 'E'
 
 
 ## TBLVERGIDAIRESI

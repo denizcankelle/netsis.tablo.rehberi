@@ -44,6 +44,24 @@ Kurumsal karne modelleri
 
 Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `YEDEK4` (TDBINTEGER 4), `YEDEK5` (TDBFLOAT 13), `YEDEK6` (TDBFLOAT 13), `YEDEK7` (TDBDATETIME 8), `YEDEK8` (TDBDATETIME 8), `YEDEK9` (varchar 50), `YEDEK10` (varchar 50)
 
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `BSCMODEL_IND1` | `MODELKOD` | evet | nonclustered |
+| `BSCMODEL_IND2` | `MODELKOD`, `ACIKLAMA` | hayır | nonclustered |
+| `TBLBSCMODELMAS_PKEY` | `INCKEYNO` | evet | clustered |
+| `TBLBSCMODELMAS_UKEY` | `MODELKOD` | evet | nonclustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLBSCMODELMAS_FKEY1` | `ISLETME_KODU` |
+| `TBLBSCMODELMAS_FKEY2` | `SUBE_KODU` |
+
 
 ## TBLBSCVIZYONMAS
 
@@ -65,6 +83,23 @@ Kurumsal karne vizyonları
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `YEDEK4` (TDBINTEGER 4), `YEDEK5` (TDBFLOAT 13), `YEDEK6` (TDBFLOAT 13), `YEDEK7` (TDBDATETIME 8), `YEDEK8` (TDBDATETIME 8), `YEDEK9` (varchar 50), `YEDEK10` (varchar 50)
+
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `BSCVIZYON_IND1` | `VIZYONKOD`, `MODELINCKEYNO` | evet | nonclustered |
+| `BSCVIZYON_IND2` | `VIZYONKOD`, `ACIKLAMA` | hayır | nonclustered |
+| `TBLBSCVIZYONMAS_PKEY` | `INCKEYNO` | evet | clustered |
+| `TBLBSCVIZYONMAS_UKEY` | `VIZYONKOD`, `MODELINCKEYNO` | evet | nonclustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLBSCVIZYONMAS_FKEY` | `MODELINCKEYNO` |
 
 
 ## TBLBSCMISYONMAS
@@ -88,6 +123,23 @@ Kurumsal karne misyonları
 
 Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `YEDEK4` (TDBINTEGER 4), `YEDEK5` (TDBFLOAT 13), `YEDEK6` (TDBFLOAT 13), `YEDEK7` (TDBDATETIME 8), `YEDEK8` (TDBDATETIME 8), `YEDEK9` (varchar 50), `YEDEK10` (varchar 50)
 
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `BSCMISYON_IND1` | `MISYONKOD`, `VIZYONINCKEYNO` | evet | nonclustered |
+| `BSCMISYON_IND2` | `MISYONKOD`, `ACIKLAMA` | hayır | nonclustered |
+| `TBLBSCMISYONMAS_PKEY` | `INCKEYNO` | evet | clustered |
+| `TBLBSCMISYONMAS_UKEY` | `MISYONKOD`, `VIZYONINCKEYNO` | evet | nonclustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLBSCMISYONMAS_FKEY` | `VIZYONINCKEYNO` |
+
 
 ## TBLBSCSTRATEJIMAS
 
@@ -109,6 +161,23 @@ Kurumsal karne stratejileri
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `YEDEK4` (TDBINTEGER 4), `YEDEK5` (TDBFLOAT 13), `YEDEK6` (TDBFLOAT 13), `YEDEK7` (TDBDATETIME 8), `YEDEK8` (TDBDATETIME 8), `YEDEK9` (varchar 50), `YEDEK10` (varchar 50)
+
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `BSCSTRATEJI_IND1` | `STRATEJIKOD`, `MODELINCKEYNO` | evet | nonclustered |
+| `BSCSTRATEJI_IND2` | `STRATEJIKOD`, `ACIKLAMA` | hayır | nonclustered |
+| `TBLBSCSTRATEJIMAS_PKEY` | `INCKEYNO` | evet | clustered |
+| `TBLBSCSTRATEJIMAS_UKEY` | `STRATEJIKOD`, `MODELINCKEYNO` | evet | nonclustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLBSCSTRATEJIMAS_FKEY` | `MODELINCKEYNO` |
 
 
 ## TBLBSCPERSPEKTIFMAS
@@ -132,6 +201,23 @@ Kurumsal karne perspektifleri
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `YEDEK4` (TDBINTEGER 4), `YEDEK5` (TDBFLOAT 13), `YEDEK6` (TDBFLOAT 13), `YEDEK7` (TDBDATETIME 8), `YEDEK8` (TDBDATETIME 8), `YEDEK9` (varchar 50), `YEDEK10` (varchar 50)
+
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `BSCPERSPEKTIF_IND1` | `PERSPEKTIFKOD`, `MODELINCKEYNO` | evet | nonclustered |
+| `BSCPERSPEKTIF_IND2` | `PERSPEKTIFKOD`, `ACIKLAMA` | hayır | nonclustered |
+| `TBLBSCPERSPEKTIFMAS_PKEY` | `INCKEYNO` | evet | clustered |
+| `TBLBSCPERSPEKTIFMAS_UKEY` | `PERSPEKTIFKOD`, `MODELINCKEYNO` | evet | nonclustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLBSCPERSPEKTIFMAS_FKEY` | `MODELINCKEYNO` |
 
 
 ## TBLBSCPERSPEKTIFTRA
@@ -158,6 +244,23 @@ Perspektif detayları
 
 Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `YEDEK4` (TDBINTEGER 4), `YEDEK5` (TDBINTEGER 4), `YEDEK6` (TDBINTEGER 4), `YEDEK7` (TDBFLOAT 13), `YEDEK8` (TDBFLOAT 13), `YEDEK9` (TDBFLOAT 13), `YEDEK10` (TDBFLOAT 13), `YEDEK11` (TDBDATETIME 8), `YEDEK12` (TDBDATETIME 8), `YEDEK13` (TDBDATETIME 8), `YEDEK14` (TDBDATETIME 8)
 
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `BSCPERSPEKTIFTRA_IND1` | `HEDEFID`, `PERSPEKTIFINCKEYNO` | evet | nonclustered |
+| `BSCPERSPEKTIFTRA_IND2` | `HEDEFID`, `ACIKLAMA` | hayır | nonclustered |
+| `TBLBSCPERSPEKTIFTRA_PKEY` | `INCKEYNO` | evet | clustered |
+| `TBLBSCPERSPEKTIFTRA_UKEY` | `HEDEFID`, `PERSPEKTIFINCKEYNO` | evet | nonclustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLBSCPERSPEKTIFTRA_FKEY` | `PERSPEKTIFINCKEYNO` |
+
 
 ## TBLBSCAMACMAS
 
@@ -182,6 +285,25 @@ Kurumsal karne amaçları
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `YEDEK4` (TDBINTEGER 4), `YEDEK5` (TDBFLOAT 13), `YEDEK6` (TDBFLOAT 13), `YEDEK7` (TDBDATETIME 8), `YEDEK8` (TDBDATETIME 8), `YEDEK9` (varchar 50), `YEDEK10` (varchar 50)
+
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `BSCAMAC_IND1` | `AMACKOD`, `PERSPEKTIFMASINCKEYNO` | evet | nonclustered |
+| `BSCAMAC_IND2` | `AMACKOD`, `ACIKLAMA` | hayır | nonclustered |
+| `TBLBSCAMACMAS_PKEY` | `INCKEYNO` | evet | clustered |
+| `TBLBSCAMACMAS_UKEY` | `AMACKOD`, `PERSPEKTIFMASINCKEYNO` | evet | nonclustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLBSCAMACMAS_FKEY` | `MISYONINCKEYNO` |
+| `TBLBSCAMACMAS_FKEY2` | `STRATEJIINCKEYNO` |
+| `TBLBSCAMACMAS_FKEY3` | `PERSPEKTIFMASINCKEYNO` |
 
 
 ## TBLBSCOLCUMMAS
@@ -213,6 +335,23 @@ Kurumsal karne ölçümleri
 
 Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `YEDEK4` (TDBINTEGER 4), `YEDEK5` (TDBFLOAT 13), `YEDEK6` (TDBFLOAT 13), `YEDEK7` (TDBDATETIME 8), `YEDEK8` (TDBDATETIME 8), `YEDEK9` (varchar 50), `YEDEK10` (varchar 50)
 
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `BSCOLCUMMAS_IND1` | `OLCUMKOD`, `AMACINCKEYNO` | evet | nonclustered |
+| `BSCOLCUMMAS_IND2` | `OLCUMKOD`, `ACIKLAMA` | hayır | nonclustered |
+| `TBLBSCOLCUMMAS_PKEY` | `INCKEYNO` | evet | clustered |
+| `TBLBSCOLCUMMAS_U` | `OLCUMKOD`, `AMACINCKEYNO` | evet | nonclustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLBSCOLCUMMAS_FKEY` | `AMACINCKEYNO` |
+
 
 ## TBLBSCOLCUMTRA
 
@@ -235,6 +374,21 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `YEDEK4` (TDBINTEGER 4), `YEDEK5` (TDBINTEGER 4), `YEDEK6` (TDBINTEGER 4), `YEDEK7` (TDBFLOAT 13), `YEDEK8` (TDBFLOAT 13), `YEDEK9` (TDBFLOAT 13), `YEDEK10` (TDBFLOAT 13), `YEDEK11` (TDBDATETIME 8), `YEDEK12` (TDBDATETIME 8), `YEDEK13` (TDBDATETIME 8), `YEDEK14` (TDBDATETIME 8)
+
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLBSCOLCUMTRA_PKEY` | `INCKEYNO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLBSCOLCUMTRA_FKEY` | `OLCUMINCKEYNO` |
+| `TBLBSCOLCUMTRA_FKEY2` | `PERSPEKTIFTRAINCKEYNO` |
 
 
 ## TBLNPMRELMAS
@@ -271,6 +425,26 @@ Süreç kayıtları
 
 Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (TDBINTEGER 4), `IYEDEK2` (TDBINTEGER 4), `FYEDEK1` (TDBFLOAT 13), `FYEDEK2` (TDBFLOAT 13), `DYEDEK1` (TDBDATETIME 8), `DYEDEK2` (TDBDATETIME 8), `SYEDEK1` (varchar 50), `SYEDEK2` (varchar 50)
 
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLNPMRELMAS_IND_1` | `CODE` | evet |  |
+| `TBLNPMRELMAS_IND_2` | `SOURCEMOD` | hayır |  |
+| `TBLNPMRELMAS_IND_3` | `ISLETME_KODU`, `SUBE_KODU` | hayır |  |
+| `TBLNPMRELMAS_PK` | `INCKEYNO` | evet |  |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLNPMRELMAS_FK1` | `ISLETME_KODU` |
+| `TBLNPMRELMAS_FK2` | `SUBE_KODU` |
+
+**Varsayılan değerler:** `AUTOPROC` = 'H', `AUTOCYCLE` = 'H', `ISPROCESS` = 'E', `NETPROGNO` = 0, `NETSISDEF` = 'H', `REPLOG` = 'E', `SHOWFULLEX` = 'E'
+
 
 ## TBLNPMRELDET
 
@@ -302,6 +476,25 @@ Süreç kayıtlarının detayları
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (TDBINTEGER 4), `IYEDEK2` (TDBINTEGER 4), `IYEDEK3` (TDBINTEGER 4), `IYEDEK4` (TDBINTEGER 4), `FYEDEK1` (TDBFLOAT 13), `FYEDEK2` (TDBFLOAT 13), `FYEDEK3` (TDBFLOAT 13), `FYEDEK4` (TDBFLOAT 13), `DYEDEK1` (TDBDATETIME 8), `DYEDEK2` (TDBDATETIME 8), `DYEDEK3` (TDBDATETIME 8), `DYEDEK4` (TDBDATETIME 8), `SYEDEK1` (varchar 50), `SYEDEK2` (varchar 50), `SYEDEK3` (varchar 50), `SYEDEK4` (varchar 50)
+
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLNPMRELDET_IND_1` | `RELMASINCKEYNO`, `EXECLIST`, `ORDERNO` | evet |  |
+| `TBLNPMRELDET_IND_2` | `CONNECTORKEYNO` | hayır |  |
+| `TBLNPMRELDET_IND_3` | `INCKEYNO`, `EXECLIST` | hayır |  |
+| `TBLNPMRELDET_PK` | `INCKEYNO` | evet |  |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLNPMRELDET_FK1` | `RELMASINCKEYNO` |
+
+**Varsayılan değerler:** `EXECLIST` = 0, `ORDERNO` = 0, `READAFTEXEC` = 'H'
 
 
 ## TBLNPMLOG
@@ -337,6 +530,28 @@ Süreç yönetimi logları
 
 Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `CYEDEK3` (char 1), `CYEDEK4` (char 1), `IYEDEK1` (TDBINTEGER 4), `IYEDEK2` (TDBINTEGER 4), `FYEDEK1` (TDBFLOAT 13), `FYEDEK2` (TDBFLOAT 13), `DYEDEK1` (TDBDATETIME 8), `DYEDEK2` (TDBDATETIME 8), `SYEDEK1` (varchar 50), `SYEDEK2` (varchar 50)
 
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLNPMLOG_IND_1` | `SUBE_KODU`, `KULLANICI_NO`, `NPMRELMASINCKEYNO`, `EXECGROUPID` | hayır |  |
+| `TBLNPMLOG_IND_2` | `SUBE_KODU`, `KULLANICI_NO`, `MSGDT`, `INCKEYNO` | hayır |  |
+| `TBLNPMLOG_IND_3` | `MSGDT`, `NPMRELMASINCKEYNO`, `EXECGROUPID` | hayır |  |
+| `TBLNPMLOG_IND_4` | `MSGDT`, `SUBE_KODU`, `KULLANICI_NO` | hayır |  |
+| `TBLNPMLOG_IND_5` | `MODNO`, `PROGNO`, `SUBE_KODU`, `KULLANICI_NO` | hayır |  |
+| `TBLNPMLOG_PK` | `INCKEYNO` | evet |  |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLNPMLOG_FK1` | `SUBE_KODU`, `KULLANICI_NO` |
+| `TBLNPMLOG_FK2` | `NPMRELMASINCKEYNO` |
+
+**Varsayılan değerler:** `RTM` = 1
+
 
 ## TBLNPMNODEINFO
 
@@ -360,6 +575,23 @@ Süreç içindeki makro ve betikler
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (TDBINTEGER 4), `IYEDEK2` (TDBINTEGER 4), `IYEDEK3` (TDBINTEGER 4), `IYEDEK4` (TDBINTEGER 4), `FYEDEK1` (TDBFLOAT 13), `FYEDEK2` (TDBFLOAT 13), `FYEDEK3` (TDBFLOAT 13), `FYEDEK4` (TDBFLOAT 13), `DYEDEK1` (TDBDATETIME 8), `DYEDEK2` (TDBDATETIME 8), `DYEDEK3` (TDBDATETIME 8), `DYEDEK4` (TDBDATETIME 8), `SYEDEK1` (varchar 50), `SYEDEK2` (varchar 50), `SYEDEK3` (varchar 50), `SYEDEK4` (varchar 50)
+
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLNPMNODEINFO_IND_1` | `RELDETINCKEYNO`, `EXECORDER` | evet |  |
+| `TBLNPMNODEINFO_PK` | `INCKEYNO` | evet |  |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLNPMNODEINFO_FK1` | `RELDETINCKEYNO` |
+
+**Varsayılan değerler:** `EXECORDER` = 0, `EXECTYPE` = 0
 
 
 ## TBLNPMKULLAN
@@ -386,6 +618,24 @@ Süreç erişim hakları
 
 Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `CYEDEK3` (char 1), `CYEDEK4` (char 1), `IYEDEK1` (TDBINTEGER 4), `IYEDEK2` (TDBINTEGER 4), `FYEDEK1` (TDBFLOAT 13), `FYEDEK2` (TDBFLOAT 13), `DYEDEK1` (TDBDATETIME 8), `DYEDEK2` (TDBDATETIME 8), `SYEDEK1` (varchar 50), `SYEDEK2` (varchar 50)
 
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLNPMKULLAN_IND_1` | `SUBE_KODU`, `KULLANICI_NO`, `NPMRELMASINCKEYNO` | evet |  |
+| `TBLNPMKULLAN_PK` | `INCKEYNO` | evet |  |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLNPMKULLAN_FK1` | `SUBE_KODU`, `KULLANICI_NO` |
+| `TBLNPMKULLAN_FK2` | `NPMRELMASINCKEYNO` |
+
+**Varsayılan değerler:** `ENABLESOUND` = 0, `MENUDISABLE` = 0, `SHOWMSG` = 1
+
 
 ## TBLBSCOLCUMHISTORY
 
@@ -407,4 +657,18 @@ Kurumsal karne ölçüm geçmişi *
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `YEDEK4` (TDBINTEGER 4), `YEDEK5` (TDBFLOAT 13), `YEDEK6` (TDBFLOAT 13), `YEDEK7` (TDBDATETIME 8), `YEDEK8` (TDBDATETIME 8), `YEDEK9` (varchar 50), `YEDEK10` (varchar 50)
+
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLBSCOLCUMHISTORY_PKEY` | `INCEKEYNO` ‡ | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLBSCOLCUMHISTORY_FKEY` | `OLCUMMASINCKEYNO` |
 

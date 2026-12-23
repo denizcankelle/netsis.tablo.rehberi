@@ -218,6 +218,21 @@ Talep/teklif parametreleri
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C_YEDEK4` (char 1), `C_YEDEK5` (char 1), `C_YEDEK6` (char 1), `C_YEDEK7` (char 1), `C_YEDEK8` (char 1), `C_YEDEK9` (char 1), `C_YEDEK10` (char 1), `C_YEDEK11` (char 1), `C_YEDEK12` (char 1), `C_YEDEK13` (char 1), `C_YEDEK14` (char 1), `C_YEDEK15` (char 1), `C_YEDEK16` (char 1), `C_YEDEK17` (char 1), `C_YEDEK18` (char 1), `C_YEDEK19` (char 1), `C_YEDEK20` (char 1)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLTEKLIFPRM_PKEY` | `SUBE_KODU`, `TIP` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLTEKLIFPRM_FKEY` | `SUBE_KODU` |
+| `TBLTEKLIFPRM_FKEYPROJE` | `PROJE_KODU` |
+
+**Varsayılan değerler:** `ASGARIAZAMI` = 'H', `BAKIYEKADARGETIR` = 'H', `BARKODLUISLEM` = 'H', `DOVIZ_TAKIP_HANGISI` = 0, `FAZTESORAN` = 0, `FIAT_ORANI_YUKSEK` = 0, `FIAT_ORANI_DUSUK` = 0, `FIYATBIRIMISOR` = 'H', `HIZMETDEPO` = 0, `IRSFATENGELLE` = 'H', `IRSSAKLANSIN` = 'H', `ISK_MAL_KODU_OKUMAUZ` = 0, `ISKFARKLIHESAP` = 'H', `KOSULKODUFATSERI` = 'H', `KULLANICI_ADEDI` = 0, `MIKTARNETLESTIRILSIN` = 'H', `OLCUBIRIMITABLODAN` = 'H', `OLCUBIRIMKODU` = 'H', `OTV_SIFIRLAMA` = 'H', `OTV_SIFIR_KOD2` = 'H', `SATIRBAZIKOSUL` = 'H', `SATIRBAZITESLIMCARI` = 'H', `SIGORTA_FON_ORANI` = 0, `SIGORTA_FON_KDV_ORAN` = 0, `SIRALAMASORULSUN` = 'H', `TEVKIFATORANIPAY` = 0, `TEVKIFATORANIPAYDA` = 0, `TUTARONDALIK` = 0
+
 
 ## TBLTEKLIFMAS
 
@@ -302,6 +317,32 @@ Talep/teklif başlıkları
 | `YAPKOD` | varchar | 15 | evet | FK | Esnek yapılandırma kodu |
 
 Yedek alanlar: `YEDEK22` (varchar 2), `YEDEK` (char 1), `YEDEK2` (varchar 7), `S_YEDEK1` (TDBBELGENO 15), `S_YEDEK2` (varchar 8), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `F_YEDEK5` (TDBFLOAT 13), `C_YEDEK6` (char 1), `B_YEDEK7` (TDBBYTE 1), `I_YEDEK8` (TDBSMALLINT 2), `L_YEDEK9` (TDBINTEGER 4), `D_YEDEK10` (TDBDATETIME 8)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLTEKLIFMAS_IND_2` | `FTIRSIP`, `CARI_KODU` | hayır | nonclustered |
+| `TBLTEKLIFMAS_IND_3` | `TARIH`, `FTIRSIP` | hayır | nonclustered |
+| `TBLTEKLIFMAS_IND_4` | `FTIRSIP`, `SIRANO` | hayır | nonclustered |
+| `TBLTEKLIFMAS_IND_5` | `FTIRSIP`, `UPDATE_KODU` | hayır | nonclustered |
+| `TBLTEKLIFMAS_IND_6` | `SUBE_KODU`, `FTIRSIP` | hayır | nonclustered |
+| `TBLTEKLIFMAS_IND_7` | `S_YEDEK1` | hayır | nonclustered |
+| `TBLTEKLIFMAS_IND_8` | `ISLETME_KODU`, `SUBE_KODU` | hayır | nonclustered |
+| `TBLTEKLIFMAS_IND_ONUM` | `ONAYNUM` | hayır | nonclustered |
+| `TBLTEKLIFMAS_IND_OTIP` | `ONAYTIPI` | hayır | nonclustered |
+| `TBLTEKLIFMAS_PKEY` | `SUBE_KODU`, `FTIRSIP`, `FATIRS_NO`, `CARI_KODU` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLTEKLIFMAS_FKEY` | `SUBE_KODU` |
+| `TBLTEKLIFMAS_FKEY2` | `ISLETME_KODU` |
+| `TBLTEKLIFMAS_FKEYPROJE` | `PROJE_KODU` |
+| `TBLTEKLIFMASYAPKODFKEY` | `YAPKOD` |
+
+**Varsayılan değerler:** `B_YEDEK7` = 0, `BAG_TUTAR` = 0, `BRMALIYET` = 0, `BRUTTUTAR` = 0, `DOVIZTIP` = 0, `DOVIZTUT` = 0, `EXPORTTYPE` = 0, `F_YEDEK3` = 0, `F_YEDEK4` = 0, `F_YEDEK5` = 0, `FAT_ALTM1` = 0, `FAT_ALTM2` = 0, `FATKALEM_ADEDI` = 0, `GEN_ISK1T` = 0, `GEN_ISK2T` = 0, `GEN_ISK3T` = 0, `GEN_ISK1O` = 0, `GEN_ISK2O` = 0, `GEN_ISK3O` = 0, `GENELTOPLAM` = 0, `GENISK1TIP` = 0, `GENISK2TIP` = 0, `GENISK3TIP` = 0, `I_YEDEK8` = 0, `KDV_DAHIL_BRUT_TOP` = 0, `KDV_TENZIL` = 0, `L_YEDEK9` = 0, `MALFAZLASIKDVSI` = 0, `MFAZ_ISKT` = 0, `ODEMEGUNU` = 0, `ONAYNUM` = 0, `ONAYTIPI` = 'A', `SAT_ISKT` = 0, `SIRANO` = 0, `TOPDEPO` = 0, `TOPLAM_MIK` = 0, `YUVARLAMA` = 0, `TIPI` = 0, `KDV` = 0
 
 
 ## TBLTEKLIFTRA
@@ -391,4 +432,34 @@ Talep/teklif satırları
 | `MAMYAPKOD` | varchar | 15 | evet |  | Mamulün yapılandırma kodu |
 
 Yedek alanlar: `S_YEDEK1` (TDBREFKOD 15), `S_YEDEK2` (varchar 8), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `F_YEDEK5` (TDBFLOAT 13), `C_YEDEK6` (char 1), `B_YEDEK7` (TDBBYTE 1), `I_YEDEK8` (TDBSMALLINT 2), `L_YEDEK9` (TDBINTEGER 4), `D_YEDEK10` (TDBDATETIME 8)
+
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLTEKLIFTRA_IDX_YAPKOD1` | `YAPKOD`, `STOK_KODU`, `FISNO` | hayır | nonclustered |
+| `TBLTEKLIFTRA_IND_1` | `STOK_KODU` | hayır | nonclustered |
+| `TBLTEKLIFTRA_IND_2` | `STOK_KODU`, `STHAR_TARIH` | hayır | nonclustered |
+| `TBLTEKLIFTRA_IND_3` | `STHAR_GCKOD`, `STHAR_BGTIP`, `FISNO`, `STHAR_ACIKLAMA` | hayır | nonclustered |
+| `TBLTEKLIFTRA_IND_4` | `STHAR_TARIH` | hayır | nonclustered |
+| `TBLTEKLIFTRA_IND_5` | `STHAR_GCKOD`, `FISNO`, `STRA_SIPKONT` | hayır | nonclustered |
+| `TBLTEKLIFTRA_IND_6` | `SUBE_KODU`, `DEPO_KODU`, `STOK_KODU`, `STHAR_TARIH` | hayır | nonclustered |
+| `TBLTEKLIFTRA_IND_7` | `STHAR_TESTAR`, `STHAR_GCKOD`, `STOK_KODU` | hayır | nonclustered |
+| `TBLTEKLIFTRA_IND_ONUM` | `ONAYNUM` | hayır | nonclustered |
+| `TBLTEKLIFTRA_IND_OTIP` | `ONAYTIPI` | hayır | nonclustered |
+| `TBLTEKLIFTRA_PKEY` | `INCKEYNO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLTEKLIFTRA_FKEY` | `STOK_KODU` |
+| `TBLTEKLIFTRA_FKEY1` | `SUBE_KODU` |
+| `TBLTEKLIFTRA_FKEYPROJE` | `PROJE_KODU` |
+| `TBLTEKLIFTRAMAMYAPKODFKEY` | `YAPKOD` |
+| `TBLTEKLIFTRAYAPKODFKEY` | `YAPKOD` |
+
+**Varsayılan değerler:** `B_YEDEK7` = 0, `BAGLANTI_NO` = 0, `CEVRIM` = 0, `DEPO_KODU` = 0, `ECZA_FAT_TIP` = 0, `EXPORTTYPE` = 0, `EXPORTMIK` = 0, `F_YEDEK3` = 0, `F_YEDEK4` = 0, `F_YEDEK5` = 0, `FIRMA_DOVTIP` = 0, `FIRMA_DOVTUT` = 0, `FIRMA_DOVMAL` = 0, `I_YEDEK8` = 0, `KKMALF` = 0, `L_YEDEK9` = 0, `LISTE_FIAT` = 0, `OLCUBR` = 0, `ONAYNUM` = 0, `ONAYTIPI` = 'A', `PROMASYON_KODU` = 0, `REDMIK` = 0, `REDNEDEN` = 0, `SATISK1TIP` = 0, `SATISK2TIP` = 0, `SATISK3TIP` = 0, `SATISK4TIP` = 0, `SATISK5TIP` = 0, `SATISK6TIP` = 0, `STHAR_GCMIK` = 0, `STHAR_GCMIK2` = 0, `STHAR_NF` = 0, `STHAR_BF` = 0, `STHAR_IAF` = 0, `STHAR_KDV` = 0, `STHAR_SATISK` = 0, `STHAR_MALFISK` = 0, `STHAR_SATISK2` = 0, `STHAR_DOVTIP` = 0, `STHAR_DOVFIAT` = 0, `STHAR_ODEGUN` = 0, `STRA_SATISK3` = 0, `STRA_SATISK4` = 0, `STRA_SATISK5` = 0, `STRA_SATISK6` = 0, `STRA_SIPKONT` = 0, `STRA_IRSKONT` = 0, `SIRA` = 0
 

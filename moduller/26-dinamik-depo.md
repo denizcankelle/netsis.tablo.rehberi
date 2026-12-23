@@ -34,6 +34,20 @@ Hacim kodları
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `D_YEDEK7` (TDBDATETIME 8), `D_YEDEK8` (TDBDATETIME 8), `V_YEDEK10` (varchar 50), `V_YEDEK11` (varchar 50)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLSTHACIM_IND1` | `ISLETME_KODU` | hayır | nonclustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLSTHACIM_FKEY` | `ISLETME_KODU` |
+
+**Varsayılan değerler:** `F_YEDEK5` = 0, `F_YEDEK6` = 0, `I_YEDEK3` = 0, `I_YEDEK4` = 0
+
 
 ## TBLDEPDURUM
 
@@ -51,6 +65,23 @@ Hücre bazında depo durumu
 | `BRUTBAKIYE` | TDBFLOAT | 13 | evet |  | Brüt bakiye † |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `D_YEDEK7` (TDBDATETIME 8), `D_YEDEK8` (TDBDATETIME 8), `V_YEDEK10` (varchar 50), `V_YEDEK11` (varchar 50)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLDEPDURUM_PKEY` | `STOKKODU`, `HUCREKODU` | evet |  |
+| `TBLDEPDURUMIND_IND_1` | `STOKKODU` | hayır |  |
+| `TBLDEPDURUMIND_IND_2` | `HUCREKODU` | hayır |  |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLDEPDURUM_FKEY` | `STOKKODU` |
+| `TBLDEPDURUM_FKEY1` | `HUCREKODU` |
+
+**Varsayılan değerler:** `BRUTBAKIYE` = 0, `F_YEDEK5` = 0, `F_YEDEK6` = 0, `I_YEDEK3` = 0, `I_YEDEK4` = 0, `NETBAKIYE` = 0
 
 
 ## TBLDEPHACIMGRP
@@ -73,6 +104,23 @@ Hacim grupları
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `D_YEDEK7` (TDBDATETIME 8), `D_YEDEK8` (TDBDATETIME 8), `V_YEDEK10` (varchar 50), `V_YEDEK11` (varchar 50)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLDEPHACIMGRP_IND1` | `ISLETME_KODU` | hayır |  |
+| `TBLDEPHACIMGRP_PKEY` | `HACIMGRKOD` | evet |  |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLDEPHACIMGRP_FKEY` | `HUCREGRKOD` |
+| `TBLDEPHACIMGRP_FKEY1` | `HACIMGRKOD` |
+| `TBLDEPHACIMGRP_FKEY2` | `ISLETME_KODU` |
+
+**Varsayılan değerler:** `F_YEDEK5` = 0, `F_YEDEK6` = 0, `KAPASITE` = 0
 
 
 ## TBLDEPHAR
@@ -101,6 +149,27 @@ Dinamik depo hareketleri
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `I_YEDEK5` (TDBINTEGER 4), `I_YEDEK6` (TDBINTEGER 4), `F_YEDEK7` (TDBFLOAT 13), `F_YEDEK8` (TDBFLOAT 13), `F_YEDEK9` (TDBFLOAT 13), `F_YEDEK10` (TDBFLOAT 13), `D_YEDEK11` (TDBDATETIME 8), `D_YEDEK12` (TDBDATETIME 8), `D_YEDEK13` (TDBDATETIME 8), `D_YEDEK14` (TDBDATETIME 8), `V_YEDEK15` (varchar 20), `V_YEDEK16` (varchar 20)
 
+**Otomatik artan:** `INCKEY`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLDEPHARIND1` | `HUCREKODU` | hayır |  |
+| `TBLDEPHARIND2` | `TARIH`, `STOKKODU` | hayır |  |
+| `TBLDEPHARIND3` | `STOKKODU`, `GC` | hayır |  |
+| `TBLDEPHARPKEY` | `INCKEY` | evet |  |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLDEPHARFKEY` | `HUCREKODU` |
+| `TBLDEPHARFKEY1` | `STHARINC` |
+| `TBLDEPHARFKEY2` | `STOKKODU` |
+
+**Varsayılan değerler:** `BRUTMIKTAR` = 0, `F_YEDEK7` = 0, `F_YEDEK8` = 0, `F_YEDEK9` = 0, `F_YEDEK10` = 0, `HARKONT` = 0, `I_YEDEK3` = 0, `I_YEDEK4` = 0, `I_YEDEK5` = 0, `I_YEDEK6` = 0, `NETMIKTAR` = 0, `STHARINC` = 0
+
 
 ## TBLDEPHUCREGRP
 
@@ -126,6 +195,22 @@ Hücre grupları
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `D_YEDEK7` (TDBDATETIME 8), `D_YEDEK8` (TDBDATETIME 8), `V_YEDEK10` (varchar 50), `V_YEDEK11` (varchar 50)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLDEPHUCREGRP_PKEY` | `HUCREGRKOD` | evet |  |
+| `TBLDEPHUCREGRPIND1` | `ACIKLAMA` | hayır |  |
+| `TBLDEPHUCREGRPIND2` | `ISLETME_KODU` | hayır |  |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLDEPHUCREGRP_FKEY` | `ISLETME_KODU` |
+
+**Varsayılan değerler:** `F_YEDEK5` = 0, `F_YEDEK6` = 0, `HUCREADEDI` = 0, `YUKSEKLIK` = 0, `BOY` = 0, `EN` = 0
+
 
 ## TBLDEPMAS
 
@@ -147,6 +232,23 @@ Depo hücre tanımları
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `D_YEDEK7` (TDBDATETIME 8), `D_YEDEK8` (TDBDATETIME 8), `V_YEDEK10` (varchar 50), `V_YEDEK11` (varchar 50)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLDEPMAS_PKEY` | `HUCREKODU` | evet |  |
+| `TBLDEPMASIND1` | `HUCREGRKOD` | hayır |  |
+| `TBLDEPMASIND2` | `SUBE_KODU`, `DEPO_KODU` | hayır |  |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLDEPMAS_FKEY` | `HUCREGRKOD` |
+| `TBLDEPMAS_FKEY1` | `SUBE_KODU` |
+
+**Varsayılan değerler:** `DEPO_KODU` = 0, `F_YEDEK5` = 0, `F_YEDEK6` = 0
 
 
 ## TBLDEPPARAM
@@ -174,6 +276,20 @@ Dinamik depo parametreleri
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C_YEDEK4` (char 1), `I_YEDEK5` (TDBINTEGER 4), `I_YEDEK6` (TDBINTEGER 4), `F_YEDEK7` (TDBFLOAT 13), `F_YEDEK8` (TDBFLOAT 13), `D_YEDEK9` (TDBDATETIME 8), `D_YEDEK10` (TDBDATETIME 8), `V_YEDEK11` (varchar 50), `V_YEDEK12` (varchar 50)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLDEPPARAM_PKEY` | `SUBE_KODU` | evet |  |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLDEPPARAM_FKEY` | `SUBE_KODU` |
+
+**Varsayılan değerler:** `BAKIYEZORLANSIN` = 'H', `BRUTNET_TAKIBI` = 'H', `F_YEDEK7` = 0, `F_YEDEK8` = 0, `HUCREMALGRUBUKONT` = 'H', `I_YEDEK5` = 0, `I_YEDEK6` = 0, `IRSKAYIT_TUTSUN` = 'H', `KAPASITEKONTROLU` = 'H', `SERIFATURADAMI` = 'H', `URUNHACIMKONTROLU` = 'H'
+
 
 ## TBLDEPSAYIM
 
@@ -200,6 +316,27 @@ Dinamik depo sayımları
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `D_YEDEK7` (TDBDATETIME 8), `D_YEDEK8` (TDBDATETIME 8), `V_YEDEK10` (varchar 50), `V_YEDEK11` (varchar 50)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLDEPSAYIM_PKEY` | `INCKEYNO` | evet |  |
+| `TBLDEPSAYIMIND1` | `TARIH`, `STOK_KODU` | hayır |  |
+| `TBLDEPSAYIMIND2` | `STOK_KODU` | hayır |  |
+| `TBLDEPSAYIMIND3` | `HUCREKODU` | hayır |  |
+| `TBLDEPSAYIMIND4` | `SERI_NO` | hayır |  |
+| `TBLDEPSAYIMIND5` | `SUBE_KODU` | hayır |  |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLDEPSAYIM_FKEY` | `STOK_KODU` |
+| `TBLDEPSAYIM_FKEY1` | `HUCREKODU` |
+| `TBLDEPSAYIM_FKEY2` | `SUBE_KODU` |
+
+**Varsayılan değerler:** `BRUTMIKTAR` = 0, `F_YEDEK5` = 0, `F_YEDEK6` = 0, `I_YEDEK3` = 0, `I_YEDEK4` = 0, `NETMIKTAR` = 0
+
 
 ## TBLDEPTESAYRIBAKIYE
 
@@ -220,4 +357,16 @@ Dinamik depo teslim/bakiye kayıtları *
 | `FIRMA_DOVMAL` | TDBFLOAT | 13 | evet |  | Firma döviz maliyeti |
 
 Yedek alanlar: `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLDEPTESAYRIBAKIYE_PKEY` | `FISNO`, `STRA_SIPKONT`, `STHAR_ACIKLAMA` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLDEPTESAYRIBAKIYE_FKEY1` | `SUBE_KODU` |
 

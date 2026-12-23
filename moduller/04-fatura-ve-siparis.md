@@ -81,6 +81,24 @@ Belge satır açıklamaları
 
 Yedek alanlar: `S_YEDEK1` (varchar 8), `S_YEDEK2` (varchar 8), `S_YEDEK3` (varchar 8), `S_YEDEK4` (varchar 8), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `F_YEDEK7` (TDBFLOAT 13), `F_YEDEK8` (TDBFLOAT 13), `I_YEDEK9` (TDBSMALLINT 2), `I_YEDEK10` (TDBSMALLINT 2), `G_YEDEK11` (TDBINTEGER 4)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLSSATIRAC_IND_1` | `SUBE_KODU`, `BGTIP`, `FATNO`, `CKOD`, `SIRANO` | evet | nonclustered |
+| `TBLSSATIRAC_IND_2` | `SUBE_KODU`, `INCKEYNO` | hayır | nonclustered |
+| `TBLSSATIRAC_IND_ONUM` | `ONAYNUM` | hayır | nonclustered |
+| `TBLSSATIRAC_IND_OTIP` | `ONAYTIPI` | hayır | nonclustered |
+| `TBLSSATIRACPKEY` | `SUBE_KODU`, `BGTIP`, `FATNO`, `CKOD`, `SIRANO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `BLSSATIRAC_FKEY` | `SUBE_KODU` |
+
+**Varsayılan değerler:** `F_YEDEK5` = 0, `F_YEDEK6` = 0, `F_YEDEK7` = 0, `F_YEDEK8` = 0, `G_YEDEK11` = 0, `I_YEDEK9` = 0, `I_YEDEK10` = 0, `ONAYNUM` = 0, `ONAYTIPI` = 'A', `SIRANO` = 0
+
 
 ## TBLSIPAMAS
 
@@ -165,6 +183,12 @@ Sipariş başlıkları
 
 Yedek alanlar: `YEDEK22` (varchar 2), `YEDEK` (char 1), `YEDEK2` (varchar 7), `S_YEDEK1` (TDBBELGENO 15), `S_YEDEK2` (varchar 8), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `F_YEDEK5` (TDBFLOAT 13), `C_YEDEK6` (char 1), `B_YEDEK7` (TDBBYTE 1), `I_YEDEK8` (TDBSMALLINT 2), `L_YEDEK9` (TDBINTEGER 4), `D_YEDEK10` (TDBDATETIME 8)
 
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLSMSMAS_FKEY` | `SUBE_KODU` |
+
 
 ## TBLSEVKMAS
 
@@ -194,6 +218,21 @@ Sevk ve yükleme emri başlıkları
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `I_YEDEK1` (TDBSMALLINT 2), `I_YEDEK2` (TDBSMALLINT 2), `I_YEDEK3` (TDBSMALLINT 2), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `T_YEDEK1` (TDBDATETIME 8), `T_YEDEK2` (TDBDATETIME 8)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLSEVKMAS_IND1` | `SUBE_KODU`, `TARIH` | hayır | nonclustered |
+| `TBLSEVKMAS_PKEY` | `SUBE_KODU`, `TIP`, `BELGENO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLSEVKMAS_FKEY` | `SUBE_KODU` |
+
+**Varsayılan değerler:** `F_YEDEK1` = 0, `F_YEDEK2` = 0, `F_YEDEK3` = 0, `F_YEDEK4` = 0, `I_YEDEK1` = 0, `I_YEDEK2` = 0, `I_YEDEK3` = 0, `KAYITTARIHI` = getdate(), `UPDATEKODU` = 'Y'
 
 
 ## TBLSEVKTRA
@@ -232,6 +271,26 @@ Sevk ve yükleme emri satırları
 | `YAPKOD` | varchar | 15 | evet | FK | Esnek yapılandırma kodu |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBSMALLINT 2), `I_YEDEK2` (TDBSMALLINT 2), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `T_YEDEK1` (TDBDATETIME 8)
+
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLSEVKTRA_IND1` | `SUBE_KODU`, `TIP`, `BELGENO`, `SIRA` | evet | nonclustered |
+| `TBLSEVKTRA_IND2` | `SUBE_KODU`, `TIP`, `SIPNO`, `SIPKONT` | hayır | nonclustered |
+| `TBLSEVKTRA_PKEY` | `SUBE_KODU`, `TIP`, `BELGENO`, `INCKEYNO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLSEVKTRA_FKEY` | `SUBE_KODU`, `TIP`, `BELGENO` |
+| `TBLSEVKTRA_FKEY1` | `SUBE_KODU` |
+| `TBLSEVKTRAYAPKODFKEY` | `YAPKOD` |
+
+**Varsayılan değerler:** `F_YEDEK1` = 0, `F_YEDEK2` = 0, `F_YEDEK3` = 0, `I_YEDEK1` = 0, `I_YEDEK2` = 0, `IRSFLAG` = 0, `KAYITTARIHI` = getdate(), `MALFISK` = 0, `MIKTAR` = 0, `MIKTAR2` = 0, `NAKLIYESEKLI` = 0, `TESLIMATYERI` = 0, `YUKMIK` = 0, `DEPO` = 0, `SIRA` = 0
 
 
 ## TBLSFATUPRM
@@ -464,6 +523,14 @@ Satış faturası parametreleri
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C_YEDEK4` (char 1), `C_YEDEK5` (char 1), `C_YEDEK6` (char 1), `C_YEDEK7` (char 1), `C_YEDEK8` (char 1), `C_YEDEK9` (char 1), `C_YEDEK10` (char 1), `C_YEDEK11` (char 1), `C_YEDEK12` (char 1), `C_YEDEK13` (char 1), `C_YEDEK14` (char 1), `C_YEDEK15` (char 1), `C_YEDEK16` (char 1), `C_YEDEK17` (char 1), `C_YEDEK18` (char 1), `C_YEDEK19` (char 1), `C_YEDEK20` (char 1)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLSFATUPRM_PKEY` | `SUBE_KODU` |  | clustered |
+
+**Varsayılan değerler:** `ASGARIAZAMI` = 'H', `BAKIYEKADARGETIR` = 'H', `BARKODLUISLEM` = 'H', `DAT_TESAYRI` = 'H', `DOVIZ_TAKIP_HANGISI` = 0, `FAZTESORAN` = 0, `FIAT_ORANI_YUKSEK` = 0, `FIAT_ORANI_DUSUK` = 0, `FIYATBIRIMISOR` = 'H', `HIZMETDEPO` = 0, `IHREXPORTMIK` = 'H', `IRSALIYEPARCALAMA` = 'H', `IRSFATENGELLE` = 'H', `IRSKN` = 'H', `IRSSAKLANSIN` = 'H', `ISK_MAL_KODU_OKUMAUZ` = 0, `ISKFARKLIHESAP` = 'H', `KONSINYE` = 'H', `KOSULKODUFATSERI` = 'H', `KOSULDEGISMESIN` = 'H', `KULLANICI_ADEDI` = 0, `MIKTARNETLESTIRILSIN` = 'H', `OLCUBIRIMITABLODAN` = 'H', `OLCUBIRIMKODU` = 'H', `OTV_AYRILSIN` = 'H', `OTV_SIFIRLAMA` = 'H', `OTV_SIFIR_KOD2` = 'H', `OZELHESAPKONTROL` = 'H', `SATIRBAZIKOSUL` = 'H', `SATIRBAZITESLIMCARI` = 'H', `SIGORTA_FON_ORANI` = 0, `SIGORTA_FON_KDV_ORAN` = 0, `SIRALAMASORULSUN` = 'H', `TEVKIFATORANIPAY` = 0, `TEVKIFATORANIPAYDA` = 0, `TUTARONDALIK` = 0
+
 
 ## TBLSIPATRA
 
@@ -553,6 +620,37 @@ Sipariş kalemleri
 
 Yedek alanlar: `S_YEDEK1` (TDBREFKOD 15), `S_YEDEK2` (varchar 8), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `F_YEDEK5` (TDBFLOAT 13), `C_YEDEK6` (char 1), `B_YEDEK7` (TDBBYTE 1), `I_YEDEK8` (TDBSMALLINT 2), `L_YEDEK9` (TDBINTEGER 4), `D_YEDEK10` (TDBDATETIME 8)
 
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLSIPATRA_IDX_YAPKOD1` | `YAPKOD`, `STOK_KODU`, `FISNO` | hayır | nonclustered |
+| `TBLSIPATRA_IND_2` | `STOK_KODU`, `STHAR_TARIH` | hayır | nonclustered |
+| `TBLSIPATRA_IND_3` | `STHAR_GCKOD`, `STHAR_BGTIP`, `FISNO`, `STHAR_ACIKLAMA` | hayır | nonclustered |
+| `TBLSIPATRA_IND_4` | `STHAR_TARIH` | hayır | nonclustered |
+| `TBLSIPATRA_IND_5` | `STHAR_GCKOD`, `FISNO`, `STRA_SIPKONT` | hayır | nonclustered |
+| `TBLSIPATRA_IND_6` | `SUBE_KODU`, `DEPO_KODU`, `STOK_KODU`, `STHAR_TARIH` | hayır | nonclustered |
+| `TBLSIPATRA_IND_7` | `STHAR_TESTAR`, `STHAR_GCKOD`, `STOK_KODU` | hayır | nonclustered |
+| `TBLSIPATRA_IND_8` | `INCKEYNO` | evet | nonclustered |
+| `TBLSIPATRA_IND_9` | `SUBE_KODU`, `STHAR_FTIRSTIP` ‡, `FISNO`, `STHAR_ACIKLAMA`, `SIRA` | hayır | nonclustered |
+| `TBLSIPATRA_IND_ONUM` | `ONAYNUM` | hayır | nonclustered |
+| `TBLSIPATRA_IND_OTIP` | `ONAYTIPI` | hayır | nonclustered |
+| `TBLSIPATRAPKEY` | `INCKEYNO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLSIPATRA_FKEY` | `STOK_KODU` |
+| `TBLSIPATRA_FKEY1` | `SUBE_KODU` |
+| `TBLSIPATRA_FKEYPROJE` | `PROJE_KODU` |
+| `TBLSIPATRAMAMYAPKODFKEY` | `YAPKOD` |
+| `TBLSIPATRAYAPKODFKEY` | `YAPKOD` |
+
+**Varsayılan değerler:** `B_YEDEK7` = 0, `BAGLANTI_NO` = 0, `CEVRIM` = 0, `DEPO_KODU` = 0, `ECZA_FAT_TIP` = 0, `EXPORTTYPE` = 0, `EXPORTMIK` = 0, `F_YEDEK3` = 0, `F_YEDEK4` = 0, `F_YEDEK5` = 0, `FIRMA_DOVTIP` = 0, `FIRMA_DOVTUT` = 0, `FIRMA_DOVMAL` = 0, `I_YEDEK8` = 0, `KKMALF` = 0, `L_YEDEK9` = 0, `LISTE_FIAT` = 0, `OLCUBR` = 0, `ONAYNUM` = 0, `ONAYTIPI` = 'A', `PROMASYON_KODU` = 0, `REDMIK` = 0, `REDNEDEN` = 0, `SATISK1TIP` = 0, `SATISK2TIP` = 0, `SATISK3TIP` = 0, `SATISK4TIP` = 0, `SATISK5TIP` = 0, `SATISK6TIP` = 0, `STHAR_GCMIK` = 0, `STHAR_GCMIK2` = 0, `STHAR_NF` = 0, `STHAR_BF` = 0, `STHAR_IAF` = 0, `STHAR_KDV` = 0, `STHAR_SATISK` = 0, `STHAR_MALFISK` = 0, `STHAR_SATISK2` = 0, `STHAR_DOVTIP` = 0, `STHAR_DOVFIAT` = 0, `STHAR_ODEGUN` = 0, `STRA_SATISK3` = 0, `STRA_SATISK4` = 0, `STRA_SATISK5` = 0, `STRA_SATISK6` = 0, `STRA_SIPKONT` = 0, `STRA_IRSKONT` = 0, `YAPKOD` = 0, `SIRA` = 0
+
 
 ## TBLTAHSILAT
 
@@ -580,6 +678,15 @@ Hızlı tahsilat kayıtları
 | `PLASIYER_KODU` | TDBPLASIYER | 8 | evet |  | Plasiyer kodu |
 | `REFERANS_KODU` | TDBREFKOD | 15 | evet |  | Referans kodu |
 | `ENTEGREFKEY` | TDBENTKEY | 50 | evet |  | Entegrasyon referans anahtarı |
+
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TAHSILAT_PKEY` | `INCKEYNO` | evet | clustered |
+| `TBLTAHSILAT_IND_1` | `ENTEGREFKEY` | hayır | nonclustered |
 
 
 ## TBLNAKLIYE
@@ -620,6 +727,22 @@ Nakliye kayıtları
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `D_YEDEK7` (TDBDATETIME 8), `D_YEDEK8` (TDBDATETIME 8), `V_YEDEK10` (varchar 50), `V_YEDEK11` (varchar 50)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLNAKLIYE_IND_1` | `SUBE_KODU`, `NAKLIYENO` | evet | nonclustered |
+| `TBLNAKLIYE_PKEY` | `NAKLIYENO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLNAKLIYE_FKEY2` | `SUBE_KODU` |
+| `TBLNAKLIYE_FKEY3` | `CARI_KOD` ‡ |
+
+**Varsayılan değerler:** `BIRIMMALIYET` = 0, `EKMALIYET1` = 0, `EKMALIYET2` = 0, `EKMALIYET3` = 0, `EKMALIYET4` = 0, `F_YEDEK5` = 0, `F_YEDEK6` = 0, `TASIMABRUTMALIYET` = 0, `TASIMANETMALIYET` = 0, `TOPLAMMESAFE` = 0, `TOPLAMAGIRLIK` = 0, `TOPLAMMALIYET` = 0
+
 
 ## TBLNAKLIYEBELGELINK
 
@@ -637,6 +760,22 @@ Nakliyeye bağlı belgeler
 | `CARI_KOD` | TDBCARIKOD | 15 | hayır | PK/FK | Cari kodu |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `D_YEDEK7` (TDBDATETIME 8), `D_YEDEK8` (TDBDATETIME 8), `V_YEDEK10` (varchar 50), `V_YEDEK11` (varchar 50)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLNAKLIYEBELGELINK_IND1` | `BELGETIPI`, `BELGENO`, `CARI_KOD` | evet | nonclustered |
+| `TBLNAKLIYEBELGELINK_PKEY1` | `NAKLIYENO`, `BELGETIPI`, `BELGENO`, `CARI_KOD` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLNAKLIYEBELGELINK_FKEY1` | `NAKLIYENO` |
+| `TBLNAKLIYEBELGELINK_FKEY2` | `BELGETIPI`, `BELGENO`, `CARI_KOD` |
+
+**Varsayılan değerler:** `F_YEDEK5` = 0, `F_YEDEK6` = 0
 
 
 ## TBLKAMYONSB
@@ -671,6 +810,25 @@ Nakliye araçları
 
 Yedek alanlar: `C_YEDEK1` (char 1), `S_YEDEK1` (varchar 8), `F_YEDEK1` (TDBFLOAT 13)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLKAMYONSB_IND_1` | `ARACKODU` | hayır | nonclustered |
+| `TBLKAMYONSB_IND_2` | `ISLETME_KODU`, `SUBE_KODU`, `PLAKA` | evet | nonclustered |
+| `TBLKAMYONSB_IND_3` | `ISLETME_KODU`, `SUBE_KODU`, `ARACKODU` | hayır | nonclustered |
+| `TBLKAMYONSB_PKEY` | `PLAKA` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLKAMYONSB_FKEY` | `CARI_KOD` ‡ |
+| `TBLKAMYONSB_FKEY1` | `SUBE_KODU` |
+| `TBLKAMYONSB_FKEY2` | `ISLETME_KODU` |
+
+**Varsayılan değerler:** `BIRIMMALIYET` = 0, `DARASI` = 0, `F_YEDEK1` = 0, `ISTIHABADEDI` = 0
+
 
 ## TBLFATUNO
 
@@ -686,6 +844,15 @@ Fatura, irsaliye ve sipariş numaraları
 | `SERI` | char | 1 | evet |  | Seri |
 | `TIP` | char | 1 | hayır |  | Tip |
 | `NUMARA` | TDBBELGENO | 15 | evet |  | Belge numarası |
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLFATUNO_IND_1` | `SUBE_KODU`, `SERI`, `TIP` | evet | nonclustered |
+| `TBLFATUNO_IND_2` | `TIP` | hayır | nonclustered |
+
+**Varsayılan değerler:** `NUMARA` = 0
 
 
 ## TBLFATUEK
@@ -727,6 +894,21 @@ Fatura/irsaliye ek açıklamaları
 
 Yedek alanlar: `S_YEDEK1` (varchar 8), `S_YEDEK2` (varchar 8), `S_YEDEK3` (varchar 8), `S_YEDEK4` (varchar 8), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `F_YEDEK7` (TDBFLOAT 13), `F_YEDEK8` (TDBFLOAT 13), `I_YEDEK9` (TDBSMALLINT 2), `I_YEDEK10` (TDBSMALLINT 2), `G_YEDEK11` (TDBINTEGER 4)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLFATUEK_IND_1` | `SUBE_KODU`, `FKOD`, `FATIRSNO`, `CKOD` | evet | nonclustered |
+| `TBLFATUEKPKEY` | `FKOD`, `FATIRSNO`, `CKOD` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLFATUEK_FKEY` | `SUBE_KODU` |
+
+**Varsayılan değerler:** `F_YEDEK5` = 0, `F_YEDEK6` = 0, `F_YEDEK7` = 0, `F_YEDEK8` = 0, `G_YEDEK11` = 0, `I_YEDEK9` = 0, `I_YEDEK10` = 0
+
 
 ## TBLFATUSERI
 
@@ -741,6 +923,18 @@ Fatura serileri
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | Şube kodu |
 | `TIP` | TDBSMALLINT | 2 | hayır | PK | Tip |
 | `DEFSERI` | char | 1 | evet |  | Varsayılan seri |
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLFATUSERI_PKEY` | `SUBE_KODU`, `TIP` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLFATUSERI_FKEY` | `SUBE_KODU` |
 
 
 ## TBLFATUVADE
@@ -765,6 +959,20 @@ Faturanın bölünmüş vadeleri
 | `PROJE_KODU` | TDBPROJEKOD | 15 | evet |  | Proje kodu |
 
 Yedek alanlar: `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `I_YEDEK4` (TDBSMALLINT 2), `I_YEDEK5` (TDBSMALLINT 2)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLFATUVADEPKEY` | `SUBE_KODU`, `FKOD`, `FATIRSNO`, `CKOD`, `SIRANO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLFATUVADEFKEY1` | `SUBE_KODU` |
+
+**Varsayılan değerler:** `F_YEDEK1` = 0, `F_YEDEK2` = 0, `F_YEDEK3` = 0, `I_YEDEK4` = 0, `I_YEDEK5` = 0, `ODEMEGUNU` = 0, `TUTAR` = 0, `ORAN` = 0
 
 
 ## TBLAFATUPRM
@@ -997,6 +1205,12 @@ Alış faturası parametreleri
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C_YEDEK4` (char 1), `C_YEDEK5` (char 1), `C_YEDEK6` (char 1), `C_YEDEK7` (char 1), `C_YEDEK8` (char 1), `C_YEDEK9` (char 1), `C_YEDEK10` (char 1), `C_YEDEK11` (char 1), `C_YEDEK12` (char 1), `C_YEDEK13` (char 1), `C_YEDEK14` (char 1), `C_YEDEK15` (char 1), `C_YEDEK16` (char 1), `C_YEDEK17` (char 1), `C_YEDEK18` (char 1), `C_YEDEK19` (char 1), `C_YEDEK20` (char 1)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLAFATUPRM_PKEY` | `SUBE_KODU` | evet | clustered |
+
 
 ## TBLARACTIP
 
@@ -1014,6 +1228,14 @@ Nakliyede kullanılan araç tipleri
 | `ISTIHABHADDI` | TDBFLOAT | 13 | evet |  | Yük kapasitesi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `D_YEDEK7` (TDBDATETIME 8), `D_YEDEK8` (TDBDATETIME 8), `V_YEDEK10` (varchar 50), `V_YEDEK11` (varchar 50)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLARACTIP_PKEY1` | `ARACTIPKOD` | evet | clustered |
+
+**Varsayılan değerler:** `BIRIMMALIYET` = 0, `F_YEDEK5` = 0, `F_YEDEK6` = 0, `ISTIHABHADDI` = 0
 
 
 ## TBLKUMGENEL
@@ -1035,6 +1257,14 @@ Sevk emri oluşturulan siparişler
 | `TOPLAM5` | TDBFLOAT | 13 | evet |  | 5. toplam miktar |
 | `TOPLAM6` | TDBFLOAT | 13 | evet |  | 6. toplam miktar |
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLKUMGENEL_PKEY` | `FUNCTIONID`, `ANAHTAR` | evet | clustered |
+
+**Varsayılan değerler:** `TOPLAM1` = 0, `TOPLAM2` = 0, `TOPLAM3` = 0, `TOPLAM4` = 0, `TOPLAM5` = 0, `TOPLAM6` = 0
+
 
 ## TBLMASRAF
 
@@ -1055,6 +1285,20 @@ Masraf merkezleri
 
 Yedek alanlar: `S_YEDEK1` (varchar 35), `S_YEDEK2` (varchar 35), `S_YEDEK3` (varchar 35), `S_YEDEK4` (varchar 35), `S_YEDEK5` (varchar 35)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLMASRAF_IND1` | `ISLETME_KODU`, `SUBE_KODU`, `MKOD` | evet | nonclustered |
+| `TBLMASRAF_PKEY` | `MKOD` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLMASRAF_FKEY` | `SUBE_KODU` |
+| `TBLMASRAF_FKEY2` | `ISLETME_KODU` |
+
 
 ## TBLFATKALEMILISKI
 
@@ -1074,6 +1318,14 @@ Grup koşuluna bağlı belge kalemleri
 | `TIP` | char | 1 | evet |  | Tip |
 | `UPDATE_KODU` | char | 1 | evet |  | Güncelleme kodu |
 | `ANAHTAR` | varchar | 100 | evet |  | Belge ve sıra numarası anahtarı |
+
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLFATKALEMILISKI_PKEY` | `INCKEYNO` | evet |  |
 
 
 ## TBLFATUIRS
@@ -1160,6 +1412,33 @@ Fatura ve irsaliye başlıkları
 
 Yedek alanlar: `YEDEK22` (varchar 2), `YEDEK` (char 1), `YEDEK2` (varchar 7), `S_YEDEK1` (TDBBELGENO 15), `S_YEDEK2` (varchar 8), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `F_YEDEK5` (TDBFLOAT 13), `C_YEDEK6` (char 1), `B_YEDEK7` (TDBBYTE 1), `I_YEDEK8` (TDBSMALLINT 2), `L_YEDEK9` (TDBINTEGER 4), `D_YEDEK10` (TDBDATETIME 8)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLFATUIRS_IND_1` | `FTIRSIP`, `FATIRS_NO`, `CARI_KODU` | evet |  |
+| `TBLFATUIRS_IND_2` | `FTIRSIP`, `CARI_KODU` | hayır |  |
+| `TBLFATUIRS_IND_3` | `TARIH`, `FTIRSIP` | hayır |  |
+| `TBLFATUIRS_IND_4` | `FTIRSIP`, `SIRANO` | hayır |  |
+| `TBLFATUIRS_IND_5` | `FTIRSIP`, `UPDATE_KODU` | hayır |  |
+| `TBLFATUIRS_IND_6` | `SUBE_KODU`, `FTIRSIP` | hayır |  |
+| `TBLFATUIRS_IND_7` | `S_YEDEK1` | hayır |  |
+| `TBLFATUIRS_IND_8` | `ISLETME_KODU`, `SUBE_KODU` | hayır |  |
+| `TBLFATUIRS_IND_ONUM` | `ONAYNUM` | hayır |  |
+| `TBLFATUIRS_IND_OTIP` | `ONAYTIPI` | hayır |  |
+| `TBLFATUIRSPKEY` | `FTIRSIP`, `FATIRS_NO`, `CARI_KODU` | evet |  |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLFATUIRS_FKEY` | `SUBE_KODU` |
+| `TBLFATUIRS_FKEY2` | `ISLETME_KODU` |
+| `TBLFATUIRS_FKEYPROJE` | `PROJE_KODU` |
+| `TBLFATUIRSYAPKODFKEY` | `YAPKOD` |
+
+**Varsayılan değerler:** `B_YEDEK7` = 0, `BAG_TUTAR` = 0, `BRMALIYET` = 0, `BRUTTUTAR` = 0, `DOVIZTIP` = 0, `DOVIZTUT` = 0, `EXPORTTYPE` = 0, `F_YEDEK3` = 0, `F_YEDEK4` = 0, `F_YEDEK5` = 0, `FAT_ALTM1` = 0, `FAT_ALTM2` = 0, `FATKALEM_ADEDI` = 0, `GEN_ISK1T` = 0, `GEN_ISK2T` = 0, `GEN_ISK3T` = 0, `GEN_ISK1O` = 0, `GEN_ISK2O` = 0, `GEN_ISK3O` = 0, `GENELTOPLAM` = 0, `GENISK1TIP` = 0, `GENISK2TIP` = 0, `GENISK3TIP` = 0, `I_YEDEK8` = 0, `KDV_DAHIL_BRUT_TOP` = 0, `KDV_TENZIL` = 0, `L_YEDEK9` = 0, `MALFAZLASIKDVSI` = 0, `MFAZ_ISKT` = 0, `ODEMEGUNU` = 0, `ONAYNUM` = 0, `ONAYTIPI` = 'A', `SAT_ISKT` = 0, `SIRANO` = 0, `TOPLAM_MIK` = 0, `YUVARLAMA` = 0, `KDV` = 0, `TIPI` = 0, `TOPDEPO` = 0
+
 
 ## TBLFARKLITESLIM
 
@@ -1180,6 +1459,23 @@ Farklı teslim yerine kesilen belgeler
 | `SIPARIS_NO` | TDBSTOKKOD | 35 | evet |  | Sipariş numarası |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `S_YEDEK1` (varchar 20), `S_YEDEK2` (varchar 20), `S_YEDEK3` (varchar 20), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (decimal 13)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLFARKLITESLIM_IND_1` | `PLAKA_NO`, `TARTIM_NO` | evet |  |
+| `TBLFARKLITESLIMPKEY` | `TARTIM_NO`, `CARI_KOD`, `STOK_KODU` | evet |  |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLFARKLITESLIM_FKEY` | `TARTIM_NO` |
+| `TBLFARKLITESLIM_FKEY1` | `STOK_KODU` |
+| `TBLFARKLITESLIM_FKEY2` | `CARI_KOD` |
+
+**Varsayılan değerler:** `F_YEDEK1` = 0, `F_YEDEK2` = 0, `F_YEDEK3` = 0, `MIKTAR` = 0
 
 
 ## TBLKALEMDETAY
@@ -1216,6 +1512,16 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `S
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK3` (char 1), `C_YEDEK2` (char 1), `C_YEDEK4` (char 1), `B_YEDEK1` (TDBBYTE 1), `B_YEDEK2` (TDBBYTE 1), `S_YEDEK1` (varchar 255), `S_YEDEK2` (varchar 255), `S_YEDEK3` (varchar 255), `S_YEDEK4` (varchar 255), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `D_YEDEK3` (TDBDATETIME 8), `D_YEDEK4` (TDBDATETIME 8)
 
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLKALEMDETAY_IND1` | `TABLOTIPI`, `REFINCKEYNO` | evet | nonclustered |
+| `TBLKALEMDETAY_IND2` | `SUBE_KODU` | hayır | nonclustered |
+| `TBLKALEMDETAY_PKEY` | `INCKEYNO` | evet | clustered |
+
 
 ## TBLFASTREPORTDATA
 
@@ -1238,6 +1544,18 @@ FastReport verileri *
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLFASTREPORTDATA_PKEY` | `DIZAYNID`, `DATAVIEW` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLFASTREPORTDATA_FKEY1` | `DIZAYNID` |
+
 
 ## TBLKAMYONSOFOR
 
@@ -1256,6 +1574,18 @@ Araç şoförleri *
 | `EHL_IL` | varchar | 15 | evet |  | Ehliyetin verildiği il |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 4), `L_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `S_YEDEK1` (varchar 15), `S_YEDEK2` (varchar 15), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLKAMYONSOFOR_PKEY` | `PLAKA`, `SOFORISIM` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLKAMYONSOFOR_FKEY` | `PLAKA` |
 
 
 ## TBLFASTREPORTDIZAYN
@@ -1280,6 +1610,18 @@ FastReport tasarımları *
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLFASTREPORTDIZAYN_PKEY` | `DIZAYNID` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLFASTREPORTDIZAYN_FKEY1` | `DIZAYNID` |
 
 
 ## TBLEFATURA
