@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLMCEK table: Customer checks | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLMCEK: Customer checks. Descriptions and types of its 52 fields: SUBE_KODU, SC_NO, SC_GIRTRH, VADETRH, SC_CIKTRH, SC_ODETRH.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLMCEK.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLMCEK.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLMCEK.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLMCEK", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLMCEK.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m4">Checks and Promissory Notes</a></nav>
+<h1><code>TBLMCEK</code> table</h1>
+<p>Customer checks. Part of the Checks and Promissory Notes module in the Logo Netsis database.</p>
+<p>Primary key: <code>SC_NO</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>SC_NO</code></td><td>Check/note number</td><td>TDBBELGENO (15)</td></tr>
+<tr><td><code>SC_GIRTRH</code></td><td>Portfolio entry date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>VADETRH</code></td><td>Due date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>SC_CIKTRH</code></td><td>Portfolio exit date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>SC_ODETRH</code></td><td>Payment date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>SC_VERENK</code></td><td>Giver code / bank</td><td>TDBCARIKOD (15)</td></tr>
+<tr><td><code>SC_ABORCLU</code></td><td>Principal debtor</td><td>varchar (30)</td></tr>
+<tr><td><code>AS_C</code></td><td>Own/endorsed information</td><td>char (1)</td></tr>
+<tr><td><code>SC_VERILENK</code></td><td>Account or G/L account code it was given to</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>SC_VERYCM</code></td><td>Type of place it was given to (customer-vendor/accounting)</td><td>char (1)</td></tr>
+<tr><td><code>SC_BANKNO</code></td><td>Bank number</td><td>varchar (20)</td></tr>
+<tr><td><code>SC_SONDUR</code></td><td>Latest status</td><td>char (1)</td></tr>
+<tr><td><code>SC_YERI</code></td><td>Current location</td><td>char (1)</td></tr>
+<tr><td><code>RAPOR_KODU</code></td><td>Report code</td><td>char (1)</td></tr>
+<tr><td><code>TUTAR</code></td><td>Amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KURFARKI</code></td><td>Exchange difference amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SC_ALB_NO</code></td><td>Receipt payroll slip number</td><td>TDBBELGENO (15)</td></tr>
+<tr><td><code>SC_VERB_NO</code></td><td>Issue payroll slip number</td><td>TDBBELGENO (15)</td></tr>
+<tr><td><code>YERI</code></td><td>Bank/place of payment</td><td>varchar (25)</td></tr>
+<tr><td><code>C_NUMARA</code></td><td>Bank account number</td><td>varchar (10)</td></tr>
+<tr><td><code>UPDATE_KODU</code></td><td>Update code</td><td>char (1)</td></tr>
+<tr><td><code>DOVTIP</code></td><td>Currency type</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>DOVTUT</code></td><td>Foreign currency amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>GIRILDIGIYER</code></td><td>Place of entry</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>FIRMADOVTIP</code></td><td>Company currency type</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>FIRMADOVTUT</code></td><td>Company currency amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>CEKSERI</code></td><td>Check series</td><td>varchar (25)</td></tr>
+<tr><td><code>PLASIYER_KODU</code></td><td>Salesperson code</td><td>TDBPLASIYER (8)</td></tr>
+<tr><td><code>PLASIYER_TARIH</code></td><td>Date assigned to the salesperson</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>RAP_KOD</code></td><td>Report code</td><td>varchar (15)</td></tr>
+<tr><td><code>GIRIS_BORDRO</code></td><td>Whether the entry slip is complete</td><td>char (1)</td></tr>
+<tr><td><code>CIKIS_BORDRO</code></td><td>Whether the exit slip is complete</td><td>char (1)</td></tr>
+<tr><td><code>PROJE_KODU</code></td><td>Project code</td><td>TDBPROJEKOD (15)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>User who created the record</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Record creation date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Last modified by</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Last modification date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>ONAYTIPI</code></td><td>Approval status</td><td>char (1)</td></tr>
+<tr><td><code>ONAYNUM</code></td><td>Approval number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>VONAYNUM</code></td><td>Exit approval number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>VONAYTIPI</code></td><td>Exit approval status</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK1</code></td><td>Reserved field</td><td>varchar (8)</td></tr>
+<tr><td><code>YEDEK2</code></td><td>Reserved field</td><td>varchar (8)</td></tr>
+<tr><td><code>YEDEK3</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YEDEK4</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YEDEK5</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK6</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK7</code></td><td>Reserved field</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>YEDEK8</code></td><td>Reserved field</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>YEDEK9</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>YEDEK10</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
+<tr><td><code>TBLMCEK_IND_1</code></td><td>SUBE_KODU, SC_NO</td></tr>
+<tr><td><code>TBLMCEK_IND_2</code></td><td>VADETRH</td></tr>
+<tr><td><code>TBLMCEK_IND_3</code></td><td>SC_VERENK, VADETRH</td></tr>
+<tr><td><code>TBLMCEK_IND_4</code></td><td>SC_VERILENK, VADETRH</td></tr>
+<tr><td><code>TBLMCEK_IND_5</code></td><td>SC_ALB_NO</td></tr>
+<tr><td><code>TBLMCEK_IND_6</code></td><td>SC_VERB_NO</td></tr>
+<tr><td><code>TBLMCEK_IND_7</code></td><td>YERI, VADETRH</td></tr>
+<tr><td><code>TBLMCEK_IND_ONUM</code></td><td>ONAYNUM</td></tr>
+<tr><td><code>TBLMCEK_IND_OTIP</code></td><td>ONAYTIPI</td></tr>
+<tr><td><code>TBLMCEK_IND_VONUM</code></td><td>VONAYNUM</td></tr>
+<tr><td><code>TBLMCEK_IND_VOTIP</code></td><td>VONAYTIPI</td></tr>
+<tr><td><code>TBLMCEK_PKEY</code></td><td>SC_NO (unique)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/05-cek-ve-senet.md#tblmcek">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLMCEK.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLSTSABITEK table: Additional and user-defined fields of the stock card | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLSTSABITEK: Additional and user-defined fields of the stock card. Descriptions and types of its 41 fields: STOK_KODU, TUR, MGRUP, KAYITTARIHI, KAYITYAPANKUL, DUZELTMETARIHI.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLSTSABITEK.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLSTSABITEK.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLSTSABITEK.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLSTSABITEK", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLSTSABITEK.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m2">Stock</a></nav>
+<h1><code>TBLSTSABITEK</code> table</h1>
+<p>Additional and user-defined fields of the stock card. Part of the Stock module in the Logo Netsis database.</p>
+<p>Primary key: <code>STOK_KODU</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>STOK_KODU</code></td><td>Stock code</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>TUR</code></td><td>Type</td><td>char (1)</td></tr>
+<tr><td><code>MGRUP</code></td><td>Finished product group</td><td>varchar (35)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Record creation date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>User who created the record</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Last modification date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Last modified by</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>INGISIM</code></td><td>English name</td><td>varchar (50)</td></tr>
+<tr><td><code>BIRIM_MALIYET</code></td><td>Unit cost</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KULL1N</code></td><td>User-defined numeric field 1</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KULL2N</code></td><td>User-defined numeric field 2</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KULL3N</code></td><td>User-defined numeric field 3</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KULL4N</code></td><td>User-defined numeric field 4</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KULL5N</code></td><td>User-defined numeric field 5</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KULL6N</code></td><td>User-defined numeric field 6</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KULL7N</code></td><td>User-defined numeric field 7</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KULL8N</code></td><td>User-defined numeric field 8</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KULL1S</code></td><td>User-defined text field 1</td><td>varchar (25)</td></tr>
+<tr><td><code>KULL2S</code></td><td>User-defined text field 2</td><td>varchar (25)</td></tr>
+<tr><td><code>KULL3S</code></td><td>User-defined text field 3</td><td>varchar (25)</td></tr>
+<tr><td><code>KULL4S</code></td><td>User-defined text field 4</td><td>varchar (25)</td></tr>
+<tr><td><code>KULL5S</code></td><td>User-defined text field 5</td><td>varchar (25)</td></tr>
+<tr><td><code>KULL6S</code></td><td>User-defined text field 6</td><td>varchar (25)</td></tr>
+<tr><td><code>KULL7S</code></td><td>User-defined text field 7</td><td>varchar (25)</td></tr>
+<tr><td><code>KULL8S</code></td><td>User-defined text field 8</td><td>varchar (25)</td></tr>
+<tr><td><code>SON_SATAL_FIAT</code></td><td>Last purchase price</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SON_SATAL_TAR</code></td><td>Last purchase date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>SONSATTAR</code></td><td>Last sales date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DAGITICI_KODU</code></td><td>Distributor code</td><td>TDBCARIKOD (15)</td></tr>
+<tr><td><code>CURBIRIM_MALIYET</code></td><td>Foreign currency unit cost</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>AMBARMASRAF</code></td><td>Storeroom cost center</td><td>varchar (15)</td></tr>
+<tr><td><code>AMBARCIKISYERI</code></td><td>Storeroom issue location</td><td>char (1)</td></tr>
+<tr><td><code>S_YEDEK1</code></td><td>Reserved field</td><td>varchar (15)</td></tr>
+<tr><td><code>S_YEDEK2</code></td><td>Reserved field</td><td>varchar (15)</td></tr>
+<tr><td><code>F_YEDEK1</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK2</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>C_YEDEK1</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK2</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>B_YEDEK1</code></td><td>Reserved field</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>I_YEDEK1</code></td><td>Reserved field</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>L_YEDEK1</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
+<tr><td><code>TBLSTSABITEK_IND_K1N</code></td><td>KULL1N, STOK_KODU (unique)</td></tr>
+<tr><td><code>TBLSTSABITEK_IND_K1S</code></td><td>KULL1S, STOK_KODU (unique)</td></tr>
+<tr><td><code>TBLSTSABITEK_IND_K2N</code></td><td>KULL2N, STOK_KODU (unique)</td></tr>
+<tr><td><code>TBLSTSABITEK_IND_K2S</code></td><td>KULL2S, STOK_KODU (unique)</td></tr>
+<tr><td><code>TBLSTSABITEK_IND_K3N</code></td><td>KULL3N, STOK_KODU (unique)</td></tr>
+<tr><td><code>TBLSTSABITEK_IND_K3S</code></td><td>KULL3S, STOK_KODU (unique)</td></tr>
+<tr><td><code>TBLSTSABITEK_IND_K4N</code></td><td>KULL4N, STOK_KODU (unique)</td></tr>
+<tr><td><code>TBLSTSABITEK_IND_K4S</code></td><td>KULL4S, STOK_KODU (unique)</td></tr>
+<tr><td><code>TBLSTSABITEK_IND_K5N</code></td><td>KULL5N, STOK_KODU (unique)</td></tr>
+<tr><td><code>TBLSTSABITEK_IND_K5S</code></td><td>KULL5S, STOK_KODU (unique)</td></tr>
+<tr><td><code>TBLSTSABITEK_IND_K6N</code></td><td>KULL6N, STOK_KODU (unique)</td></tr>
+<tr><td><code>TBLSTSABITEK_IND_K6S</code></td><td>KULL6S, STOK_KODU (unique)</td></tr>
+<tr><td><code>TBLSTSABITEK_IND_K7N</code></td><td>KULL7N, STOK_KODU (unique)</td></tr>
+<tr><td><code>TBLSTSABITEK_IND_K7S</code></td><td>KULL7S, STOK_KODU (unique)</td></tr>
+<tr><td><code>TBLSTSABITEK_IND_K8N</code></td><td>KULL8N, STOK_KODU (unique)</td></tr>
+<tr><td><code>TBLSTSABITEK_IND_K8S</code></td><td>KULL8S, STOK_KODU (unique)</td></tr>
+<tr><td><code>TBLSTSABITEK_IND_MGRP</code></td><td>MGRUP, STOK_KODU (unique)</td></tr>
+<tr><td><code>TBLSTSABITEK_IND_TUR</code></td><td>TUR</td></tr>
+<tr><td><code>TBLSTSABITEKPKEY</code></td><td>STOK_KODU (unique)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/03-stok.md#tblstsabitek">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLSTSABITEK.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

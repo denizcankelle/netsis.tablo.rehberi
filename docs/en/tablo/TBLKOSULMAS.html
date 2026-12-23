@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLKOSULMAS table: Condition headers | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLKOSULMAS: Condition headers. Descriptions and types of its 28 fields: ISLETME_KODU, SUBE_KODU, KOSUL_KOD, ACIKLAMA, KOSRAPORKODU, URUNKISITLA.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLKOSULMAS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLKOSULMAS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLKOSULMAS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLKOSULMAS", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLKOSULMAS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m1">Customer/Vendor Accounts</a></nav>
+<h1><code>TBLKOSULMAS</code> table</h1>
+<p>Condition headers. Part of the Customer/Vendor Accounts module in the Logo Netsis database.</p>
+<p>Primary key: <code>KOSUL_KOD</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ISLETME_KODU</code></td><td>Enterprise code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>KOSUL_KOD</code></td><td>Condition code</td><td>varchar (8)</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Description</td><td>varchar (50)</td></tr>
+<tr><td><code>KOSRAPORKODU</code></td><td>Condition report code</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>URUNKISITLA</code></td><td>Product restriction type</td><td>char (1)</td></tr>
+<tr><td><code>EKKOSULUSTEYAZ</code></td><td>Allow only the stock items in the condition on invoices</td><td>char (1)</td></tr>
+<tr><td><code>EKKOSULTOPLA</code></td><td>Allow overwriting in additional conditions</td><td>char (1)</td></tr>
+<tr><td><code>VADEISKVEYAFAIZ</code></td><td>Apply payment term discount/interest</td><td>char (1)</td></tr>
+<tr><td><code>FIYATTANDUSULSUN</code></td><td>Deduct the cash discount from the price</td><td>char (1)</td></tr>
+<tr><td><code>PESISKHANGIISK</code></td><td>General discount used for the cash discount</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>PESISKHANGISATISK</code></td><td>Line discount used for the cash discount</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>VADEBAZLISTEFIATI</code></td><td>List price by payment term</td><td>char (1)</td></tr>
+<tr><td><code>CAHESVADEBOLAT</code></td><td>Post to the account split by due dates</td><td>char (1)</td></tr>
+<tr><td><code>CARIYEKDVAYRIAT</code></td><td>Post VAT to the account separately</td><td>char (1)</td></tr>
+<tr><td><code>SIPDFIATFATTLCEV</code></td><td>Convert the order&#x27;s foreign currency price to TL on the invoice</td><td>char (1)</td></tr>
+<tr><td><code>SIPFYENGECTARGUN</code></td><td>Update the order price for the new date</td><td>char (1)</td></tr>
+<tr><td><code>KOSTABFIATNETLES</code></td><td>Convert condition prices to net</td><td>char (1)</td></tr>
+<tr><td><code>KOSTABGIRDEGFIAT</code></td><td>Treat the value entered in the condition as a price</td><td>char (1)</td></tr>
+<tr><td><code>IRSFYENGECTARGUN</code></td><td>Update conditions when invoicing</td><td>char (1)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>User who created the record</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Record creation date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Last modified by</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Last modification date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>CIRODAKULLAN</code></td><td>Use for the turnover bonus</td><td>char (1)</td></tr>
+<tr><td><code>CIROMAXISKORAN</code></td><td>Maximum free goods discount rate</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KOSTIPKODU</code></td><td>Condition type</td><td>varchar (8)</td></tr>
+<tr><td><code>AP</code></td><td>Whether it is active</td><td>char (1)</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
+<tr><td><code>TBLKOSULMAS_IND_1</code></td><td>ISLETME_KODU</td></tr>
+<tr><td><code>TBLKOSULMAS_IND_ADI</code></td><td>ISLETME_KODU, SUBE_KODU, ACIKLAMA</td></tr>
+<tr><td><code>TBLKOSULMAS_PKEY</code></td><td>KOSUL_KOD (unique)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/02-cari.md#tblkosulmas">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLKOSULMAS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

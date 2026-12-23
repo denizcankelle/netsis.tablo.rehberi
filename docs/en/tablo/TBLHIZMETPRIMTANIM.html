@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLHIZMETPRIMTANIM table: Service bonus definitions | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLHIZMETPRIMTANIM: Service bonus definitions. Descriptions and types of its 31 fields: PRIMKODU, ACIKLAMA, GRUPKODU, CARIKISITTIPI, CARIRAPORKODU, TIPI.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLHIZMETPRIMTANIM.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLHIZMETPRIMTANIM.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLHIZMETPRIMTANIM.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLHIZMETPRIMTANIM", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLHIZMETPRIMTANIM.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m2">Stock</a></nav>
+<h1><code>TBLHIZMETPRIMTANIM</code> table</h1>
+<p>Service bonus definitions. Part of the Stock module in the Logo Netsis database.</p>
+<p>Primary key: <code>PRIMKODU</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>PRIMKODU</code></td><td>Bonus code</td><td>varchar (50)</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Description</td><td>varchar (50)</td></tr>
+<tr><td><code>GRUPKODU</code></td><td>Group code</td><td>TDBGRUPKOD (8)</td></tr>
+<tr><td><code>CARIKISITTIPI</code></td><td>Account constraint type</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>CARIRAPORKODU</code></td><td>Account report code</td><td>varchar (250)</td></tr>
+<tr><td><code>TIPI</code></td><td>Type</td><td>char (1)</td></tr>
+<tr><td><code>BASTARIH</code></td><td>Start date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>BITTARIH</code></td><td>End date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>HESAPDONEMI</code></td><td>Calculation period</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>MATRAHTURU</code></td><td>Bonus base type</td><td>char (1)</td></tr>
+<tr><td><code>ISKONTOKADEME</code></td><td>Discount level to consider</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>FATURAKISIT</code></td><td>Whether there is an invoice constraint</td><td>char (1)</td></tr>
+<tr><td><code>FATURASTOKKODU</code></td><td>Stock code of the bonus invoice</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>INCKEYNO</code></td><td>Auto-increment record number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>ILERIKISIT</code></td><td>Additional invoice constraint</td><td>text (16)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>User who created the record</td><td>varchar (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Record creation date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Last modified by</td><td>varchar (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Last modification date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>KISITTOPLAM</code></td><td>Sum the constraints together</td><td>char (1)</td></tr>
+<tr><td><code>GRUPSINIRDEGERALINSIN</code></td><td>Use the group threshold values</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK1</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK2</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>I_YEDEK1</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>I_YEDEK2</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>F_YEDEK1</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK2</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>D_YEDEK1</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK2</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>S_YEDEK1</code></td><td>Reserved field</td><td>varchar (50)</td></tr>
+<tr><td><code>S_YEDEK2</code></td><td>Reserved field</td><td>varchar (50)</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
+<tr><td><code>TBLHIZMETPRIMTANIM_IND_1</code></td><td>INCKEYNO (unique)</td></tr>
+<tr><td><code>TBLHIZMETPRIMTANIM_IND_2</code></td><td>GRUPKODU</td></tr>
+<tr><td><code>TBLHIZMETPRIMTANIM_PKEY</code></td><td>PRIMKODU (unique)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/03-stok.md#tblhizmetprimtanim">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLHIZMETPRIMTANIM.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

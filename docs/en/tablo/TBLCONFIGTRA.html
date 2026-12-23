@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLCONFIGTRA table: Configuration lines | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLCONFIGTRA: Configuration lines. Descriptions and types of its 67 fields: INCKEYNO, ISLETME_KODU, SUBE_KODU, CONFIGMAS_ID, MAMUL_KODU, HAM_KODU.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLCONFIGTRA.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLCONFIGTRA.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLCONFIGTRA.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLCONFIGTRA", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLCONFIGTRA.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m9">Production</a></nav>
+<h1><code>TBLCONFIGTRA</code> table</h1>
+<p>Configuration lines *. Part of the Production module in the Logo Netsis database.</p>
+<p>Primary key: <code>INCKEYNO</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>INCKEYNO</code></td><td>Auto-increment record number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>ISLETME_KODU</code></td><td>Enterprise code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>CONFIGMAS_ID</code></td><td>Number of the TBLCONFIGMAS record</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>MAMUL_KODU</code></td><td>Stock code of the finished product</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>HAM_KODU</code></td><td>Stock code of the raw material</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>OPNO</code></td><td>Operation number</td><td>varchar (8)</td></tr>
+<tr><td><code>MIKTAR</code></td><td>Quantity</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>TIP</code></td><td>Type</td><td>varchar (10)</td></tr>
+<tr><td><code>CONFIGURABLE</code></td><td>Whether it can be configured</td><td>char (1)</td></tr>
+<tr><td><code>ALTERNATIFGRUP_ID</code></td><td>Alternative group number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>ALTERNATIFGRUP_KODU</code></td><td>Alternative group code</td><td>varchar (100)</td></tr>
+<tr><td><code>YENI_HAM_KODU</code></td><td>New raw material code</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>YENI_HAM_ADI</code></td><td>New raw material name</td><td>varchar (100)</td></tr>
+<tr><td><code>YENI_MIKTAR</code></td><td>New quantity</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YENI_INSERT_NODE</code></td><td>Whether it is a newly added component</td><td>char (1)</td></tr>
+<tr><td><code>RECETE_ID</code></td><td>BOM number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>UST_RECETE_ID</code></td><td>Parent BOM number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Description</td><td>varchar (100)</td></tr>
+<tr><td><code>DEGISEBILIR</code></td><td>Whether it can be changed</td><td>char (1)</td></tr>
+<tr><td><code>HAVE_INS_DEL_NODES</code></td><td>Whether any component was added/deleted</td><td>char (1)</td></tr>
+<tr><td><code>IS_NEW_NODE</code></td><td>Whether it is a new component †</td><td>char (1)</td></tr>
+<tr><td><code>ST_ACIKLAMA</code></td><td>Stock description</td><td>varchar (-1)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>User who created the record</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Record creation date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Last modified by</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Last modification date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>UST_FORMUL_TOPLAMI</code></td><td>Upper formula total</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>UST_OLCU_BR</code></td><td>Upper unit of measure</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>UST_OTOREC</code></td><td>Automatic BOM on the finished product</td><td>char (1)</td></tr>
+<tr><td><code>URM_MIKTARSABITLE</code></td><td>Fix the BOM quantity</td><td>char (1)</td></tr>
+<tr><td><code>URM_STOK_MALIYET</code></td><td>Stock/cost distinction (S stock, M cost)</td><td>char (1)</td></tr>
+<tr><td><code>URM_OPKODU</code></td><td>BOM operation code</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>URM_ONCELIK</code></td><td>BOM priority</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>URM_PLANLAMA_ORANI</code></td><td>BOM planning rate</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>URM_ALTERNATIF_POLITIKASI_DAT</code></td><td>Alternative policy for warehouse transfers on the BOM</td><td>char (1)</td></tr>
+<tr><td><code>URM_ALTERNATIF_POLITIKASI_ACF</code></td><td>Alternative policy for storeroom issue slips on the BOM</td><td>char (1)</td></tr>
+<tr><td><code>URM_ALTERNATIF_POLITIKASI_USK</code></td><td>Alternative policy for production completion records on the BOM</td><td>char (1)</td></tr>
+<tr><td><code>URM_ALTERNATIF_POLITIKASI_MRP</code></td><td>MRP alternative policy on the BOM</td><td>char (1)</td></tr>
+<tr><td><code>URM_GECERLILIK_TARIHI</code></td><td>BOM validity date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>URM_SETNO</code></td><td>Revision number</td><td>varchar (25)</td></tr>
+<tr><td><code>URM_GEC_SON_SETNO</code></td><td>Previous revision number</td><td>varchar (25)</td></tr>
+<tr><td><code>URM_GEC_SON_BILESEN</code></td><td>Expired component</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>URM_GEC_SON_DURUM</code></td><td>Previous status</td><td>char (1)</td></tr>
+<tr><td><code>IS_INSERT_MODE</code></td><td>Whether it is in insert mode</td><td>char (1)</td></tr>
+<tr><td><code>STOKURM_INCKEYNO</code></td><td>BOM record number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>FOUND_RECETE</code></td><td>Whether it is a BOM that was found</td><td>char (1)</td></tr>
+<tr><td><code>URUN_GRUBU_ID</code></td><td>Product group number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>URUN_GRUBU</code></td><td>Product group</td><td>varchar (100)</td></tr>
+<tr><td><code>C_YEDEK1</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK2</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>I_YEDEK1</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>I_YEDEK2</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>I_YEDEK3</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>I_YEDEK4</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>F_YEDEK1</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK2</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK3</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK4</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>D_YEDEK1</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK2</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK3</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK4</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>URM_F_YEDEK1</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>URM_F_YEDEK2</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>URM_C_YEDEK2</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>URM_C_YEDEK1</code></td><td>Reserved field</td><td>char (1)</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
+<tr><td><code>TBLCONFIGTRA_IND_1</code></td><td>CONFIGMAS_ID</td></tr>
+<tr><td><code>TBLCONFIGTRA_IND_2</code></td><td>ISLETME_KODU, SUBE_KODU, CONFIGMAS_ID</td></tr>
+<tr><td><code>TBLCONFIGTRA_PKEY</code></td><td>INCKEYNO (unique)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/10-uretim.md#tblconfigtra">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLCONFIGTRA.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

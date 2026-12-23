@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLDAGPARAM table: Distribution module parameters | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLDAGPARAM: Distribution module parameters. Descriptions and types of its 84 fields: SUBE_KODU, DEPOKOD, KASAKODSORULACAKMI, KASAKOD, DOSYADIZIN, KDVDAHILMI.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLDAGPARAM.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLDAGPARAM.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLDAGPARAM.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLDAGPARAM", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLDAGPARAM.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m27">Distribution</a></nav>
+<h1><code>TBLDAGPARAM</code> table</h1>
+<p>Distribution module parameters. Part of the Distribution module in the Logo Netsis database.</p>
+<p>Primary key: <code>SUBE_KODU</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>DEPOKOD</code></td><td>Warehouse code</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>KASAKODSORULACAKMI</code></td><td>Whether a cash account is used per salesperson (1/0)</td><td>char (1)</td></tr>
+<tr><td><code>KASAKOD</code></td><td>Cash account code</td><td>varchar (8)</td></tr>
+<tr><td><code>DOSYADIZIN</code></td><td>File directory</td><td>varchar (200)</td></tr>
+<tr><td><code>KDVDAHILMI</code></td><td>Whether VAT is included</td><td>char (1)</td></tr>
+<tr><td><code>BELGEACIKOLSUNMU</code></td><td>Set the document type to open</td><td>char (1)</td></tr>
+<tr><td><code>TARTILIMALUYGULANSINMI</code></td><td>Whether weighed goods are used</td><td>char (1)</td></tr>
+<tr><td><code>AGIRLIKBASLANGICYER</code></td><td>Start position of the weight</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>AGIRLIKBASLANGICUZUNLUK</code></td><td>Start length of the weight</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>RAFTKBMIKSORULSUNMU</code></td><td>Ask for the quantity in shelf tracking †</td><td>char (1)</td></tr>
+<tr><td><code>STOKGORSIRA</code></td><td>Stock display order †</td><td>varchar (20)</td></tr>
+<tr><td><code>CARIGORSIRA</code></td><td>Account display order †</td><td>varchar (20)</td></tr>
+<tr><td><code>DISTKOD</code></td><td>Distributor code</td><td>varchar (5)</td></tr>
+<tr><td><code>DISTBOLGE</code></td><td>Distributor region</td><td>varchar (15)</td></tr>
+<tr><td><code>DISTUNVAN</code></td><td>Distributor title</td><td>varchar (20)</td></tr>
+<tr><td><code>DISTADRES</code></td><td>Distributor address</td><td>varchar (150)</td></tr>
+<tr><td><code>DISTVERGIDAIRE</code></td><td>Distributor tax office</td><td>varchar (15)</td></tr>
+<tr><td><code>DISTVERGINO</code></td><td>Distributor tax number</td><td>varchar (15)</td></tr>
+<tr><td><code>DISTTEL</code></td><td>Distributor phone</td><td>varchar (15)</td></tr>
+<tr><td><code>DISTFAX</code></td><td>Distributor fax</td><td>varchar (15)</td></tr>
+<tr><td><code>DISTPOSTAKOD</code></td><td>Distributor postal code</td><td>varchar (6)</td></tr>
+<tr><td><code>DISTEPOSTA</code></td><td>Distributor e-mail</td><td>varchar (255)</td></tr>
+<tr><td><code>DISTHTTPADRES</code></td><td>Distributor web address</td><td>varchar (255)</td></tr>
+<tr><td><code>STOKBAGLANTI</code></td><td>Stock link</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>SIPILEIRSSORULSUNMU</code></td><td>Whether to ask for a delivery note together with the order</td><td>char (1)</td></tr>
+<tr><td><code>KOSULKODU</code></td><td>Condition code</td><td>varchar (8)</td></tr>
+<tr><td><code>MALFAZSOR</code></td><td>Ask for free goods</td><td>char (1)</td></tr>
+<tr><td><code>MALFAZMUDAHALE</code></td><td>Allow changing free goods</td><td>char (1)</td></tr>
+<tr><td><code>ISK1SOR</code></td><td>Ask for discount 1</td><td>char (1)</td></tr>
+<tr><td><code>ISK1MUDAHALE</code></td><td>Allow changing discount 1</td><td>char (1)</td></tr>
+<tr><td><code>ISK2SOR</code></td><td>Ask for discount 2</td><td>char (1)</td></tr>
+<tr><td><code>ISK2MUDAHALE</code></td><td>Allow changing discount 2</td><td>char (1)</td></tr>
+<tr><td><code>ISK3SOR</code></td><td>Ask for discount 3</td><td>char (1)</td></tr>
+<tr><td><code>ISK3MUDAHALE</code></td><td>Allow changing discount 3</td><td>char (1)</td></tr>
+<tr><td><code>GENELISK1SOR</code></td><td>Ask for general discount 1</td><td>char (1)</td></tr>
+<tr><td><code>GENELISK1MUDAHALE</code></td><td>Allow changing general discount 1</td><td>char (1)</td></tr>
+<tr><td><code>GENELISK2SOR</code></td><td>Ask for general discount 2</td><td>char (1)</td></tr>
+<tr><td><code>GENELISK3SOR</code></td><td>Ask for general discount 3</td><td>char (1)</td></tr>
+<tr><td><code>VADESOR</code></td><td>Whether to ask for the payment term (1/0)</td><td>char (1)</td></tr>
+<tr><td><code>VADEMUDAHALE</code></td><td>Whether the payment term can be changed (1/0)</td><td>char (1)</td></tr>
+<tr><td><code>UZAKERISIM</code></td><td>Support remote access</td><td>char (1)</td></tr>
+<tr><td><code>SERVERIP</code></td><td>Server address</td><td>varchar (200)</td></tr>
+<tr><td><code>XMLPATH</code></td><td>XML file path</td><td>varchar (200)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>User who created the record</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Record creation date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Last modified by</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Last modification date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>FISNOSERI</code></td><td>Slip number series on sales delivery notes and invoices</td><td>char (1)</td></tr>
+<tr><td><code>BASFATDUZELTME</code></td><td>Allow changing printed invoices</td><td>char (1)</td></tr>
+<tr><td><code>MIKKONT</code></td><td>Allow a quantity of 0</td><td>char (1)</td></tr>
+<tr><td><code>PPCYAZILIM</code></td><td>Handheld terminal software</td><td>int (4)</td></tr>
+<tr><td><code>WEBSRVADRES</code></td><td>Web service address</td><td>varchar (100)</td></tr>
+<tr><td><code>FIRMAKODU</code></td><td>Company code</td><td>int (4)</td></tr>
+<tr><td><code>COKLUOLCUBIRIM</code></td><td>Whether volume and weight are taken from the unit of measure (E yes, H no)</td><td>char (1)</td></tr>
+<tr><td><code>ROUTEGUNSAYISI</code></td><td>Number of days in the route</td><td>int (4)</td></tr>
+<tr><td><code>KOSULFIYATGUNCELLE</code></td><td>Update the condition price</td><td>char (1)</td></tr>
+<tr><td><code>ISK4SOR</code></td><td>Ask for discount 4</td><td>char (1)</td></tr>
+<tr><td><code>ISK4MUDAHALE</code></td><td>Allow changing discount 4</td><td>char (1)</td></tr>
+<tr><td><code>ISK5SOR</code></td><td>Ask for discount 5</td><td>char (1)</td></tr>
+<tr><td><code>ISK5MUDAHALE</code></td><td>Allow changing discount 5</td><td>char (1)</td></tr>
+<tr><td><code>ISK6SOR</code></td><td>Ask for discount 6</td><td>char (1)</td></tr>
+<tr><td><code>ISK6MUDAHALE</code></td><td>Allow changing discount 6</td><td>char (1)</td></tr>
+<tr><td><code>GENELISK2MUDAHALE</code></td><td>Allow changing general discount 2</td><td>char (1)</td></tr>
+<tr><td><code>GENELISK3MUDAHALE</code></td><td>Allow changing general discount 3</td><td>char (1)</td></tr>
+<tr><td><code>DISPFATURAYUKLE</code></td><td>Whether invoices are loaded in distribution (E yes, H no)</td><td>char (1)</td></tr>
+<tr><td><code>KOSULMUDAHALE</code></td><td>Allow changing the condition</td><td>char (1)</td></tr>
+<tr><td><code>OLCUBRMUDAHALE</code></td><td>Whether the unit of measure can be changed (1/0)</td><td>char (1)</td></tr>
+<tr><td><code>KREDIKASAKOD</code></td><td>Credit card collection cash account</td><td>varchar (8)</td></tr>
+<tr><td><code>OZHESAPBILAKTAR</code></td><td>Transfer special account information</td><td>char (1)</td></tr>
+<tr><td><code>SIFIRGUNSIPAKTAR</code></td><td>Transfer orders with a zero payment term</td><td>char (1)</td></tr>
+<tr><td><code>DISPYUKSERITAKIP</code></td><td>Whether loading numbers are tracked by series in distribution (E yes, H no)</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK1</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK2</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK3</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK4</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>L_YEDEK1</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>L_YEDEK2</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>F_YEDEK1</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK2</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>D_YEDEK1</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK2</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>S_YEDEK1</code></td><td>Reserved field</td><td>varchar (50)</td></tr>
+<tr><td><code>S_YEDEK2</code></td><td>Reserved field</td><td>varchar (50)</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
+<tr><td><code>PK_TBLDAGPARAM</code></td><td>SUBE_KODU (unique)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/28-dagitim.md#tbldagparam">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLDAGPARAM.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

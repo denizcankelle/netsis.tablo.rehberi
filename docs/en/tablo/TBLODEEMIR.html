@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLODEEMIR table: Account payment orders | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLODEEMIR: Account payment orders. Descriptions and types of its 40 fields: SATICI_KOD, FATNO, BANKA_KODU, TUTAR, ONAY, FATTARIH.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLODEEMIR.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLODEEMIR.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLODEEMIR.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLODEEMIR", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLODEEMIR.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m1">Customer/Vendor Accounts</a></nav>
+<h1><code>TBLODEEMIR</code> table</h1>
+<p>Account payment orders. Part of the Customer/Vendor Accounts module in the Logo Netsis database.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>SATICI_KOD</code></td><td>Vendor account code</td><td>TDBCARIKOD (15)</td></tr>
+<tr><td><code>FATNO</code></td><td>Invoice number</td><td>TDBBELGENO (15)</td></tr>
+<tr><td><code>BANKA_KODU</code></td><td>G/L account code of the bank</td><td>varchar (15)</td></tr>
+<tr><td><code>TUTAR</code></td><td>Amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ONAY</code></td><td>Approval information</td><td>char (1)</td></tr>
+<tr><td><code>FATTARIH</code></td><td>Invoice date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>REFNO</code></td><td>Reference number</td><td>TDBREFKOD (15)</td></tr>
+<tr><td><code>ISKO_TUT</code></td><td>Discount amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>CEKNO</code></td><td>Check number</td><td>varchar (15)</td></tr>
+<tr><td><code>VTARIH</code></td><td>Due date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>TIP</code></td><td>Type</td><td>char (1)</td></tr>
+<tr><td><code>INCKEYNO</code></td><td>Auto-increment record number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>CH</code></td><td>Payment method (check/transfer)</td><td>char (1)</td></tr>
+<tr><td><code>PROJE_KODU</code></td><td>Project code</td><td>TDBPROJEKOD (15)</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>TCMBBANKAKODU</code></td><td>Central bank (TCMB) bank code</td><td>varchar (10)</td></tr>
+<tr><td><code>TCMBSUBEKODU</code></td><td>Central bank (TCMB) branch code</td><td>varchar (10)</td></tr>
+<tr><td><code>BANKAHESNO</code></td><td>Bank account number</td><td>varchar (30)</td></tr>
+<tr><td><code>DOVIZTIPI</code></td><td>Currency type</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>RAPOR_KODU</code></td><td>Report code</td><td>char (1)</td></tr>
+<tr><td><code>IBANNO</code></td><td>IBAN</td><td>varchar (30)</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Description</td><td>varchar (100)</td></tr>
+<tr><td><code>DEKONTNO</code></td><td>Voucher number</td><td>varchar (50)</td></tr>
+<tr><td><code>REFERANS</code></td><td>Reference</td><td>varchar (15)</td></tr>
+<tr><td><code>BELGETURU</code></td><td>Document type</td><td>varchar (50)</td></tr>
+<tr><td><code>ODEME_DURUM</code></td><td>Payment status</td><td>char (1)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>User who created the record</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Record creation date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Last modified by</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Last modification date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>C_YEDEK1</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK2</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>I_YEDEK1</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>I_YEDEK2</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>F_YEDEK1</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK2</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>D_YEDEK1</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK2</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>S_YEDEK1</code></td><td>Reserved field</td><td>varchar (50)</td></tr>
+<tr><td><code>S_YEDEK2</code></td><td>Reserved field</td><td>varchar (50)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/02-cari.md#tblodeemir">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLODEEMIR.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

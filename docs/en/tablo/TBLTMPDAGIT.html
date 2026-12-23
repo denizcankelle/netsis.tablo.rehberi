@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLTMPDAGIT table: Temporary data for auxiliary service allocation | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLTMPDAGIT: Temporary data for auxiliary service allocation. Descriptions and types of its 14 fields: SUBE_KODU, DAGITIMKODU, DAGITIMREFKOD, DAGITIMPROJE, ALACAKKODU, ALACAKREFKOD.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLTMPDAGIT.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLTMPDAGIT.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLTMPDAGIT.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLTMPDAGIT", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLTMPDAGIT.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m7">Accounting</a></nav>
+<h1><code>TBLTMPDAGIT</code> table</h1>
+<p>Temporary data for auxiliary service allocation. Part of the Accounting module in the Logo Netsis database.</p>
+<p>Primary key: <code>SUBE_KODU</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>DAGITIMKODU</code></td><td>Allocation code</td><td>varchar (35)</td></tr>
+<tr><td><code>DAGITIMREFKOD</code></td><td>Allocation reference code</td><td>TDBREFKOD (15)</td></tr>
+<tr><td><code>DAGITIMPROJE</code></td><td>Allocation project</td><td>TDBPROJEKOD (15)</td></tr>
+<tr><td><code>ALACAKKODU</code></td><td>Credit code</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ALACAKREFKOD</code></td><td>Credit reference code</td><td>TDBREFKOD (15)</td></tr>
+<tr><td><code>ALACAKPROJE</code></td><td>Credit project</td><td>TDBPROJEKOD (15)</td></tr>
+<tr><td><code>TUTAR</code></td><td>Amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>FIRMADOVTUT</code></td><td>Company currency amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ACIKLAMA2</code></td><td>Description 2</td><td>varchar (35)</td></tr>
+<tr><td><code>TUTARVADE</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>TUTARDZLT</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>FIRMADOVTUTVADE</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>FIRMADOVTUTDZLT</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
+<tr><td><code>TBLTMPDAGIT_IND_1</code></td><td>SUBE_KODU, DAGITIMKODU, DAGITIMREFKOD, DAGITIMPROJE, ALACAKKODU, ALACAKREFKOD, ALACAKPROJE (unique)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/08-muhasebe.md#tbltmpdagit">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLTMPDAGIT.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

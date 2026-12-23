@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLTAHSILAT table: Quick collection records | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLTAHSILAT: Quick collection records. Descriptions and types of its 16 fields: INCKEYNO, SOZKODU, TAKSITSAY, DOVTIP, DOVTUTAR, KUR.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLTAHSILAT.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLTAHSILAT.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLTAHSILAT.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLTAHSILAT", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLTAHSILAT.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m3">Invoices and Orders</a></nav>
+<h1><code>TBLTAHSILAT</code> table</h1>
+<p>Quick collection records. Part of the Invoices and Orders module in the Logo Netsis database.</p>
+<p>Primary key: <code>INCKEYNO</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>INCKEYNO</code></td><td>Auto-increment record number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>SOZKODU</code></td><td>Card contract code</td><td>TDBBELGENO (15)</td></tr>
+<tr><td><code>TAKSITSAY</code></td><td>Number of installments</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>DOVTIP</code></td><td>Currency type</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>DOVTUTAR</code></td><td>Foreign currency amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KUR</code></td><td>Exchange rate</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>TUTAR</code></td><td>Amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KARTNO</code></td><td>Card number</td><td>varchar (50)</td></tr>
+<tr><td><code>KRTSOZMASINCKEYNO</code></td><td>Record number of the card contract</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>KRTSOZTRAINCKEYNO</code></td><td>Detail number of the card contract</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>CRAPKOD1</code></td><td>Account report code 1</td><td>char (1)</td></tr>
+<tr><td><code>CRAPKOD2</code></td><td>Account report code 2</td><td>varchar (15)</td></tr>
+<tr><td><code>PROJE_KODU</code></td><td>Project code</td><td>TDBPROJEKOD (15)</td></tr>
+<tr><td><code>PLASIYER_KODU</code></td><td>Salesperson code</td><td>TDBPLASIYER (8)</td></tr>
+<tr><td><code>REFERANS_KODU</code></td><td>Reference code</td><td>TDBREFKOD (15)</td></tr>
+<tr><td><code>ENTEGREFKEY</code></td><td>Integration reference key</td><td>TDBENTKEY (50)</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
+<tr><td><code>TAHSILAT_PKEY</code></td><td>INCKEYNO (unique)</td></tr>
+<tr><td><code>TBLTAHSILAT_IND_1</code></td><td>ENTEGREFKEY</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/04-fatura-ve-siparis.md#tbltahsilat">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLTAHSILAT.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

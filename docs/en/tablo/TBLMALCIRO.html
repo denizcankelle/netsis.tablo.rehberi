@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLMALCIRO table: Turnover and sales analysis by item | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLMALCIRO: Turnover and sales analysis by item. Descriptions and types of its 15 fields: ISLETME_KODU, SUBE_KODU, STOK_KODU, ALMIK, BRUTALT, NETALT.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLMALCIRO.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLMALCIRO.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLMALCIRO.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLMALCIRO", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLMALCIRO.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m13">Reports</a></nav>
+<h1><code>TBLMALCIRO</code> table</h1>
+<p>Turnover and sales analysis by item. Part of the Reports module in the Logo Netsis database.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ISLETME_KODU</code></td><td>Enterprise code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>STOK_KODU</code></td><td>Stock code</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>ALMIK</code></td><td>Purchase quantity</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>BRUTALT</code></td><td>Gross purchase amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>NETALT</code></td><td>Net purchase amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>IADEALMIK</code></td><td>Purchase return quantity</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>IADEALT</code></td><td>Purchase return amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SATMIK</code></td><td>Sales quantity</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>BRUTSATT</code></td><td>Gross sales amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>NETSATT</code></td><td>Net sales amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>IADESATMIK</code></td><td>Sales return quantity</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>IADESATT</code></td><td>Sales return amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>DUMY</code></td><td>Link field to the totals table (1)</td><td>char (1)</td></tr>
+<tr><td><code>YAPKOD</code></td><td>Flexible configuration code</td><td>varchar (15)</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
+<tr><td><code>TBLMALCIRO_IDX_YAPKOD1</code></td><td>YAPKOD, STOK_KODU</td></tr>
+<tr><td><code>TBLMALCIRO_IND</code></td><td>ISLETME_KODU, SUBE_KODU, STOK_KODU, YAPKOD (unique)</td></tr>
+<tr><td><code>TBLMALDUMY_IND_1</code></td><td>ISLETME_KODU</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/14-rapor.md#tblmalciro">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLMALCIRO.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLMICROSSTHAR table: Micros stock movements | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLMICROSSTHAR: Micros stock movements. Descriptions and types of its 10 fields: TARIH, UNITE, KASAKODU, STOKKODU, MIKTAR, FIYAT.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLMICROSSTHAR.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLMICROSSTHAR.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLMICROSSTHAR.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLMICROSSTHAR", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLMICROSSTHAR.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m15">POS</a></nav>
+<h1><code>TBLMICROSSTHAR</code> table</h1>
+<p>Micros stock movements *. Part of the POS module in the Logo Netsis database.</p>
+<p>Primary key: <code>INCKEYNO</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>TARIH</code></td><td>Transaction date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>UNITE</code></td><td>Unit</td><td>varchar (4)</td></tr>
+<tr><td><code>KASAKODU</code></td><td>Cash account code</td><td>varchar (2)</td></tr>
+<tr><td><code>STOKKODU</code></td><td>Stock code</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>MIKTAR</code></td><td>Quantity</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>FIYAT</code></td><td>Price</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>FLAG</code></td><td>Status flag (default H)</td><td>char (1)</td></tr>
+<tr><td><code>SUBE</code></td><td>Branch</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>KDV</code></td><td>KDV</td><td>decimal (5)</td></tr>
+<tr><td><code>INCKEYNO</code></td><td>Auto-increment record number</td><td>TDBINTEGER (4)</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
+<tr><td><code>TBLMICROSSTHAR_KEY1</code></td><td>TARIH, UNITE, KASAKODU, STOKKODU (unique)</td></tr>
+<tr><td><code>TBLMICROSSTHAR_KEY2</code></td><td>STOKKODU</td></tr>
+<tr><td><code>TBLMICROSSTHAR_KEY3</code></td><td>FLAG</td></tr>
+<tr><td><code>TBLMICROSSTHAR_KEY4</code></td><td>SUBE</td></tr>
+<tr><td><code>TBLMICROSSTHAR_PKEY</code></td><td>INCKEYNO (unique)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/16-pos.md#tblmicrossthar">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLMICROSSTHAR.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

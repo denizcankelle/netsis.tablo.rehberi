@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLBFORMMAS table: Taxpayer and preparer information of the B form | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLBFORMMAS: Taxpayer and preparer information of the B form. Descriptions and types of its 108 fields: ISLETME_KODU, BFORMULIMIT, MVERGINUMARASI, MVERGIDAIRESI, MSOYADI, MADI.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLBFORMMAS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLBFORMMAS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLBFORMMAS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLBFORMMAS", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLBFORMMAS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m7">Accounting</a></nav>
+<h1><code>TBLBFORMMAS</code> table</h1>
+<p>Taxpayer and preparer information of the B form. Part of the Accounting module in the Logo Netsis database.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ISLETME_KODU</code></td><td>Enterprise code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>BFORMULIMIT</code></td><td>Lower limit of the B form</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>MVERGINUMARASI</code></td><td>Tax number of the taxpayer</td><td>varchar (15)</td></tr>
+<tr><td><code>MVERGIDAIRESI</code></td><td>Tax office of the taxpayer</td><td>varchar (50)</td></tr>
+<tr><td><code>MSOYADI</code></td><td>Last name of the taxpayer</td><td>varchar (50)</td></tr>
+<tr><td><code>MADI</code></td><td>First name of the taxpayer</td><td>varchar (50)</td></tr>
+<tr><td><code>MTCKIMLIKNO</code></td><td>National ID number of the taxpayer</td><td>varchar (35)</td></tr>
+<tr><td><code>ONAYLAYANTIPI</code></td><td>Approver type</td><td>char (1)</td></tr>
+<tr><td><code>OVERGINUMARASI</code></td><td>Tax number of the approver</td><td>varchar (15)</td></tr>
+<tr><td><code>OSOYADI</code></td><td>Last name of the approver</td><td>varchar (50)</td></tr>
+<tr><td><code>OADI</code></td><td>First name of the approver</td><td>varchar (50)</td></tr>
+<tr><td><code>OTCKIMLIKNO</code></td><td>National ID number of the approver</td><td>varchar (35)</td></tr>
+<tr><td><code>HSVTIPI</code></td><td>Capacity in which the return is filed</td><td>char (1)</td></tr>
+<tr><td><code>HVERGINUMARASI</code></td><td>Tax number of the legal representative</td><td>varchar (15)</td></tr>
+<tr><td><code>HSOYADI</code></td><td>Last name of the legal representative</td><td>varchar (50)</td></tr>
+<tr><td><code>HADI</code></td><td>First name of the legal representative</td><td>varchar (50)</td></tr>
+<tr><td><code>HTCKIMLIKNO</code></td><td>National ID number of the legal representative</td><td>varchar (35)</td></tr>
+<tr><td><code>OTICSICILNO</code></td><td>Trade registry number of the approver</td><td>varchar (15)</td></tr>
+<tr><td><code>OEPOSTA</code></td><td>E-mail of the approver</td><td>varchar (30)</td></tr>
+<tr><td><code>OALANKOD</code></td><td>Phone area code of the approver</td><td>varchar (8)</td></tr>
+<tr><td><code>OTELNO</code></td><td>Phone of the approver</td><td>varchar (10)</td></tr>
+<tr><td><code>MTICSICILNO</code></td><td>Trade registry number of the taxpayer</td><td>varchar (15)</td></tr>
+<tr><td><code>MEPOSTA</code></td><td>E-mail of the taxpayer</td><td>varchar (30)</td></tr>
+<tr><td><code>MALANKOD</code></td><td>Phone area code of the taxpayer</td><td>varchar (8)</td></tr>
+<tr><td><code>MTELNO</code></td><td>Phone of the taxpayer</td><td>varchar (10)</td></tr>
+<tr><td><code>HTICSICILNO</code></td><td>Trade registry number of the legal representative</td><td>varchar (15)</td></tr>
+<tr><td><code>HEPOSTA</code></td><td>E-mail of the legal representative</td><td>varchar (30)</td></tr>
+<tr><td><code>HALANKOD</code></td><td>Phone area code of the legal representative</td><td>varchar (8)</td></tr>
+<tr><td><code>HTELNO</code></td><td>Phone of the legal representative</td><td>varchar (10)</td></tr>
+<tr><td><code>FATURAKISIT</code></td><td>Whether there is an invoice constraint</td><td>TDBMEMO (16)</td></tr>
+<tr><td><code>DMTVERGINUMARASI</code></td><td>Tax number of the non-resident taxpayer&#x27;s representative</td><td>varchar (15)</td></tr>
+<tr><td><code>DMTSOYADI</code></td><td>Last name of the non-resident taxpayer&#x27;s representative</td><td>varchar (150)</td></tr>
+<tr><td><code>DMTADI</code></td><td>First name of the non-resident taxpayer&#x27;s representative</td><td>varchar (150)</td></tr>
+<tr><td><code>DMTTCKIMLIKNO</code></td><td>National ID number of the non-resident taxpayer&#x27;s representative</td><td>varchar (35)</td></tr>
+<tr><td><code>DMTTICSICILNO</code></td><td>Trade registry number of the non-resident taxpayer&#x27;s representative</td><td>varchar (15)</td></tr>
+<tr><td><code>DMTEPOSTA</code></td><td>E-mail of the non-resident taxpayer&#x27;s representative</td><td>varchar (60)</td></tr>
+<tr><td><code>DMTALANKOD</code></td><td>Phone area code of the non-resident taxpayer&#x27;s representative</td><td>varchar (8)</td></tr>
+<tr><td><code>DMTTELNO</code></td><td>Phone of the non-resident taxpayer&#x27;s representative</td><td>varchar (10)</td></tr>
+<tr><td><code>GONDERENTIPI</code></td><td>Sender type</td><td>char (1)</td></tr>
+<tr><td><code>GVERGINUMARASI</code></td><td>Tax number of the sender</td><td>varchar (15)</td></tr>
+<tr><td><code>GSOYADI</code></td><td>Last name of the sender</td><td>varchar (150)</td></tr>
+<tr><td><code>GADI</code></td><td>First name of the sender</td><td>varchar (150)</td></tr>
+<tr><td><code>GTCKIMLIKNO</code></td><td>National ID number of the sender</td><td>varchar (35)</td></tr>
+<tr><td><code>GODASICILNO</code></td><td>Chamber registry number of the sender</td><td>varchar (15)</td></tr>
+<tr><td><code>GEPOSTA</code></td><td>E-mail of the sender</td><td>varchar (60)</td></tr>
+<tr><td><code>GALANKOD</code></td><td>Phone area code of the sender</td><td>varchar (8)</td></tr>
+<tr><td><code>GTELNO</code></td><td>Phone of the sender</td><td>varchar (10)</td></tr>
+<tr><td><code>YMMVERGINUMARASI</code></td><td>Tax number of the sworn-in accountant (YMM)</td><td>varchar (15)</td></tr>
+<tr><td><code>YMMSOYADI</code></td><td>Last name of the sworn-in accountant (YMM)</td><td>varchar (150)</td></tr>
+<tr><td><code>YMMADI</code></td><td>First name of the sworn-in accountant (YMM)</td><td>varchar (150)</td></tr>
+<tr><td><code>YMMTCKIMLIKNO</code></td><td>National ID number of the sworn-in accountant (YMM)</td><td>varchar (35)</td></tr>
+<tr><td><code>YMMODASICILNO</code></td><td>Chamber registry number of the sworn-in accountant (YMM)</td><td>varchar (15)</td></tr>
+<tr><td><code>YMMEPOSTA</code></td><td>E-mail of the sworn-in accountant (YMM)</td><td>varchar (60)</td></tr>
+<tr><td><code>YMMALANKOD</code></td><td>Phone area code of the sworn-in accountant (YMM)</td><td>varchar (8)</td></tr>
+<tr><td><code>YMMTELNO</code></td><td>Phone of the sworn-in accountant (YMM)</td><td>varchar (10)</td></tr>
+<tr><td><code>BASTARIH</code></td><td>Start date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>BITTARIH</code></td><td>End date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>MKMAHALLE</code></td><td>Taxpayer: neighborhood</td><td>varchar (50)</td></tr>
+<tr><td><code>MKSOKAK</code></td><td>Taxpayer: street</td><td>varchar (50)</td></tr>
+<tr><td><code>MKBINA_NUM</code></td><td>Taxpayer: building number</td><td>varchar (15)</td></tr>
+<tr><td><code>MKSEHIR</code></td><td>Taxpayer: city</td><td>varchar (15)</td></tr>
+<tr><td><code>MKPOSTAKODU</code></td><td>Taxpayer: postal code</td><td>varchar (8)</td></tr>
+<tr><td><code>MKULKE</code></td><td>Taxpayer: country</td><td>varchar (15)</td></tr>
+<tr><td><code>MKWEB</code></td><td>Taxpayer: web address</td><td>varchar (60)</td></tr>
+<tr><td><code>MKTIP</code></td><td>Taxpayer type †</td><td>varchar (1)</td></tr>
+<tr><td><code>MKTIPSERINO</code></td><td>Taxpayer type serial number †</td><td>varchar (15)</td></tr>
+<tr><td><code>HSVSMAHALLE</code></td><td>Legal representative: neighborhood</td><td>varchar (50)</td></tr>
+<tr><td><code>HSVSSOKAK</code></td><td>Legal representative: street</td><td>varchar (50)</td></tr>
+<tr><td><code>HSVSBINA_NUM</code></td><td>Legal representative: building number</td><td>varchar (15)</td></tr>
+<tr><td><code>HSVSSEHIR</code></td><td>Legal representative: city</td><td>varchar (15)</td></tr>
+<tr><td><code>HSVSPOSTAKODU</code></td><td>Legal representative: postal code</td><td>varchar (8)</td></tr>
+<tr><td><code>HSVSULKE</code></td><td>Legal representative: country</td><td>varchar (15)</td></tr>
+<tr><td><code>HSVSWEB</code></td><td>Legal representative: web address</td><td>varchar (60)</td></tr>
+<tr><td><code>HSVDMAHALLE</code></td><td>Preparer: neighborhood</td><td>varchar (50)</td></tr>
+<tr><td><code>HSVDSOKAK</code></td><td>Preparer: street</td><td>varchar (50)</td></tr>
+<tr><td><code>HSVDBINA_NUM</code></td><td>Preparer: building number</td><td>varchar (15)</td></tr>
+<tr><td><code>HSVDSEHIR</code></td><td>Preparer: city</td><td>varchar (15)</td></tr>
+<tr><td><code>HSVDPOSTAKODU</code></td><td>Preparer: postal code</td><td>varchar (8)</td></tr>
+<tr><td><code>HSVDULKE</code></td><td>Preparer: country</td><td>varchar (15)</td></tr>
+<tr><td><code>HSVDWEB</code></td><td>Preparer: web address</td><td>varchar (60)</td></tr>
+<tr><td><code>MKFAALIYET</code></td><td>Activity (NACE) code</td><td>varchar (100)</td></tr>
+<tr><td><code>MKHDONEMBAS</code></td><td>Start of the accounting period</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>MKHDONEMBIT</code></td><td>End of the accounting period</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>HSVSACIKLAMA</code></td><td>Legal representative: contract description</td><td>varchar (100)</td></tr>
+<tr><td><code>HSVSCESIDI</code></td><td>Legal representative: contract type</td><td>varchar (50)</td></tr>
+<tr><td><code>HSVSTARIHI</code></td><td>Legal representative: contract date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>HSVSNUMARASI</code></td><td>Legal representative: contract number</td><td>varchar (15)</td></tr>
+<tr><td><code>HSVSTEL</code></td><td>Legal representative: phone</td><td>TDBTELFAX (20)</td></tr>
+<tr><td><code>HSVSEPOSTA</code></td><td>Legal representative: e-mail</td><td>varchar (60)</td></tr>
+<tr><td><code>HSVDACIKLAMA</code></td><td>Preparer: contract description</td><td>varchar (100)</td></tr>
+<tr><td><code>HSVDCESIDI</code></td><td>Preparer: contract type</td><td>varchar (50)</td></tr>
+<tr><td><code>HSVDTARIHI</code></td><td>Preparer: contract date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>HSVDNUMARASI</code></td><td>Preparer: contract number</td><td>varchar (15)</td></tr>
+<tr><td><code>HSVDTEL</code></td><td>Preparer: phone</td><td>TDBTELFAX (20)</td></tr>
+<tr><td><code>HSVDEPOSTA</code></td><td>Preparer: e-mail</td><td>varchar (60)</td></tr>
+<tr><td><code>MFAXNO</code></td><td>Fax number of the taxpayer</td><td>TDBTELFAX (20)</td></tr>
+<tr><td><code>DMTFAXNO</code></td><td>Fax number of the non-resident taxpayer&#x27;s representative</td><td>TDBTELFAX (20)</td></tr>
+<tr><td><code>HFAXNO</code></td><td>Fax number of the legal representative</td><td>TDBTELFAX (20)</td></tr>
+<tr><td><code>OFAXNO</code></td><td>Fax number of the approver</td><td>TDBTELFAX (20)</td></tr>
+<tr><td><code>GFAXNO</code></td><td>Fax number of the sender</td><td>TDBTELFAX (20)</td></tr>
+<tr><td><code>YMMFAXNO</code></td><td>Fax number of the sworn-in accountant (YMM)</td><td>TDBTELFAX (20)</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>EDEFTERSUBE_KODU</code></td><td>E-ledger branch code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>EDEFTERSUBEUNVAN</code></td><td>E-ledger branch title</td><td>varchar (150)</td></tr>
+<tr><td><code>CURRENCYCODE</code></td><td>Currency</td><td>varchar (3)</td></tr>
+<tr><td><code>ALISFATDOVKUR</code></td><td>Exchange rate source for purchase invoices</td><td>varchar (100)</td></tr>
+<tr><td><code>SATISFATDOVKUR</code></td><td>Exchange rate source for sales invoices</td><td>varchar (100)</td></tr>
+<tr><td><code>DIGERDOVKUR</code></td><td>Exchange rate source for other slips</td><td>varchar (100)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/08-muhasebe.md#tblbformmas">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLBFORMMAS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLCRMPARAM table: CRM module parameters | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLCRMPARAM: CRM module parameters. Descriptions and types of its 88 fields: ISLETME_KODU, MALIYILBASTAR, MALIYILBITTAR, MALIYILBASMI, DOVIZTAKIBI, IADEKONTROL.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLCRMPARAM.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLCRMPARAM.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLCRMPARAM.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLCRMPARAM", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLCRMPARAM.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m18">CRM</a></nav>
+<h1><code>TBLCRMPARAM</code> table</h1>
+<p>CRM module parameters. Part of the CRM module in the Logo Netsis database.</p>
+<p>Primary key: <code>ISLETME_KODU</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ISLETME_KODU</code></td><td>Enterprise code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>MALIYILBASTAR</code></td><td>Fiscal year start date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>MALIYILBITTAR</code></td><td>Fiscal year end date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>MALIYILBASMI</code></td><td>Take the fiscal year name from the start year</td><td>char (1)</td></tr>
+<tr><td><code>DOVIZTAKIBI</code></td><td>Foreign currency tracking</td><td>char (1)</td></tr>
+<tr><td><code>IADEKONTROL</code></td><td>Whether return delivery notes and invoices are included</td><td>char (1)</td></tr>
+<tr><td><code>HARSATORGTAK</code></td><td>External sales organization tracking</td><td>char (1)</td></tr>
+<tr><td><code>KOTASISTEMI</code></td><td>Apply the quota system</td><td>char (1)</td></tr>
+<tr><td><code>FATUEKSAHA</code></td><td>Extra field that holds the invoice link</td><td>varchar (45)</td></tr>
+<tr><td><code>ADAYGRUPBILPAY</code></td><td>Group information sharing on leads</td><td>char (1)</td></tr>
+<tr><td><code>ADAYKULBAZGIZ</code></td><td>User-based privacy on leads</td><td>char (1)</td></tr>
+<tr><td><code>ADAYGIZONDEGER</code></td><td>Default lead privacy</td><td>char (1)</td></tr>
+<tr><td><code>ADAYKAYDUZTIPONDEGER</code></td><td>Default lead modification type</td><td>char (1)</td></tr>
+<tr><td><code>FIRSATGRUPBILPAY</code></td><td>Group information sharing on opportunities</td><td>char (1)</td></tr>
+<tr><td><code>FIRSATKULBAZGIZ</code></td><td>User-based privacy on opportunities</td><td>char (1)</td></tr>
+<tr><td><code>FIRSATGIZONDEGER</code></td><td>Default opportunity privacy</td><td>char (1)</td></tr>
+<tr><td><code>FIRSATKAYDUZTIPONDEGER</code></td><td>Default opportunity modification type</td><td>char (1)</td></tr>
+<tr><td><code>AKTGRUPBILPAY</code></td><td>Group information sharing on activities</td><td>char (1)</td></tr>
+<tr><td><code>AKTKULBAZGIZ</code></td><td>User-based privacy on activities</td><td>char (1)</td></tr>
+<tr><td><code>AKTGIZONDEGER</code></td><td>Default activity privacy</td><td>char (1)</td></tr>
+<tr><td><code>AKTKAYDUZTIPONDEGER</code></td><td>Default activity modification type</td><td>char (1)</td></tr>
+<tr><td><code>OTOSIP</code></td><td>Create orders automatically</td><td>char (1)</td></tr>
+<tr><td><code>ADAYOTOFIYAT</code></td><td>Fill in prices automatically on leads</td><td>char (1)</td></tr>
+<tr><td><code>FIRSATOTOFIYAT</code></td><td>Fill in prices automatically on opportunities</td><td>char (1)</td></tr>
+<tr><td><code>SIPOTOFIYAT</code></td><td>Fill in prices automatically on orders</td><td>char (1)</td></tr>
+<tr><td><code>TEKSEVHEDEF</code></td><td>Single-level target entry</td><td>char (1)</td></tr>
+<tr><td><code>ADAYKAPATMAGUN</code></td><td>Days to close a lead</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>ADAYSATASAMAKOD</code></td><td>Default sales stage for new leads</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>ADAYOLASILIK</code></td><td>Lead probability</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>FIRSATKAPATMAGUN</code></td><td>Days to close an opportunity</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>FIRSATSATASAMAKOD</code></td><td>Default sales stage for new opportunities</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>FIRSATOLASILIK</code></td><td>Opportunity probability</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>AKTKAPATMAGUN</code></td><td>Default number of days between start and end on activity notes</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>OTOFIRSAT</code></td><td>Convert leads to opportunities automatically</td><td>char (1)</td></tr>
+<tr><td><code>ADAYFIRSATAYRIEKIP</code></td><td>Separate team when a lead becomes an opportunity</td><td>char (1)</td></tr>
+<tr><td><code>HEDEFORAN1</code></td><td>Target rate of month 1</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>HEDEFORAN2</code></td><td>Target rate of month 2</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>HEDEFORAN3</code></td><td>Target rate of month 3</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>HEDEFORAN4</code></td><td>Target rate of month 4</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>HEDEFORAN5</code></td><td>Target rate of month 5</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>HEDEFORAN6</code></td><td>Target rate of month 6</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>HEDEFORAN7</code></td><td>Target rate of month 7</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>HEDEFORAN8</code></td><td>Target rate of month 8</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>HEDEFORAN9</code></td><td>Target rate of month 9</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>HEDEFORAN10</code></td><td>Target rate of month 10</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>HEDEFORAN11</code></td><td>Target rate of month 11</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>HEDEFORAN12</code></td><td>Target rate of month 12</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>User who created the record</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Record creation date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Last modified by</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Last modification date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>STOKKISIT</code></td><td>Stock constraint</td><td>text (16)</td></tr>
+<tr><td><code>ADAYINC</code></td><td>Lead series start</td><td>varchar (15)</td></tr>
+<tr><td><code>FIRSINC</code></td><td>Opportunity series start</td><td>varchar (15)</td></tr>
+<tr><td><code>SATINC</code></td><td>Sales activity series start</td><td>varchar (15)</td></tr>
+<tr><td><code>PAZINC</code></td><td>Marketing activity series start</td><td>varchar (15)</td></tr>
+<tr><td><code>DOVIZTIPI</code></td><td>Currency type</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>DOVIZ_CEVRIM</code></td><td>Currency conversion setting</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>CARINCSAHATAN</code></td><td>Assign account codes consecutively</td><td>char (1)</td></tr>
+<tr><td><code>CARINC</code></td><td>Account code series start</td><td>varchar (15)</td></tr>
+<tr><td><code>SKYDURUMONDEGER</code></td><td>Default complaint status</td><td>TDBGRUPKOD (8)</td></tr>
+<tr><td><code>SKYCEVAPSUREGUN</code></td><td>Complaint response time (days)</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>SKYKODSERIVAR</code></td><td>Whether complaint codes are consecutive</td><td>char (1)</td></tr>
+<tr><td><code>SKYSERI</code></td><td>Complaint code series start</td><td>varchar (15)</td></tr>
+<tr><td><code>SKYAKTSERIVAR</code></td><td>Whether complaint activity codes are consecutive</td><td>char (1)</td></tr>
+<tr><td><code>SKYAKTSERI</code></td><td>Complaint activity code series start</td><td>varchar (15)</td></tr>
+<tr><td><code>SKYAKTTIPIONDEGER</code></td><td>Default complaint activity type</td><td>TDBGRUPKOD (8)</td></tr>
+<tr><td><code>GUNUGECMISACIKSKYCOLOR</code></td><td>Color of overdue open complaints</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>GUNUGECMEMISACIKSKYCOLOR</code></td><td>Color of open complaints that are not overdue</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>TOPACIKSKYCOLOR</code></td><td>Color of total open complaints</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>GUNUGECMISKAPALISKYCOLOR</code></td><td>Color of overdue closed complaints</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>GUNUGECMEMISKAPALISKYCOLOR</code></td><td>Color of closed complaints that are not overdue</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>TOPKAPALISKYCOLOR</code></td><td>Color of total closed complaints</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>GUNUGECMISSKYCOLOR</code></td><td>Color of overdue complaints</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>GUNUGECMEMISSKYCOLOR</code></td><td>Color of complaints that are not overdue</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>TOPSKYCOLOR</code></td><td>Color of total complaints</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>C_YEDEK1</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK2</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK3</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK4</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>I_YEDEK5</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>I_YEDEK6</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>F_YEDEK7</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK8</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>D_YEDEK9</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK10</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>V_YEDEK11</code></td><td>Reserved field</td><td>varchar (50)</td></tr>
+<tr><td><code>V_YEDEK12</code></td><td>Reserved field</td><td>varchar (50)</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
+<tr><td><code>TBLCRMPARAM_PKEY</code></td><td>ISLETME_KODU (unique)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/19-crm.md#tblcrmparam">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLCRMPARAM.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

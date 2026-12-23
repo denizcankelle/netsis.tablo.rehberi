@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLSTOKPH table: Stock balances per warehouse (updated by the system) | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLSTOKPH: Stock balances per warehouse (updated by the system). Descriptions and types of its 33 fields: SUBE_KODU, STOK_KODU, DEPO_KODU, PROMOSYON_KODU, CEVRIM, KILIT.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLSTOKPH.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLSTOKPH.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLSTOKPH.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLSTOKPH", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLSTOKPH.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m2">Stock</a></nav>
+<h1><code>TBLSTOKPH</code> table</h1>
+<p>Stock balances per warehouse (updated by the system). Part of the Stock module in the Logo Netsis database.</p>
+<p>Primary key: <code>STOK_KODU</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>STOK_KODU</code></td><td>Stock code</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>DEPO_KODU</code></td><td>Warehouse code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>PROMOSYON_KODU</code></td><td>Promotion code</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>CEVRIM</code></td><td>Unit conversion value</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KILIT</code></td><td>Lock information</td><td>char (1)</td></tr>
+<tr><td><code>KONTROL</code></td><td>Check information</td><td>char (1)</td></tr>
+<tr><td><code>TOP_GIRIS_MIK</code></td><td>Total receipt quantity</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>TOP_GIRIS_TUT</code></td><td>Total receipt amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>TOP_CIKIS_MIK</code></td><td>Total issue quantity</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>TOP_CIKIS_TUT</code></td><td>Total issue amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SON_GIR_BR_FIAT</code></td><td>Gross price of the last receipt</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SON_GIR_NET_FIAT</code></td><td>Net price of the last receipt</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>MALIYET_TUT</code></td><td>Cost amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>STOK_DAGITIM</code></td><td>Quantity allocated from stock</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>MUS_TOP_SIPARIS</code></td><td>Total sales orders</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>MUS_TOP_TESLIM</code></td><td>Order quantity delivered to customers</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SAT_TOP_TESLIM</code></td><td>Order quantity received from vendors</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SAT_TOP_SIPARIS</code></td><td>Total purchase orders</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YOLMIK</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YAPKOD</code></td><td>Flexible configuration code</td><td>varchar (15)</td></tr>
+<tr><td><code>S_YEDEK1</code></td><td>Reserved field</td><td>varchar (8)</td></tr>
+<tr><td><code>S_YEDEK2</code></td><td>Reserved field</td><td>varchar (8)</td></tr>
+<tr><td><code>F_YEDEK1</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK2</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK3</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK4</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>C_YEDEK1</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK2</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>B_YEDEK1</code></td><td>Reserved field</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>I_YEDEK1</code></td><td>Reserved field</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>L_YEDEK1</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>D_YEDEK1</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
+<tr><td><code>TBLSTOKPH_IDX_YAPKOD1</code></td><td>YAPKOD, STOK_KODU, SUBE_KODU, DEPO_KODU</td></tr>
+<tr><td><code>TBLSTOKPH_IND_1</code></td><td>SUBE_KODU, STOK_KODU, DEPO_KODU, YAPKOD, CEVRIM</td></tr>
+<tr><td><code>TBLSTOKPH_IND_2</code></td><td>SUBE_KODU, STOK_KODU, DEPO_KODU</td></tr>
+<tr><td><code>TBLSTOKPH_IND_3</code></td><td>STOK_KODU</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/03-stok.md#tblstokph">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLSTOKPH.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

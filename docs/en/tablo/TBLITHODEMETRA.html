@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLITHODEMETRA table: Import payments | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLITHODEMETRA: Import payments. Descriptions and types of its 44 fields: INCKEYNO, DOSYANO, ODEMETIP, ODEME_ACIKLAMA, ODEME_TARIH, TRASFER_TARIH.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLITHODEMETRA.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLITHODEMETRA.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLITHODEMETRA.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLITHODEMETRA", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLITHODEMETRA.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m30">Foreign Trade</a></nav>
+<h1><code>TBLITHODEMETRA</code> table</h1>
+<p>Import payments. Part of the Foreign Trade module in the Logo Netsis database.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>INCKEYNO</code></td><td>Auto-increment record number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>DOSYANO</code></td><td>File number</td><td>TDBBELGENO (15)</td></tr>
+<tr><td><code>ODEMETIP</code></td><td>Payment type</td><td>varchar (20)</td></tr>
+<tr><td><code>ODEME_ACIKLAMA</code></td><td>Payment description</td><td>varchar (255)</td></tr>
+<tr><td><code>ODEME_TARIH</code></td><td>Payment date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>TRASFER_TARIH</code></td><td>Transfer date †</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DOVTIP</code></td><td>Currency type</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>TUTAR</code></td><td>Amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>MUH_BANKA</code></td><td>Correspondent bank</td><td>varchar (50)</td></tr>
+<tr><td><code>BANKA_KODU</code></td><td>G/L account code of the bank</td><td>varchar (15)</td></tr>
+<tr><td><code>HESAP_KODU</code></td><td>G/L account code</td><td>varchar (50)</td></tr>
+<tr><td><code>REFERANS_NO</code></td><td>Reference number</td><td>varchar (50)</td></tr>
+<tr><td><code>AKREDETIF_NO</code></td><td>Letter of credit number</td><td>varchar (50)</td></tr>
+<tr><td><code>ACILIS_TUTAR</code></td><td>Opening amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>AMIR_BANKA</code></td><td>Issuing bank</td><td>varchar (50)</td></tr>
+<tr><td><code>TEYIT_BANKA</code></td><td>Confirming bank</td><td>varchar (50)</td></tr>
+<tr><td><code>ISKONTO_BANKA</code></td><td>Discounting bank</td><td>varchar (50)</td></tr>
+<tr><td><code>BAS_TARIH</code></td><td>Opening date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>BIT_TARIH</code></td><td>End date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>SONYUKLEMETARIH</code></td><td>Latest loading date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>TEYITLI</code></td><td>Whether it is confirmed (E: yes)</td><td>char (1)</td></tr>
+<tr><td><code>KIRDIRMALI</code></td><td>Whether it is discounted</td><td>char (1)</td></tr>
+<tr><td><code>ACIKLAMA1</code></td><td>Description 1</td><td>varchar (255)</td></tr>
+<tr><td><code>ACIKLAMA2</code></td><td>Description 2</td><td>varchar (255)</td></tr>
+<tr><td><code>ACIKLAMA3</code></td><td>Description 3</td><td>varchar (255)</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>User who created the record</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Record creation date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Last modified by</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Last modification date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>C_YEDEK1</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK2</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>D_YEDEK1</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK2</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK3</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK4</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK5</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK6</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>F_YEDEK1</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK2</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>I_YEDEK1</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>I_YEDEK2</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>S_YEDEK1</code></td><td>Reserved field</td><td>varchar (50)</td></tr>
+<tr><td><code>S_YEDEK2</code></td><td>Reserved field</td><td>varchar (50)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/31-dis-ticaret.md#tblithodemetra">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLITHODEMETRA.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

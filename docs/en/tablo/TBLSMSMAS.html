@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLSMSMAS table: Headers of sent SMS messages | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLSMSMAS: Headers of sent SMS messages. Descriptions and types of its 23 fields: INCKEYNO, SUBE_KODU, NETSESSIONID, GONDEREN, GONDERILECEKTARIH, SONTARIH.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLSMSMAS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLSMSMAS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLSMSMAS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLSMSMAS", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLSMSMAS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m14">Utilities</a></nav>
+<h1><code>TBLSMSMAS</code> table</h1>
+<p>Headers of sent SMS messages. Part of the Utilities module in the Logo Netsis database.</p>
+<p>Primary key: <code>INCKEYNO</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>INCKEYNO</code></td><td>Auto-increment record number</td><td>int (4)</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>NETSESSIONID</code></td><td>Session ID</td><td>varchar (35)</td></tr>
+<tr><td><code>GONDEREN</code></td><td>Sender</td><td>varchar (20)</td></tr>
+<tr><td><code>GONDERILECEKTARIH</code></td><td>Date to be sent</td><td>datetime (8)</td></tr>
+<tr><td><code>SONTARIH</code></td><td>Last date on which sending the SMS is attempted</td><td>datetime (8)</td></tr>
+<tr><td><code>DURUM</code></td><td>Status</td><td>tinyint (1)</td></tr>
+<tr><td><code>GONDERILDIGITARIH</code></td><td>Date and time the SMS was sent</td><td>datetime (8)</td></tr>
+<tr><td><code>REFERANS</code></td><td>Reference</td><td>varchar (200)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>User who created the record</td><td>varchar (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Record creation date</td><td>datetime (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Last modified by</td><td>varchar (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Last modification date</td><td>datetime (8)</td></tr>
+<tr><td><code>YEDEK1</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK2</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK3</code></td><td>Reserved field</td><td>int (4)</td></tr>
+<tr><td><code>YEDEK4</code></td><td>Reserved field</td><td>int (4)</td></tr>
+<tr><td><code>YEDEK5</code></td><td>Reserved field</td><td>float (8)</td></tr>
+<tr><td><code>YEDEK6</code></td><td>Reserved field</td><td>float (8)</td></tr>
+<tr><td><code>YEDEK7</code></td><td>Reserved field</td><td>datetime (8)</td></tr>
+<tr><td><code>YEDEK8</code></td><td>Reserved field</td><td>datetime (8)</td></tr>
+<tr><td><code>YEDEK9</code></td><td>Reserved field</td><td>varchar (50)</td></tr>
+<tr><td><code>YEDEK10</code></td><td>Reserved field</td><td>varchar (50)</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
+<tr><td><code>TBLSMSMAS_PKEY</code></td><td>INCKEYNO (unique)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/15-yardimci-programlar.md#tblsmsmas">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLSMSMAS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

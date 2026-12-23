@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLSIPDETAY table: Detailed order analysis | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLSIPDETAY: Detailed order analysis. Descriptions and types of its 31 fields: SUBE_KODU, STOK_KODU, CARI_KOD, SIPNO, SIPTAR, TESTAR.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLSIPDETAY.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLSIPDETAY.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLSIPDETAY.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLSIPDETAY", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLSIPDETAY.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m13">Reports</a></nav>
+<h1><code>TBLSIPDETAY</code> table</h1>
+<p>Detailed order analysis. Part of the Reports module in the Logo Netsis database.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>STOK_KODU</code></td><td>Stock code</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>CARI_KOD</code></td><td>Account code</td><td>TDBCARIKOD (15)</td></tr>
+<tr><td><code>SIPNO</code></td><td>Order number</td><td>TDBBELGENO (15)</td></tr>
+<tr><td><code>SIPTAR</code></td><td>Order date †</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>TESTAR</code></td><td>Delivery date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>SIPMIK</code></td><td>Order quantity †</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>FIAT</code></td><td>Price †</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>TESMIK</code></td><td>Delivery quantity</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SIPTIPI</code></td><td>Order type †</td><td>char (1)</td></tr>
+<tr><td><code>BAGTIPI</code></td><td>Link type †</td><td>char (1)</td></tr>
+<tr><td><code>IKINCIMIK</code></td><td>Second quantity</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SIPACIK</code></td><td>Order description †</td><td>varchar (20)</td></tr>
+<tr><td><code>TESISIM</code></td><td>Delivery account name</td><td>varchar (21)</td></tr>
+<tr><td><code>TESKOD</code></td><td>Delivery account code</td><td>TDBCARIKOD (15)</td></tr>
+<tr><td><code>NFIAT</code></td><td>Net price</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KOD1</code></td><td>Code 1</td><td>char (1)</td></tr>
+<tr><td><code>KOD2</code></td><td>Code 2</td><td>char (1)</td></tr>
+<tr><td><code>DOVTIP</code></td><td>Currency type</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>DOVFIAT</code></td><td>Foreign currency price †</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>DEPOKODU</code></td><td>Warehouse code †</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>YAPKOD</code></td><td>Flexible configuration code</td><td>varchar (15)</td></tr>
+<tr><td><code>S_YEDEK1</code></td><td>Reserved field</td><td>varchar (15)</td></tr>
+<tr><td><code>S_YEDEK2</code></td><td>Reserved field</td><td>varchar (25)</td></tr>
+<tr><td><code>F_YEDEK1</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK2</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK3</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK4</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK5</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK6</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>D_YEDEK10</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
+<tr><td><code>TBLSIPDETAY_IND_1</code></td><td>SIPNO</td></tr>
+<tr><td><code>TBLSIPDETAY_IND_2</code></td><td>SUBE_KODU</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/14-rapor.md#tblsipdetay">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLSIPDETAY.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

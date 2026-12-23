@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLTERAZIPARAM table: Scale parameters | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLTERAZIPARAM: Scale parameters. Descriptions and types of its 29 fields: TERAZITIPI, SUBE_KODU, STFILENAME, TERAZIPATHGID, TERAZIPATHGEL, UPTDBDATETIMEKODU.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLTERAZIPARAM.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLTERAZIPARAM.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLTERAZIPARAM.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLTERAZIPARAM", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLTERAZIPARAM.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m15">POS</a></nav>
+<h1><code>TBLTERAZIPARAM</code> table</h1>
+<p>Scale parameters. Part of the POS module in the Logo Netsis database.</p>
+<p>Primary key: <code>TERAZITIPI, SUBE_KODU</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>TERAZITIPI</code></td><td>Scale type</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>STFILENAME</code></td><td>Stock file name</td><td>varchar (30)</td></tr>
+<tr><td><code>TERAZIPATHGID</code></td><td>Directory of files sent to the scale</td><td>varchar (60)</td></tr>
+<tr><td><code>TERAZIPATHGEL</code></td><td>Not used</td><td>varchar (60)</td></tr>
+<tr><td><code>UPTDBDATETIMEKODU</code></td><td>Not used</td><td>char (1)</td></tr>
+<tr><td><code>SATFIYTUR</code></td><td>Sales price to send</td><td>char (1)</td></tr>
+<tr><td><code>DEPARTMAN</code></td><td>Field of the stock card that holds the department number</td><td>char (1)</td></tr>
+<tr><td><code>STKODBARKOD</code></td><td>Stock code/barcode selection</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK1</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK2</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK3</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK4</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK5</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK6</code></td><td>Reserved field</td><td>varchar (100)</td></tr>
+<tr><td><code>YEDEK7</code></td><td>Reserved field</td><td>varchar (100)</td></tr>
+<tr><td><code>YEDEK8</code></td><td>Reserved field</td><td>varchar (100)</td></tr>
+<tr><td><code>YEDEK9</code></td><td>Reserved field</td><td>varchar (100)</td></tr>
+<tr><td><code>YEDEK10</code></td><td>Reserved field</td><td>varchar (100)</td></tr>
+<tr><td><code>YEDEK11</code></td><td>Reserved field</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>YEDEK12</code></td><td>Reserved field</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>YEDEK13</code></td><td>Reserved field</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>YEDEK14</code></td><td>Reserved field</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>YEDEK15</code></td><td>Reserved field</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>YEDEK16</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YEDEK17</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YEDEK18</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YEDEK19</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YEDEK20</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
+<tr><td><code>TBLTERAZIPARAM_PKEY</code></td><td>SUBE_KODU, TERAZITIPI (unique)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/16-pos.md#tblteraziparam">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLTERAZIPARAM.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

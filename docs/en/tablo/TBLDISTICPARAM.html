@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLDISTICPARAM table: Foreign trade parameters | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLDISTICPARAM: Foreign trade parameters. Descriptions and types of its 31 fields: DIS_TIC_TIPI, MASRAF_DEKONT_SERI, FAK_DEKONT_SERI, DOSYANO_PREFIX, EK_MALIYET, FOBTOCIF_ALGORITHM.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLDISTICPARAM.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLDISTICPARAM.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLDISTICPARAM.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLDISTICPARAM", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLDISTICPARAM.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m30">Foreign Trade</a></nav>
+<h1><code>TBLDISTICPARAM</code> table</h1>
+<p>Foreign trade parameters. Part of the Foreign Trade module in the Logo Netsis database.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>DIS_TIC_TIPI</code></td><td>Foreign trade type (0 export, 1 import)</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>MASRAF_DEKONT_SERI</code></td><td>Expense voucher series</td><td>varchar (2)</td></tr>
+<tr><td><code>FAK_DEKONT_SERI</code></td><td>Factoring voucher series</td><td>varchar (2)</td></tr>
+<tr><td><code>DOSYANO_PREFIX</code></td><td>File number prefix</td><td>varchar (10)</td></tr>
+<tr><td><code>EK_MALIYET</code></td><td>Additional cost †</td><td>varchar (1)</td></tr>
+<tr><td><code>FOBTOCIF_ALGORITHM</code></td><td>Calculation method from FOB to CIF †</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>FOBTOCIF_TIPI</code></td><td>Calculation type from FOB to CIF †</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>CIFTOFOB_ALGORITHM</code></td><td>Calculation method from CIF to FOB †</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>CIFTOFOB_TIPI</code></td><td>Calculation type from CIF to FOB †</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>FAKTORINGVARMI</code></td><td>Whether factoring is used (E: yes)</td><td>varchar (1)</td></tr>
+<tr><td><code>NAVMUH</code></td><td>Freight account code</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>SIGMUH</code></td><td>Insurance account code</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>IHRBASLANGICMODUL</code></td><td>Starting document of the export</td><td>char (1)</td></tr>
+<tr><td><code>PRINTFOLDER</code></td><td>Output directory †</td><td>varchar (50)</td></tr>
+<tr><td><code>CEKITOIRS</code></td><td>Create a delivery note from the packing list</td><td>char (1)</td></tr>
+<tr><td><code>IPTALOG</code></td><td>Log canceled documents</td><td>char (1)</td></tr>
+<tr><td><code>SEVKNOKONTROL</code></td><td>Whether delivery notes are created by shipping control number (E: yes)</td><td>char (1)</td></tr>
+<tr><td><code>HACIMKALEMTIP</code></td><td>Field of the volume check</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>CEKILISTHACIMKONTROL</code></td><td>Check the volume on the packing list</td><td>char (1)</td></tr>
+<tr><td><code>SIPCEKILIST</code></td><td>Create a preliminary packing list from the order</td><td>char (1)</td></tr>
+<tr><td><code>DOVIZ_TAKIP_HANGISI</code></td><td>Currency type tracked</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>DIIBBAKIYEKONT</code></td><td>Whether the DIIB balance is checked (E: yes)</td><td>char (1)</td></tr>
+<tr><td><code>CEKILIST2IRSIPMAKEKUMULE</code></td><td>Create documents from the packing list cumulatively</td><td>char (1)</td></tr>
+<tr><td><code>MASRAFKUMULE</code></td><td>Accumulate the expense vouchers</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK1</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK2</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK3</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK4</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK5</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK6</code></td><td>Reserved field</td><td>char (1)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/31-dis-ticaret.md#tbldisticparam">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLDISTICPARAM.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

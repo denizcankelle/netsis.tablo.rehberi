@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLBNKKSTMAS table: Bank deduction definitions | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLBNKKSTMAS: Bank deduction definitions. Descriptions and types of its 24 fields: INCKEYNO, KSTKODU, ACIKLAMA, KSTORANI, KSTZAMANI, KSTTIPINCKEYNO.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLBNKKSTMAS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLBNKKSTMAS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLBNKKSTMAS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLBNKKSTMAS", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLBNKKSTMAS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m8">Bank</a></nav>
+<h1><code>TBLBNKKSTMAS</code> table</h1>
+<p>Bank deduction definitions. Part of the Bank module in the Logo Netsis database.</p>
+<p>Primary key: <code>INCKEYNO</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>INCKEYNO</code></td><td>Auto-increment record number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>KSTKODU</code></td><td>Deduction code</td><td>TDBBELGENO (15)</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Description</td><td>varchar (50)</td></tr>
+<tr><td><code>KSTORANI</code></td><td>Deduction rate</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KSTZAMANI</code></td><td>Deduction time</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>KSTTIPINCKEYNO</code></td><td>Record number of the deduction type</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>MASRAFMUHKODU</code></td><td>Expense account</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>TAHAKKUKMUHKODU</code></td><td>Accrual account</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>NETBANKAKODU</code></td><td>Bank code</td><td>varchar (10)</td></tr>
+<tr><td><code>KSTSIRA</code></td><td>Deduction order</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>User who created the record</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Record creation date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Last modified by</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Last modification date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>C_YEDEK1</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK2</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>I_YEDEK1</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>I_YEDEK2</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>F_YEDEK1</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK2</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>D_YEDEK1</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK2</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>V_YEDEK1</code></td><td>Reserved field</td><td>varchar (50)</td></tr>
+<tr><td><code>V_YEDEK2</code></td><td>Reserved field</td><td>varchar (50)</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
+<tr><td><code>TBLBNKKSTMAS_IND_1</code></td><td>KSTKODU (unique)</td></tr>
+<tr><td><code>TBLBNKKSTMAS_IND_2</code></td><td>ACIKLAMA</td></tr>
+<tr><td><code>TBLBNKKSTMAS_IND_3</code></td><td>KSTSIRA</td></tr>
+<tr><td><code>TBLBNKKSTMAS_PKEY</code></td><td>INCKEYNO (unique)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/09-banka.md#tblbnkkstmas">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLBNKKSTMAS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLEFATMAS table: E-invoice header information | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLEFATMAS: E-invoice header information. Descriptions and types of its 64 fields: INCKEYNO, EFATINCKEYNO, FATIRS_NO, CARIKOD, FTIRSIP, CARI_ISIM.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLEFATMAS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLEFATMAS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLEFATMAS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLEFATMAS", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLEFATMAS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m3">Invoices and Orders</a></nav>
+<h1><code>TBLEFATMAS</code> table</h1>
+<p>E-invoice header information. Part of the Invoices and Orders module in the Logo Netsis database.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>INCKEYNO</code></td><td>Auto-increment record number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>EFATINCKEYNO</code></td><td>Linked e-invoice record</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>FATIRS_NO</code></td><td>Document number</td><td>varchar (17)</td></tr>
+<tr><td><code>CARIKOD</code></td><td>Account code</td><td>varchar (15)</td></tr>
+<tr><td><code>FTIRSIP</code></td><td>Document type (1 sales inv., 2 purchase inv., 3 sales del. note, 4 purchase del. note, 6 sales order, 7 purchase order)</td><td>char (1)</td></tr>
+<tr><td><code>CARI_ISIM</code></td><td>Account name / title</td><td>varchar (100)</td></tr>
+<tr><td><code>TARIH</code></td><td>Transaction date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DOVIZTIP</code></td><td>Currency type</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>DOVIZTUTAR</code></td><td>Foreign currency amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>GENELTOPLAM</code></td><td>Document grand total</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>BRUTTUTAR</code></td><td>Gross amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>DOVIZBRUTTUTAR</code></td><td>Foreign currency gross amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KDV</code></td><td>KDV</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>DOVIZKDV</code></td><td>Foreign currency VAT amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>OTV</code></td><td>Special consumption tax (OTV) amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>DOVIZOTV</code></td><td>Foreign currency special consumption tax amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KDV1O</code></td><td>VAT rate 1</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KDV1T</code></td><td>VAT amount 1</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KDV2O</code></td><td>VAT rate 2</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KDV2T</code></td><td>VAT amount 2</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KDV3O</code></td><td>VAT rate 3</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KDV3T</code></td><td>VAT amount 3</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KDV4O</code></td><td>VAT rate 4</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KDV4T</code></td><td>VAT amount 4</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KDV5O</code></td><td>VAT rate 5</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KDV5T</code></td><td>VAT amount 5</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KDV6O</code></td><td>VAT rate 6</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KDV6T</code></td><td>VAT amount 6</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KDV7O</code></td><td>VAT rate 7</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KDV7T</code></td><td>VAT amount 7</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>CARI_VERGINUMARASI</code></td><td>Tax number of the account</td><td>varchar (15)</td></tr>
+<tr><td><code>CARI_TCKIMLIKNO</code></td><td>National ID number of the account</td><td>varchar (15)</td></tr>
+<tr><td><code>CARI_VERGIDAIRESI</code></td><td>Tax office of the account</td><td>varchar (50)</td></tr>
+<tr><td><code>CARI_ADRES</code></td><td>Address</td><td>varchar (100)</td></tr>
+<tr><td><code>CARI_ULKEKODU</code></td><td>Country code of the account</td><td>varchar (4)</td></tr>
+<tr><td><code>CARI_IL</code></td><td>City</td><td>varchar (50)</td></tr>
+<tr><td><code>CARI_ILCE</code></td><td>District</td><td>varchar (50)</td></tr>
+<tr><td><code>DURUM</code></td><td>Status</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>UUID</code></td><td>Unique number of the e-document (ETTN)</td><td>varchar (200)</td></tr>
+<tr><td><code>SENDERNAME</code></td><td>Sender title</td><td>varchar (200)</td></tr>
+<tr><td><code>SENDERVNO</code></td><td>Sender tax number</td><td>varchar (50)</td></tr>
+<tr><td><code>RESPONSECODE</code></td><td>Reply code</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>PROFILEID</code></td><td>E-invoice scenario (0 basic, 1 commercial)</td><td>tinyint (1)</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>SIPARISNO</code></td><td>Order number</td><td>varchar (50)</td></tr>
+<tr><td><code>SIPARIS_TARIH</code></td><td>Order date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>TIPI</code></td><td>Type</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>OTVTIP</code></td><td>Special consumption tax code</td><td>varchar (10)</td></tr>
+<tr><td><code>TAXEXEMPTIONREASON</code></td><td>Reason for VAT exemption</td><td>varchar (500)</td></tr>
+<tr><td><code>TAXEXEMPTIONREASONCODE</code></td><td>VAT exemption code</td><td>int (4)</td></tr>
+<tr><td><code>PAYMENTMEANSCODE</code></td><td>Payment method code</td><td>varchar (5)</td></tr>
+<tr><td><code>DLVTERMSID</code></td><td>Delivery terms code</td><td>varchar (5)</td></tr>
+<tr><td><code>YEDEK11</code></td><td>Reserved field</td><td>varchar (250)</td></tr>
+<tr><td><code>YEDEK12</code></td><td>Reserved field</td><td>varchar (250)</td></tr>
+<tr><td><code>C_YEDEK1</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK2</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>D_YEDEK1</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK2</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>F_YEDEK1</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK2</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>I_YEDEK1</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>I_YEDEK2</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>S_YEDEK1</code></td><td>Reserved field</td><td>varchar (50)</td></tr>
+<tr><td><code>S_YEDEK2</code></td><td>Reserved field</td><td>varchar (50)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/04-fatura-ve-siparis.md#tblefatmas">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLEFATMAS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

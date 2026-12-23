@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLEDEFTER table: E-ledger information | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLEDEFTER: E-ledger information. Descriptions and types of its 34 fields: INCKEYNO, SIRKET, ISLETME_KODU, SUBE_KODU, AY_KODU, YIL_KODU.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLEDEFTER.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLEDEFTER.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLEDEFTER.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLEDEFTER", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLEDEFTER.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m7">Accounting</a></nav>
+<h1><code>TBLEDEFTER</code> table</h1>
+<p>E-ledger information. Part of the Accounting module in the Logo Netsis database.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>INCKEYNO</code></td><td>Auto-increment record number</td><td>int (4)</td></tr>
+<tr><td><code>SIRKET</code></td><td>Company</td><td>varchar (30)</td></tr>
+<tr><td><code>ISLETME_KODU</code></td><td>Enterprise code</td><td>smallint (2)</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>smallint (2)</td></tr>
+<tr><td><code>AY_KODU</code></td><td>Month code</td><td>smallint (2)</td></tr>
+<tr><td><code>YIL_KODU</code></td><td>Year</td><td>smallint (2)</td></tr>
+<tr><td><code>TIP</code></td><td>Type</td><td>tinyint (1)</td></tr>
+<tr><td><code>DEFTERXML</code></td><td>Ledger XML</td><td>image (16)</td></tr>
+<tr><td><code>DEFTER_DOSYAADI</code></td><td>Ledger file name</td><td>varchar (250)</td></tr>
+<tr><td><code>BERATXML</code></td><td>Ledger certificate (berat) XML</td><td>image (16)</td></tr>
+<tr><td><code>BERAT_DOSYAADI</code></td><td>Ledger certificate (berat) file name</td><td>varchar (250)</td></tr>
+<tr><td><code>DURUM</code></td><td>Status</td><td>tinyint (1)</td></tr>
+<tr><td><code>PRGVERSION</code></td><td>Program version</td><td>varchar (30)</td></tr>
+<tr><td><code>KAYIT_LOGINNAME</code></td><td>Session that created the record</td><td>varchar (100)</td></tr>
+<tr><td><code>KAYIT_PCNAME</code></td><td>Computer that created the record</td><td>varchar (100)</td></tr>
+<tr><td><code>KAYIT_TARIHI</code></td><td>Record date</td><td>datetime (8)</td></tr>
+<tr><td><code>ONAY_TARIHI</code></td><td>Approval date</td><td>datetime (8)</td></tr>
+<tr><td><code>ONAY_LOGINNAME</code></td><td>Approving session</td><td>varchar (100)</td></tr>
+<tr><td><code>ONAY_PCNAME</code></td><td>Approving computer</td><td>varchar (100)</td></tr>
+<tr><td><code>S_YEDEK1</code></td><td>Reserved field</td><td>varchar (50)</td></tr>
+<tr><td><code>S_YEDEK2</code></td><td>Reserved field</td><td>varchar (1000)</td></tr>
+<tr><td><code>S_YEDEK3</code></td><td>Reserved field</td><td>varchar (50)</td></tr>
+<tr><td><code>F_YEDEK1</code></td><td>Reserved field</td><td>float (8)</td></tr>
+<tr><td><code>F_YEDEK2</code></td><td>Reserved field</td><td>float (8)</td></tr>
+<tr><td><code>F_YEDEK3</code></td><td>Reserved field</td><td>float (8)</td></tr>
+<tr><td><code>C_YEDEK1</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK2</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK3</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>I_YEDEK1</code></td><td>Reserved field</td><td>smallint (2)</td></tr>
+<tr><td><code>I_YEDEK2</code></td><td>Reserved field</td><td>smallint (2)</td></tr>
+<tr><td><code>I_YEDEK3</code></td><td>Reserved field</td><td>smallint (2)</td></tr>
+<tr><td><code>D_YEDEK1</code></td><td>Reserved field</td><td>datetime (8)</td></tr>
+<tr><td><code>D_YEDEK2</code></td><td>Reserved field</td><td>datetime (8)</td></tr>
+<tr><td><code>D_YEDEK3</code></td><td>Reserved field</td><td>datetime (8)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/08-muhasebe.md#tbledefter">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLEDEFTER.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

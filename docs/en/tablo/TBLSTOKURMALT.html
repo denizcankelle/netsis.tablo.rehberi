@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLSTOKURMALT table: Alternative materials | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLSTOKURMALT: Alternative materials. Descriptions and types of its 46 fields: OPR_BIL, OPNO, BILESENKODU, ALTKODU, MAMULKODU, PLANLAMA_ORANI.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLSTOKURMALT.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLSTOKURMALT.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLSTOKURMALT.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLSTOKURMALT", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLSTOKURMALT.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m9">Production</a></nav>
+<h1><code>TBLSTOKURMALT</code> table</h1>
+<p>Alternative materials. Part of the Production module in the Logo Netsis database.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>OPR_BIL</code></td><td>Operation/component distinction (O operation, B component)</td><td>char (1)</td></tr>
+<tr><td><code>OPNO</code></td><td>Operation number</td><td>varchar (8)</td></tr>
+<tr><td><code>BILESENKODU</code></td><td>Component code</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>ALTKODU</code></td><td>Alternative stock code</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>MAMULKODU</code></td><td>Finished product code</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>PLANLAMA_ORANI</code></td><td>Usage rate of this semi-finished product in production</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ONCELIK</code></td><td>Priority</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>MIKTAR_KAT_SABIT</code></td><td>Whether the quantity is a coefficient or fixed</td><td>char (1)</td></tr>
+<tr><td><code>MIKTAR</code></td><td>Quantity</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>FIREMIKTAR</code></td><td>Wastage quantity</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Description</td><td>TDBMEMO (16)</td></tr>
+<tr><td><code>OPMIK</code></td><td>Operation quantity</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ISTKODU</code></td><td>Work center code</td><td>varchar (5)</td></tr>
+<tr><td><code>SURE_KAT_SABIT</code></td><td>Whether the time is a coefficient or fixed</td><td>char (1)</td></tr>
+<tr><td><code>SETUPSURE</code></td><td>Setup time</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>URETSURE</code></td><td>Production time</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>GECISSURE</code></td><td>Move time</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>GECISMIK</code></td><td>Move quantity</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>MALIYET_KAT_SABIT</code></td><td>Whether the cost is a coefficient or fixed</td><td>char (1)</td></tr>
+<tr><td><code>ISCILIKMAL</code></td><td>Labor cost</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>DIGERMAL</code></td><td>Other cost</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>GENELMAL</code></td><td>Overhead cost</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>User who created the record</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Record creation date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Last modified by</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Last modification date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>MAMYAPKOD</code></td><td>Configuration code of the finished product</td><td>varchar (15)</td></tr>
+<tr><td><code>BILYAPKOD</code></td><td>Configuration code of the component</td><td>varchar (15)</td></tr>
+<tr><td><code>ALTYAPKOD</code></td><td>Configuration code of the alternative</td><td>varchar (15)</td></tr>
+<tr><td><code>INCKEYNO</code></td><td>Auto-increment record number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>C_YEDEK1</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK2</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>I_YEDEK3</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>I_YEDEK4</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>I_YEDEK5</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>I_YEDEK6</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>F_YEDEK7</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK8</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK9</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK10</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>D_YEDEK11</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK12</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK13</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK14</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>V_YEDEK15</code></td><td>Reserved field</td><td>varchar (20)</td></tr>
+<tr><td><code>V_YEDEK16</code></td><td>Reserved field</td><td>varchar (20)</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
+<tr><td><code>TBLSTOKURMALT_IND_1</code></td><td>BILESENKODU, ALTKODU, MAMULKODU, ONCELIK (unique)</td></tr>
+<tr><td><code>TBLSTOKURMALT_IND2</code></td><td>INCKEYNO (unique)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/10-uretim.md#tblstokurmalt">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLSTOKURMALT.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

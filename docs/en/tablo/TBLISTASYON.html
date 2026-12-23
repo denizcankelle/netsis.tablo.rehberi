@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLISTASYON table: Work centers | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLISTASYON: Work centers. Descriptions and types of its 37 fields: ISLETME_KODU, ISTKODU, ISTISIM, DEPARTMAN, ISCILIK_MAL, GENELURETIM_MAL.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLISTASYON.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLISTASYON.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLISTASYON.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLISTASYON", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLISTASYON.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m19">MRP</a></nav>
+<h1><code>TBLISTASYON</code> table</h1>
+<p>Work centers. Part of the MRP module in the Logo Netsis database.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ISLETME_KODU</code></td><td>Enterprise code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>ISTKODU</code></td><td>Work center code</td><td>varchar (5)</td></tr>
+<tr><td><code>ISTISIM</code></td><td>Work center name</td><td>varchar (50)</td></tr>
+<tr><td><code>DEPARTMAN</code></td><td>Department</td><td>varchar (15)</td></tr>
+<tr><td><code>ISCILIK_MAL</code></td><td>Labor cost</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>GENELURETIM_MAL</code></td><td>Manufacturing overhead cost</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SETUPSURE</code></td><td>Setup time</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>URETSURE</code></td><td>Production time</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>HEDEF_KUYRUK_SURE</code></td><td>Target queue time</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ORT_KUYRUK_SURE</code></td><td>Average queue time</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>MAX_KUYRUK_SURE</code></td><td>Maximum queue time</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>MAX_KUYRUK_IZNI</code></td><td>Maximum queue allowance</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>STD_VARDIYA1_ESZAMAN_OP</code></td><td>Standard concurrent operations of shift 1</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>MAX_VARDIYA1_ESZAMAN_OP</code></td><td>Maximum concurrent operations of shift 1</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>STD_VARDIYA2_ESZAMAN_OP</code></td><td>Standard concurrent operations of shift 2</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>MAX_VARDIYA2_ESZAMAN_OP</code></td><td>Maximum concurrent operations of shift 2</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>STD_VARDIYA3_ESZAMAN_OP</code></td><td>Standard concurrent operations of shift 3</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>MAX_VARDIYA3_ESZAMAN_OP</code></td><td>Maximum concurrent operations of shift 3</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>STD_VARDIYA4_ESZAMAN_OP</code></td><td>Standard concurrent operations of shift 4</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>MAX_VARDIYA4_ESZAMAN_OP</code></td><td>Maximum concurrent operations of shift 4</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>VARDIYA1BAS</code></td><td>Start time of shift 1</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>VARDIYA2BAS</code></td><td>Start time of shift 2</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>VARDIYA3BAS</code></td><td>Start time of shift 3</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>VARDIYA4BAS</code></td><td>Start time of shift 4</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>VARDIYA1SURE</code></td><td>Duration of shift 1</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>VARDIYA2SURE</code></td><td>Duration of shift 2</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>VARDIYA3SURE</code></td><td>Duration of shift 3</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>VARDIYA4SURE</code></td><td>Duration of shift 4</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>FASONMU</code></td><td>Whether it is subcontracted</td><td>char (1)</td></tr>
+<tr><td><code>KAPASITE</code></td><td>Capacity</td><td>char (1)</td></tr>
+<tr><td><code>ZAMANSKALASI</code></td><td>Time scale</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>MAKINEDETAYLI</code></td><td>Whether it is detailed by machine</td><td>char (1)</td></tr>
+<tr><td><code>CARI_KOD</code></td><td>Account code</td><td>TDBCARIKOD (15)</td></tr>
+<tr><td><code>MAKINE_SECIM_ONCELIGI</code></td><td>Machine selection priority</td><td>char (1)</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Description</td><td>TDBMEMO (16)</td></tr>
+<tr><td><code>AKISTIPLI</code></td><td>Whether it is a flow-type work center</td><td>char (1)</td></tr>
+<tr><td><code>AKISTIPLIILKMAKINE_ID</code></td><td>First machine of the flow-type work center</td><td>TDBINTEGER (4)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/20-mrp.md#tblistasyon">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLISTASYON.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

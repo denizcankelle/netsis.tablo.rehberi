@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLEFATKALEM table: E-invoice lines | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLEFATKALEM: E-invoice lines. Descriptions and types of its 42 fields: EFATMASINC, STOK_KODU, STOK_ADI, STRA_BF, STRA_DOVTIP, STRA_GCMIK.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLEFATKALEM.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLEFATKALEM.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLEFATKALEM.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLEFATKALEM", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLEFATKALEM.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m3">Invoices and Orders</a></nav>
+<h1><code>TBLEFATKALEM</code> table</h1>
+<p>E-invoice lines. Part of the Invoices and Orders module in the Logo Netsis database.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>EFATMASINC</code></td><td>Linked e-invoice header</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>STOK_KODU</code></td><td>Stock code</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>STOK_ADI</code></td><td>Stock name</td><td>varchar (100)</td></tr>
+<tr><td><code>STRA_BF</code></td><td>Gross unit price</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>STRA_DOVTIP</code></td><td>Currency type</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>STRA_GCMIK</code></td><td>Quantity</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>STRA_DOVFIAT</code></td><td>Foreign currency price</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>OLCUBR</code></td><td>Unit of measure</td><td>varchar (2)</td></tr>
+<tr><td><code>KDV</code></td><td>KDV</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>IRSALIYENO</code></td><td>Delivery note number</td><td>varchar (50)</td></tr>
+<tr><td><code>IRSALIYE_TARIH</code></td><td>Delivery note date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>ISKTUT</code></td><td>Discount amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ISKACIK</code></td><td>Discount description</td><td>varchar (100)</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Description</td><td>varchar (4000)</td></tr>
+<tr><td><code>URETICI_KODU</code></td><td>Manufacturer code</td><td>varchar (100)</td></tr>
+<tr><td><code>ALICI_STOK_KODU</code></td><td>Stock code of the buyer</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>OIVORAN</code></td><td>Special communication tax (OIV) rate</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>OIVTUTAR</code></td><td>Special communication tax (OIV) amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>TAXEXEMPTIONREASON</code></td><td>Reason for VAT exemption</td><td>varchar (500)</td></tr>
+<tr><td><code>TAXEXEMPTIONREASONCODE</code></td><td>VAT exemption code</td><td>int (4)</td></tr>
+<tr><td><code>IRSKONT</code></td><td>Line number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>SIPARISNO</code></td><td>Order number</td><td>varchar (50)</td></tr>
+<tr><td><code>SIPKONT</code></td><td>Line number on the order</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>SIPARIS_TARIH</code></td><td>Order date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DLVADDSTREET</code></td><td>Delivery address: street</td><td>varchar (50)</td></tr>
+<tr><td><code>DLVADDBUILDNAME</code></td><td>Delivery address: building name</td><td>varchar (50)</td></tr>
+<tr><td><code>DLVADDBUILDNUMBER</code></td><td>Delivery address: building number</td><td>varchar (10)</td></tr>
+<tr><td><code>DLVADDCITYNAME</code></td><td>Delivery address: city</td><td>varchar (30)</td></tr>
+<tr><td><code>DLVADDCOUNTRY</code></td><td>Delivery address: country</td><td>varchar (50)</td></tr>
+<tr><td><code>DLVSHPGOODCUSTOMID</code></td><td>HS code (GTIP number)</td><td>varchar (35)</td></tr>
+<tr><td><code>DLVSHPTRAMODECODE</code></td><td>Transport mode code</td><td>varchar (10)</td></tr>
+<tr><td><code>DLVADDPOSTALZONE</code></td><td>Delivery address: postal code</td><td>varchar (10)</td></tr>
+<tr><td><code>C_YEDEK1</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK2</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>D_YEDEK1</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK2</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>F_YEDEK1</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK2</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>I_YEDEK1</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>I_YEDEK2</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>S_YEDEK1</code></td><td>Reserved field</td><td>varchar (50)</td></tr>
+<tr><td><code>S_YEDEK2</code></td><td>Reserved field</td><td>varchar (50)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/04-fatura-ve-siparis.md#tblefatkalem">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLEFATKALEM.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

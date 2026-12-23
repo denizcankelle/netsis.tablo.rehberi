@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLBNKLOGTRA table: Transaction records of the bank module (log) | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLBNKLOGTRA: Transaction records of the bank module (log). Descriptions and types of its 92 fields: BA, ISLEMTIPI, REFERANSNO, YERTIPI, TERSKAYIT, TERSREFERANSNO.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLBNKLOGTRA.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLBNKLOGTRA.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLBNKLOGTRA.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLBNKLOGTRA", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLBNKLOGTRA.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m8">Bank</a></nav>
+<h1><code>TBLBNKLOGTRA</code> table</h1>
+<p>Transaction records of the bank module (log). Part of the Bank module in the Logo Netsis database.</p>
+<p>Primary key: <code>REFERANSNO</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>BA</code></td><td>Debit/credit</td><td>char (1)</td></tr>
+<tr><td><code>ISLEMTIPI</code></td><td>Transaction type</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>REFERANSNO</code></td><td>Reference number</td><td>varchar (20)</td></tr>
+<tr><td><code>YERTIPI</code></td><td>Type of place where the transaction was made</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>TERSKAYIT</code></td><td>Whether it is a reversal record</td><td>char (1)</td></tr>
+<tr><td><code>TERSREFERANSNO</code></td><td>Reversal reference number</td><td>varchar (20)</td></tr>
+<tr><td><code>NETHESKODU</code></td><td>G/L account code of the bank</td><td>varchar (15)</td></tr>
+<tr><td><code>KARSIHESKOD</code></td><td>Counter account code</td><td>varchar (15)</td></tr>
+<tr><td><code>KARSIBANKAKODU</code></td><td>Counterparty bank code</td><td>varchar (10)</td></tr>
+<tr><td><code>KARSISUBEKODU</code></td><td>Counterparty branch code</td><td>varchar (10)</td></tr>
+<tr><td><code>KARSIBANKAHESNO</code></td><td>Counterparty bank account number</td><td>varchar (30)</td></tr>
+<tr><td><code>DEKONTNO</code></td><td>Voucher number</td><td>varchar (15)</td></tr>
+<tr><td><code>TUTAR</code></td><td>Amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>DOVIZTIPI</code></td><td>Currency type</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>DOVIZTUTAR</code></td><td>Foreign currency amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KARSIDOVIZTIPI</code></td><td>Type of currency sent by the counterparty on an incoming transaction</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>KARSIDOVIZTUTAR</code></td><td>Foreign currency amount sent by the counterparty on an incoming transaction</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>GELGIDBA</code></td><td>Debit/credit direction of the expense</td><td>char (1)</td></tr>
+<tr><td><code>GELGIDMUHKODU</code></td><td>Expense account</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>GELGIDTUTAR</code></td><td>Expense amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>GELGIDDOVIZTIPI</code></td><td>Expense currency type</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>GELGIDDOVIZTUTAR</code></td><td>Expense foreign currency amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>GELGIDNETHESKODU</code></td><td>Bank account the expense is charged to</td><td>varchar (15)</td></tr>
+<tr><td><code>GELGIDPROJEKODU</code></td><td>Expense project code</td><td>varchar (15)</td></tr>
+<tr><td><code>GELGIDMUHREFKOD</code></td><td>Expense accounting reference code</td><td>varchar (15)</td></tr>
+<tr><td><code>VERGIBA1</code></td><td>Debit/credit direction of tax 1</td><td>char (1)</td></tr>
+<tr><td><code>VERGIMUHKODU1</code></td><td>Account of tax 1</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>VERGITUTAR1</code></td><td>Amount of tax 1</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>VERGIDOVIZTIPI1</code></td><td>Currency type of tax 1</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>VERGIDOVIZTUTAR1</code></td><td>Foreign currency amount of tax 1</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>VERGINETHESKODU1</code></td><td>Bank account of tax 1</td><td>varchar (15)</td></tr>
+<tr><td><code>VERGIPROJEKODU1</code></td><td>Project code of tax 1</td><td>varchar (15)</td></tr>
+<tr><td><code>VERGIMUHREFKOD1</code></td><td>Reference code of tax 1</td><td>varchar (15)</td></tr>
+<tr><td><code>VERGIBA2</code></td><td>Debit/credit direction of tax 2</td><td>char (1)</td></tr>
+<tr><td><code>VERGIMUHKODU2</code></td><td>Account of tax 2</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>VERGITUTAR2</code></td><td>Amount of tax 2</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>VERGIDOVIZTIPI2</code></td><td>Currency type of tax 2</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>VERGIDOVIZTUTAR2</code></td><td>Foreign currency amount of tax 2</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>VERGINETHESKODU2</code></td><td>Bank account of tax 2</td><td>varchar (15)</td></tr>
+<tr><td><code>VERGIPROJEKODU2</code></td><td>Project code of tax 2</td><td>varchar (15)</td></tr>
+<tr><td><code>VERGIMUHREFKOD2</code></td><td>Reference code of tax 2</td><td>varchar (15)</td></tr>
+<tr><td><code>YEDMASBA1</code></td><td>Debit/credit direction of additional expense 1</td><td>char (1)</td></tr>
+<tr><td><code>YEDMASMUHKODU1</code></td><td>Account of additional expense 1</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>YEDMASTUTAR1</code></td><td>Amount of additional expense 1</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YEDMASDOVIZTIPI1</code></td><td>Currency type of additional expense 1</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>YEDMASDOVIZTUTAR1</code></td><td>Foreign currency amount of additional expense 1</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YEDMASNETHESKODU1</code></td><td>Bank account of additional expense 1</td><td>varchar (15)</td></tr>
+<tr><td><code>YEDMASPROJEKODU1</code></td><td>Project code of additional expense 1</td><td>varchar (15)</td></tr>
+<tr><td><code>YEDMASMUHREFKOD1</code></td><td>Reference code of additional expense 1</td><td>varchar (15)</td></tr>
+<tr><td><code>YEDMASBA2</code></td><td>Debit/credit direction of additional expense 2</td><td>char (1)</td></tr>
+<tr><td><code>YEDMASMUHKODU2</code></td><td>Account of additional expense 2</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>YEDMASTUTAR2</code></td><td>Amount of additional expense 2</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YEDMASDOVIZTIPI2</code></td><td>Currency type of additional expense 2</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>YEDMASDOVIZTUTAR2</code></td><td>Foreign currency amount of additional expense 2</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YEDMASNETHESKODU2</code></td><td>Bank account of additional expense 2</td><td>varchar (15)</td></tr>
+<tr><td><code>YEDMASPROJEKODU2</code></td><td>Project code of additional expense 2</td><td>varchar (15)</td></tr>
+<tr><td><code>YEDMASMUHREFKOD2</code></td><td>Reference code of additional expense 2</td><td>varchar (15)</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>BNKOPTARIH</code></td><td>Bank transaction date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>VADETARIH</code></td><td>Due date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>EFFEKTIFTARIH</code></td><td>Effective date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>FAIZORAN</code></td><td>Interest rate</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Description</td><td>varchar (50)</td></tr>
+<tr><td><code>KARSIACIKLAMA</code></td><td>Counterparty description</td><td>varchar (50)</td></tr>
+<tr><td><code>YEVACIKLAMA</code></td><td>Journal description</td><td>varchar (50)</td></tr>
+<tr><td><code>ENTEGREFKEY</code></td><td>Integration reference key</td><td>TDBENTKEY (50)</td></tr>
+<tr><td><code>PROJEKODU</code></td><td>Project code</td><td>TDBPROJEKOD (15)</td></tr>
+<tr><td><code>PLASIYERKODU</code></td><td>Salesperson code</td><td>TDBPLASIYER (8)</td></tr>
+<tr><td><code>MUHREFKOD</code></td><td>Accounting reference code</td><td>TDBPROJEKOD (15)</td></tr>
+<tr><td><code>HESAPTIPI</code></td><td>Account type (demand, time, loan etc.)</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>User who created the record</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Record creation date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>ONAYTIPI</code></td><td>Approval status</td><td>char (1)</td></tr>
+<tr><td><code>ONAYNUM</code></td><td>Approval number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>MASRAFTEKCOK</code></td><td>Single/multiple expense setting</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>KAYNAK</code></td><td>Record source</td><td>char+C1188 (1)</td></tr>
+<tr><td><code>YEDEK1</code></td><td>Reserved field</td><td>varchar (15)</td></tr>
+<tr><td><code>YEDEK2</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK3</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>YEDEK4</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>YEDEK5</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>YEDEK6</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>YEDEK7</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YEDEK8</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YEDEK9</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YEDEK10</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YEDEK11</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>YEDEK12</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>YEDEK13</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>YEDEK14</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>YEDEK15</code></td><td>Reserved field</td><td>varchar (50)</td></tr>
+<tr><td><code>YEDEK16</code></td><td>Reserved field</td><td>varchar (50)</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
+<tr><td><code>TBLBNKLOGTRA_IND_1</code></td><td>SUBE_KODU, ISLEMTIPI, NETHESKODU, BA</td></tr>
+<tr><td><code>TBLBNKLOGTRA_IND_2</code></td><td>SUBE_KODU</td></tr>
+<tr><td><code>TBLBNKLOGTRA_IND_3</code></td><td>ENTEGREFKEY</td></tr>
+<tr><td><code>TBLBNKLOGTRA_IND_ONUM</code></td><td>ONAYNUM</td></tr>
+<tr><td><code>TBLBNKLOGTRA_IND_OTIP</code></td><td>ONAYTIPI</td></tr>
+<tr><td><code>TBLBNKLOGTRAPK</code></td><td>REFERANSNO (unique)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/09-banka.md#tblbnklogtra">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLBNKLOGTRA.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

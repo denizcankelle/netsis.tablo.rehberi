@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLIHRNAKLIYETRA table: Export transport information | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLIHRNAKLIYETRA: Export transport information. Descriptions and types of its 59 fields: DOSYANO, FATIRS_NO, CARI_KOD, FTIRSIP, ACENTA_KODU, TASIYICI_KODU.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLIHRNAKLIYETRA.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLIHRNAKLIYETRA.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLIHRNAKLIYETRA.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLIHRNAKLIYETRA", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLIHRNAKLIYETRA.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m30">Foreign Trade</a></nav>
+<h1><code>TBLIHRNAKLIYETRA</code> table</h1>
+<p>Export transport information. Part of the Foreign Trade module in the Logo Netsis database.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>DOSYANO</code></td><td>File number</td><td>TDBBELGENO (15)</td></tr>
+<tr><td><code>FATIRS_NO</code></td><td>Document number</td><td>TDBBELGENO (15)</td></tr>
+<tr><td><code>CARI_KOD</code></td><td>Account code</td><td>TDBCARIKOD (15)</td></tr>
+<tr><td><code>FTIRSIP</code></td><td>Document type (1 sales inv., 2 purchase inv., 3 sales del. note, 4 purchase del. note, 6 sales order, 7 purchase order)</td><td>char (1)</td></tr>
+<tr><td><code>ACENTA_KODU</code></td><td>Agency code</td><td>TDBCARIKOD (15)</td></tr>
+<tr><td><code>TASIYICI_KODU</code></td><td>Carrier code</td><td>TDBCARIKOD (15)</td></tr>
+<tr><td><code>TEMSILCI_KODU</code></td><td>Representative code</td><td>TDBCARIKOD (15)</td></tr>
+<tr><td><code>SIGORTACI_KODU</code></td><td>Insurer code</td><td>TDBCARIKOD (15)</td></tr>
+<tr><td><code>GOZLEMCI_KODU</code></td><td>Inspector code</td><td>TDBCARIKOD (15)</td></tr>
+<tr><td><code>SEVK_YERI</code></td><td>Place of shipment</td><td>varchar (50)</td></tr>
+<tr><td><code>SEVK_TARIHI</code></td><td>Shipping date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>YUKLEME_YERI</code></td><td>Place of loading</td><td>varchar (50)</td></tr>
+<tr><td><code>YUKLEME_TARIHI</code></td><td>Loading date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>TRANSFER_YERI</code></td><td>Place of transshipment</td><td>varchar (50)</td></tr>
+<tr><td><code>TRANSFER_TARIHI</code></td><td>Transfer date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>VARIS_TARIHI</code></td><td>Arrival date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>BOSLATMA_TARIHI</code></td><td>Unloading date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>ARAC_ISMI</code></td><td>Vehicle name</td><td>varchar (50)</td></tr>
+<tr><td><code>BAYRAK</code></td><td>Flag</td><td>varchar (50)</td></tr>
+<tr><td><code>SEFERNO</code></td><td>Voyage number</td><td>varchar (50)</td></tr>
+<tr><td><code>NAKLIYETIPI</code></td><td>Transport type</td><td>varchar (50)</td></tr>
+<tr><td><code>VARIS_YERI</code></td><td>Place of arrival</td><td>varchar (50)</td></tr>
+<tr><td><code>VARIS_LIMAN</code></td><td>Port of arrival</td><td>varchar (50)</td></tr>
+<tr><td><code>TARIH</code></td><td>Transaction date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DOVIZ_TIPI</code></td><td>Currency type</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>DOV_TUT</code></td><td>Foreign currency amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>TUTAR</code></td><td>Amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>BEYAN_DOVIZ_TIPI</code></td><td>Declaration currency type</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>BEYAN_DOV_TUT</code></td><td>Declaration foreign currency amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>BEYAN_TUTAR</code></td><td>Declaration amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>GOZLEMNO</code></td><td>Inspection number</td><td>varchar (50)</td></tr>
+<tr><td><code>GUMRUK_KODU</code></td><td>Customs code</td><td>varchar (15)</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Description</td><td>varchar (255)</td></tr>
+<tr><td><code>KONTEYNERTIP1</code></td><td>Container type 1</td><td>varchar (50)</td></tr>
+<tr><td><code>KONTEYNERTIP2</code></td><td>Container type 2</td><td>varchar (50)</td></tr>
+<tr><td><code>KONTEYNERTIP3</code></td><td>Container type 3</td><td>varchar (50)</td></tr>
+<tr><td><code>KONTEYNERTIP4</code></td><td>Container type 4</td><td>varchar (50)</td></tr>
+<tr><td><code>KONTEYNERTIP5</code></td><td>Container type 5</td><td>varchar (50)</td></tr>
+<tr><td><code>KONTEYNERADET1</code></td><td>Number of containers 1</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>KONTEYNERADET2</code></td><td>Number of containers 2</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>KONTEYNERADET3</code></td><td>Number of containers 3</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>KONTEYNERADET4</code></td><td>Number of containers 4</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>KONTEYNERADET5</code></td><td>Number of containers 5</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>INCKEYNO</code></td><td>Auto-increment record number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>User who created the record</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Record creation date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Last modified by</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Last modification date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK1</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK2</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>F_YEDEK1</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK2</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>I_YEDEK1</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>I_YEDEK2</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>S_YEDEK1</code></td><td>Reserved field</td><td>varchar (50)</td></tr>
+<tr><td><code>S_YEDEK2</code></td><td>Reserved field</td><td>varchar (50)</td></tr>
+<tr><td><code>C_YEDEK1</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK2</code></td><td>Reserved field</td><td>char (1)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/31-dis-ticaret.md#tblihrnakliyetra">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLIHRNAKLIYETRA.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

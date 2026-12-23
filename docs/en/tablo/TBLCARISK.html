@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLCARISK table: Account risk records | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLCARISK: Account risk records. Descriptions and types of its 38 fields: CARIKOD, RISKGRUP, RISKLIMITI, TEMINATI, CARISK, CCRISK.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLCARISK.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLCARISK.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLCARISK.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLCARISK", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLCARISK.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m1">Customer/Vendor Accounts</a></nav>
+<h1><code>TBLCARISK</code> table</h1>
+<p>Account risk records. Part of the Customer/Vendor Accounts module in the Logo Netsis database.</p>
+<p>Primary key: <code>CARIKOD</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>CARIKOD</code></td><td>Account code</td><td>TDBCARIKOD (15)</td></tr>
+<tr><td><code>RISKGRUP</code></td><td>Risk group</td><td>varchar (15)</td></tr>
+<tr><td><code>RISKLIMITI</code></td><td>Risk limit</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>TEMINATI</code></td><td>Collateral amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>CARISK</code></td><td>Risk of customer&#x27;s own checks</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>CCRISK</code></td><td>Risk of endorsed checks</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SARISK</code></td><td>Risk of customer&#x27;s own promissory notes</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SCRISK</code></td><td>Risk of endorsed promissory notes</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>IRSRISK</code></td><td>Delivery note risk</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SIPRISK</code></td><td>Order risk</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>RISKLIMITIO</code></td><td>Risk limit rate</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>TEMINATIO</code></td><td>Collateral rate</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>CARISKO</code></td><td>Risk rate of customer&#x27;s own checks</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>CCRISKO</code></td><td>Risk rate of endorsed checks</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SARISKO</code></td><td>Risk rate of customer&#x27;s own promissory notes</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SCRISKO</code></td><td>Risk rate of endorsed promissory notes</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>IRSRISKO</code></td><td>Delivery note risk rate</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SIPRISKO</code></td><td>Order risk rate</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>BORCRISKO</code></td><td>Account balance risk rate</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SIPRISKDAVRAN</code></td><td>Behavior when an order exceeds the risk limit</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>IRSRISKDAVRAN</code></td><td>Behavior when a delivery note exceeds the risk limit</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>FATRISKDAVRAN</code></td><td>Behavior when an invoice exceeds the risk limit</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>DOVIZLI</code></td><td>Not used</td><td>char (1)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>User who created the record</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Record creation date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Last modified by</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Last modification date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>YED1RISK</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YED2RISK</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YED1POZIT</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YED2POZIT</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YED1RISKO</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YED2RISKO</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YED1POZITO</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YED2POZITO</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>C_YEDEK1</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK2</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>INT_YEDEK1</code></td><td>Reserved field</td><td>TDBBYTE (1)</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
+<tr><td><code>TBLCARISK_IND1</code></td><td>RISKGRUP</td></tr>
+<tr><td><code>TBLCARISK_IND2</code></td><td>CARIKOD, RISKGRUP</td></tr>
+<tr><td><code>TBLCARISK_PKEY</code></td><td>CARIKOD (unique)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/02-cari.md#tblcarisk">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLCARISK.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>
