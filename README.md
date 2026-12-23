@@ -70,4 +70,8 @@ Logo Tiger kullanıyorsanız: [Tiger Tablo Rehberi](https://github.com/denizcank
 
 Eksik veya hatalı bir açıklama görürseniz Issue ya da Pull Request açabilirsiniz. Gerçek müşteri verisi, şifre veya bağlantı bilgisi paylaşmayın. Modül sayfalarını değiştirdikten sonra `python arac/veri_uret.py` komutuyla arama verisini yenileyin.
 
+## Lisans
+
+[Apache 2.0](LICENSE). Kapsamı [NOTICE](NOTICE) dosyasında açıklanır.
+
 Logo ve Netsis ilgili sahiplerinin markalarıdır.
