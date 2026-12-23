@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLKKREDKABUL tablosu: Kabul ve ret kodları | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLKKREDKABUL tablosu: Kabul ve ret kodları. 18 alanın Türkçe açıklaması ve tipi: KOD, ACIKLAMA, KABULRED, KAYITYAPANKUL, KAYITTARIHI, DUZELTMEYAPANKUL.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLKKREDKABUL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLKKREDKABUL", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLKKREDKABUL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m20">Kalite Kontrol</a></nav>
+<h1><code>TBLKKREDKABUL</code> tablosu</h1>
+<p>Kabul ve ret kodları. Logo Netsis veritabanında, Kalite Kontrol modülünde yer alır.</p>
+<p>Birincil anahtar: <code>KOD</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>KOD</code></td><td>Kod</td><td>varchar (2)</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Açıklama</td><td>varchar (50)</td></tr>
+<tr><td><code>KABULRED</code></td><td>Kabul/ret durumu</td><td>char (1)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>Kaydı oluşturan kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Kaydın oluşturulma tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Son düzelten kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Son düzeltme tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>ISLETME_KODU</code></td><td>İşletme kodu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>C_YEDEK1</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK2</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>I_YEDEK3</code></td><td>Yedek alan</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>I_YEDEK4</code></td><td>Yedek alan</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>F_YEDEK5</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK6</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>D_YEDEK7</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK8</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>V_YEDEK10</code></td><td>Yedek alan</td><td>varchar (50)</td></tr>
+<tr><td><code>V_YEDEK11</code></td><td>Yedek alan</td><td>varchar (50)</td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
+<tr><td><code>TBLKKREDKABUL_IND1</code></td><td>ISLETME_KODU, ACIKLAMA</td></tr>
+<tr><td><code>TBLKKREDKABUL_IND2</code></td><td>ISLETME_KODU, KABULRED</td></tr>
+<tr><td><code>TBLKKREDKABUL_IND3</code></td><td>ISLETME_KODU, KOD (benzersiz)</td></tr>
+<tr><td><code>TBLKKREDKABULPKEY</code></td><td>KOD (benzersiz)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/21-kalite-kontrol.md#tblkkredkabul">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

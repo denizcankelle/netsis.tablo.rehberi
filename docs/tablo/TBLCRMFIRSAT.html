@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLCRMFIRSAT tablosu: Satış fırsatları | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLCRMFIRSAT tablosu: Satış fırsatları. 32 alanın Türkçe açıklaması ve tipi: FIRSATKOD, SUBE_KODU, ADAYKOD, CARI_KOD, PAZAKTKOD, CRMKULKOD.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLCRMFIRSAT.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLCRMFIRSAT", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLCRMFIRSAT.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m18">CRM</a></nav>
+<h1><code>TBLCRMFIRSAT</code> tablosu</h1>
+<p>Satış fırsatları. Logo Netsis veritabanında, CRM modülünde yer alır.</p>
+<p>Birincil anahtar: <code>FIRSATKOD</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>FIRSATKOD</code></td><td>Fırsat kodu</td><td>TDBADAYKOD (15)</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>ADAYKOD</code></td><td>Fırsat bir adaydan oluşturulduysa aday kodu</td><td>TDBADAYKOD (15)</td></tr>
+<tr><td><code>CARI_KOD</code></td><td>Cari kodu</td><td>TDBCARIKOD (15)</td></tr>
+<tr><td><code>PAZAKTKOD</code></td><td>Pazarlama aktivitesi kodu</td><td>TDBAKTIVITEKOD (35)</td></tr>
+<tr><td><code>CRMKULKOD</code></td><td>Kayıt sahibi kullanıcı</td><td>TDBCRMKULKOD (35)</td></tr>
+<tr><td><code>SATASAMAKOD</code></td><td>Satış aşaması kodu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>KAYIPNEDENKOD</code></td><td>Fırsat kaybedildiyse kayıp nedeninin kodu</td><td>TDBGRUPKOD (8)</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Açıklama</td><td>varchar (200)</td></tr>
+<tr><td><code>OLASILIK</code></td><td>Olasılık</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SATISDEGER</code></td><td>Tahminî satış tutarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>DOVIZTIPI</code></td><td>Döviz tipi</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>DOVSATISDEGER</code></td><td>Döviz satış değeri</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KAPANISTARIHI</code></td><td>Kapanış tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>GIZLI</code></td><td>Gizli mi: E gizli, H herkese açık</td><td>char (1)</td></tr>
+<tr><td><code>KAYITDEGTIP</code></td><td>Kayıt düzeltme tipi</td><td>char (1)</td></tr>
+<tr><td><code>DURUM</code></td><td>Durum</td><td>char (1)</td></tr>
+<tr><td><code>DURUMTARIHI</code></td><td>Durum tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>Kaydı oluşturan kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Kaydın oluşturulma tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Son düzelten kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Son düzeltme tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>C_YEDEK1</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK2</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>L_YEDEK1</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>L_YEDEK2</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>F_YEDEK1</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK2</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>D_YEDEK1</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK2</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>S_YEDEK1</code></td><td>Yedek alan</td><td>varchar (50)</td></tr>
+<tr><td><code>S_YEDEK2</code></td><td>Yedek alan</td><td>varchar (50)</td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
+<tr><td><code>TBLCRMFIRSAT_IND1</code></td><td>SUBE_KODU, FIRSATKOD (benzersiz)</td></tr>
+<tr><td><code>TBLCRMFIRSAT_IND10</code></td><td>SUBE_KODU, SATASAMAKOD</td></tr>
+<tr><td><code>TBLCRMFIRSAT_IND11</code></td><td>SUBE_KODU, KAYIPNEDENKOD</td></tr>
+<tr><td><code>TBLCRMFIRSAT_IND2</code></td><td>SUBE_KODU, ADAYKOD</td></tr>
+<tr><td><code>TBLCRMFIRSAT_IND3</code></td><td>SUBE_KODU, CARI_KOD, DURUM</td></tr>
+<tr><td><code>TBLCRMFIRSAT_IND4</code></td><td>SUBE_KODU, CRMKULKOD, GIZLI</td></tr>
+<tr><td><code>TBLCRMFIRSAT_IND5</code></td><td>SUBE_KODU, GIZLI</td></tr>
+<tr><td><code>TBLCRMFIRSAT_IND6</code></td><td>SUBE_KODU, KAYITDEGTIP</td></tr>
+<tr><td><code>TBLCRMFIRSAT_IND7</code></td><td>SUBE_KODU, PAZAKTKOD</td></tr>
+<tr><td><code>TBLCRMFIRSAT_IND8</code></td><td>SUBE_KODU, ACIKLAMA</td></tr>
+<tr><td><code>TBLCRMFIRSAT_IND9</code></td><td>SUBE_KODU, CRMKULKOD, DURUM</td></tr>
+<tr><td><code>TBLCRMFIRSAT_PKEY</code></td><td>FIRSATKOD (benzersiz)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/19-crm.md#tblcrmfirsat">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

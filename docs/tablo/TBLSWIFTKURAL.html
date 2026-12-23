@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLSWIFTKURAL tablosu: MT940 eşleştirme kuralları | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLSWIFTKURAL tablosu: MT940 eşleştirme kuralları. 25 alanın Türkçe açıklaması ve tipi: KURAL_KODU, KURAL_ADI, BELGE_TIPI, ISLEM_TIPI, KOD, METIN.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLSWIFTKURAL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLSWIFTKURAL", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLSWIFTKURAL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m8">Banka</a></nav>
+<h1><code>TBLSWIFTKURAL</code> tablosu</h1>
+<p>MT940 eşleştirme kuralları. Logo Netsis veritabanında, Banka modülünde yer alır.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>KURAL_KODU</code></td><td>Kural kodu</td><td>varchar (15)</td></tr>
+<tr><td><code>KURAL_ADI</code></td><td>Kural adı</td><td>varchar (100)</td></tr>
+<tr><td><code>BELGE_TIPI</code></td><td>Belge tipi</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>ISLEM_TIPI</code></td><td>İşlem tipi</td><td>char (1)</td></tr>
+<tr><td><code>KOD</code></td><td>Kod</td><td>varchar (35)</td></tr>
+<tr><td><code>METIN</code></td><td>Metin</td><td>varchar (500)</td></tr>
+<tr><td><code>KURAL_TIPI</code></td><td>Kural tipi †</td><td>tinyint (1)</td></tr>
+<tr><td><code>BAGLANTI_TIPI</code></td><td>Bağlantı tipi †</td><td>tinyint (1)</td></tr>
+<tr><td><code>TABLO_ADI</code></td><td>Tablo adı †</td><td>varchar (30)</td></tr>
+<tr><td><code>SAHA_ADI</code></td><td>Alan adı †</td><td>varchar (50)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>Kaydı oluşturan kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Kaydın oluşturulma tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Son düzelten kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Son düzeltme tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>KURAL_AMACI</code></td><td>Bilgi amaçlı mı (1: evet)</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>C_YEDEK1</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK2</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>I_YEDEK1</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>I_YEDEK2</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>F_YEDEK1</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK2</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>D_YEDEK1</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK2</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>S_YEDEK1</code></td><td>Yedek alan</td><td>varchar (50)</td></tr>
+<tr><td><code>S_YEDEK2</code></td><td>Yedek alan</td><td>varchar (50)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/09-banka.md#tblswiftkural">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLBILDEG tablosu: Planlanan bileşen değişiklikleri | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLBILDEG tablosu: Planlanan bileşen değişiklikleri. 31 alanın Türkçe açıklaması ve tipi: ISLETME_KODU, REVNO, MAMUL_KODU, ESKIBIL, OPNO, YENIBIL.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLBILDEG.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLBILDEG", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLBILDEG.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m9">Üretim</a></nav>
+<h1><code>TBLBILDEG</code> tablosu</h1>
+<p>Planlanan bileşen değişiklikleri. Logo Netsis veritabanında, Üretim modülünde yer alır.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>ISLETME_KODU</code></td><td>İşletme kodu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>REVNO</code></td><td>Revizyon numarası</td><td>varchar (8)</td></tr>
+<tr><td><code>MAMUL_KODU</code></td><td>Mamul stok kodu</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>ESKIBIL</code></td><td>Eski bileşen</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>OPNO</code></td><td>Operasyon numarası</td><td>varchar (8)</td></tr>
+<tr><td><code>YENIBIL</code></td><td>Yeni bileşen</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>OPR_BIL</code></td><td>Operasyon/bileşen ayrımı (O/B)</td><td>char (1)</td></tr>
+<tr><td><code>YENIDURUM</code></td><td>Yeni durum: E kendisi, A katalog, I iptal, K yeni kayıt</td><td>char (1)</td></tr>
+<tr><td><code>YENIMIKTAR</code></td><td>Yeni miktar</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YENISTOK_MALIYET</code></td><td>Yeni stok/maliyet ayrımı (S/M)</td><td>char (1)</td></tr>
+<tr><td><code>YENIMIKTARSABITLE</code></td><td>Yeni bileşende miktar sabitlensin</td><td>char (1)</td></tr>
+<tr><td><code>YENIACIKLAMA</code></td><td>Yeni açıklama</td><td>TDBMEMO (16)</td></tr>
+<tr><td><code>YENIISTKODU</code></td><td>Yeni istasyon kodu</td><td>varchar (5)</td></tr>
+<tr><td><code>YENISETUPSURE</code></td><td>Yeni hazırlık süresi</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YENIURETSURE</code></td><td>Yeni üretim süresi</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YENIGECISSURE</code></td><td>Yeni geçiş süresi</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YENIOVERLAPMIK</code></td><td>Yeni geçiş miktarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YENIISCILIKMAL</code></td><td>Yeni işçilik maliyeti</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YENIDIGERMAL</code></td><td>Yeni diğer maliyet</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YENIGENELMAL</code></td><td>Yeni genel maliyet</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YENIOPMIK</code></td><td>Yeni operasyon miktarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ISLENDI</code></td><td>İşlendi mi</td><td>char (1)</td></tr>
+<tr><td><code>YENIONCELIK</code></td><td>Yeni öncelik</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>YENIPLANLAMA_ORANI</code></td><td>Yeni planlama oranı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YENIALTERNATIF_POLITIKASI_DAT</code></td><td>Yeni depo transferi alternatif politikası</td><td>char (1)</td></tr>
+<tr><td><code>YENIALTERNATIF_POLITIKASI_ACF</code></td><td>Yeni ambar çıkış fişi alternatif politikası</td><td>char (1)</td></tr>
+<tr><td><code>YENIALTERNATIF_POLITIKASI_USK</code></td><td>Yeni üretim sonu kaydı alternatif politikası</td><td>char (1)</td></tr>
+<tr><td><code>YENIALTERNATIF_POLITIKASI_MRP</code></td><td>Yeni MRP alternatif politikası</td><td>char (1)</td></tr>
+<tr><td><code>MAMYAPKOD</code></td><td>Mamulün yapılandırma kodu</td><td>varchar (15)</td></tr>
+<tr><td><code>ESKIBILYAPKOD</code></td><td>Eski bileşenin yapılandırma kodu</td><td>varchar (15)</td></tr>
+<tr><td><code>YENIBILYAPKOD</code></td><td>Yeni bileşenin yapılandırma kodu</td><td>varchar (15)</td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
+<tr><td><code>TBLBILDEG_IDX_YAPKOD1</code></td><td>MAMYAPKOD, MAMUL_KODU</td></tr>
+<tr><td><code>TBLBILDEG_IND_4</code></td><td>ISLETME_KODU</td></tr>
+<tr><td><code>TBLBILDEG_IND1</code></td><td>REVNO, MAMUL_KODU, MAMYAPKOD, ESKIBIL, ESKIBILYAPKOD, OPNO (benzersiz)</td></tr>
+<tr><td><code>TBLBILDEG_IND2</code></td><td>MAMUL_KODU</td></tr>
+<tr><td><code>TBLBILDEG_IND3</code></td><td>ESKIBIL</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/10-uretim.md#tblbildeg">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

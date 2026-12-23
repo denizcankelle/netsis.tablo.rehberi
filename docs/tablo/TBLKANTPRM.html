@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLKANTPRM tablosu: Kantar parametreleri | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLKANTPRM tablosu: Kantar parametreleri. 49 alanın Türkçe açıklaması ve tipi: SUBE_KODU, KANTARKOD, MIKTAR_SORGULA, SIPARIS_ENTEGRE, SIP_BOS_GECSIN, MIKTAR_DUZELT.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLKANTPRM.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLKANTPRM", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLKANTPRM.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m22">Kantar</a></nav>
+<h1><code>TBLKANTPRM</code> tablosu</h1>
+<p>Kantar parametreleri. Logo Netsis veritabanında, Kantar modülünde yer alır.</p>
+<p>Birincil anahtar: <code>KANTARKOD</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>KANTARKOD</code></td><td>Kantar kodu</td><td>varchar (8)</td></tr>
+<tr><td><code>MIKTAR_SORGULA</code></td><td>Miktar okunsun †</td><td>char (1)</td></tr>
+<tr><td><code>SIPARIS_ENTEGRE</code></td><td>Sipariş entegre edilsin †</td><td>char (1)</td></tr>
+<tr><td><code>SIP_BOS_GECSIN</code></td><td>Sipariş numarası boş geçilebilsin</td><td>char (1)</td></tr>
+<tr><td><code>MIKTAR_DUZELT</code></td><td>Miktar düzeltilebilsin †</td><td>char (1)</td></tr>
+<tr><td><code>TESLIMAT_SORGULANSIN</code></td><td>Farklı cari/teslimat sorgulansın</td><td>char (1)</td></tr>
+<tr><td><code>SON_TARTIM</code></td><td>Son tartım †</td><td>char (1)</td></tr>
+<tr><td><code>FIS_BASILSIN</code></td><td>Fiş basılsın †</td><td>char (1)</td></tr>
+<tr><td><code>FIS_PORTU</code></td><td>Fiş portu †</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>FATURA_BAS</code></td><td>Fatura basılsın</td><td>char (1)</td></tr>
+<tr><td><code>FIS_BASILSIN2</code></td><td>2. fiş basılsın †</td><td>char (1)</td></tr>
+<tr><td><code>DARA_AKTARILSIN</code></td><td>Dara aktarılsın †</td><td>char (1)</td></tr>
+<tr><td><code>HANGI_SERI</code></td><td>Hangi serisi †</td><td>char (1)</td></tr>
+<tr><td><code>MULTISERI</code></td><td>Çoklu seri</td><td>char (1)</td></tr>
+<tr><td><code>SERIEDIT</code></td><td>İrsaliye numarası düzeltilebilsin</td><td>char (1)</td></tr>
+<tr><td><code>COMPORT</code></td><td>Seri port</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>BPS</code></td><td>Bağlantı hızı (bps)</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>DATABIT</code></td><td>Veri biti</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>STOPBIT</code></td><td>Dur biti</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>PARITY</code></td><td>Eşlik biti</td><td>char (1)</td></tr>
+<tr><td><code>BASLIK1</code></td><td>Sayısal 1. ek alan başlığı</td><td>varchar (50)</td></tr>
+<tr><td><code>BASLIK2</code></td><td>Sayısal 2. ek alan başlığı</td><td>varchar (50)</td></tr>
+<tr><td><code>BASLIK3</code></td><td>Sayısal 3. ek alan başlığı</td><td>varchar (50)</td></tr>
+<tr><td><code>BASLIK4</code></td><td>Sayısal 4. ek alan başlığı</td><td>varchar (50)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>Kaydı oluşturan kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Kaydın oluşturulma tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Son düzelten kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Son düzeltme tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>FIRE_GIRILSIN</code></td><td>Fire girilsin †</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK1</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK2</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK3</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK4</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>S_YEDEK1</code></td><td>Yedek alan</td><td>varchar (8)</td></tr>
+<tr><td><code>S_YEDEK2</code></td><td>Yedek alan</td><td>varchar (8)</td></tr>
+<tr><td><code>S_YEDEK3</code></td><td>Yedek alan</td><td>varchar (8)</td></tr>
+<tr><td><code>S_YEDEK4</code></td><td>Yedek alan</td><td>varchar (8)</td></tr>
+<tr><td><code>F_YEDEK1</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK2</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK3</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK4</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>B_YEDEK1</code></td><td>Yedek alan</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>B_YEDEK2</code></td><td>Yedek alan</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>B_YEDEK3</code></td><td>Yedek alan</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>L_YEDEK1</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>L_YEDEK2</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>L_YEDEK3</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>D_YEDEK1</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
+<tr><td><code>TBLKANTPRM_IND_1</code></td><td>SUBE_KODU</td></tr>
+<tr><td><code>TBLKANTPRM_PKEY</code></td><td>KANTARKOD (benzersiz)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/23-kantar.md#tblkantprm">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLBARKODBIL tablosu: Barkod tasarımındaki alan bilgileri | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLBARKODBIL tablosu: Barkod tasarımındaki alan bilgileri. 19 alanın Türkçe açıklaması ve tipi: DIZAYN_KODU, TEXT_PROG, BARKOD, BASILACAK_ALAN, BARKOD_TIP, CHECK_DIGIT.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLBARKODBIL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLBARKODBIL", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLBARKODBIL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m2">Stok</a></nav>
+<h1><code>TBLBARKODBIL</code> tablosu</h1>
+<p>Barkod tasarımındaki alan bilgileri. Logo Netsis veritabanında, Stok modülünde yer alır.</p>
+<p>Birincil anahtar: <code>INCKEYNO</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>DIZAYN_KODU</code></td><td>Dizayn kodu</td><td>varchar (20)</td></tr>
+<tr><td><code>TEXT_PROG</code></td><td>Alan kaynağı (0 program, 1 metin)</td><td>char (1)</td></tr>
+<tr><td><code>BARKOD</code></td><td>Barkod</td><td>char (1)</td></tr>
+<tr><td><code>BASILACAK_ALAN</code></td><td>Basılacak alan</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>BARKOD_TIP</code></td><td>Barkod tipi</td><td>char (1)</td></tr>
+<tr><td><code>CHECK_DIGIT</code></td><td>Barkod kontrol basamağı kullanılsın (E/H)</td><td>char (1)</td></tr>
+<tr><td><code>X_KOORDINAT</code></td><td>Soldan uzaklık</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>Y_KOORDINAT</code></td><td>Üstten uzaklık</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ROTASYON</code></td><td>Dönme açısı</td><td>char (1)</td></tr>
+<tr><td><code>BUYUKLUK</code></td><td>Karakter büyüklüğü</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>GENISLIK</code></td><td>Genişlik</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>FONT</code></td><td>Yazı tipi boyutu</td><td>varchar (10)</td></tr>
+<tr><td><code>TEXT</code></td><td>Metin</td><td>varchar (50)</td></tr>
+<tr><td><code>INCKEYNO</code></td><td>Otomatik artan kayıt numarası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>ONDALIK</code></td><td>Ondalık hane</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>YENITL</code></td><td>TL fiyatı basılsın</td><td>char (1)</td></tr>
+<tr><td><code>FIYATYUVTIPI</code></td><td>Fiyat yuvarlama tipi</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>SIRA_NO</code></td><td>Sıra numarası</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>UZUNLUK</code></td><td>Kod uzunluğu</td><td>TDBBYTE (1)</td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
+<tr><td><code>TBLBARKODBIL_PKEY</code></td><td>INCKEYNO (benzersiz)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/03-stok.md#tblbarkodbil">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

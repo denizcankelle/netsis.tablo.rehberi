@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLSFATUPRM tablosu: Satış faturası parametreleri | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLSFATUPRM tablosu: Satış faturası parametreleri. 239 alanın Türkçe açıklaması ve tipi: SUBE_KODU, MAL_BAZI_ISKONTOSU, MAL_FAZLASI_ISKONTO, MAL_FAZLASI_KDVSI, MALFAZKDVSIBRUTNET, ISKONTO3.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLSFATUPRM.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLSFATUPRM", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLSFATUPRM.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m3">Fatura ve Sipariş</a></nav>
+<h1><code>TBLSFATUPRM</code> tablosu</h1>
+<p>Satış faturası parametreleri. Logo Netsis veritabanında, Fatura ve Sipariş modülünde yer alır.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>MAL_BAZI_ISKONTOSU</code></td><td>Mal bazı iskontosu var mı</td><td>char (1)</td></tr>
+<tr><td><code>MAL_FAZLASI_ISKONTO</code></td><td>Mal fazlası iskontosu var mı</td><td>char (1)</td></tr>
+<tr><td><code>MAL_FAZLASI_KDVSI</code></td><td>Mal fazlası iskontosundan KDV alınsın</td><td>char (1)</td></tr>
+<tr><td><code>MALFAZKDVSIBRUTNET</code></td><td>Mal fazlası KDV&#x27;si brüt fiyattan alınsın</td><td>char (1)</td></tr>
+<tr><td><code>ISKONTO3</code></td><td>Genel iskonto 1 açık mı</td><td>char (1)</td></tr>
+<tr><td><code>ISKONTO3_TANIM</code></td><td>Genel iskonto 1&#x27;in belgedeki adı</td><td>varchar (20)</td></tr>
+<tr><td><code>ISKONTO4</code></td><td>Genel iskonto 2 açık mı</td><td>char (1)</td></tr>
+<tr><td><code>ISKONTO4_TANIM</code></td><td>Genel iskonto 2&#x27;nin belgedeki adı</td><td>varchar (20)</td></tr>
+<tr><td><code>ISKONTO5</code></td><td>Genel iskonto 3 açık mı</td><td>char (1)</td></tr>
+<tr><td><code>ISKONTO5_TANIM</code></td><td>Genel iskonto 3&#x27;ün belgedeki adı</td><td>varchar (20)</td></tr>
+<tr><td><code>ISKONTO5_HESAPLANSI</code></td><td>Genel iskonto 3 ağırlıktan hesaplansın</td><td>char (1)</td></tr>
+<tr><td><code>FAT_ALTM1_VARMI</code></td><td>Ek maliyet 1 var mı</td><td>char (1)</td></tr>
+<tr><td><code>FAT_ALTM1_TANIM</code></td><td>Ek maliyet 1&#x27;in belgedeki adı</td><td>varchar (20)</td></tr>
+<tr><td><code>FAT_ALTM1_HESAPLANSI</code></td><td>Ek maliyet 1 nakliyeden hesaplansın</td><td>char (1)</td></tr>
+<tr><td><code>FAT_ALTM2_VARMI</code></td><td>Ek maliyet 2 var mı</td><td>char (1)</td></tr>
+<tr><td><code>NAKLIYE_KDV_ORANI</code></td><td>Ek maliyet 1 KDV oranı</td><td>decimal (5)</td></tr>
+<tr><td><code>FAT_ALTM2_TANIM</code></td><td>Ek maliyet 2&#x27;nin belgedeki adı</td><td>varchar (20)</td></tr>
+<tr><td><code>FAT_ALTM2_HESAPLANSI</code></td><td>Ek maliyet 2 sigorta/fondan hesaplansın</td><td>char (1)</td></tr>
+<tr><td><code>SIGORTA_FON_ORANI</code></td><td>Sigorta/fon oranı bilgisi</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SIGORTA_FON_KDV_ORAN</code></td><td>Sigorta/fon KDV oranı bilgisi</td><td>TDBKDVORAN (5)</td></tr>
+<tr><td><code>EKSI_BAKIYE_GOSTERIM</code></td><td>Eksi bakiye gösterilsin</td><td>char (1)</td></tr>
+<tr><td><code>OZEL_KOD1</code></td><td>Özel kod 1 kullanılsın</td><td>char (1)</td></tr>
+<tr><td><code>OZEL_KOD1_SECIM11</code></td><td>Özel kod 1, 1. seçenek (1. alan)</td><td>char (1)</td></tr>
+<tr><td><code>OZEL_KOD1_SECIM12</code></td><td>Özel kod 1, 1. seçenek (2. alan)</td><td>char (1)</td></tr>
+<tr><td><code>OZEL_KOD1_SECIM21</code></td><td>Özel kod 1, 2. seçenek (1. alan)</td><td>char (1)</td></tr>
+<tr><td><code>OZEL_KOD1_SECIM22</code></td><td>Özel kod 1, 2. seçenek (2. alan)</td><td>char (1)</td></tr>
+<tr><td><code>OZEL_KOD1_SECIM31</code></td><td>Özel kod 1, 3. seçenek (1. alan)</td><td>char (1)</td></tr>
+<tr><td><code>OZEL_KOD1_SECIM32</code></td><td>Özel kod 1, 3. seçenek (2. alan)</td><td>char (1)</td></tr>
+<tr><td><code>OZEL_KOD1_SECIM41</code></td><td>Özel kod 1, 4. seçenek (1. alan)</td><td>char (1)</td></tr>
+<tr><td><code>OZEL_KOD1_SECIM42</code></td><td>Özel kod 1, 4. seçenek (2. alan)</td><td>char (1)</td></tr>
+<tr><td><code>OZEL_KOD2</code></td><td>Özel kod 2 kullanılsın</td><td>char (1)</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Açıklama</td><td>char (1)</td></tr>
+<tr><td><code>FATURADA_SERI_VARMI</code></td><td>Belgede seri takibi var mı</td><td>char (1)</td></tr>
+<tr><td><code>TUTARDAN_BIRIM_FIATA</code></td><td>Tutardan birim fiyat hesaplansın</td><td>char (1)</td></tr>
+<tr><td><code>MUSTERI_RISK_UYARISI</code></td><td>Müşteri risk takibi yapılsın</td><td>char (1)</td></tr>
+<tr><td><code>AMBNO_TAKIBI</code></td><td>İrsaliyede ambar fiş no takibi</td><td>char (1)</td></tr>
+<tr><td><code>CARIDE_BOLUNSUN</code></td><td>Cariye vadelere bölünerek işlensin</td><td>char (1)</td></tr>
+<tr><td><code>DEP_SIPNO</code></td><td>Depolar arası transferde sipariş numarası</td><td>char (1)</td></tr>
+<tr><td><code>AMBARCIKISTAKODDEGIS</code></td><td>Ambar çıkışında hesap kodu değiştirilebilsin</td><td>char (1)</td></tr>
+<tr><td><code>FIAT_DEGISIM</code></td><td>Fiyat değiştirilebilsin</td><td>char (1)</td></tr>
+<tr><td><code>SIPHERTES</code></td><td>Siparişte satır bazı teslim tarihi sorulsun</td><td>char (1)</td></tr>
+<tr><td><code>ALISTAEK</code></td><td>Bu tabloda kullanılmıyor (Alış ek sorgu ayarı)</td><td>char (1)</td></tr>
+<tr><td><code>SATISTAEK</code></td><td>Belgede ek sorgular açık mı</td><td>char (1)</td></tr>
+<tr><td><code>ALTIN</code></td><td>Has altın KDV hesabı</td><td>char (1)</td></tr>
+<tr><td><code>BENZIN</code></td><td>Tutardan miktar hesaplansın</td><td>char (1)</td></tr>
+<tr><td><code>MUSTMALBAZIFIAT</code></td><td>Müşteri/mal bazında fiyat</td><td>char (1)</td></tr>
+<tr><td><code>KDVDEGIS</code></td><td>Her satırda KDV sorulsun</td><td>char (1)</td></tr>
+<tr><td><code>SIPKN</code></td><td>Siparişte tekrar eden stok davranışı</td><td>char (1)</td></tr>
+<tr><td><code>SABISKMALBAZ</code></td><td>Carideki iskonto mal bazında uygulansın</td><td>char (1)</td></tr>
+<tr><td><code>KULLANICI_ADEDI</code></td><td>Bu tabloda kullanılmıyor (Kullanıcı sayısı)</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>URET_RECETE</code></td><td>Üretim reçetesi getirilsin</td><td>char (1)</td></tr>
+<tr><td><code>FARKLI_BIRIMDEN_GIRI</code></td><td>Farklı ölçü biriminden giriş</td><td>char (1)</td></tr>
+<tr><td><code>DEP_TRANS_CARIYE</code></td><td>Depo transferi cariye işlensin</td><td>char (1)</td></tr>
+<tr><td><code>MALIYET_TIPI</code></td><td>Transfer maliyet tipi</td><td>char (1)</td></tr>
+<tr><td><code>IRS_ODEME_GUN_TAKIBI</code></td><td>Toplu faturalamada gün takibi</td><td>char (1)</td></tr>
+<tr><td><code>ISK_MAL_KODU_OKUMAUZ</code></td><td>Bu tabloda kullanılmıyor (İskontoda mal kodu okuma uzunluğu)</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>FAT_SIPARIS_TAKIBI</code></td><td>Sipariş takibi yapılsın</td><td>char (1)</td></tr>
+<tr><td><code>FON_BRUT_NET</code></td><td>Sigorta/fon brüt mü net mi</td><td>char (1)</td></tr>
+<tr><td><code>SIRALAMA_TURU</code></td><td>Belge sıralama seçeneği</td><td>char (1)</td></tr>
+<tr><td><code>KDV_SORULSUN</code></td><td>KDV dahil/hariç her belgede sorulsun</td><td>char (1)</td></tr>
+<tr><td><code>KDV_DH</code></td><td>Genellikle KDV hariç mi</td><td>char (1)</td></tr>
+<tr><td><code>SON_KESILEN_FATURAMI</code></td><td>Bu tabloda kullanılmıyor (Son kesilen fatura mı)</td><td>char (1)</td></tr>
+<tr><td><code>GETIRME_SIRASI</code></td><td>Tekrar eden stokların getirilme şekli</td><td>char (1)</td></tr>
+<tr><td><code>EK_ALAN</code></td><td>Ek alan kullanılsın</td><td>char (1)</td></tr>
+<tr><td><code>STOK_AYIR</code></td><td>Siparişte stoktan ayırma yapılsın</td><td>char (1)</td></tr>
+<tr><td><code>EXTRE</code></td><td>Bu tabloda kullanılmıyor (Ekstre ayarı)</td><td>char (1)</td></tr>
+<tr><td><code>EBAT_GIRILECEK</code></td><td>Ebat bilgisi girilsin</td><td>char (1)</td></tr>
+<tr><td><code>ALIS_FIATI</code></td><td>Bu tabloda kullanılmıyor (Alış fiyatı ayarı)</td><td>char (1)</td></tr>
+<tr><td><code>ALISLAR_BASILSIN</code></td><td>Sipariş onayı açılsın</td><td>char (1)</td></tr>
+<tr><td><code>ISKONTO3_ORANLANSIN</code></td><td>Şubeler arası transfer ayarı</td><td>char (1)</td></tr>
+<tr><td><code>EBATLAR_KACA_BOLUNSU</code></td><td>Ebat çarpımının böleni</td><td>char (1)</td></tr>
+<tr><td><code>IKINCI_MIKTAR_GIRILS</code></td><td>İkinci miktar sorulsun</td><td>char (1)</td></tr>
+<tr><td><code>EBAT_TUTULSUN</code></td><td>Ebatlar saklansın</td><td>char (1)</td></tr>
+<tr><td><code>BFISK_ILK</code></td><td>Genel iskonto 3 önce düşülsün</td><td>char (1)</td></tr>
+<tr><td><code>KAPLAMA</code></td><td>Kaplama hesaplansın</td><td>char (1)</td></tr>
+<tr><td><code>KOD2_ZORLANSIN</code></td><td>Özel kod 2 zorunlu</td><td>char (1)</td></tr>
+<tr><td><code>ACIK_ZORLANSIN</code></td><td>Açıklama zorunlu</td><td>char (1)</td></tr>
+<tr><td><code>YUZDE_SORULSUN</code></td><td>İskontoda yüzde/tutar sorulsun</td><td>char (1)</td></tr>
+<tr><td><code>DESTEKLEME_FONU</code></td><td>Bu tabloda kullanılmıyor (Destekleme fonu)</td><td>char (1)</td></tr>
+<tr><td><code>BRUT_GECSIN</code></td><td>Fiyatlar brüt işlensin</td><td>char (1)</td></tr>
+<tr><td><code>ECZA_DEPOSU</code></td><td>Bu tabloda kullanılmıyor (Ecza deposu uygulaması)</td><td>char (1)</td></tr>
+<tr><td><code>GECICI_KDV_SIFIRLAMA</code></td><td>Geçici KDV sıfırlama</td><td>char (1)</td></tr>
+<tr><td><code>KOD2_SKOD</code></td><td>KDV sıfırlamada kullanılan özel kod</td><td>char (1)</td></tr>
+<tr><td><code>IRS_CARI</code></td><td>İrsaliye cariye işlensin</td><td>char (1)</td></tr>
+<tr><td><code>FON_SADECE_ALISTA</code></td><td>Bu tabloda kullanılmıyor (Fon yalnızca alışta)</td><td>char (1)</td></tr>
+<tr><td><code>ADET_ISKONTOSU</code></td><td>2. ölçü birimine göre tutar iskontosu</td><td>char (1)</td></tr>
+<tr><td><code>BOLGF_HERSATIR</code></td><td>Bölge farkı her satırda sorulsun</td><td>char (1)</td></tr>
+<tr><td><code>KOLAY</code></td><td>Bu tabloda kullanılmıyor (Kolay giriş ayarı)</td><td>char (1)</td></tr>
+<tr><td><code>BAZTSOR</code></td><td>Vade baz tarihi sorulsun</td><td>char (1)</td></tr>
+<tr><td><code>SATIR_BAZI_FIAT</code></td><td>Satır bazı fiyat seçimi</td><td>char (1)</td></tr>
+<tr><td><code>TRANSIT_IRS</code></td><td>Bu tabloda kullanılmıyor (Transit irsaliye)</td><td>char (1)</td></tr>
+<tr><td><code>IRS_TARIHI_KALSIN</code></td><td>Faturalamada stokta irsaliye tarihi kalsın</td><td>char (1)</td></tr>
+<tr><td><code>KDV_AYRILSIN</code></td><td>KDV cariye ayrı işlensin</td><td>char (1)</td></tr>
+<tr><td><code>KDV_OZEL_KODU</code></td><td>KDV ayırmada kullanılan özel kod</td><td>char (1)</td></tr>
+<tr><td><code>FIAT_HANESI_MILYAR</code></td><td>Bu tabloda kullanılmıyor (Fiyat hanesi milyar)</td><td>char (1)</td></tr>
+<tr><td><code>KDVDAHILONCEKDVDUSUL</code></td><td>KDV dahil faturada önce KDV düşülsün</td><td>char (1)</td></tr>
+<tr><td><code>FARKLI_TESLIM_YERI</code></td><td>Farklı teslim yeri kullanılsın</td><td>char (1)</td></tr>
+<tr><td><code>FIAT_KONTROLU</code></td><td>Fiyat kontrolü var mı</td><td>char (1)</td></tr>
+<tr><td><code>FIAT_ORANI_YUKSEK</code></td><td>Fiyat kontrolü üst limiti</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>FIAT_ORANI_DUSUK</code></td><td>Fiyat kontrolü alt limiti</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>SIPARISFIFO</code></td><td>Sipariş sistemi FIFO çalışsın</td><td>char (1)</td></tr>
+<tr><td><code>DOVIZ_TAKIP</code></td><td>Döviz takibi yapılsın</td><td>char (1)</td></tr>
+<tr><td><code>ASIPMAZ</code></td><td>Bu tabloda kullanılmıyor (Alışta sipariş no değiştirilemesin)</td><td>char (1)</td></tr>
+<tr><td><code>SSIPMAZ</code></td><td>Belgede sipariş no değiştirilemesin</td><td>char (1)</td></tr>
+<tr><td><code>EKSIDE_CIKMA</code></td><td>Eksi bakiyede çıkış davranışı</td><td>char (1)</td></tr>
+<tr><td><code>DOVIZ_TAKIP_HANGISI</code></td><td>Takip edilen döviz türü</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>KADEMELI</code></td><td>Sorulacak kademeli iskonto sayısı</td><td>char (1)</td></tr>
+<tr><td><code>VADE_GUN</code></td><td>Her satırda vade günü sorulsun</td><td>char (1)</td></tr>
+<tr><td><code>STANDART_BASIM</code></td><td>Bu tabloda kullanılmıyor (Standart basım)</td><td>char (1)</td></tr>
+<tr><td><code>SIP_IRS_MUDAHALE_ETM</code></td><td>Siparişe bağlı belgede fiyat değişmesin</td><td>char (1)</td></tr>
+<tr><td><code>SAT_FIATA_MUD_ETME</code></td><td>Belgede fiyat değiştirilemesin</td><td>char (1)</td></tr>
+<tr><td><code>KDV_VADE_TAR</code></td><td>KDV vadesi sonraki aya alınsın</td><td>char (1)</td></tr>
+<tr><td><code>SATIR_ONLINE</code></td><td>Bu tabloda kullanılmıyor (Satır anında kaydedilsin)</td><td>char (1)</td></tr>
+<tr><td><code>DEP_TRANS_ONAYLI</code></td><td>Şubeler arası transfer onaylı mı</td><td>char (1)</td></tr>
+<tr><td><code>SATISFIAT_DOVFIAT</code></td><td>Satış fiyatı döviz fiyatı sayılsın</td><td>char (1)</td></tr>
+<tr><td><code>BARKODSYS</code></td><td>Bu tabloda kullanılmıyor (Barkod sistemi)</td><td>char (1)</td></tr>
+<tr><td><code>YEDEKP</code></td><td>Bu tabloda kullanılmıyor (Yedek parametre)</td><td>char (1)</td></tr>
+<tr><td><code>TOPLU_DEPO</code></td><td>Siparişten irsaliyelemede toplu depo</td><td>char (1)</td></tr>
+<tr><td><code>DEPODA_ISKONTO</code></td><td>Depo transferinde iskonto</td><td>char (1)</td></tr>
+<tr><td><code>SONRABAS</code></td><td>Bu tabloda kullanılmıyor (Sonradan basım)</td><td>char (1)</td></tr>
+<tr><td><code>ACIK_TEKRAR</code></td><td>Açıklama satırlarda tekrarlansın</td><td>char (1)</td></tr>
+<tr><td><code>BAGLANTI_TAKIBI</code></td><td>Bu tabloda kullanılmıyor (Bağlantı takibi)</td><td>char (1)</td></tr>
+<tr><td><code>BARKODDOSYADANMI</code></td><td>Barkod/üretici kodu dosyadan okunsun</td><td>char (1)</td></tr>
+<tr><td><code>FIYAT_LISTESI</code></td><td>Bu tabloda kullanılmıyor (Fiyat listesi ayarı)</td><td>char (1)</td></tr>
+<tr><td><code>ISK_VADE_MUDAHALE</code></td><td>İskonto ve vade değiştirilebilsin</td><td>char (1)</td></tr>
+<tr><td><code>SIPKURGUNCELLE</code></td><td>Sipariş kuru faturada güncellensin</td><td>char (1)</td></tr>
+<tr><td><code>LOKAL_MUH</code></td><td>Depo bazında muhasebeleştirme</td><td>char (1)</td></tr>
+<tr><td><code>VADE_TAR</code></td><td>Satır vadesi tarih olarak sorulsun</td><td>char (1)</td></tr>
+<tr><td><code>STOK_LOKAL_DEPO</code></td><td>Stok kartındaki depo gelsin</td><td>char (1)</td></tr>
+<tr><td><code>MIKTAR_BIR_GELSIN</code></td><td>Miktar 1 gelsin</td><td>char (1)</td></tr>
+<tr><td><code>SATIS_DEPO_KODU</code></td><td>Belgede toplu depo kodu</td><td>char (1)</td></tr>
+<tr><td><code>ITHMUHYAZMA</code></td><td>Bu tabloda kullanılmıyor (İthalatta muhasebe kaydı yazılmasın)</td><td>char (1)</td></tr>
+<tr><td><code>NUMUNE_TAKIBI_VARMI</code></td><td>Bu tabloda kullanılmıyor (Numune takibi var mı)</td><td>char (1)</td></tr>
+<tr><td><code>YURT_DISI_GIDER</code></td><td>Bu tabloda kullanılmıyor (Yurt dışı gider)</td><td>varchar (35)</td></tr>
+<tr><td><code>YURT_ICI_GIDER</code></td><td>Bu tabloda kullanılmıyor (Yurt içi gider)</td><td>varchar (35)</td></tr>
+<tr><td><code>SATIS_KODU</code></td><td>Bu tabloda kullanılmıyor (Satış kodu)</td><td>char (1)</td></tr>
+<tr><td><code>OZEL_NAKLIYE</code></td><td>Özel nakliye sistemi</td><td>char (1)</td></tr>
+<tr><td><code>SIPTE_STOK_KONT</code></td><td>Siparişte stok kontrolü</td><td>char (1)</td></tr>
+<tr><td><code>CARIYE_ISK_YAZILSIN</code></td><td>Cari açıklamaya ilk iskonto yazılsın</td><td>char (1)</td></tr>
+<tr><td><code>SF_FIAT0</code></td><td>Faturada fiyat 0 geçilebilsin</td><td>char (1)</td></tr>
+<tr><td><code>ALIS_PRM_AYRI</code></td><td>İrsaliye vade tarihi faturada değişsin</td><td>char (1)</td></tr>
+<tr><td><code>FACIK_KUL</code></td><td>Fatura açıklaması kullanılsın</td><td>char (1)</td></tr>
+<tr><td><code>KERESTE</code></td><td>Kereste uygulaması</td><td>char (1)</td></tr>
+<tr><td><code>MIKKONT</code></td><td>Miktar 0 geçilebilsin</td><td>char (1)</td></tr>
+<tr><td><code>KDVEKLENSIN</code></td><td>KDV maliyete eklensin</td><td>char (1)</td></tr>
+<tr><td><code>CEVRIMDE_FIYAT_DEG</code></td><td>Bu tabloda kullanılmıyor (Birim çevriminde fiyat değişsin)</td><td>char (1)</td></tr>
+<tr><td><code>AF_FIAT0</code></td><td>Bu tabloda kullanılmıyor (Alışta fiyat 0 geçilebilsin)</td><td>char (1)</td></tr>
+<tr><td><code>ACIKLAR1</code></td><td>1. ek sorgu alanının adı</td><td>varchar (25)</td></tr>
+<tr><td><code>ACIKLAR2</code></td><td>2. ek sorgu alanının adı</td><td>varchar (25)</td></tr>
+<tr><td><code>ACIKLAR3</code></td><td>3. ek sorgu alanının adı</td><td>varchar (25)</td></tr>
+<tr><td><code>ACIKLAR4</code></td><td>4. ek sorgu alanının adı</td><td>varchar (25)</td></tr>
+<tr><td><code>ACIKLAR5</code></td><td>5. ek sorgu alanının adı</td><td>varchar (25)</td></tr>
+<tr><td><code>ACIKLAR6</code></td><td>6. ek sorgu alanının adı</td><td>varchar (25)</td></tr>
+<tr><td><code>ACIKLAR7</code></td><td>7. ek sorgu alanının adı</td><td>varchar (25)</td></tr>
+<tr><td><code>ACIKLAR8</code></td><td>8. ek sorgu alanının adı</td><td>varchar (25)</td></tr>
+<tr><td><code>ACIKLAR9</code></td><td>9. ek sorgu alanının adı</td><td>varchar (25)</td></tr>
+<tr><td><code>ACIKLAR10</code></td><td>10. ek sorgu alanının adı</td><td>varchar (25)</td></tr>
+<tr><td><code>ACIKLAR11</code></td><td>11. ek sorgu alanının adı</td><td>varchar (25)</td></tr>
+<tr><td><code>ACIKLAR12</code></td><td>12. ek sorgu alanının adı</td><td>varchar (25)</td></tr>
+<tr><td><code>ACIKLAR13</code></td><td>13. ek sorgu alanının adı</td><td>varchar (25)</td></tr>
+<tr><td><code>ACIKLAR14</code></td><td>14. ek sorgu alanının adı</td><td>varchar (25)</td></tr>
+<tr><td><code>ACIKLAR15</code></td><td>15. ek sorgu alanının adı</td><td>varchar (25)</td></tr>
+<tr><td><code>ACIKLAR16</code></td><td>16. ek sorgu alanının adı</td><td>varchar (25)</td></tr>
+<tr><td><code>HIZMETDEPO</code></td><td>Hizmet uygulaması deposu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>REFKOD</code></td><td>Belgede referans kodu sorulsun</td><td>varchar (15)</td></tr>
+<tr><td><code>SIRALAMASORULSUN</code></td><td>Sıralama seçeneği sorulsun</td><td>char (1)</td></tr>
+<tr><td><code>BARKODLUISLEM</code></td><td>Barkodla işlem yapılsın</td><td>char (1)</td></tr>
+<tr><td><code>PROJE_KODU</code></td><td>Proje kodu</td><td>TDBPROJEKOD (15)</td></tr>
+<tr><td><code>TECTERKDVKODU</code></td><td>Tecil-terkin KDV hesabı</td><td>varchar (35)</td></tr>
+<tr><td><code>BORCLUKDVKODU</code></td><td>İhraç kayıtlı fatura KDV borç hesabı</td><td>varchar (35)</td></tr>
+<tr><td><code>FAZTESORAN</code></td><td>Fazla teslimat oranı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ASGARIAZAMI</code></td><td>Asgari/azami stok kontrolü</td><td>char (1)</td></tr>
+<tr><td><code>IRSFATENGELLE</code></td><td>Siparişsiz irsaliye/fatura engellensin</td><td>char (1)</td></tr>
+<tr><td><code>KDVCKODMASKE</code></td><td>KDV cari kod maskesi</td><td>varchar (15)</td></tr>
+<tr><td><code>IRSSAKLANSIN</code></td><td>Faturalaşan irsaliyeler saklansın</td><td>char (1)</td></tr>
+<tr><td><code>OTV_SIFIRLAMA</code></td><td>Geçici ÖTV sıfırlama</td><td>char (1)</td></tr>
+<tr><td><code>OTV_SIFIR_KOD2</code></td><td>ÖTV sıfırlamada kullanılan özel kod</td><td>char (1)</td></tr>
+<tr><td><code>TEVKIFATORANIPAY</code></td><td>Tevkifat oranı payı</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>TEVKIFATORANIPAYDA</code></td><td>Tevkifat oranı paydası</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>MIKTARNETLESTIRILSIN</code></td><td>Bu tabloda kullanılmıyor (Miktar netleştirilsin)</td><td>char (1)</td></tr>
+<tr><td><code>ISKFARKLIHESAP</code></td><td>İskontolar brüt fiyattan hesaplansın</td><td>char (1)</td></tr>
+<tr><td><code>SATIRBAZIKOSUL</code></td><td>Satır bazı koşul kodu sorulsun</td><td>char (1)</td></tr>
+<tr><td><code>KOSULKODUFATSERI</code></td><td>Koşul koduna bağlı fatura serisi</td><td>char (1)</td></tr>
+<tr><td><code>SATIRBAZITESLIMCARI</code></td><td>Satır bazı teslim carisi sorulsun</td><td>char (1)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>Kaydı oluşturan kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Kaydın oluşturulma tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Son düzelten kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Son düzeltme tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>OLCUBIRIMITABLODAN</code></td><td>Ölçü birimi tablodan gelsin</td><td>char (1)</td></tr>
+<tr><td><code>OLCUBIRIMKODU</code></td><td>Varsayılan ölçü birimi</td><td>char (1)</td></tr>
+<tr><td><code>FIYATBIRIMISOR</code></td><td>Fiyat birimi sorulsun</td><td>char (1)</td></tr>
+<tr><td><code>BAKIYEKADARGETIR</code></td><td>Reçeteler bakiye kadar getirilsin</td><td>char (1)</td></tr>
+<tr><td><code>TUTARONDALIK</code></td><td>Bu tabloda kullanılmıyor (Tutar ondalık hanesi)</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>TECTEROTVKODU</code></td><td>Tecil-terkin ÖTV hesabı</td><td>varchar (35)</td></tr>
+<tr><td><code>BORCLUOTVKODU</code></td><td>İhraç kayıtlı fatura ÖTV borç hesabı</td><td>varchar (35)</td></tr>
+<tr><td><code>OZELHESAPKONTROL</code></td><td>Özel hesabı kapatılmış fatura kontrolü</td><td>char (1)</td></tr>
+<tr><td><code>IRSALIYEPARCALAMA</code></td><td>İrsaliye parçalı faturalansın</td><td>char (1)</td></tr>
+<tr><td><code>IRSKN</code></td><td>Bu tabloda kullanılmıyor (İrsaliyede tekrar eden stok davranışı)</td><td>char (1)</td></tr>
+<tr><td><code>KONSINYE</code></td><td>Konsinye fatura uygulaması</td><td>char (1)</td></tr>
+<tr><td><code>KDVBORCKODU</code></td><td>Kur farkı borç KDV hesabı</td><td>varchar (35)</td></tr>
+<tr><td><code>KDVALACAKKODU</code></td><td>Kur farkı alacak KDV hesabı</td><td>varchar (35)</td></tr>
+<tr><td><code>IHREXPORTMIK</code></td><td>Dış ticaret miktarı stoklara işlensin</td><td>char (1)</td></tr>
+<tr><td><code>SIPMALIYET</code></td><td>Siparişte nakliye katsayısı girilsin</td><td>char (1)</td></tr>
+<tr><td><code>IRSMALIYET</code></td><td>Belgede nakliye katsayısı girilsin</td><td>char (1)</td></tr>
+<tr><td><code>DATMALIYET</code></td><td>Depo transferinde nakliye katsayısı girilsin</td><td>char (1)</td></tr>
+<tr><td><code>KOSULDEGISMESIN</code></td><td>Koşullu belgede fiyat değişmesin</td><td>char (1)</td></tr>
+<tr><td><code>OTV_AYRILSIN</code></td><td>ÖTV ayrılsın</td><td>char (1)</td></tr>
+<tr><td><code>DAT_TESAYRI</code></td><td>Siparişe bağlı depo transferinde teslim ayarı</td><td>char (1)</td></tr>
+<tr><td><code>KOSGRUPUYGULAMAYERI</code></td><td>Grup koşulunun uygulanma yeri</td><td>char (1)</td></tr>
+<tr><td><code>GRPKOSMALFBAG</code></td><td>Mal fazlası koşulu sağlamalı</td><td>char (1)</td></tr>
+<tr><td><code>GRPKOSISKPOLITIKA</code></td><td>Çakışan grup koşullarında iskonto politikası</td><td>char (1)</td></tr>
+<tr><td><code>KAPALIFATURACARI</code></td><td>Kapalı fatura cariye işlensin</td><td>char (1)</td></tr>
+<tr><td><code>HIZLITAHSILAT</code></td><td>Kapalı faturada tahsilat ekranı açılsın</td><td>char (1)</td></tr>
+<tr><td><code>FAT_ALT_LIMIT</code></td><td>Fatura alt limiti</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>OKCBILGI</code></td><td>ÖKC uygulaması</td><td>char (1)</td></tr>
+<tr><td><code>IHREXPORTREF</code></td><td>İrsaliyede ihracat referansı</td><td>char (1)</td></tr>
+<tr><td><code>IHR_OTV_HESAPLA</code></td><td>İhracatta ÖTV hesaplansın</td><td>char (1)</td></tr>
+<tr><td><code>IHR_OTV_HESAP_KOD2</code></td><td>İhracat ÖTV&#x27;sinde kullanılan özel kod</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK1</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK2</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK3</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK4</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK5</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK6</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK7</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK8</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK9</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK10</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK11</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK12</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK13</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK14</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK15</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK16</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK17</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK18</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK19</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK20</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
+<tr><td><code>TBLSFATUPRM_PKEY</code></td><td>SUBE_KODU</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/04-fatura-ve-siparis.md#tblsfatuprm">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

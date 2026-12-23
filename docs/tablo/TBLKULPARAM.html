@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLKULPARAM tablosu: Kullanıcı parametreleri | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLKULPARAM tablosu: Kullanıcı parametreleri. 27 alanın Türkçe açıklaması ve tipi: SUBE_KODU, MIN_KUL_ISMI, MIN_SIFRE_UZ, MAX_SIFRE_DS, MAX_GIRIS_SAYI, IZINSIZ_GIRIS.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLKULPARAM.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLKULPARAM", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLKULPARAM.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m17">Kullanıcı İşlemleri</a></nav>
+<h1><code>TBLKULPARAM</code> tablosu</h1>
+<p>Kullanıcı parametreleri. Logo Netsis veritabanında, Kullanıcı İşlemleri modülünde yer alır.</p>
+<p>Birincil anahtar: <code>SUBE_KODU</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>MIN_KUL_ISMI</code></td><td>En az kullanıcı adı uzunluğu</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>MIN_SIFRE_UZ</code></td><td>En az şifre uzunluğu</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>MAX_SIFRE_DS</code></td><td>En çok şifre kullanım süresi</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>MAX_GIRIS_SAYI</code></td><td>En çok kullanıcı sayısı</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>IZINSIZ_GIRIS</code></td><td>İzinsiz girişler izlensin</td><td>char (1)</td></tr>
+<tr><td><code>MAX_GSIZ_LOG_SAY</code></td><td>En çok hatalı giriş sayısı</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>GSIZ_LOG_ARA_IP_SURE</code></td><td>Hatalı giriş sayacının sıfırlanma süresi</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>LOGIN_KILIT_SURE</code></td><td>Kilitli kalma süresi</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>LOGIN30_GUN</code></td><td>Giriş yapmayan kullanıcı izlensin</td><td>char (1)</td></tr>
+<tr><td><code>KACGUN</code></td><td>Giriş yapılmayan gün sınırı</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>SIFRE24_SAAT</code></td><td>Kullanılmıyor</td><td>char (1)</td></tr>
+<tr><td><code>KACSAAT</code></td><td>Kullanılmıyor</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>Kaydı oluşturan kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Kaydın oluşturulma tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Son düzelten kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Son düzeltme tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>YEDEK1</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK2</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK3</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK4</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK5</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK6</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>YEDEK7</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>YEDEK8</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>YEDEK9</code></td><td>Yedek alan</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>YEDEK10</code></td><td>Yedek alan</td><td>TDBSMALLINT (2)</td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
+<tr><td><code>TBLKULPARAM_PKEY</code></td><td>SUBE_KODU (benzersiz)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/18-kullanici-islemleri.md#tblkulparam">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

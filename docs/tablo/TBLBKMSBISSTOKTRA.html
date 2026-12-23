@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLBKMSBISSTOKTRA tablosu: Bakım işlerinin stok satırları | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLBKMSBISSTOKTRA tablosu: Bakım işlerinin stok satırları. 28 alanın Türkçe açıklaması ve tipi: INCKEYNO, SIRANO, STOKKODU, MIKTAR, BIRIMFIYAT, HAREKETTIPI.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLBKMSBISSTOKTRA.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLBKMSBISSTOKTRA", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLBKMSBISSTOKTRA.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m28">Makine Bakım</a></nav>
+<h1><code>TBLBKMSBISSTOKTRA</code> tablosu</h1>
+<p>Bakım işlerinin stok satırları *. Logo Netsis veritabanında, Makine Bakım modülünde yer alır.</p>
+<p>Birincil anahtar: <code>INCKEYNO</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>INCKEYNO</code></td><td>Otomatik artan kayıt numarası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>SIRANO</code></td><td>Sıra numarası</td><td>varchar (8)</td></tr>
+<tr><td><code>STOKKODU</code></td><td>Stok kodu</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>MIKTAR</code></td><td>Miktar</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>BIRIMFIYAT</code></td><td>Birim fiyat †</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>HAREKETTIPI</code></td><td>Hareket tipi †</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>DURUMU</code></td><td>Durum</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>BELGENO</code></td><td>Belge numarası</td><td>TDBBELGENO (15)</td></tr>
+<tr><td><code>HAREKET_ID</code></td><td>Hareket numarası †</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>REF_ISLEM_ID</code></td><td>Referans işlem numarası †</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>Kaydı oluşturan kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Kaydın oluşturulma tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Son düzelten kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Son düzeltme tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>C_YEDEK1</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK2</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>I_YEDEK1</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>I_YEDEK2</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>I_YEDEK3</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>I_YEDEK4</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>F_YEDEK1</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK2</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK3</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK4</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>D_YEDEK1</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK2</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK3</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK4</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
+<tr><td><code>TBLBKMSBISSTOKTRA_IND_1</code></td><td>REF_ISLEM_ID, SIRANO (benzersiz)</td></tr>
+<tr><td><code>TBLBKMSBISSTOKTRA_IND_2</code></td><td>STOKKODU</td></tr>
+<tr><td><code>TBLBKMSBISSTOKTRA_PKEY</code></td><td>INCKEYNO (benzersiz)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/29-makine-bakim.md#tblbkmsbisstoktra">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

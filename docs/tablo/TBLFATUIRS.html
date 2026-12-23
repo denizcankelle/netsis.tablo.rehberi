@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLFATUIRS tablosu: Fatura ve irsaliye başlıkları | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLFATUIRS tablosu: Fatura ve irsaliye başlıkları. 84 alanın Türkçe açıklaması ve tipi: SUBE_KODU, FTIRSIP, FATIRS_NO, CARI_KODU, TARIH, TIPI.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLFATUIRS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLFATUIRS", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLFATUIRS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m3">Fatura ve Sipariş</a></nav>
+<h1><code>TBLFATUIRS</code> tablosu</h1>
+<p>Fatura ve irsaliye başlıkları. Logo Netsis veritabanında, Fatura ve Sipariş modülünde yer alır.</p>
+<p>Birincil anahtar: <code>FTIRSIP, FATIRS_NO, CARI_KODU</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>FTIRSIP</code></td><td>Belge tipi (1 satış fat., 2 alış fat., 3 satış irs., 4 alış irs., 6 müşteri sip., 7 satıcı sip.)</td><td>char (1)</td></tr>
+<tr><td><code>FATIRS_NO</code></td><td>Belge numarası</td><td>TDBBELGENO (15)</td></tr>
+<tr><td><code>CARI_KODU</code></td><td>Cari kodu</td><td>TDBCARIKOD (15)</td></tr>
+<tr><td><code>TARIH</code></td><td>İşlem tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>TIPI</code></td><td>Fatura tipi (1 kapalı, 2 açık, 3 muhtelif, 4 iade, 5 zayi iade, 6 ithalat/ihracat)</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>BRUTTUTAR</code></td><td>Brüt tutar</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SAT_ISKT</code></td><td>Satır iskontoları toplamı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>MFAZ_ISKT</code></td><td>Mal fazlası iskontosu</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>GEN_ISK1T</code></td><td>1. genel iskonto tutarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>GEN_ISK2T</code></td><td>2. genel iskonto tutarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>GEN_ISK3T</code></td><td>3. genel iskonto tutarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>GEN_ISK1O</code></td><td>1. genel iskonto oranı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>GEN_ISK2O</code></td><td>2. genel iskonto oranı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>GEN_ISK3O</code></td><td>3. genel iskonto oranı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KDV</code></td><td>KDV</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>FAT_ALTM1</code></td><td>Ek maliyet 1</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>FAT_ALTM2</code></td><td>Ek maliyet 2</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Açıklama</td><td>varchar (20)</td></tr>
+<tr><td><code>KOD1</code></td><td>Kod 1</td><td>char (1)</td></tr>
+<tr><td><code>KOD2</code></td><td>Kod 2</td><td>char (1)</td></tr>
+<tr><td><code>ODEMEGUNU</code></td><td>Ödeme günü</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>ODEMETARIHI</code></td><td>Ödeme tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>KDV_DAHILMI</code></td><td>KDV dahil mi</td><td>char (1)</td></tr>
+<tr><td><code>FATKALEM_ADEDI</code></td><td>Kalem sayısı</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>SIPARIS_TEST</code></td><td>Bağlı sipariş/teslim tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>TOPLAM_MIK</code></td><td>Toplam ağırlık/miktar</td><td>decimal (9)</td></tr>
+<tr><td><code>TOPDEPO</code></td><td>Toplu depo kodu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>CARI_KOD2</code></td><td>Teslim cari kodu</td><td>TDBCARIKOD (15)</td></tr>
+<tr><td><code>UPDATE_KODU</code></td><td>Güncelleme kodu</td><td>char (1)</td></tr>
+<tr><td><code>SIRANO</code></td><td>Sıra numarası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>KDV_DAHIL_BRUT_TOP</code></td><td>KDV dahil brüt toplam (sipariş başlığında kullanılmaz)</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KDV_TENZIL</code></td><td>KDV tenzili (ecza deposu)</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>MALFAZLASIKDVSI</code></td><td>Mal fazlası KDV&#x27;si (ecza deposu)</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>GENELTOPLAM</code></td><td>Belge genel toplamı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YUVARLAMA</code></td><td>Yuvarlama tutarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SATIS_KOND</code></td><td>Satış kondisyonu</td><td>varchar (4)</td></tr>
+<tr><td><code>PLA_KODU</code></td><td>Plasiyer kodu</td><td>TDBPLASIYER (8)</td></tr>
+<tr><td><code>DOVIZTIP</code></td><td>Döviz tipi</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>DOVIZTUT</code></td><td>Döviz tutarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KS_KODU</code></td><td>Kasa kodu</td><td>varchar (8)</td></tr>
+<tr><td><code>BAG_TUTAR</code></td><td>Cari bağlantı bilgisi</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>HIZMET_FAT</code></td><td>Hizmet faturası mı (E/H)</td><td>char (1)</td></tr>
+<tr><td><code>VADEBAZT</code></td><td>Vade baz tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>KAPATILMIS</code></td><td>Kapatıldı mı</td><td>char (1)</td></tr>
+<tr><td><code>AMBAR_KBLNO</code></td><td>Ambar kabul / talep-teklif numarası</td><td>varchar (15)</td></tr>
+<tr><td><code>PROJE_KODU</code></td><td>Proje kodu</td><td>TDBPROJEKOD (15)</td></tr>
+<tr><td><code>KOSULKODU</code></td><td>Koşul kodu</td><td>varchar (8)</td></tr>
+<tr><td><code>FIYATTARIHI</code></td><td>Fiyatın geçerlilik tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>KOSULTARIHI</code></td><td>Koşulun geçerlilik tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>GENISK1TIP</code></td><td>1. genel iskonto tipi</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>GENISK2TIP</code></td><td>2. genel iskonto tipi</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>GENISK3TIP</code></td><td>3. genel iskonto tipi</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>EXPORTTYPE</code></td><td>İhracat tipi</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>EXGUMRUKNO</code></td><td>İhracat gümrük numarası</td><td>varchar (20)</td></tr>
+<tr><td><code>EXGUMTARIH</code></td><td>İhracat gümrük tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>EXFIILITARIH</code></td><td>Fiili ihracat tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>EXPORTREFNO</code></td><td>İhracat referans numarası</td><td>varchar (20)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>Kaydı oluşturan kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Kaydın oluşturulma tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Son düzelten kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Son düzeltme tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>GELSUBE_KODU</code></td><td>Geldiği şube kodu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>GITSUBE_KODU</code></td><td>Gittiği şube kodu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>ONAYTIPI</code></td><td>Onay durumu</td><td>char (1)</td></tr>
+<tr><td><code>ONAYNUM</code></td><td>Onay numarası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>ISLETME_KODU</code></td><td>İşletme kodu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>ODEKOD</code></td><td>Ödeme planı kodu</td><td>TDBGRUPKOD (8)</td></tr>
+<tr><td><code>BRMALIYET</code></td><td>Birim maliyet</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KOSVADEGUNU</code></td><td>Koşul vade günü</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>YAPKOD</code></td><td>Esnek yapılandırma kodu</td><td>varchar (15)</td></tr>
+<tr><td><code>YEDEK22</code></td><td>Yedek alan</td><td>varchar (2)</td></tr>
+<tr><td><code>YEDEK</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK2</code></td><td>Yedek alan</td><td>varchar (7)</td></tr>
+<tr><td><code>S_YEDEK1</code></td><td>Yedek alan</td><td>TDBBELGENO (15)</td></tr>
+<tr><td><code>S_YEDEK2</code></td><td>Yedek alan</td><td>varchar (8)</td></tr>
+<tr><td><code>F_YEDEK3</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK4</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK5</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>C_YEDEK6</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>B_YEDEK7</code></td><td>Yedek alan</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>I_YEDEK8</code></td><td>Yedek alan</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>L_YEDEK9</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>D_YEDEK10</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
+<tr><td><code>TBLFATUIRS_IND_1</code></td><td>FTIRSIP, FATIRS_NO, CARI_KODU (benzersiz)</td></tr>
+<tr><td><code>TBLFATUIRS_IND_2</code></td><td>FTIRSIP, CARI_KODU</td></tr>
+<tr><td><code>TBLFATUIRS_IND_3</code></td><td>TARIH, FTIRSIP</td></tr>
+<tr><td><code>TBLFATUIRS_IND_4</code></td><td>FTIRSIP, SIRANO</td></tr>
+<tr><td><code>TBLFATUIRS_IND_5</code></td><td>FTIRSIP, UPDATE_KODU</td></tr>
+<tr><td><code>TBLFATUIRS_IND_6</code></td><td>SUBE_KODU, FTIRSIP</td></tr>
+<tr><td><code>TBLFATUIRS_IND_7</code></td><td>S_YEDEK1</td></tr>
+<tr><td><code>TBLFATUIRS_IND_8</code></td><td>ISLETME_KODU, SUBE_KODU</td></tr>
+<tr><td><code>TBLFATUIRS_IND_ONUM</code></td><td>ONAYNUM</td></tr>
+<tr><td><code>TBLFATUIRS_IND_OTIP</code></td><td>ONAYTIPI</td></tr>
+<tr><td><code>TBLFATUIRSPKEY</code></td><td>FTIRSIP, FATIRS_NO, CARI_KODU (benzersiz)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/04-fatura-ve-siparis.md#tblfatuirs">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

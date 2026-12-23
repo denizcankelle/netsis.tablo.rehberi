@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLCEKSENLOG tablosu: Çek ve senetlerin hareket geçmişi | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLCEKSENLOG tablosu: Çek ve senetlerin hareket geçmişi. 10 alanın Türkçe açıklaması ve tipi: TURU, SC_NO, SC_YERI, SC_SONDUR, TARIH, KOD.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLCEKSENLOG.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLCEKSENLOG", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLCEKSENLOG.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m4">Çek ve Senet</a></nav>
+<h1><code>TBLCEKSENLOG</code> tablosu</h1>
+<p>Çek ve senetlerin hareket geçmişi. Logo Netsis veritabanında, Çek ve Senet modülünde yer alır.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>TURU</code></td><td>Tür (1 müşteri çeki, 2 müşteri senedi, 3 borç çeki, 4 borç senedi)</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>SC_NO</code></td><td>Çek/senet numarası</td><td>varchar (15)</td></tr>
+<tr><td><code>SC_YERI</code></td><td>Bulunduğu yer</td><td>char (1)</td></tr>
+<tr><td><code>SC_SONDUR</code></td><td>Son durumu</td><td>char (1)</td></tr>
+<tr><td><code>TARIH</code></td><td>İşlem tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>KOD</code></td><td>Kod</td><td>varchar (35)</td></tr>
+<tr><td><code>INCKEYNO</code></td><td>Otomatik artan kayıt numarası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>ISLEM</code></td><td>İşlem</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>SC_ALB_NO</code></td><td>Alındı bordro numarası</td><td>varchar (15)</td></tr>
+<tr><td><code>SC_VERB_NO</code></td><td>Verildi bordro numarası</td><td>varchar (15)</td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
+<tr><td><code>TBLCEKSENLOG_IND1</code></td><td>TURU, SC_NO, TARIH, INCKEYNO (benzersiz)</td></tr>
+<tr><td><code>TBLCEKSENLOG_PKEY</code></td><td>INCKEYNO (benzersiz)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/05-cek-ve-senet.md#tblceksenlog">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLMCEKPAR tablosu: Müşteri çeki parametreleri | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLMCEKPAR tablosu: Müşteri çeki parametreleri. 32 alanın Türkçe açıklaması ve tipi: ISLETME_KODU, SC_CARIDETAY, SC_MUHDETAY, SC_TAHTEMC_CARIDEN, SC_VERENK_ARANSIN, SC_VERILENK_ARANSIN.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLMCEKPAR.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLMCEKPAR", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLMCEKPAR.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m4">Çek ve Senet</a></nav>
+<h1><code>TBLMCEKPAR</code> tablosu</h1>
+<p>Müşteri çeki parametreleri. Logo Netsis veritabanında, Çek ve Senet modülünde yer alır.</p>
+<p>Birincil anahtar: <code>ISLETME_KODU</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>ISLETME_KODU</code></td><td>İşletme kodu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>SC_CARIDETAY</code></td><td>Cariye tek tek aktarılsın</td><td>char (1)</td></tr>
+<tr><td><code>SC_MUHDETAY</code></td><td>Muhasebeye tek tek aktarılsın</td><td>char (1)</td></tr>
+<tr><td><code>SC_TAHTEMC_CARIDEN</code></td><td>Tahsil/teminat çıkışı cariden yapılsın</td><td>char (1)</td></tr>
+<tr><td><code>SC_VERENK_ARANSIN</code></td><td>Girişte veren kodu aransın</td><td>char (1)</td></tr>
+<tr><td><code>SC_VERILENK_ARANSIN</code></td><td>Çıkışta verilen kodu aransın</td><td>char (1)</td></tr>
+<tr><td><code>SC_ALBOR_GCIK</code></td><td>Alındı bordrosunda ortalama gün basılsın</td><td>char (1)</td></tr>
+<tr><td><code>SC_VERBOR_GCIK</code></td><td>Verildi bordrosunda ortalama gün basılsın</td><td>char (1)</td></tr>
+<tr><td><code>S_PORAN</code></td><td>Kullanılmıyor</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>IL</code></td><td>İl</td><td>varchar (15)</td></tr>
+<tr><td><code>SADECE_TL</code></td><td>Döviz uygulaması ayarı</td><td>char (1)</td></tr>
+<tr><td><code>BORD_SAT</code></td><td>Bordro basımında açıklama olsun</td><td>char (1)</td></tr>
+<tr><td><code>KAYIT_TAR</code></td><td>Cari kaydında giriş tarihi kullanılsın</td><td>char (1)</td></tr>
+<tr><td><code>BORD_SAYUZ</code></td><td>Bordro kâğıt uzunluğu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>KARS_CEK</code></td><td>Karşılıksız çek uyarısı</td><td>char (1)</td></tr>
+<tr><td><code>BANKA_KOD</code></td><td>Banka kodu girişi</td><td>char (1)</td></tr>
+<tr><td><code>MATBU_CEK</code></td><td>Matbu çek girişi</td><td>char (1)</td></tr>
+<tr><td><code>BASIM_DIZAYN</code></td><td>Basım dizayn dosyası</td><td>varchar (50)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>Kaydı oluşturan kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Kaydın oluşturulma tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Son düzelten kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Son düzeltme tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>YEDEK1</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK2</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK3</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK4</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK5</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK6</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK7</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK8</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK9</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK10</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
+<tr><td><code>TBLMCEKPAR_PKEY</code></td><td>ISLETME_KODU (benzersiz)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/05-cek-ve-senet.md#tblmcekpar">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLDEKOTRA tablosu: Dekont satırları | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLDEKOTRA tablosu: Dekont satırları. 49 alanın Türkçe açıklaması ve tipi: SUBE_KODU, INCKEYNO, SERI_NO, DEKONT_NO, SIRA_NO, FISNO.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLDEKOTRA.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLDEKOTRA", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLDEKOTRA.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m12">Dekont</a></nav>
+<h1><code>TBLDEKOTRA</code> tablosu</h1>
+<p>Dekont satırları. Logo Netsis veritabanında, Dekont modülünde yer alır.</p>
+<p>Birincil anahtar: <code>SUBE_KODU, SERI_NO, DEKONT_NO, SIRA_NO</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>INCKEYNO</code></td><td>Otomatik artan kayıt numarası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>SERI_NO</code></td><td>Seri numarası</td><td>varchar (2)</td></tr>
+<tr><td><code>DEKONT_NO</code></td><td>Dekont numarası; her seri için 1’den başlar, otomatik artar</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>SIRA_NO</code></td><td>Sıra numarası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>FISNO</code></td><td>Fiş / belge numarası</td><td>TDBBELGENO (15)</td></tr>
+<tr><td><code>TARIH</code></td><td>İşlem tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>VALORTRH</code></td><td>Valör tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>VALORGUN</code></td><td>Valör günü</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>C_M</code></td><td>Hesap türü (C cari, M muhasebe)</td><td>char (1)</td></tr>
+<tr><td><code>KOD</code></td><td>Kod</td><td>varchar (35)</td></tr>
+<tr><td><code>REFERANS</code></td><td>Referans</td><td>varchar (15)</td></tr>
+<tr><td><code>CRAPKOD</code></td><td>Cari harekette rapor kodu sorulsun</td><td>char (1)</td></tr>
+<tr><td><code>PLASIYER</code></td><td>Plasiyer</td><td>TDBPLASIYER (8)</td></tr>
+<tr><td><code>ACIKLAMA1</code></td><td>Açıklama 1</td><td>varchar (50)</td></tr>
+<tr><td><code>ACIKLAMA2</code></td><td>Açıklama 2</td><td>varchar (50)</td></tr>
+<tr><td><code>ACIKLAMA3</code></td><td>Açıklama 3</td><td>varchar (50)</td></tr>
+<tr><td><code>ACIKLAMA4</code></td><td>Açıklama 4</td><td>varchar (50)</td></tr>
+<tr><td><code>B_A</code></td><td>Borç/alacak (B/A)</td><td>char (1)</td></tr>
+<tr><td><code>TUTAR</code></td><td>Tutar</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KDV_ORAN</code></td><td>KDV oranı</td><td>TDBKDVORAN (5)</td></tr>
+<tr><td><code>KDV_DAHIL</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>GENEL_KDV</code></td><td>Hareket türü: G gider, C cari, K KDV, S stopaj, F SSDF</td><td>char (1)</td></tr>
+<tr><td><code>MIKTAR</code></td><td>Miktar</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>DOVTL</code></td><td>Giriş türü (döviz/TL)</td><td>char (1)</td></tr>
+<tr><td><code>DOVTIP</code></td><td>Döviz tipi</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>DOVTUT</code></td><td>Döviz tutarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ENTEGREFKEY</code></td><td>Entegrasyon referans anahtarı</td><td>TDBENTKEY (50)</td></tr>
+<tr><td><code>PROJE_KODU</code></td><td>Proje kodu</td><td>TDBPROJEKOD (15)</td></tr>
+<tr><td><code>EXPORTREFNO</code></td><td>İhracat referans numarası</td><td>varchar (20)</td></tr>
+<tr><td><code>EXEXPENSETYPE</code></td><td>Dış ticaret masraf tipi</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>CMISLENECEK</code></td><td>Cari toplamlara işlensin</td><td>char (1)</td></tr>
+<tr><td><code>SUBEGIRILECEK</code></td><td>Şube girilecek</td><td>char (1)</td></tr>
+<tr><td><code>KDVDOVIZ</code></td><td>KDV döviz tutarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>RAPOR_KODU2</code></td><td>2. rapor kodu</td><td>varchar (15)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>Kaydı oluşturan kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Kaydın oluşturulma tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Son düzelten kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Son düzeltme tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>YEDEK1</code></td><td>Yedek alan</td><td>varchar (8)</td></tr>
+<tr><td><code>YEDEK2</code></td><td>Yedek alan</td><td>varchar (8)</td></tr>
+<tr><td><code>YEDEK3</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YEDEK4</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YEDEK5</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YEDEK6</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK7</code></td><td>Yedek alan</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>YEDEK8</code></td><td>Yedek alan</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>YEDEK9</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>YEDEK10</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
+<tr><td><code>TBLDEKOTRA_IND_1</code></td><td>INCKEYNO (benzersiz)</td></tr>
+<tr><td><code>TBLDEKOTRA_PK</code></td><td>SUBE_KODU, SERI_NO, DEKONT_NO, SIRA_NO (benzersiz)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/13-dekont.md#tbldekotra">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

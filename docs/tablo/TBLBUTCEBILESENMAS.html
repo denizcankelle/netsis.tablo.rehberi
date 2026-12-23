@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLBUTCEBILESENMAS tablosu: Bütçe bileşenleri | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLBUTCEBILESENMAS tablosu: Bütçe bileşenleri. 52 alanın Türkçe açıklaması ve tipi: INCKEYNO, BUTCE_ID, BILESEN_KODU, BILESEN_ISMI, ACIKLAMA, BILESEN_TIPI.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLBUTCEBILESENMAS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLBUTCEBILESENMAS", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLBUTCEBILESENMAS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m19">MRP</a></nav>
+<h1><code>TBLBUTCEBILESENMAS</code> tablosu</h1>
+<p>Bütçe bileşenleri *. Logo Netsis veritabanında, MRP modülünde yer alır.</p>
+<p>Birincil anahtar: <code>INCKEYNO</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>INCKEYNO</code></td><td>Otomatik artan kayıt numarası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>BUTCE_ID</code></td><td>Bütçe numarası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>BILESEN_KODU</code></td><td>Bileşen kodu</td><td>varchar (35)</td></tr>
+<tr><td><code>BILESEN_ISMI</code></td><td>Bileşen adı</td><td>varchar (100)</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Açıklama</td><td>text (16)</td></tr>
+<tr><td><code>BILESEN_TIPI</code></td><td>Bileşen tipi</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>BUTCE_BILESEN_TIPI</code></td><td>Bütçe bileşen tipi</td><td>varchar (35)</td></tr>
+<tr><td><code>DURUMU</code></td><td>Durum</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>DOVIZ_TIPI</code></td><td>Döviz tipi</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>HESAP_KODU</code></td><td>Muhasebe hesap kodu</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>BILANCO_HESAP_KODU</code></td><td>Bilanço hesap kodu †</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>NAKIT_HESAP_KODU</code></td><td>Nakit hesap kodu</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ODEME_KODU</code></td><td>Ödeme kodu</td><td>varchar (35)</td></tr>
+<tr><td><code>KDV_HESAP_KODU</code></td><td>KDV hesap kodu</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>KDV_ORAN</code></td><td>KDV oranı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>UST_BILESEN_ID</code></td><td>Üst bileşen numarası †</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>G_MIKTAR_BILGI</code></td><td>Gerçekleşen miktar sorgusu †</td><td>image (16)</td></tr>
+<tr><td><code>G_MIKTAR_BILGI_VERSIYON</code></td><td>Gerçekleşen miktar sorgusu sürümü †</td><td>varchar (15)</td></tr>
+<tr><td><code>P_MIKTAR_BILGI</code></td><td>Planlanan miktar sorgusu †</td><td>image (16)</td></tr>
+<tr><td><code>P_MIKTAR_BILGI_VERSIYON</code></td><td>Planlanan miktar sorgusu sürümü †</td><td>varchar (15)</td></tr>
+<tr><td><code>F_MIKTAR_BILGI</code></td><td>Tahmini miktar sorgusu †</td><td>image (16)</td></tr>
+<tr><td><code>F_MIKTAR_BILGI_VERSIYON</code></td><td>Tahmini miktar sorgusu sürümü †</td><td>varchar (15)</td></tr>
+<tr><td><code>G_TUTAR_FIYAT_BILGI</code></td><td>Gerçekleşen tutar sorgusu †</td><td>image (16)</td></tr>
+<tr><td><code>G_TUTAR_FIYAT_BILGI_VERSIYON</code></td><td>Gerçekleşen tutar sorgusu sürümü †</td><td>varchar (15)</td></tr>
+<tr><td><code>G_DTUTAR_FIYAT_BILGI</code></td><td>Gerçekleşen döviz tutarı sorgusu †</td><td>image (16)</td></tr>
+<tr><td><code>G_DTUTAR_FIYAT_BILGI_VERSIYON</code></td><td>Gerçekleşen döviz tutarı sorgusu sürümü †</td><td>varchar (15)</td></tr>
+<tr><td><code>G_FIRMDTUTFIYAT_BILGI</code></td><td>Gerçekleşen firma döviz sorgusu †</td><td>image (16)</td></tr>
+<tr><td><code>G_FIRMDTUTFIYAT_BILGI_VERSIYON</code></td><td>Gerçekleşen firma döviz sorgusu sürümü †</td><td>varchar (15)</td></tr>
+<tr><td><code>P_TUTAR_FIYAT_BILGI</code></td><td>Planlanan tutar sorgusu †</td><td>image (16)</td></tr>
+<tr><td><code>P_TUTAR_FIYAT_BILGI_VERSIYON</code></td><td>Planlanan tutar sorgusu sürümü †</td><td>varchar (15)</td></tr>
+<tr><td><code>F_TUTAR_FIYAT_BILGI</code></td><td>Tahmini tutar sorgusu †</td><td>image (16)</td></tr>
+<tr><td><code>F_TUTAR_FIYAT_BILGI_VERSIYON</code></td><td>Tahmini tutar sorgusu sürümü †</td><td>varchar (15)</td></tr>
+<tr><td><code>F_DTUTAR_FIYAT_BILGI</code></td><td>Tahmini döviz tutarı sorgusu †</td><td>image (16)</td></tr>
+<tr><td><code>F_DTUTAR_FIYAT_BILGI_VERSIYON</code></td><td>Tahmini döviz tutarı sorgusu sürümü †</td><td>varchar (15)</td></tr>
+<tr><td><code>F_FIRMDTUTFIYAT_BILGI</code></td><td>Tahmini firma döviz sorgusu †</td><td>image (16)</td></tr>
+<tr><td><code>F_FIRMDTUTFIYAT_BILGI_VERSIYON</code></td><td>Tahmini firma döviz sorgusu sürümü †</td><td>varchar (15)</td></tr>
+<tr><td><code>REFERANS_BILESEN_ID</code></td><td>Referans bileşen numarası †</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>DEVIR_BILESEN_ID</code></td><td>Devir bileşen numarası †</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>Kaydı oluşturan kullanıcı</td><td>varchar (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Kaydın oluşturulma tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Son düzelten kullanıcı</td><td>varchar (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Son düzeltme tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>C_YEDEK1</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK2</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>I_YEDEK1</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>I_YEDEK2</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>F_YEDEK1</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK2</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>D_YEDEK1</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK2</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>S_YEDEK1</code></td><td>Yedek alan</td><td>varchar (50)</td></tr>
+<tr><td><code>S_YEDEK2</code></td><td>Yedek alan</td><td>varchar (50)</td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
+<tr><td><code>TBLBUTCEBILESENMAS_IND_1</code></td><td>BUTCE_ID, BILESEN_TIPI</td></tr>
+<tr><td><code>TBLBUTCEBILESENMAS_IND_2</code></td><td>BUTCE_ID, BUTCE_BILESEN_TIPI, BILESEN_TIPI</td></tr>
+<tr><td><code>TBLBUTCEBILESENMAS_IND_3</code></td><td>BUTCE_ID, DURUMU</td></tr>
+<tr><td><code>TBLBUTCEBILESENMAS_IND_4</code></td><td>BUTCE_ID, UST_BILESEN_ID</td></tr>
+<tr><td><code>TBLBUTCEBILESENMAS_IND_5</code></td><td>BUTCE_ID, BILESEN_KODU (benzersiz)</td></tr>
+<tr><td><code>TBLBUTCEBILESENMAS_IND_6</code></td><td>BUTCE_ID, HESAP_KODU</td></tr>
+<tr><td><code>TBLBUTCEBILESENMAS_PKEY</code></td><td>INCKEYNO (benzersiz)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/20-mrp.md#tblbutcebilesenmas">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

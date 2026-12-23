@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLNPMLOG tablosu: Süreç yönetimi logları | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLNPMLOG tablosu: Süreç yönetimi logları. 32 alanın Türkçe açıklaması ve tipi: INCKEYNO, SUBE_KODU, KULLANICI_NO, NPMRELMASINCKEYNO, NPMRELDETINCKEYNO, NPMMAINEXECKEYNO.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLNPMLOG.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLNPMLOG", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLNPMLOG.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m29">Süreç Yönetimi</a></nav>
+<h1><code>TBLNPMLOG</code> tablosu</h1>
+<p>Süreç yönetimi logları. Logo Netsis veritabanında, Süreç Yönetimi modülünde yer alır.</p>
+<p>Birincil anahtar: <code>INCKEYNO</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>INCKEYNO</code></td><td>Otomatik artan kayıt numarası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>KULLANICI_NO</code></td><td>Kullanıcı numarası</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>NPMRELMASINCKEYNO</code></td><td>Süreç kayıt numarası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>NPMRELDETINCKEYNO</code></td><td>Süreç detayı kayıt numarası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>NPMMAINEXECKEYNO</code></td><td>Ana çalıştırma kaydı †</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>EXECGROUPID</code></td><td>Çalıştırma grubu †</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>MSG</code></td><td>Mesaj</td><td>varchar (100)</td></tr>
+<tr><td><code>TITLE</code></td><td>Başlık</td><td>varchar (100)</td></tr>
+<tr><td><code>MSGDT</code></td><td>Mesaj zamanı †</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>MSGENDDT</code></td><td>Mesaj bitiş zamanı †</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>MSGTYPE</code></td><td>Mesaj tipi †</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>MODNO</code></td><td>Modül numarası</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>PROGNO</code></td><td>Program numarası</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>ACTION</code></td><td>İşlem †</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>RTM</code></td><td>Çalışma süresi †</td><td>char (1)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>Kaydı oluşturan kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Kaydın oluşturulma tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Son düzelten kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Son düzeltme tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>CYEDEK1</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>CYEDEK2</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>CYEDEK3</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>CYEDEK4</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>IYEDEK1</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>IYEDEK2</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>FYEDEK1</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>FYEDEK2</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>DYEDEK1</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DYEDEK2</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>SYEDEK1</code></td><td>Yedek alan</td><td>varchar (50)</td></tr>
+<tr><td><code>SYEDEK2</code></td><td>Yedek alan</td><td>varchar (50)</td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
+<tr><td><code>TBLNPMLOG_IND_1</code></td><td>SUBE_KODU, KULLANICI_NO, NPMRELMASINCKEYNO, EXECGROUPID</td></tr>
+<tr><td><code>TBLNPMLOG_IND_2</code></td><td>SUBE_KODU, KULLANICI_NO, MSGDT, INCKEYNO</td></tr>
+<tr><td><code>TBLNPMLOG_IND_3</code></td><td>MSGDT, NPMRELMASINCKEYNO, EXECGROUPID</td></tr>
+<tr><td><code>TBLNPMLOG_IND_4</code></td><td>MSGDT, SUBE_KODU, KULLANICI_NO</td></tr>
+<tr><td><code>TBLNPMLOG_IND_5</code></td><td>MODNO, PROGNO, SUBE_KODU, KULLANICI_NO</td></tr>
+<tr><td><code>TBLNPMLOG_PK</code></td><td>INCKEYNO (benzersiz)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/30-surec-yonetimi.md#tblnpmlog">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLISEMRIREZERVESTOK tablosu: İş emri için ayrılan stoklar | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLISEMRIREZERVESTOK tablosu: İş emri için ayrılan stoklar. 26 alanın Türkçe açıklaması ve tipi: INCKEYNO, ISEMRINO, STOK_KODU, YAPKOD, MIKTAR, TARIH.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLISEMRIREZERVESTOK.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLISEMRIREZERVESTOK", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLISEMRIREZERVESTOK.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m9">Üretim</a></nav>
+<h1><code>TBLISEMRIREZERVESTOK</code> tablosu</h1>
+<p>İş emri için ayrılan stoklar *. Logo Netsis veritabanında, Üretim modülünde yer alır.</p>
+<p>Birincil anahtar: <code>INCKEYNO</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>INCKEYNO</code></td><td>Otomatik artan kayıt numarası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>ISEMRINO</code></td><td>İş emri numarası</td><td>TDBBELGENO (15)</td></tr>
+<tr><td><code>STOK_KODU</code></td><td>Stok kodu</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>YAPKOD</code></td><td>Esnek yapılandırma kodu</td><td>varchar (15)</td></tr>
+<tr><td><code>MIKTAR</code></td><td>Miktar</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>TARIH</code></td><td>İşlem tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>GIR_DEPO</code></td><td>Giriş deposu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>REF_TYPE</code></td><td>Referans tipi †</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>REF_KEY</code></td><td>Referans anahtarı †</td><td>varchar (15)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Son düzelten kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Son düzeltme tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>Kaydı oluşturan kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Kaydın oluşturulma tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>C_YEDEK1</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK2</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>I_YEDEK2</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>I_YEDEK3</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>I_YEDEK4</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>F_YEDEK1</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK2</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK3</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK4</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>D_YEDEK1</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK2</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK3</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK4</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
+<tr><td><code>TBLISEMRIREZERVESTOK_IND_1</code></td><td>ISEMRINO, STOK_KODU, YAPKOD, GIR_DEPO</td></tr>
+<tr><td><code>TBLISEMRIREZERVESTOK_IND_2</code></td><td>GIR_DEPO, ISEMRINO</td></tr>
+<tr><td><code>TBLISEMRIREZERVESTOK_IND_3</code></td><td>STOK_KODU, YAPKOD</td></tr>
+<tr><td><code>TBLISEMRIREZERVESTOK_PKEY</code></td><td>INCKEYNO (benzersiz)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/10-uretim.md#tblisemrirezervestok">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

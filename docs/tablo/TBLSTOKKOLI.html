@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLSTOKKOLI tablosu: Karma koli içerikleri | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLSTOKKOLI tablosu: Karma koli içerikleri. 16 alanın Türkçe açıklaması ve tipi: KOLISTOK_KODU, KOLIYAPKOD, BILESENSTOK_KODU, BILESENYAPKOD, MIKTAR, ORAN.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLSTOKKOLI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLSTOKKOLI", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLSTOKKOLI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m2">Stok</a></nav>
+<h1><code>TBLSTOKKOLI</code> tablosu</h1>
+<p>Karma koli içerikleri. Logo Netsis veritabanında, Stok modülünde yer alır.</p>
+<p>Birincil anahtar: <code>INCKEYNO</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>KOLISTOK_KODU</code></td><td>Koli stok kodu</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>KOLIYAPKOD</code></td><td>Kolinin yapılandırma kodu</td><td>varchar (15)</td></tr>
+<tr><td><code>BILESENSTOK_KODU</code></td><td>Bileşen stok kodu</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>BILESENYAPKOD</code></td><td>Bileşenin yapılandırma kodu</td><td>varchar (15)</td></tr>
+<tr><td><code>MIKTAR</code></td><td>Miktar</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ORAN</code></td><td>Oran</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>BILGIAMACLI</code></td><td>Bilgi amaçlı mı</td><td>char (1)</td></tr>
+<tr><td><code>FIYAT</code></td><td>Fiyat</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>Kaydı oluşturan kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Kaydın oluşturulma tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Son düzelten kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Son düzeltme tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>PROJE_KODU</code></td><td>Proje kodu</td><td>TDBPROJEKOD (15)</td></tr>
+<tr><td><code>BILESENOZELFIYAT</code></td><td>Bileşene özel fiyat uygulansın</td><td>char (1)</td></tr>
+<tr><td><code>BILESENISKONTO</code></td><td>Bileşen iskontodan etkilenmesin</td><td>char (1)</td></tr>
+<tr><td><code>INCKEYNO</code></td><td>Otomatik artan kayıt numarası</td><td>TDBINTEGER (4)</td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
+<tr><td><code>TBLSTOKKOLI_IND_1</code></td><td>KOLISTOK_KODU, KOLIYAPKOD, BILESENSTOK_KODU, BILESENYAPKOD (benzersiz)</td></tr>
+<tr><td><code>TBLSTOKKOLI_PKEY</code></td><td>INCKEYNO (benzersiz)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/03-stok.md#tblstokkoli">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLKRTTHSLT tablosu: Kredi kartı tahsilatları | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLKRTTHSLT tablosu: Kredi kartı tahsilatları. 25 alanın Türkçe açıklaması ve tipi: INCKEYNO, TARIH, SUBE_KODU, ALACAKNETHESKODU, BORCNETHESKODU, BNKKSTINCKEYNO.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLKRTTHSLT.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLKRTTHSLT", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLKRTTHSLT.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m8">Banka</a></nav>
+<h1><code>TBLKRTTHSLT</code> tablosu</h1>
+<p>Kredi kartı tahsilatları. Logo Netsis veritabanında, Banka modülünde yer alır.</p>
+<p>Birincil anahtar: <code>INCKEYNO</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>INCKEYNO</code></td><td>Otomatik artan kayıt numarası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>TARIH</code></td><td>İşlem tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>ALACAKNETHESKODU</code></td><td>Alacak banka hesap kodu</td><td>varchar (15)</td></tr>
+<tr><td><code>BORCNETHESKODU</code></td><td>Borç banka hesap kodu</td><td>varchar (15)</td></tr>
+<tr><td><code>BNKKSTINCKEYNO</code></td><td>Banka kesintisi kayıt numarası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>HARTURU</code></td><td>Hareket türü</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>TUTAR</code></td><td>Tutar</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>DUZELTILMISTUTAR</code></td><td>Tutar elle düzeltildiyse yeni tutar</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>DOVIZTIPI</code></td><td>Döviz tipi</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>DOVIZTUTARI</code></td><td>Döviz tutarı †</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>DUZELTILMISDOVIZTUTAR</code></td><td>Döviz tutarı elle düzeltildiyse yeni tutar</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>PROJE_KODU</code></td><td>Proje kodu</td><td>TDBPROJEKOD (15)</td></tr>
+<tr><td><code>PLASIYERKODU</code></td><td>Plasiyer kodu †</td><td>TDBPLASIYER (8)</td></tr>
+<tr><td><code>ONAY</code></td><td>Onay bilgisi</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK1</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK2</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>I_YEDEK1</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>I_YEDEK2</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>F_YEDEK1</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK2</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>D_YEDEK1</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK2</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>V_YEDEK1</code></td><td>Yedek alan</td><td>varchar (50)</td></tr>
+<tr><td><code>V_YEDEK2</code></td><td>Yedek alan</td><td>varchar (50)</td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
+<tr><td><code>TBLKRTTHSLT_IND_1</code></td><td>SUBE_KODU, ALACAKNETHESKODU</td></tr>
+<tr><td><code>TBLKRTTHSLT_IND_2</code></td><td>ALACAKNETHESKODU</td></tr>
+<tr><td><code>TBLKRTTHSLT_PKEY</code></td><td>INCKEYNO (benzersiz)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/09-banka.md#tblkrtthslt">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

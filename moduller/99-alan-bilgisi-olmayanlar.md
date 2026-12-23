@@ -161,6 +161,7 @@ Bu tabloların adı biliniyor ama alan listesi hiçbir açık kaynakta bulunamad
 | `TBLURETCIZELGEMODEL` | Üretim çizelgesi modelleri * |
 | `TBLURETFASONLOJISTIK` | Fason üretim lojistik bilgileri * |
 | `TBLURETIM_TOLERANS_LOG` | Üretim tolerans logları * |
+| `TBLURETKAYMAMES` | Kaynak ile mamul eşleşmeleri * |
 | `TBLURETTABLOPRM` | Üretim tablo parametreleri * |
 | `TBLUSTISEMRI` | Üst iş emirleri * |
 | `TEMP_MUHAGEC` | Muhasebe entegrasyonunun geçici verileri * |

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLMPS tablosu: Dönem bazında ana üretim planı tahminleri | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLMPS tablosu: Dönem bazında ana üretim planı tahminleri. 29 alanın Türkçe açıklaması ve tipi: ISLETME_KODU, STOK_KODU, YAPKOD, MPS_PERIYOT_NO, FORECAST_MIKTAR, FORECAST_DZLT_MIKTAR.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLMPS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLMPS", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLMPS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m19">MRP</a></nav>
+<h1><code>TBLMPS</code> tablosu</h1>
+<p>Dönem bazında ana üretim planı tahminleri. Logo Netsis veritabanında, MRP modülünde yer alır.</p>
+<p>Birincil anahtar: <code>INCKEYNO</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>ISLETME_KODU</code></td><td>İşletme kodu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>STOK_KODU</code></td><td>Stok kodu</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>YAPKOD</code></td><td>Esnek yapılandırma kodu</td><td>varchar (15)</td></tr>
+<tr><td><code>MPS_PERIYOT_NO</code></td><td>Ana üretim planı dönem numarası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>FORECAST_MIKTAR</code></td><td>Tahmin miktarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>FORECAST_DZLT_MIKTAR</code></td><td>Düzeltilmiş tahmin miktarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SIPARIS_MIKTAR</code></td><td>Sipariş miktarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>MIN_STOK</code></td><td>En az stok</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>MAX_STOK</code></td><td>En çok stok</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>LOT_SIZE</code></td><td>Parti büyüklüğü</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>MPS_MIKTAR</code></td><td>Ana üretim planı miktarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>PERSONSTOKBAKIYE</code></td><td>Dönem sonu stok bakiyesi</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ATP</code></td><td>Söz verilebilir miktar</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>INCKEYNO</code></td><td>Otomatik artan kayıt numarası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>YILKODU</code></td><td>Yıl kodu</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>Kaydı oluşturan kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Kaydın oluşturulma tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Son düzelten kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Son düzeltme tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>C_YEDEK1</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK2</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>I_YEDEK1</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>I_YEDEK2</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>F_YEDEK1</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK2</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>D_YEDEK1</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK2</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>V_YEDEK1</code></td><td>Yedek alan</td><td>varchar (50)</td></tr>
+<tr><td><code>V_YEDEK2</code></td><td>Yedek alan</td><td>varchar (50)</td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
+<tr><td><code>TBLMPS_IDX_YAPKOD1</code></td><td>YAPKOD, STOK_KODU, YILKODU</td></tr>
+<tr><td><code>TBLMPS_IND_1</code></td><td>ISLETME_KODU, STOK_KODU, YAPKOD, YILKODU, MPS_PERIYOT_NO (benzersiz)</td></tr>
+<tr><td><code>TBLMPS_IND_2</code></td><td>STOK_KODU, YAPKOD, MPS_PERIYOT_NO</td></tr>
+<tr><td><code>TBLMPS_IND_3</code></td><td>YILKODU</td></tr>
+<tr><td><code>TBLMPS_IND_4</code></td><td>YILKODU, STOK_KODU, YAPKOD, MPS_PERIYOT_NO</td></tr>
+<tr><td><code>TBLMPS_PKEY</code></td><td>INCKEYNO (benzersiz)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/20-mrp.md#tblmps">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

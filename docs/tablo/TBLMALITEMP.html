@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLMALITEMP tablosu: Maliyet hesabı geçici verileri | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLMALITEMP tablosu: Maliyet hesabı geçici verileri. 8 alanın Türkçe açıklaması ve tipi: ISLETME_KODU, MAMKOD, MUHKOD, REFKOD, TUTAR, MIKTAR.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLMALITEMP.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLMALITEMP", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLMALITEMP.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m26">Maliyet Muhasebesi</a></nav>
+<h1><code>TBLMALITEMP</code> tablosu</h1>
+<p>Maliyet hesabı geçici verileri *. Logo Netsis veritabanında, Maliyet Muhasebesi modülünde yer alır.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>ISLETME_KODU</code></td><td>İşletme kodu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>MAMKOD</code></td><td>Mamul kodu</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>MUHKOD</code></td><td>Muhasebe hesap kodu</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>REFKOD</code></td><td>Belgede referans kodu sorulsun</td><td>TDBREFKOD (15)</td></tr>
+<tr><td><code>TUTAR</code></td><td>Tutar</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>MIKTAR</code></td><td>Miktar</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>BA</code></td><td>Borç/alacak</td><td>char (1)</td></tr>
+<tr><td><code>CURTUTAR</code></td><td>Dövizli tutar</td><td>TDBFLOAT (13)</td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
+<tr><td><code>TBLMALITEMP_IND_1</code></td><td>MAMKOD, MUHKOD, REFKOD, BA (benzersiz)</td></tr>
+<tr><td><code>TBLMALITEMP_IND_2</code></td><td>ISLETME_KODU</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/27-maliyet-muhasebesi.md#tblmalitemp">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

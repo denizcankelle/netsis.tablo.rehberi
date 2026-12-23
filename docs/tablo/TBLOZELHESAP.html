@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLOZELHESAP tablosu: Özel hesap kapatma kayıtları | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLOZELHESAP tablosu: Özel hesap kapatma kayıtları. 8 alanın Türkçe açıklaması ve tipi: BORCNO, ALACAKNO, TUTAR, F_YEDEK1, F_YEDEK2, S_YEDEK1.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLOZELHESAP.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLOZELHESAP", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLOZELHESAP.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m1">Cari</a></nav>
+<h1><code>TBLOZELHESAP</code> tablosu</h1>
+<p>Özel hesap kapatma kayıtları. Logo Netsis veritabanında, Cari modülünde yer alır.</p>
+<p>Birincil anahtar: <code>BORCNO, ALACAKNO</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>BORCNO</code></td><td>Kapatılan borç kaydının numarası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>ALACAKNO</code></td><td>Kapatılan alacak kaydının numarası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>TUTAR</code></td><td>Tutar</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK1</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK2</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>S_YEDEK1</code></td><td>Yedek alan</td><td>varchar (8)</td></tr>
+<tr><td><code>L_YEDEK1</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>L_YEDEK2</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
+<tr><td><code>TBLOZELHESAP_IND_2</code></td><td>BORCNO, ALACAKNO (benzersiz)</td></tr>
+<tr><td><code>TBLOZELHESAPPKEY</code></td><td>BORCNO, ALACAKNO (benzersiz)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/02-cari.md#tblozelhesap">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

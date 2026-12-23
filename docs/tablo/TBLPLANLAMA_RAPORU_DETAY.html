@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLPLANLAMA_RAPORU_DETAY tablosu: Sevkiyat planlama analizi (detay) | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLPLANLAMA_RAPORU_DETAY tablosu: Sevkiyat planlama analizi (detay). 20 alanın Türkçe açıklaması ve tipi: ISLETME_KODU, SUBE_KODU, STOK_KODU, SIPNO, CARI_KODU, SIPTAR.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLPLANLAMA_RAPORU_DETAY.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLPLANLAMA_RAPORU_DETAY", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLPLANLAMA_RAPORU_DETAY.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m13">Rapor</a></nav>
+<h1><code>TBLPLANLAMA_RAPORU_DETAY</code> tablosu</h1>
+<p>Sevkiyat planlama analizi (detay). Logo Netsis veritabanında, Rapor modülünde yer alır.</p>
+<p>Birincil anahtar: <code>STOK_KODU</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>ISLETME_KODU</code></td><td>İşletme kodu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>STOK_KODU</code></td><td>Stok kodu</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>SIPNO</code></td><td>Sipariş numarası</td><td>TDBBELGENO (15)</td></tr>
+<tr><td><code>CARI_KODU</code></td><td>Cari kodu</td><td>TDBCARIKOD (15)</td></tr>
+<tr><td><code>SIPTAR</code></td><td>Sipariş tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>TESTAR</code></td><td>Teslim tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>MUSTERI_SIP_BAK</code></td><td>Müşteri sipariş bakiyesi</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>TESLIM_ET</code></td><td>Teslim edilen miktar</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SONRA_BAK</code></td><td>Teslimden sonraki bakiye</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SONRA_TESLIM_ET</code></td><td>Sonra teslim edilecek miktar</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KALAN_MUSSIP_BAK</code></td><td>Kalan müşteri sipariş bakiyesi</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KALAN_STOK_BAK</code></td><td>Kalan stok bakiyesi</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>URET_SATIN_AL</code></td><td>Üretilmesi/satın alınması gereken miktar</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>INCKEYNO</code></td><td>Otomatik artan kayıt numarası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>MUS_SIP_MIK</code></td><td>Müşteri sipariş miktarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>MUS_TES_MIK</code></td><td>Müşteriye teslim edilen miktar</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SEVK_MIK</code></td><td>Sevk miktarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YUKLE_MIK</code></td><td>Yükleme miktarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YAPKOD</code></td><td>Esnek yapılandırma kodu</td><td>varchar (15)</td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
+<tr><td><code>TBLPLANLAMA_RAPORU_DETAY_IND1</code></td><td>ISLETME_KODU, SUBE_KODU, STOK_KODU, YAPKOD, SIPNO, INCKEYNO (benzersiz)</td></tr>
+<tr><td><code>TBLPLANLAMA_RAPORU_DETAY_IND2</code></td><td>ISLETME_KODU, SUBE_KODU, SIPNO, STOK_KODU, YAPKOD, INCKEYNO (benzersiz)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/14-rapor.md#tblplanlama_raporu_detay">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

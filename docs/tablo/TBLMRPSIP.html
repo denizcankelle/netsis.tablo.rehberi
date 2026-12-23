@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLMRPSIP tablosu: MRP&#x27;ye giren siparişler | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLMRPSIP tablosu: MRP&#x27;ye giren siparişler. 26 alanın Türkçe açıklaması ve tipi: ISLETME_KODU, TARIH, STOK_KODU, ACIKLAMA, SIPMIK, SATICI_KODU.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLMRPSIP.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLMRPSIP", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLMRPSIP.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m19">MRP</a></nav>
+<h1><code>TBLMRPSIP</code> tablosu</h1>
+<p>MRP&#x27;ye giren siparişler. Logo Netsis veritabanında, MRP modülünde yer alır.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>ISLETME_KODU</code></td><td>İşletme kodu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>TARIH</code></td><td>İşlem tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>STOK_KODU</code></td><td>Stok kodu</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Açıklama</td><td>varchar (50)</td></tr>
+<tr><td><code>SIPMIK</code></td><td>Sipariş miktarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SATICI_KODU</code></td><td>Satıcı cari kodu</td><td>TDBCARIKOD (15)</td></tr>
+<tr><td><code>OFLAG</code></td><td>Sipariş/iş emri oluşturulsun</td><td>char (1)</td></tr>
+<tr><td><code>SIP_ISEMRI</code></td><td>Kaynak (sipariş/iş emri)</td><td>char (1)</td></tr>
+<tr><td><code>SIPTAR</code></td><td>Sipariş tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>TESTAR</code></td><td>Teslim tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>SIPNO</code></td><td>Sipariş numarası</td><td>TDBBELGENO (15)</td></tr>
+<tr><td><code>HABERTAR</code></td><td>Bildirim tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>YUKLEGEC</code></td><td>Yükleme gecikmesi †</td><td>char (1)</td></tr>
+<tr><td><code>HABERGEC</code></td><td>Bildirim gecikmesi †</td><td>char (1)</td></tr>
+<tr><td><code>TEPEMAM</code></td><td>Kullanılmıyor</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>TEPETAR</code></td><td>Ana mamul tarihi †</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>TEPESIPNO</code></td><td>Kullanılmıyor</td><td>TDBBELGENO (15)</td></tr>
+<tr><td><code>YAPKOD</code></td><td>Esnek yapılandırma kodu</td><td>varchar (15)</td></tr>
+<tr><td><code>TEPEMAMYAPKOD</code></td><td>Ana mamulün yapılandırma kodu</td><td>varchar (15)</td></tr>
+<tr><td><code>TEPESIPKONT</code></td><td>Kullanılmıyor</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>YEDEK1</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YEDEK2</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YEDEK3</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YEDEK4</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK5</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK6</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
+<tr><td><code>TBLMRPSIP_IDX_YAPKOD1</code></td><td>YAPKOD, STOK_KODU</td></tr>
+<tr><td><code>TBLMRPSIP_IND_1</code></td><td>SIP_ISEMRI, SATICI_KODU, TARIH, STOK_KODU, YAPKOD, SIPTAR, TEPEMAM, TEPEMAMYAPKOD, TEPETAR, TEPESIPNO, TEPESIPKONT (benzersiz)</td></tr>
+<tr><td><code>TBLMRPSIP_IND_2</code></td><td>TARIH, STOK_KODU, YAPKOD</td></tr>
+<tr><td><code>TBLMRPSIP_IND_3</code></td><td>ISLETME_KODU</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/20-mrp.md#tblmrpsip">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

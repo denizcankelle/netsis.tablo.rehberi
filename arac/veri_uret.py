@@ -49,8 +49,17 @@ if __name__ == "__main__":
     indeks = {}
     kayitlar = oku(indeks=indeks)
     moduller = list(dict.fromkeys(k[0] for k in kayitlar))
-    veri = {"m": moduller, "t": [[t, moduller.index(m), a, d, c] + ([indeks[m, t]] if (m, t) in indeks else []) for m, t, a, c, d in kayitlar]}
+    dizin = os.path.join(KOK, "netsis", "raporlar")
+    with open(os.path.join(dizin, "README.md"), encoding="utf-8") as f:
+        satirlar = re.findall(r"^\| \[(.+?)\]\((.+?\.sql)\) \| (.+?) \|$", f.read(), re.M)
+    raporlar = []
+    for ad, dosya, ozet in satirlar:
+        with open(os.path.join(dizin, dosya), encoding="utf-8") as f:
+            raporlar.append([ad, ozet, f.read().strip()])
+    with open(os.path.join(KOK, "DEGISIKLIKLER.md"), encoding="utf-8") as f:
+        surum = re.search(r"^## (\d+\.\d+\.\d+)", f.read(), re.M).group(1)
+    veri = {"s": surum, "r": raporlar, "m": moduller, "t": [[t, moduller.index(m), a, d, c] + ([indeks[m, t]] if (m, t) in indeks else []) for m, t, a, c, d in kayitlar]}
     hedef = os.path.join(KOK, "docs", "veri.json")
-    with open(hedef, "w", encoding="utf-8") as f:
+    with open(hedef, "w", encoding="utf-8", newline="\n") as f:
         json.dump(veri, f, ensure_ascii=False, separators=(",", ":"))
     print(f"{len(kayitlar)} tablo, {sum(len(k[3]) for k in kayitlar)} alan yazıldı.")

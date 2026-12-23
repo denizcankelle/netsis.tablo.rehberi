@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLCARIEMAIL tablosu: Cari e-posta adresleri | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLCARIEMAIL tablosu: Cari e-posta adresleri. 17 alanın Türkçe açıklaması ve tipi: CARI_KOD, YETKILIKISI, UNVAN, DAHILITEL, CEPTEL, ADRES.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLCARIEMAIL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLCARIEMAIL", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLCARIEMAIL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m1">Cari</a></nav>
+<h1><code>TBLCARIEMAIL</code> tablosu</h1>
+<p>Cari e-posta adresleri. Logo Netsis veritabanında, Cari modülünde yer alır.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>CARI_KOD</code></td><td>Cari kodu</td><td>TDBCARIKOD (15)</td></tr>
+<tr><td><code>YETKILIKISI</code></td><td>Yetkili kişi</td><td>varchar (50)</td></tr>
+<tr><td><code>UNVAN</code></td><td>Unvan</td><td>varchar (20)</td></tr>
+<tr><td><code>DAHILITEL</code></td><td>Dahili telefon</td><td>varchar (5)</td></tr>
+<tr><td><code>CEPTEL</code></td><td>Cep telefonu</td><td>varchar (15)</td></tr>
+<tr><td><code>ADRES</code></td><td>Adres</td><td>varchar (50)</td></tr>
+<tr><td><code>ISLEMTIPI</code></td><td>İşlem tipi</td><td>varchar (255)</td></tr>
+<tr><td><code>EMAIL</code></td><td>E-posta adresi</td><td>varchar (255)</td></tr>
+<tr><td><code>CCMAIL</code></td><td>CC e-posta adresi</td><td>varchar (255)</td></tr>
+<tr><td><code>DUYURU_KOD</code></td><td>Duyuru kodu</td><td>varchar (8)</td></tr>
+<tr><td><code>IL</code></td><td>İl</td><td>varchar (15)</td></tr>
+<tr><td><code>ILCE</code></td><td>İlçe</td><td>varchar (15)</td></tr>
+<tr><td><code>POSTAKODU</code></td><td>Posta kodu</td><td>varchar (8)</td></tr>
+<tr><td><code>GOREV</code></td><td>Görev</td><td>varchar (50)</td></tr>
+<tr><td><code>TEL</code></td><td>Telefon</td><td>TDBTELFAX (20)</td></tr>
+<tr><td><code>CRMDEN</code></td><td>CRM&#x27;den mi geldi</td><td>char (1)</td></tr>
+<tr><td><code>SMSISLEMTIPI</code></td><td>SMS gönderilecek işlem tipleri</td><td>varchar (255)</td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
+<tr><td><code>TBLCARIEMAIL_IND_1</code></td><td>DUYURU_KOD</td></tr>
+<tr><td><code>TBLCARIEMAIL_IND_2</code></td><td>CARI_KOD, EMAIL (benzersiz)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/02-cari.md#tblcariemail">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

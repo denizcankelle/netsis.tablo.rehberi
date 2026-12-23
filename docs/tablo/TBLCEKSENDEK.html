@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLCEKSENDEK tablosu: Dekonttan işlenen çek/senet kayıtları | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLCEKSENDEK tablosu: Dekonttan işlenen çek/senet kayıtları. 42 alanın Türkçe açıklaması ve tipi: SUBE_KODU, INCKEYNO, SERI_NO, DEKONT_NO, DEKONT_PRGNO, CEKSENTIP.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLCEKSENDEK.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLCEKSENDEK", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLCEKSENDEK.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m4">Çek ve Senet</a></nav>
+<h1><code>TBLCEKSENDEK</code> tablosu</h1>
+<p>Dekonttan işlenen çek/senet kayıtları. Logo Netsis veritabanında, Çek ve Senet modülünde yer alır.</p>
+<p>Birincil anahtar: <code>INCKEYNO</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>INCKEYNO</code></td><td>Otomatik artan kayıt numarası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>SERI_NO</code></td><td>Seri numarası</td><td>varchar (2)</td></tr>
+<tr><td><code>DEKONT_NO</code></td><td>Dekont numarası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>DEKONT_PRGNO</code></td><td>Dekont işlem numarası</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>CEKSENTIP</code></td><td>Çek/senet türü</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>FISNO</code></td><td>Fiş / belge numarası</td><td>TDBBELGENO (15)</td></tr>
+<tr><td><code>ISLEM_TARIHI</code></td><td>İşlem tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DEKTUTAR</code></td><td>Dekont tutarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>DEKDOVTIPI</code></td><td>Dekont döviz tipi</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>DEKDOVTUT</code></td><td>Dekont döviz tutarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>DEKDOVKUR</code></td><td>Dekont döviz kuru</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>DEKKURFARKI</code></td><td>Dekont kur farkı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>TAHTEMHES_KOD</code></td><td>Tahsil/teminat hesap kodu</td><td>varchar (35)</td></tr>
+<tr><td><code>GIDERHES_KOD</code></td><td>Gider hesap kodu</td><td>varchar (35)</td></tr>
+<tr><td><code>VIRMANHES_KOD</code></td><td>Virman hesap kodu</td><td>varchar (35)</td></tr>
+<tr><td><code>ALACAKCARI_KODU</code></td><td>Alacaklı cari kodu</td><td>varchar (35)</td></tr>
+<tr><td><code>BORCCARI_KODU</code></td><td>Borçlu cari kodu</td><td>varchar (35)</td></tr>
+<tr><td><code>TAHSILMASRAFTUT</code></td><td>Tahsil masrafı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>BANKABORCBEDELI</code></td><td>Masraf sonrası bankaya geçen tutar</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>PROTMASRAFTUT</code></td><td>Protesto masrafı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>GENGIDMASRAFTUT</code></td><td>Genel gider masrafı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>DEKONTACIK</code></td><td>Dekont açıklaması</td><td>varchar (50)</td></tr>
+<tr><td><code>CARIACIK</code></td><td>Cari açıklaması</td><td>varchar (50)</td></tr>
+<tr><td><code>YEVMIYEACIK</code></td><td>Yevmiye açıklaması</td><td>varchar (50)</td></tr>
+<tr><td><code>DEKPLASKODU</code></td><td>Dekont plasiyer kodu</td><td>TDBPLASIYER (8)</td></tr>
+<tr><td><code>DEKREFKODU</code></td><td>Dekont referans kodu</td><td>TDBREFKOD (15)</td></tr>
+<tr><td><code>CARIMUHASEBE</code></td><td>Hesap türü (C cari, M muhasebe)</td><td>char (1)</td></tr>
+<tr><td><code>BANKAKODU</code></td><td>Banka kodu</td><td>varchar (35)</td></tr>
+<tr><td><code>SC_NO</code></td><td>Çek/senet numarası</td><td>varchar (15)</td></tr>
+<tr><td><code>SC_CIKTRH</code></td><td>Portföyden çıkış tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>SC_ODETRH</code></td><td>Ödeme tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>SC_VERILENK</code></td><td>Verilen cari veya hesap kodu</td><td>varchar (35)</td></tr>
+<tr><td><code>SC_BANKNO</code></td><td>Banka numarası</td><td>varchar (20)</td></tr>
+<tr><td><code>SC_SONDUR</code></td><td>Son durumu</td><td>char (1)</td></tr>
+<tr><td><code>SC_YERI</code></td><td>Bulunduğu yer</td><td>char (1)</td></tr>
+<tr><td><code>TUTAR</code></td><td>Tutar</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KURFARKI</code></td><td>Kur farkı tutarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SC_ALB_NO</code></td><td>Alındı bordro numarası</td><td>varchar (15)</td></tr>
+<tr><td><code>SC_VERB_NO</code></td><td>Verildi bordro numarası</td><td>varchar (15)</td></tr>
+<tr><td><code>YERI</code></td><td>Banka/ödeme yeri</td><td>varchar (25)</td></tr>
+<tr><td><code>TERSISLEM</code></td><td>Ters işlem mi</td><td>char (1)</td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
+<tr><td><code>TBLCEKSENDEK_IND_2</code></td><td>SUBE_KODU, SERI_NO, DEKONT_NO (benzersiz)</td></tr>
+<tr><td><code>TBLCEKSENDEKPKEY</code></td><td>INCKEYNO (benzersiz)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/05-cek-ve-senet.md#tblceksendek">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

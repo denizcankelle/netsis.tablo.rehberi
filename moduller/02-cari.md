@@ -1,6 +1,6 @@
 # Cari Modülü
 
-[← Ana sayfa](../README.md) · 46 tablo
+[← Ana sayfa](../README.md) · 45 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
@@ -49,7 +49,7 @@
 | [`TBLCARIIHRSOZLESME`](#tblcariihrsozlesme) | Carinin ihracat sözleşmeleri | 20 |
 | [`TBLEMUTABAKATMAS`](#tblemutabakatmas) | e-Mutabakat başlıkları | 27 |
 | [`TBLEMUTABAKATTRA`](#tblemutabakattra) | e-Mutabakat belgeleri | 59 |
-| [`TBLHIZMETTUTARKAPSAMTRA`](#tblhizmettutarkapsamtra) | Hizmet primi kotaları | 6 |
+| [`TBLHIZMETTUTARKAPSAMTRA`](03-stok.md#tblhizmettutarkapsamtra) | Hizmet primi kotaları | 6 |
 
 ## TBLADRESMAS
 
@@ -2057,20 +2057,3 @@ e-Mutabakat belgeleri
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `D_YEDEK3` (TDBDATETIME 8), `D_YEDEK4` (TDBDATETIME 8)
-
-
-## TBLHIZMETTUTARKAPSAMTRA
-
-Hizmet primi kotaları
-
-**Alanlar**
-
-| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
-|---|---|---|---|---|---|
-| `MASINCKEYNO` | TDBINTEGER | 4 | hayır |  | Bağlı başlık kaydının numarası |
-| `INCKEYNO` | TDBINTEGER | 4 | hayır |  | Otomatik artan kayıt numarası |
-| `ALTSINIR` | TDBFLOAT | 13 | hayır |  | Alt sınır |
-| `USTSINIR` | TDBFLOAT | 13 | hayır |  | Üst sınır |
-| `ISKONTO` | TDBFLOAT | 13 | hayır |  | İskonto oranı |
-| `GRUPHESAPSIFIRLANSIN` | char | 1 | evet |  | Grup hesabı sıfırlansın |
-

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLNAKLIYE tablosu: Nakliye kayıtları | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLNAKLIYE tablosu: Nakliye kayıtları. 35 alanın Türkçe açıklaması ve tipi: NAKLIYENO, GIRISCIKIS, NAKLIYETARIHI, ARACKODU, PLAKANO, SOFOR.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLNAKLIYE.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLNAKLIYE", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLNAKLIYE.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m3">Fatura ve Sipariş</a></nav>
+<h1><code>TBLNAKLIYE</code> tablosu</h1>
+<p>Nakliye kayıtları. Logo Netsis veritabanında, Fatura ve Sipariş modülünde yer alır.</p>
+<p>Birincil anahtar: <code>NAKLIYENO</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>NAKLIYENO</code></td><td>Nakliye numarası</td><td>TDBBELGENO (15)</td></tr>
+<tr><td><code>GIRISCIKIS</code></td><td>Giriş/çıkış</td><td>char (1)</td></tr>
+<tr><td><code>NAKLIYETARIHI</code></td><td>Nakliye tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>ARACKODU</code></td><td>Araç kodu</td><td>TDBGRUPKOD (8)</td></tr>
+<tr><td><code>PLAKANO</code></td><td>Plaka</td><td>varchar (15)</td></tr>
+<tr><td><code>SOFOR</code></td><td>Şoför adı</td><td>varchar (20)</td></tr>
+<tr><td><code>NAKCARKOD</code></td><td>Nakliyeci cari kodu</td><td>TDBCARIKOD (15)</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Açıklama</td><td>varchar (30)</td></tr>
+<tr><td><code>NAKLIYETIPI</code></td><td>Nakliye tipi</td><td>char (1)</td></tr>
+<tr><td><code>TOPLAMMESAFE</code></td><td>Toplam mesafe</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>TOPLAMAGIRLIK</code></td><td>Toplam ağırlık</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>BIRIMMALIYET</code></td><td>Birim maliyet</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>TASIMABRUTMALIYET</code></td><td>Brüt taşıma maliyeti</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>TASIMANETMALIYET</code></td><td>Net taşıma maliyeti</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>EKMALIYET1</code></td><td>1. ek maliyet</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>EKMALIYETACK1</code></td><td>1. ek maliyet açıklaması</td><td>varchar (30)</td></tr>
+<tr><td><code>EKMALIYET2</code></td><td>2. ek maliyet</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>EKMALIYETACK2</code></td><td>2. ek maliyet açıklaması</td><td>varchar (30)</td></tr>
+<tr><td><code>EKMALIYET3</code></td><td>3. ek maliyet</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>EKMALIYETACK3</code></td><td>3. ek maliyet açıklaması</td><td>varchar (30)</td></tr>
+<tr><td><code>EKMALIYET4</code></td><td>4. ek maliyet</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>EKMALIYETACK4</code></td><td>4. ek maliyet açıklaması</td><td>varchar (30)</td></tr>
+<tr><td><code>NAKFATNO</code></td><td>Nakliyeci fatura numarası</td><td>TDBBELGENO (15)</td></tr>
+<tr><td><code>TOPLAMMALIYET</code></td><td>Toplam maliyet</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>C_YEDEK1</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK2</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>I_YEDEK3</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>I_YEDEK4</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>F_YEDEK5</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK6</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>D_YEDEK7</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK8</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>V_YEDEK10</code></td><td>Yedek alan</td><td>varchar (50)</td></tr>
+<tr><td><code>V_YEDEK11</code></td><td>Yedek alan</td><td>varchar (50)</td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
+<tr><td><code>TBLNAKLIYE_IND_1</code></td><td>SUBE_KODU, NAKLIYENO (benzersiz)</td></tr>
+<tr><td><code>TBLNAKLIYE_PKEY</code></td><td>NAKLIYENO (benzersiz)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/04-fatura-ve-siparis.md#tblnakliye">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

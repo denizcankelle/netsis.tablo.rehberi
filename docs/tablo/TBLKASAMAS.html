@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLKASAMAS tablosu: Kasa kartları | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLKASAMAS tablosu: Kasa kartları. 19 alanın Türkçe açıklaması ve tipi: KSMAS_KOD, KSMAS_NAME, DOVIZLI, MUH_KOD, KSSONDEV_D, KSSONDEV_T.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLKASAMAS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLKASAMAS", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLKASAMAS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m5">Kasa</a></nav>
+<h1><code>TBLKASAMAS</code> tablosu</h1>
+<p>Kasa kartları. Logo Netsis veritabanında, Kasa modülünde yer alır.</p>
+<p>Birincil anahtar: <code>KSMAS_KOD</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>KSMAS_KOD</code></td><td>Kasa kodu</td><td>varchar (8)</td></tr>
+<tr><td><code>KSMAS_NAME</code></td><td>Kasa adı</td><td>varchar (50)</td></tr>
+<tr><td><code>DOVIZLI</code></td><td>Kullanılmıyor</td><td>char (1)</td></tr>
+<tr><td><code>MUH_KOD</code></td><td>Muhasebe hesap kodu</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>KSSONDEV_D</code></td><td>Son devir tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>KSSONDEV_T</code></td><td>Son devir tutarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KSMAKBUZ_BAS</code></td><td>Makbuz basım türü</td><td>char (1)</td></tr>
+<tr><td><code>KS_DEFBAS_TIP</code></td><td>Kasa defteri basım tipi</td><td>char (1)</td></tr>
+<tr><td><code>DOVIZTIPI</code></td><td>Döviz tipi</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>CEVRIMTIPI</code></td><td>Döviz çevrim tipi</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>KURFARKIGELIRKODU</code></td><td>Kur farkı gelir hesabı</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>KURFARKIGIDERKODU</code></td><td>Kur farkı gider hesabı</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>KSSONDEV_DOVIZ</code></td><td>Son devir döviz tutarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>Kaydı oluşturan kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Kaydın oluşturulma tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Son düzelten kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Son düzeltme tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>YEDEK</code></td><td>Yedek alan</td><td>varchar (35)</td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
+<tr><td><code>TBLKASAMAS_IND_1</code></td><td>KSMAS_KOD, KSSONDEV_D (benzersiz)</td></tr>
+<tr><td><code>TBLKASAMAS_IND_2</code></td><td>SUBE_KODU, KSMAS_KOD, KSSONDEV_D (benzersiz)</td></tr>
+<tr><td><code>TBLKASAMAS_PKEY</code></td><td>KSMAS_KOD (benzersiz)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/06-kasa.md#tblkasamas">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

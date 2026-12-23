@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLMUSTAHSI tablosu: Müstahsil makbuzları | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLMUSTAHSI tablosu: Müstahsil makbuzları. 49 alanın Türkçe açıklaması ve tipi: SUBE_KODU, FATIRS_NO, TIPI, CARI_ISIM, CARI_ADRES, CARI_IL.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLMUSTAHSI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLMUSTAHSI", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLMUSTAHSI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m21">Müstahsil</a></nav>
+<h1><code>TBLMUSTAHSI</code> tablosu</h1>
+<p>Müstahsil makbuzları. Logo Netsis veritabanında, Müstahsil modülünde yer alır.</p>
+<p>Birincil anahtar: <code>FATIRS_NO</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>FATIRS_NO</code></td><td>Belge numarası</td><td>TDBBELGENO (15)</td></tr>
+<tr><td><code>TIPI</code></td><td>Tip</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>CARI_ISIM</code></td><td>Cari adı / unvanı</td><td>varchar (50)</td></tr>
+<tr><td><code>CARI_ADRES</code></td><td>Adres</td><td>varchar (50)</td></tr>
+<tr><td><code>CARI_IL</code></td><td>İl</td><td>varchar (15)</td></tr>
+<tr><td><code>CARI_ILCE</code></td><td>İlçe</td><td>varchar (15)</td></tr>
+<tr><td><code>CARI_VERGI_DAIRE</code></td><td>Cari vergi dairesi</td><td>varchar (15)</td></tr>
+<tr><td><code>CARI_VERGI_NO</code></td><td>Üreticinin (müstahsilin) vergi numarası</td><td>varchar (15)</td></tr>
+<tr><td><code>TARIH</code></td><td>İşlem tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>CARI_KODU</code></td><td>Cari kodu</td><td>TDBCARIKOD (15)</td></tr>
+<tr><td><code>BRUTTUTAR</code></td><td>Brüt tutar</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>FATKALEM_ADEDI</code></td><td>Kalem sayısı</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>FON</code></td><td>Fon kesintisi</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>STOPAJ</code></td><td>Stopaj</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>BORSA</code></td><td>Borsa kesintisi</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>AVANS</code></td><td>Avans</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>CEK_NO</code></td><td>Çek numarası</td><td>TDBBELGENO (15)</td></tr>
+<tr><td><code>BANKA</code></td><td>Banka</td><td>varchar (9)</td></tr>
+<tr><td><code>CEK_TARIH</code></td><td>Makbuz karşılığı verilen çekin tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>CEK_TUTAR</code></td><td>Makbuz karşılığı verilen çekin tutarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>BAGKURNO</code></td><td>Genel toplam ekranındaki Bağkur primi alanı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>MERA</code></td><td>Mera kesintisi</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ODEMEGUNU</code></td><td>Ödeme günü</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>BAGKUR</code></td><td>Bağkur dairesi, muafiyet, emekli veya SSK numarası</td><td>varchar (50)</td></tr>
+<tr><td><code>BABA_ADI</code></td><td>Makbuz kesilen carinin baba adı</td><td>varchar (50)</td></tr>
+<tr><td><code>DOGUMYT</code></td><td>Doğum yeri/tarihi</td><td>varchar (50)</td></tr>
+<tr><td><code>MIKTAR</code></td><td>Miktar</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>URUN_KODU</code></td><td>Ürün kodu</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>URUN_ISMI</code></td><td>Ürün adı</td><td>varchar (50)</td></tr>
+<tr><td><code>URUN_FIATI</code></td><td>Ürün fiyatı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>TESMNO</code></td><td>Teslim makbuzu numarası</td><td>TDBCARIKOD (15)</td></tr>
+<tr><td><code>KASA_KODU</code></td><td>Kapalı veya muhtelif makbuzda tutarın işlendiği kasa</td><td>varchar (8)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>Kaydı oluşturan kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Kaydın oluşturulma tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Son düzelten kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Son düzeltme tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>PROJE_KODU</code></td><td>Proje kodu</td><td>TDBPROJEKOD (15)</td></tr>
+<tr><td><code>TCNO</code></td><td>TC kimlik numarası</td><td>varchar (15)</td></tr>
+<tr><td><code>S_YEDEK1</code></td><td>Yedek alan</td><td>varchar (8)</td></tr>
+<tr><td><code>S_YEDEK2</code></td><td>Yedek alan</td><td>varchar (8)</td></tr>
+<tr><td><code>F_YEDEK3</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK4</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK5</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>C_YEDEK6</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>B_YEDEK7</code></td><td>Yedek alan</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>I_YEDEK8</code></td><td>Yedek alan</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>L_YEDEK9</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>D_YEDEK10</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
+<tr><td><code>TBLMUSTAHSI_IND_2</code></td><td>TARIH</td></tr>
+<tr><td><code>TBLMUSTAHSI_IND_3</code></td><td>SUBE_KODU</td></tr>
+<tr><td><code>TBLMUSTAHSIPKEY</code></td><td>FATIRS_NO (benzersiz)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/22-mustahsil.md#tblmustahsi">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

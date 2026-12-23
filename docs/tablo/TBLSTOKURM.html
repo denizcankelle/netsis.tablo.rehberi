@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLSTOKURM tablosu: Ürün reçeteleri | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLSTOKURM tablosu: Ürün reçeteleri. 65 alanın Türkçe açıklaması ve tipi: INCKEYNO, MAMUL_KODU, HAM_KODU, MIKTAR, STOK_MALIYET, MIKTARSABITLE.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLSTOKURM.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLSTOKURM", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLSTOKURM.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m9">Üretim</a></nav>
+<h1><code>TBLSTOKURM</code> tablosu</h1>
+<p>Ürün reçeteleri. Logo Netsis veritabanında, Üretim modülünde yer alır.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>INCKEYNO</code></td><td>Otomatik artan kayıt numarası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>MAMUL_KODU</code></td><td>Mamul stok kodu</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>HAM_KODU</code></td><td>Hammadde stok kodu</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>MIKTAR</code></td><td>Miktar</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>STOK_MALIYET</code></td><td>Stok/maliyet ayrımı (S/M)</td><td>char (1)</td></tr>
+<tr><td><code>MIKTARSABITLE</code></td><td>Miktar sabitlensin</td><td>char (1)</td></tr>
+<tr><td><code>KAYIT_TARIHI</code></td><td>Kayıt tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>GECERLILIK_TARIHI</code></td><td>Bileşenin başka malzemeyle değişeceği tarih</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>GEC_SON_BILESEN</code></td><td>Geçerliliği biten bileşen</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>GEC_SON_MIKTAR</code></td><td>Geçerliliği biten miktar</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>GEC_FLAG</code></td><td>Geçerlilik işareti</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>BASLANGIC_TARIHI</code></td><td>Başlangıç tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>SETNO</code></td><td>Revizyon numarası</td><td>varchar (25)</td></tr>
+<tr><td><code>GEC_SON_SETNO</code></td><td>Önceki revizyon numarası</td><td>varchar (25)</td></tr>
+<tr><td><code>GEC_SON_DURUM</code></td><td>Önceki durum</td><td>char (1)</td></tr>
+<tr><td><code>OPR_BIL</code></td><td>Operasyon/bileşen ayrımı (O/B)</td><td>char (1)</td></tr>
+<tr><td><code>OPNO</code></td><td>Operasyon numarası</td><td>varchar (8)</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Açıklama</td><td>TDBMEMO (16)</td></tr>
+<tr><td><code>OPMIK</code></td><td>Operasyon miktarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ISTKODU</code></td><td>İş istasyonu kodu</td><td>varchar (5)</td></tr>
+<tr><td><code>SETUPSURE</code></td><td>Hazırlık süresi</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>URETSURE</code></td><td>Üretim süresi</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>GECISSURE</code></td><td>Geçiş süresi</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>OVERLAPMIK</code></td><td>Geçiş (örtüşme) miktarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ISCILIKMAL</code></td><td>İşçilik maliyeti</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>DIGERMAL</code></td><td>Diğer maliyet</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>GENELMAL</code></td><td>Genel maliyet</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>OPERASYON_UAK</code></td><td>Üretim akış kontrolünde izlenen operasyon mu</td><td>char (1)</td></tr>
+<tr><td><code>SON_OPERASYON</code></td><td>Operasyon, üretim akışına dahil edilsin mi</td><td>char (1)</td></tr>
+<tr><td><code>ONCELIK</code></td><td>Öncelik</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>PLANLAMA_ORANI</code></td><td>Alternatif malzemeler arasında ihtiyacın karşılanma oranı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ALTERNATIF_POLITIKASI_DAT</code></td><td>Depo transferi alternatif politikası</td><td>char (1)</td></tr>
+<tr><td><code>ALTERNATIF_POLITIKASI_ACF</code></td><td>Ambar çıkış fişi alternatif politikası</td><td>char (1)</td></tr>
+<tr><td><code>ALTERNATIF_POLITIKASI_USK</code></td><td>Üretim sonu kaydı alternatif politikası</td><td>char (1)</td></tr>
+<tr><td><code>ALTERNATIF_POLITIKASI_MRP</code></td><td>MRP alternatif politikası</td><td>char (1)</td></tr>
+<tr><td><code>SARFEDILEN_MAMUL</code></td><td>Sarf edilen mamul</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>OPKODU</code></td><td>Operasyon kodu</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>MAMYAPKOD</code></td><td>Mamulün yapılandırma kodu</td><td>varchar (15)</td></tr>
+<tr><td><code>HAMYAPKOD</code></td><td>Hammaddenin yapılandırma kodu</td><td>varchar (15)</td></tr>
+<tr><td><code>GECSONBILYAPKOD</code></td><td>Geçerliliği biten bileşenin yapılandırma kodu</td><td>varchar (15)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>Kaydı oluşturan kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Kaydın oluşturulma tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Son düzelten kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Son düzeltme tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>ISTASYON_KAPASITE</code></td><td>İstasyon kapasitesi</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>REC_TOP_EKLE</code></td><td>Reçete toplamına eklensin</td><td>char (1)</td></tr>
+<tr><td><code>MIK_TOLERANS_POZ</code></td><td>Artı miktar toleransı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>MIK_TOLERANS_NEG</code></td><td>Eksi miktar toleransı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>MIK_TOLERANS_KONT</code></td><td>Tolerans kontrolü yapılsın</td><td>char (1)</td></tr>
+<tr><td><code>ONAYTIPI</code></td><td>Onay durumu</td><td>char (1)</td></tr>
+<tr><td><code>ONAYNUM</code></td><td>Onay numarası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>D_YEDEK1</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK2</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>S_YEDEK1</code></td><td>Yedek alan</td><td>varchar (25)</td></tr>
+<tr><td><code>S_YEDEK2</code></td><td>Yedek alan</td><td>varchar (25)</td></tr>
+<tr><td><code>S_YEDEK3</code></td><td>Yedek alan</td><td>varchar (8)</td></tr>
+<tr><td><code>S_YEDEK4</code></td><td>Yedek alan</td><td>varchar (8)</td></tr>
+<tr><td><code>F_YEDEK1</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK2</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>I_YEDEK1</code></td><td>Yedek alan</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>I_YEDEK2</code></td><td>Yedek alan</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>B_YEDEK1</code></td><td>Yedek alan</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>B_YEDEK2</code></td><td>Yedek alan</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>C_YEDEK1</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK2</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/10-uretim.md#tblstokurm">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

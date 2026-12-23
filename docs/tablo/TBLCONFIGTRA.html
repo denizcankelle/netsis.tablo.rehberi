@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLCONFIGTRA tablosu: Konfigürasyon satırları | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLCONFIGTRA tablosu: Konfigürasyon satırları. 67 alanın Türkçe açıklaması ve tipi: INCKEYNO, ISLETME_KODU, SUBE_KODU, CONFIGMAS_ID, MAMUL_KODU, HAM_KODU.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLCONFIGTRA.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLCONFIGTRA", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLCONFIGTRA.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m9">Üretim</a></nav>
+<h1><code>TBLCONFIGTRA</code> tablosu</h1>
+<p>Konfigürasyon satırları *. Logo Netsis veritabanında, Üretim modülünde yer alır.</p>
+<p>Birincil anahtar: <code>INCKEYNO</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>INCKEYNO</code></td><td>Otomatik artan kayıt numarası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>ISLETME_KODU</code></td><td>İşletme kodu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>CONFIGMAS_ID</code></td><td>TBLCONFIGMAS kaydının numarası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>MAMUL_KODU</code></td><td>Mamul stok kodu</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>HAM_KODU</code></td><td>Hammadde stok kodu</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>OPNO</code></td><td>Operasyon numarası</td><td>varchar (8)</td></tr>
+<tr><td><code>MIKTAR</code></td><td>Miktar</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>TIP</code></td><td>Tip</td><td>varchar (10)</td></tr>
+<tr><td><code>CONFIGURABLE</code></td><td>Yapılandırılabilir mi</td><td>char (1)</td></tr>
+<tr><td><code>ALTERNATIFGRUP_ID</code></td><td>Alternatif grup numarası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>ALTERNATIFGRUP_KODU</code></td><td>Alternatif grup kodu</td><td>varchar (100)</td></tr>
+<tr><td><code>YENI_HAM_KODU</code></td><td>Yeni hammadde kodu</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>YENI_HAM_ADI</code></td><td>Yeni hammadde adı</td><td>varchar (100)</td></tr>
+<tr><td><code>YENI_MIKTAR</code></td><td>Yeni miktar</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YENI_INSERT_NODE</code></td><td>Yeni eklenen bileşen mi</td><td>char (1)</td></tr>
+<tr><td><code>RECETE_ID</code></td><td>Reçete numarası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>UST_RECETE_ID</code></td><td>Üst reçete numarası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Açıklama</td><td>varchar (100)</td></tr>
+<tr><td><code>DEGISEBILIR</code></td><td>Değişebilir mi</td><td>char (1)</td></tr>
+<tr><td><code>HAVE_INS_DEL_NODES</code></td><td>Eklenen/silinen bileşen var mı</td><td>char (1)</td></tr>
+<tr><td><code>IS_NEW_NODE</code></td><td>Yeni bileşen mi †</td><td>char (1)</td></tr>
+<tr><td><code>ST_ACIKLAMA</code></td><td>Stok açıklaması</td><td>varchar (-1)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>Kaydı oluşturan kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Kaydın oluşturulma tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Son düzelten kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Son düzeltme tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>UST_FORMUL_TOPLAMI</code></td><td>Üst formül toplamı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>UST_OLCU_BR</code></td><td>Üst ölçü birimi</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>UST_OTOREC</code></td><td>Mamulde otomatik reçete</td><td>char (1)</td></tr>
+<tr><td><code>URM_MIKTARSABITLE</code></td><td>Reçete miktarı sabitlensin</td><td>char (1)</td></tr>
+<tr><td><code>URM_STOK_MALIYET</code></td><td>Stok/maliyet ayrımı (S/M)</td><td>char (1)</td></tr>
+<tr><td><code>URM_OPKODU</code></td><td>Reçete operasyon kodu</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>URM_ONCELIK</code></td><td>Reçete önceliği</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>URM_PLANLAMA_ORANI</code></td><td>Reçete planlama oranı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>URM_ALTERNATIF_POLITIKASI_DAT</code></td><td>Reçetede depo transferi alternatif politikası</td><td>char (1)</td></tr>
+<tr><td><code>URM_ALTERNATIF_POLITIKASI_ACF</code></td><td>Reçetede ambar çıkış fişi alternatif politikası</td><td>char (1)</td></tr>
+<tr><td><code>URM_ALTERNATIF_POLITIKASI_USK</code></td><td>Reçetede üretim sonu kaydı alternatif politikası</td><td>char (1)</td></tr>
+<tr><td><code>URM_ALTERNATIF_POLITIKASI_MRP</code></td><td>Reçetede MRP alternatif politikası</td><td>char (1)</td></tr>
+<tr><td><code>URM_GECERLILIK_TARIHI</code></td><td>Reçete geçerlilik tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>URM_SETNO</code></td><td>Revizyon numarası</td><td>varchar (25)</td></tr>
+<tr><td><code>URM_GEC_SON_SETNO</code></td><td>Önceki revizyon numarası</td><td>varchar (25)</td></tr>
+<tr><td><code>URM_GEC_SON_BILESEN</code></td><td>Geçerliliği biten bileşen</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>URM_GEC_SON_DURUM</code></td><td>Önceki durum</td><td>char (1)</td></tr>
+<tr><td><code>IS_INSERT_MODE</code></td><td>Ekleme modunda mı</td><td>char (1)</td></tr>
+<tr><td><code>STOKURM_INCKEYNO</code></td><td>Reçete kayıt numarası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>FOUND_RECETE</code></td><td>Bulunan reçete mi</td><td>char (1)</td></tr>
+<tr><td><code>URUN_GRUBU_ID</code></td><td>Ürün grubu numarası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>URUN_GRUBU</code></td><td>Ürün grubu</td><td>varchar (100)</td></tr>
+<tr><td><code>C_YEDEK1</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK2</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>I_YEDEK1</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>I_YEDEK2</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>I_YEDEK3</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>I_YEDEK4</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>F_YEDEK1</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK2</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK3</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK4</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>D_YEDEK1</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK2</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK3</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK4</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>URM_F_YEDEK1</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>URM_F_YEDEK2</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>URM_C_YEDEK2</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>URM_C_YEDEK1</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
+<tr><td><code>TBLCONFIGTRA_IND_1</code></td><td>CONFIGMAS_ID</td></tr>
+<tr><td><code>TBLCONFIGTRA_IND_2</code></td><td>ISLETME_KODU, SUBE_KODU, CONFIGMAS_ID</td></tr>
+<tr><td><code>TBLCONFIGTRA_PKEY</code></td><td>INCKEYNO (benzersiz)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/10-uretim.md#tblconfigtra">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

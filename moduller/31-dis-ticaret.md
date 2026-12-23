@@ -1,17 +1,17 @@
 # Dış Ticaret Modülü
 
-[← Ana sayfa](../README.md) · 35 tablo
+[← Ana sayfa](../README.md) · 32 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
 | [`TBLIHRODEMETIP`](#tblihrodemetip) | Dış ticaret ödeme tipleri | 13 |
 | [`TBLIHRODEMEACIK`](#tblihrodemeacik) | Dış ticaret ödeme açıklamaları | 14 |
 | [`TBLIHRGUMRUKMAS`](#tblihrgumrukmas) | Gümrük ofisleri | 18 |
-| [`TBLPAKETMAS`](#tblpaketmas) | Paket (ambalaj) tanımları | 22 |
+| [`TBLPAKETMAS`](15-yardimci-programlar.md#tblpaketmas) | Paket (ambalaj) tanımları | 22 |
 | [`TBLIHRKONTEYNIRTIP`](#tblihrkonteynirtip) | Konteyner tipleri | 18 |
 | [`TBLIHRKASE`](#tblihrkase) | Cari kaşe bilgileri | 18 |
-| [`TBLCARIIHRSOZLESME`](#tblcariihrsozlesme) | Carinin ihracat sözleşmeleri | 20 |
-| [`TBLCARIIHRINFO`](#tblcariihrinfo) | Carinin ihracat bilgileri | 32 |
+| [`TBLCARIIHRSOZLESME`](02-cari.md#tblcariihrsozlesme) | Carinin ihracat sözleşmeleri | 20 |
+| [`TBLCARIIHRINFO`](02-cari.md#tblcariihrinfo) | Carinin ihracat bilgileri | 32 |
 | [`TBLIHRDIIBMAS`](#tblihrdiibmas) | DİİB ve yatırım teşvik belgeleri | 24 |
 | [`TBLIHRMASRAFTIP`](#tblihrmasraftip) | Dış ticaret masraf tipleri | 25 |
 | [`TBLDISTICOLCUBIRIM`](#tbldisticolcubirim) | Dış ticaret ölçü birimi eşleşmeleri | 17 |
@@ -101,30 +101,6 @@ Gümrük ofisleri
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (datetime 8), `D_YEDEK2` (datetime 8), `F_YEDEK1` (decimal 13), `F_YEDEK2` (decimal 13), `I_YEDEK1` (int 4), `I_YEDEK2` (int 4), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
 
-## TBLPAKETMAS
-
-Paket (ambalaj) tanımları
-
-**Alanlar**
-
-| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
-|---|---|---|---|---|---|
-| `PAKET_KODU` | varchar | 10 | hayır |  | Paket kodu † |
-| `ACIKLAMA` | varchar | 50 | evet |  | Açıklama |
-| `BOS_AGIRLIK` | TDBFLOAT | 13 | evet |  | Boş ağırlık † |
-| `GRUP` | varchar | 10 | evet |  | Grup |
-| `MAX_AD` | TDBFLOAT | 13 | evet |  | En çok adet † |
-| `MAX_KG` | TDBFLOAT | 13 | evet |  | En çok kg † |
-| `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
-| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
-| `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
-| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
-| `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
-| `ISLETME_KODU` | TDBSMALLINT | 2 | hayır |  | İşletme kodu |
-
-Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
-
-
 ## TBLIHRKONTEYNIRTIP
 
 Konteyner tipleri
@@ -163,62 +139,6 @@ Cari kaşe bilgileri
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8)
-
-
-## TBLCARIIHRSOZLESME
-
-Carinin ihracat sözleşmeleri
-
-**Alanlar**
-
-| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
-|---|---|---|---|---|---|
-| `CARI_KODU` | TDBCARIKOD | 15 | hayır |  | Cari kodu |
-| `SOZLESMENO` | varchar | 50 | hayır |  | Sözleşme numarası |
-| `BASTAR` | TDBDATETIME | 8 | evet |  | Başlangıç tarihi |
-| `BITTAR` | TDBDATETIME | 8 | evet |  | Bitiş tarihi |
-| `ACIKLAMA` | varchar | 255 | evet |  | Açıklama |
-| `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
-| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
-| `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
-| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
-| `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
-
-Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
-
-
-## TBLCARIIHRINFO
-
-Carinin ihracat bilgileri
-
-**Alanlar**
-
-| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
-|---|---|---|---|---|---|
-| `CARI_KODU` | TDBCARIKOD | 15 | hayır |  | Cari kodu |
-| `GOZLEMCI_KODU` | TDBCARIKOD | 15 | evet |  | Gözlemci kodu |
-| `GUMRUK_KODU` | varchar | 15 | evet |  | Gümrük kodu |
-| `ACENTA_KODU` | TDBCARIKOD | 15 | evet |  | Acente kodu |
-| `TASIYICI_KODU` | TDBCARIKOD | 15 | evet |  | Taşıyıcı kodu |
-| `TEMSILCI_KODU` | TDBCARIKOD | 15 | evet |  | Temsilci kodu |
-| `SIGORTACI_KODU` | TDBCARIKOD | 15 | evet |  | Sigortacı kodu |
-| `MENSEI` | varchar | 50 | evet |  | Menşei |
-| `SEVK_YERI` | varchar | 50 | evet |  | Sevk yeri |
-| `YUKLEME_YERI` | varchar | 50 | evet |  | Yükleme yeri |
-| `TRANSFER_YERI` | varchar | 50 | evet |  | Aktarma yeri |
-| `VARIS_YERI` | varchar | 50 | evet |  | Varış yeri |
-| `NAKLIYE_TIPI` | varchar | 1 | evet |  | Nakliye tipi |
-| `ODEME_SEKLI` | TDBINTEGER | 4 | evet |  | Ödeme şekli |
-| `ODEMEACIK` | TDBINTEGER | 4 | evet |  | Ödeme açıklaması |
-| `GOZLEMNO` | varchar | 20 | evet |  | Gözlem numarası |
-| `BNKHESKOD` | varchar | 20 | evet |  | Banka hesap kodu |
-| `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
-| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
-| `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
-| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
-| `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
-
-Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
 
 ## TBLIHRDIIBMAS
@@ -1220,4 +1140,3 @@ Belge üst döviz bilgileri
 | `GENELTOPLAM` | TDBFLOAT | 13 | evet |  | Belge genel toplamı |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
-
