@@ -41,7 +41,7 @@ Kantar tartım kayıtları
 | `SONKANTARKOD` | varchar | 8 | evet |  | Son kantar kodu † |
 | `SONOPERATOR` | varchar | 30 | evet |  | Son operatör † |
 
-Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `C_YEDEK3`, `S_YEDEK1`, `S_YEDEK2`, `S_YEDEK3`, `F_YEDEK1`, `F_YEDEK2`, `F_YEDEK3`
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `S_YEDEK1` (varchar 20), `S_YEDEK2` (varchar 20), `S_YEDEK3` (varchar 20), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13)
 
 
 ## TBLKANTPRM
@@ -85,5 +85,5 @@ Kantar parametreleri
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 | `FIRE_GIRILSIN` | char | 1 | evet |  | Fire girilsin † |
 
-Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `C_YEDEK3`, `C_YEDEK4`, `S_YEDEK1`, `S_YEDEK2`, `S_YEDEK3`, `S_YEDEK4`, `F_YEDEK1`, `F_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `B_YEDEK1`, `B_YEDEK2`, `B_YEDEK3`, `L_YEDEK1`, `L_YEDEK2`, `L_YEDEK3`, `D_YEDEK1`
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C_YEDEK4` (char 1), `S_YEDEK1` (varchar 8), `S_YEDEK2` (varchar 8), `S_YEDEK3` (varchar 8), `S_YEDEK4` (varchar 8), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `B_YEDEK1` (TDBBYTE 1), `B_YEDEK2` (TDBBYTE 1), `B_YEDEK3` (TDBBYTE 1), `L_YEDEK1` (TDBINTEGER 4), `L_YEDEK2` (TDBINTEGER 4), `L_YEDEK3` (TDBINTEGER 4), `D_YEDEK1` (TDBDATETIME 8)
 

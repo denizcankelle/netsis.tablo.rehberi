@@ -46,7 +46,7 @@ Kambiyo defteri: borç senetleri
 | `ILKTAR` | TDBDATETIME | 8 | evet |  | Başlangıç tarihi |
 | `SONTAR` | TDBDATETIME | 8 | evet |  | Bitiş tarihi |
 
-Yedek alanlar: `YEDEK`
+Yedek alanlar: `YEDEK` (varchar 25)
 
 
 ## TBLBCEK
@@ -102,7 +102,7 @@ Borç çekleri
 | `VONAYNUM` | TDBINTEGER | 4 | evet |  | Çıkış onay numarası |
 | `VONAYTIPI` | char | 1 | evet |  | Çıkış onay durumu |
 
-Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`, `YEDEK7`, `YEDEK8`, `YEDEK9`, `YEDEK10`
+Yedek alanlar: `YEDEK1` (varchar 8), `YEDEK2` (varchar 8), `YEDEK3` (TDBFLOAT 13), `YEDEK4` (TDBFLOAT 13), `YEDEK5` (char 1), `YEDEK6` (char 1), `YEDEK7` (TDBBYTE 1), `YEDEK8` (TDBSMALLINT 2), `YEDEK9` (TDBINTEGER 4), `YEDEK10` (TDBDATETIME 8)
 
 
 ## TBLBCEKNO
@@ -155,7 +155,7 @@ Borç çeki parametreleri
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
-Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`, `YEDEK7`, `YEDEK8`, `YEDEK9`, `YEDEK10`
+Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4` (char 1), `YEDEK5` (char 1), `YEDEK6` (char 1), `YEDEK7` (char 1), `YEDEK8` (char 1), `YEDEK9` (char 1), `YEDEK10` (char 1)
 
 
 ## TBLCEKSENLOG
@@ -231,7 +231,7 @@ Borç senetleri
 | `VONAYNUM` | TDBINTEGER | 4 | evet |  | Çıkış onay numarası |
 | `VONAYTIPI` | char | 1 | evet |  | Çıkış onay durumu |
 
-Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`, `YEDEK7`, `YEDEK8`, `YEDEK9`, `YEDEK10`
+Yedek alanlar: `YEDEK1` (varchar 8), `YEDEK2` (varchar 8), `YEDEK3` (TDBFLOAT 13), `YEDEK4` (TDBFLOAT 13), `YEDEK5` (char 1), `YEDEK6` (char 1), `YEDEK7` (TDBBYTE 1), `YEDEK8` (TDBSMALLINT 2), `YEDEK9` (TDBINTEGER 4), `YEDEK10` (TDBDATETIME 8)
 
 
 ## TBLBSENNO
@@ -284,7 +284,7 @@ Borç senedi parametreleri
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
-Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`, `YEDEK7`, `YEDEK8`, `YEDEK9`, `YEDEK10`
+Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4` (char 1), `YEDEK5` (char 1), `YEDEK6` (char 1), `YEDEK7` (char 1), `YEDEK8` (char 1), `YEDEK9` (char 1), `YEDEK10` (char 1)
 
 
 ## TBLBORDROMAS
@@ -307,7 +307,7 @@ Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`, `YEDE
 | `BORDROTAMAMLANDI` | char | 1 | evet |  | Bordro tamamlandı mı |
 | `MODULNO` | TDBSMALLINT | 2 | hayır | PK | Modül numarası |
 
-Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `C_YEDEK3`, `C_YEDEK4`, `I_YEDEK1`, `I_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `D_YEDEK5`, `D_YEDEK6`, `V_YEDEK7`, `V_YEDEK8`
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C_YEDEK4` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `D_YEDEK5` (TDBDATETIME 8), `D_YEDEK6` (TDBDATETIME 8), `V_YEDEK7` (varchar 50), `V_YEDEK8` (varchar 50)
 
 
 ## TBLCEKSENDEK
@@ -417,7 +417,7 @@ Müşteri senetleri
 | `VONAYNUM` | TDBINTEGER | 4 | evet |  | Çıkış onay numarası |
 | `VONAYTIPI` | char | 1 | evet |  | Çıkış onay durumu |
 
-Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`, `YEDEK7`, `YEDEK8`, `YEDEK9`, `YEDEK10`
+Yedek alanlar: `YEDEK1` (varchar 8), `YEDEK2` (varchar 8), `YEDEK3` (TDBFLOAT 13), `YEDEK4` (TDBFLOAT 13), `YEDEK5` (char 1), `YEDEK6` (char 1), `YEDEK7` (TDBBYTE 1), `YEDEK8` (TDBSMALLINT 2), `YEDEK9` (TDBINTEGER 4), `YEDEK10` (TDBDATETIME 8)
 
 
 ## TBLMSENPAR
@@ -453,7 +453,7 @@ Müşteri senedi parametreleri
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
-Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`, `YEDEK7`, `YEDEK8`, `YEDEK9`, `YEDEK10`
+Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4` (char 1), `YEDEK5` (char 1), `YEDEK6` (char 1), `YEDEK7` (char 1), `YEDEK8` (char 1), `YEDEK9` (char 1), `YEDEK10` (char 1)
 
 
 ## TBLMSENTAKPRM
@@ -493,7 +493,7 @@ Taksitli satış parametreleri
 | `KKOD` | TDBMUHKOD | 35 | evet |  | K kodu † |
 | `NKOD` | TDBMUHKOD | 35 | evet |  | N kodu † |
 
-Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`, `YEDEK7`, `YEDEK8`, `YEDEK9`, `YEDEK10`
+Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4` (char 1), `YEDEK5` (char 1), `YEDEK6` (char 1), `YEDEK7` (char 1), `YEDEK8` (TDBBYTE 1), `YEDEK9` (TDBFLOAT 13), `YEDEK10` (varchar 10)
 
 
 ## TBLMCEK
@@ -549,7 +549,7 @@ Müşteri çekleri
 | `VONAYNUM` | TDBINTEGER | 4 | evet |  | Çıkış onay numarası |
 | `VONAYTIPI` | char | 1 | evet |  | Çıkış onay durumu |
 
-Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`, `YEDEK7`, `YEDEK8`, `YEDEK9`, `YEDEK10`
+Yedek alanlar: `YEDEK1` (varchar 8), `YEDEK2` (varchar 8), `YEDEK3` (TDBFLOAT 13), `YEDEK4` (TDBFLOAT 13), `YEDEK5` (char 1), `YEDEK6` (char 1), `YEDEK7` (TDBBYTE 1), `YEDEK8` (TDBSMALLINT 2), `YEDEK9` (TDBINTEGER 4), `YEDEK10` (TDBDATETIME 8)
 
 
 ## TBLMCEKNO
@@ -602,7 +602,7 @@ Müşteri çeki parametreleri
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
-Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`, `YEDEK7`, `YEDEK8`, `YEDEK9`, `YEDEK10`
+Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4` (char 1), `YEDEK5` (char 1), `YEDEK6` (char 1), `YEDEK7` (char 1), `YEDEK8` (char 1), `YEDEK9` (char 1), `YEDEK10` (char 1)
 
 
 ## TBLKAMBBCEK
@@ -619,7 +619,7 @@ Kambiyo defteri: borç çekleri
 | `ILKTAR` | TDBDATETIME | 8 | evet |  | Başlangıç tarihi |
 | `SONTAR` | TDBDATETIME | 8 | evet |  | Bitiş tarihi |
 
-Yedek alanlar: `YEDEK`
+Yedek alanlar: `YEDEK` (varchar 25)
 
 
 ## TBLKARALISTE
@@ -652,7 +652,7 @@ Kambiyo defteri: müşteri çekleri
 | `ILKTAR` | TDBDATETIME | 8 | evet |  | Başlangıç tarihi |
 | `SONTAR` | TDBDATETIME | 8 | evet |  | Bitiş tarihi |
 
-Yedek alanlar: `YEDEK`
+Yedek alanlar: `YEDEK` (varchar 25)
 
 
 ## TBLMSENNO
@@ -686,7 +686,7 @@ Kambiyo defteri: müşteri senetleri
 | `ILKTAR` | TDBDATETIME | 8 | evet |  | Başlangıç tarihi |
 | `SONTAR` | TDBDATETIME | 8 | evet |  | Bitiş tarihi |
 
-Yedek alanlar: `YEDEK`
+Yedek alanlar: `YEDEK` (varchar 25)
 
 
 ## TBLFAIZORAN
@@ -703,7 +703,7 @@ Senet faiz oranları
 | `SINIRAY` | TDBBYTE | 1 | hayır | PK | Ay sınırı |
 | `FAIZ` | TDBFLOAT | 13 | evet |  | Aylık faiz oranı |
 
-Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`
+Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (varchar 10), `YEDEK3` (TDBSMALLINT 2), `YEDEK4` (TDBFLOAT 13)
 
 
 ## TBLMSENPARCA
@@ -740,7 +740,7 @@ Müşteri senedi parça bilgileri *
 | `VADETRH` | TDBDATETIME | 8 | evet |  | Vade tarihi |
 | `PLASIYER_KODU` | TDBPLASIYER | 8 | evet |  | Plasiyer kodu |
 
-Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `I_YEDEK1`, `I_YEDEK2`, `I_YEDEK3`, `I_YEDEK4`, `F_YEDEK1`, `F_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `D_YEDEK1`, `D_YEDEK2`, `D_YEDEK3`, `D_YEDEK4`
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `D_YEDEK3` (TDBDATETIME 8), `D_YEDEK4` (TDBDATETIME 8)
 
 
 ## TBLMCEKPARCA
@@ -777,7 +777,7 @@ Müşteri çeki parça bilgileri *
 | `VADETRH` | TDBDATETIME | 8 | evet |  | Vade tarihi |
 | `PLASIYER_KODU` | TDBPLASIYER | 8 | evet |  | Plasiyer kodu |
 
-Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `I_YEDEK1`, `I_YEDEK2`, `I_YEDEK3`, `I_YEDEK4`, `F_YEDEK1`, `F_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `D_YEDEK1`, `D_YEDEK2`, `D_YEDEK3`, `D_YEDEK4`
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `D_YEDEK3` (TDBDATETIME 8), `D_YEDEK4` (TDBDATETIME 8)
 
 
 ## TBLBCEKPARCA
@@ -814,7 +814,7 @@ Borç çeki parça bilgileri *
 | `VADETRH` | TDBDATETIME | 8 | evet |  | Vade tarihi |
 | `PLASIYER_KODU` | TDBPLASIYER | 8 | evet |  | Plasiyer kodu |
 
-Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `I_YEDEK1`, `I_YEDEK2`, `I_YEDEK3`, `I_YEDEK4`, `F_YEDEK1`, `F_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `D_YEDEK1`, `D_YEDEK2`, `D_YEDEK3`, `D_YEDEK4`
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `D_YEDEK3` (TDBDATETIME 8), `D_YEDEK4` (TDBDATETIME 8)
 
 
 ## TBLBSENPARCA
@@ -851,7 +851,7 @@ Borç senedi parça bilgileri *
 | `VADETRH` | TDBDATETIME | 8 | evet |  | Vade tarihi |
 | `PLASIYER_KODU` | TDBPLASIYER | 8 | evet |  | Plasiyer kodu |
 
-Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `I_YEDEK1`, `I_YEDEK2`, `I_YEDEK3`, `I_YEDEK4`, `F_YEDEK1`, `F_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `D_YEDEK1`, `D_YEDEK2`, `D_YEDEK3`, `D_YEDEK4`
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `D_YEDEK3` (TDBDATETIME 8), `D_YEDEK4` (TDBDATETIME 8)
 
 
 ## TBLCSISLEMTIP

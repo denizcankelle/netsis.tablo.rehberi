@@ -34,7 +34,7 @@ Form bazı güvenlik tanımları
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
-Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `I_YEDEK3`, `I_YEDEK4`, `F_YEDEK5`, `F_YEDEK6`, `D_YEDEK7`, `D_YEDEK8`, `V_YEDEK10`, `V_YEDEK11`
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `D_YEDEK7` (TDBDATETIME 8), `D_YEDEK8` (TDBDATETIME 8), `V_YEDEK10` (varchar 50), `V_YEDEK11` (varchar 50)
 
 
 ## TBLNFDTRA
@@ -65,7 +65,7 @@ Form bazı güvenlik alanları
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
-Yedek alanlar: `CYEDEK1`, `CYEDEK2`, `IYEDEK1`, `IYEDEK2`, `IYEDEK3`, `FYEDEK1`, `TYEDEK1`
+Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (smallint 2), `IYEDEK2` (smallint 2), `IYEDEK3` (int 4), `FYEDEK1` (TDBFLOAT 13), `TYEDEK1` (TDBDATETIME 8)
 
 
 ## TBLPARAM
@@ -239,7 +239,7 @@ Genel Netsis parametreleri
 | `MALDAGSATGELIRKOD` | char | 1 | evet |  | Mal dağıtım satış gelir hesabı |
 | `FISBAS` | char | 1 | evet |  | Fiş basılsın (E/H) |
 
-Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`, `YEDEK7`, `YEDEK8`, `YEDEK9`, `YEDEK10`, `YEDEK11`, `YEDEK12`, `YEDEK13`, `YEDEK14`, `YEDEK15`, `YEDEK16`, `YEDEK17`, `YEDEK18`, `YEDEK19`, `YEDEK20`, `YEDEK21`, `YEDEK22`, `YEDEK23`, `YEDEK24`, `YEDEK25`, `YEDEK26`, `YEDEK27`, `YEDEK28`, `YEDEK29`, `YEDEK30`, `YEDEK31`, `YEDEK32`, `YEDEK33`, `YEDEK34`, `YEDEK35`, `YEDEK36`, `YEDEK37`, `YEDEK60`, `YEDEK61`, `YEDEK62`, `YEDEK63`, `YEDEK64`, `YEDEK65`, `YEDEK66`, `YEDEK67`, `YEDEK68`, `YEDEK69`
+Yedek alanlar: `YEDEK1` (varchar 35), `YEDEK2` (varchar 35), `YEDEK3` (varchar 35), `YEDEK4` (varchar 35), `YEDEK5` (varchar 35), `YEDEK6` (varchar 8), `YEDEK7` (varchar 8), `YEDEK8` (varchar 8), `YEDEK9` (varchar 8), `YEDEK10` (varchar 8), `YEDEK11` (char 1), `YEDEK12` (char 1), `YEDEK13` (char 1), `YEDEK14` (char 1), `YEDEK15` (char 1), `YEDEK16` (char 1), `YEDEK17` (char 1), `YEDEK18` (char 1), `YEDEK19` (char 1), `YEDEK20` (char 1), `YEDEK21` (TDBBYTE 1), `YEDEK22` (TDBBYTE 1), `YEDEK23` (TDBBYTE 1), `YEDEK24` (TDBBYTE 1), `YEDEK25` (TDBBYTE 1), `YEDEK26` (TDBSMALLINT 2), `YEDEK27` (TDBSMALLINT 2), `YEDEK28` (TDBSMALLINT 2), `YEDEK29` (TDBSMALLINT 2), `YEDEK30` (TDBSMALLINT 2), `YEDEK31` (TDBINTEGER 4), `YEDEK32` (TDBINTEGER 4), `YEDEK33` (TDBINTEGER 4), `YEDEK34` (TDBINTEGER 4), `YEDEK35` (TDBINTEGER 4), `YEDEK36` (TDBDATETIME 8), `YEDEK37` (TDBDATETIME 8), `YEDEK60` (char 1), `YEDEK61` (char 1), `YEDEK62` (char 1), `YEDEK63` (char 1), `YEDEK64` (char 1), `YEDEK65` (TDBBYTE 1), `YEDEK66` (TDBBYTE 1), `YEDEK67` (TDBBYTE 1), `YEDEK68` (TDBINTEGER 4), `YEDEK69` (TDBINTEGER 4)
 
 
 ## TBLEVRAK
@@ -319,7 +319,7 @@ Kod yapısı tanımları *
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
-Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `I_YEDEK1`, `I_YEDEK2`, `F_YEDEK1`, `F_YEDEK2`, `D_YEDEK2`, `D_YEDEK3`, `S_YEDEK1`, `S_YEDEK2`
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK2` (TDBDATETIME 8), `D_YEDEK3` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
 
 ## TBLKODTANIMTRA
@@ -346,5 +346,5 @@ Kod yapısı detayları *
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
-Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `C_YEDEK3`, `C_YEDEK4`, `I_YEDEK1`, `I_YEDEK2`, `F_YEDEK1`, `F_YEDEK2`, `D_YEDEK2`, `D_YEDEK3`, `S_YEDEK1`, `S_YEDEK2`
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C_YEDEK4` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK2` (TDBDATETIME 8), `D_YEDEK3` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 

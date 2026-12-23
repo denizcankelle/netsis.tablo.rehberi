@@ -130,7 +130,7 @@ POS parametreleri
 | `PUANUYGULAMASI` | char | 1 | evet |  | Puan uygulaması † |
 | `ZRAPORU` | char | 1 | evet |  | Z raporu entegre edilsin |
 
-Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`, `YEDEK7`, `YEDEK8`, `YEDEK9`, `YEDEK10`
+Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4` (char 1), `YEDEK5` (char 1), `YEDEK6` (char 1), `YEDEK7` (char 1), `YEDEK8` (char 1), `YEDEK9` (char 1), `YEDEK10` (char 1)
 
 
 ## TBLMUHASEBEKODLAR
@@ -147,7 +147,7 @@ POS muhasebe kodları
 | `MUHKOD` | TDBMUHKOD | 35 | evet |  | Muhasebe hesap kodu |
 | `KDV` | char | 1 | hayır | PK | KDV |
 
-Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`
+Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (varchar 100), `YEDEK3` (TDBBYTE 1), `YEDEK4` (TDBFLOAT 13)
 
 
 ## TBLTERAZIPARAM
@@ -170,7 +170,7 @@ Terazi parametreleri
 | `DEPARTMAN` | char | 1 | evet |  | Departman † |
 | `STKODBARKOD` | char | 1 | evet |  | Stok kodu/barkod seçimi |
 
-Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`, `YEDEK7`, `YEDEK8`, `YEDEK9`, `YEDEK10`, `YEDEK11`, `YEDEK12`, `YEDEK13`, `YEDEK14`, `YEDEK15`, `YEDEK16`, `YEDEK17`, `YEDEK18`, `YEDEK19`, `YEDEK20`
+Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4` (char 1), `YEDEK5` (char 1), `YEDEK6` (varchar 100), `YEDEK7` (varchar 100), `YEDEK8` (varchar 100), `YEDEK9` (varchar 100), `YEDEK10` (varchar 100), `YEDEK11` (TDBBYTE 1), `YEDEK12` (TDBBYTE 1), `YEDEK13` (TDBBYTE 1), `YEDEK14` (TDBBYTE 1), `YEDEK15` (TDBBYTE 1), `YEDEK16` (TDBFLOAT 13), `YEDEK17` (TDBFLOAT 13), `YEDEK18` (TDBFLOAT 13), `YEDEK19` (TDBFLOAT 13), `YEDEK20` (TDBFLOAT 13)
 
 
 ## TBLPOSODEME
@@ -193,7 +193,7 @@ POS ödeme tipleri
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
-Yedek alanlar: `SYEDEK`, `CYEDEK`
+Yedek alanlar: `SYEDEK` (varchar 20), `CYEDEK` (char 1)
 
 
 ## TBLPOSAKTARILANLAR
