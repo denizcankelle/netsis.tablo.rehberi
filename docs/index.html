@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Netsis Tablo Rehberi: Arama</title>
+<meta name="description" content="Netsis veritabanındaki tablo ve alanları arayın. Resmî olmayan, Türkçe rehber.">
+<link rel="icon" href="data:,">
+<style>
+:root{--bg:#f6f7f5;--fg:#1b2420;--mut:#5b6761;--line:#d6dcd8;--card:#fff;--ac:#0b6b4f;--hl:#fff0b8}
+@media(prefers-color-scheme:dark){:root{--bg:#121715;--fg:#e6ece8;--mut:#9aa8a1;--line:#2c3632;--card:#1a211e;--ac:#5cc9a1;--hl:#5a4a12}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif}
+main{max-width:960px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:1.5rem;margin:0}
+p{margin:.4rem 0;color:var(--mut)}
+a{color:var(--ac)}
+form{position:sticky;top:0;background:var(--bg);padding:12px 0;display:flex;gap:8px;flex-wrap:wrap;z-index:1}
+input,select{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:10px 12px;min-width:0}
+input{flex:1 1 260px}select{flex:0 1 220px}
+:focus-visible{outline:2px solid var(--ac);outline-offset:1px}
+code{font-family:ui-monospace,Consolas,monospace;font-size:.92em;overflow-wrap:anywhere}
+mark{background:var(--hl);color:inherit}
+details{background:var(--card);border:1px solid var(--line);border-radius:6px;margin:8px 0}
+summary{cursor:pointer;padding:10px 12px}
+summary code{font-weight:600}
+summary span{color:var(--mut);display:block;font-size:.92rem}
+.ic{padding:0 12px 12px}
+.tb{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.9rem}
+th,td{text-align:left;padding:6px 10px 6px 0;border-top:1px solid var(--line);vertical-align:top}
+th{color:var(--mut);font-weight:500}
+td code{white-space:nowrap}
+@media(max-width:600px){select{flex:1 1 100%}thead,.g{display:none}tr{display:block;border-top:1px solid var(--line);padding:8px 0}td{display:inline;border:0;padding:0 8px 0 0}td:nth-child(2){display:block}td:nth-child(3),td:last-child{color:var(--mut);font-size:.85rem}td code{white-space:normal}}
+</style>
+</head>
+<body>
+<main>
+<h1>Netsis Tablo Rehberi</h1>
+<p>Tablo adı, alan adı veya açıklama yazın. Örnek: <code>TBLSTHAR</code>, <code>vade</code>, <code>cari bakiye</code></p>
+<form role="search" onsubmit="return false">
+<input id="q" type="search" placeholder="Tablo veya alan ara" aria-label="Tablo veya alan ara" autocomplete="off" autocapitalize="off" spellcheck="false">
+<select id="m" aria-label="Modül"><option value="">Bütün modüller</option></select>
+</form>
+<p id="d" role="status">Yükleniyor…</p>
+<div id="s"></div>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın. <a href="https://github.com/denizcankelle/netsis-tablo-rehberi">GitHub deposu</a></p>
+</main>
+<script>
+const $=i=>document.getElementById(i),SINIR=50;let V,T=[];
+const sade=s=>s.toLocaleLowerCase('tr').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ı/g,'i');
+const kac=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function vurgu(s,k){const n=[...s].map(sade);if(n.some(x=>x.length!==1)||!k.length)return kac(s);
+ const d=n.join(''),a=[...s],i=new Set();
+ k.forEach(w=>{let p=-1;while((p=d.indexOf(w,p+1))>-1)for(let j=0;j<w.length;j++)i.add(p+j)});
+ return a.map((c,j)=>i.has(j)?`<mark>${kac(c)}</mark>`:kac(c)).join('').replace(/<\/mark><mark>/g,'')}
+function ara(){
+ const ham=$('q').value.trim(),k=sade(ham).split(/\s+/).filter(Boolean),m=$('m').value;
+ history.replaceState(null,'',ham||m?'?'+new URLSearchParams({...(ham&&{q:ham}),...(m&&{m:V.m[m]})}):location.pathname);
+ let r=[];
+ for(const t of T){
+  if(m!==''&&t.m!=m)continue;
+  if(!k.length){r.push([0,t,[]]);continue}
+  const a=t.a.filter(x=>k.every(w=>x.s.includes(w)));
+  const ad=t.ad,tam=ad===k.join('')||ad==='tbl'+k.join('');
+  const p=tam?0:k.every(w=>ad.includes(w))?1:k.every(w=>t.s.includes(w))?2:a.length?3:k.every(w=>t.s.includes(w)||t.h.includes(w))?4:-1;
+  if(p>=0)r.push([p,t,a]);
+ }
+ r.sort((x,y)=>x[0]-y[0]);
+ $('d').textContent=r.length?`${r.length} tablo bulundu${r.length>SINIR?`, ilk ${SINIR} gösteriliyor`:''}.`:'Sonuç yok. Daha kısa bir kelime deneyin.';
+ $('s').replaceChildren(...r.slice(0,SINIR).map(([p,t,a],i)=>{
+  const e=document.createElement('details');
+  const ek=a.length&&p>=2?`<span>Eşleşen alanlar: ${a.slice(0,6).map(x=>'<code>'+vurgu(x.v[0],k)+'</code>').join(', ')}${a.length>6?` ve ${a.length-6} alan daha`:''}</span>`:'';
+  e.innerHTML=`<summary><code>${vurgu(t.t,k)}</code> · ${kac(V.m[t.m])}<span>${vurgu(t.d,k)}</span>${ek}</summary>`;
+  const ac=()=>{if(e.dataset.y)return;e.dataset.y=1;const c=document.createElement('div');c.className='ic';
+   c.innerHTML=(t.a.length?`<div class="tb"><table><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th><th class="g">Uzunluk</th><th class="g">Boş</th><th>Anahtar</th></tr></thead><tbody>${t.a.map(({v})=>`<tr><td><code>${vurgu(v[0],k)}</code></td><td>${vurgu(v[5],k)}</td><td>${kac(v[1])}</td><td class="g">${kac(v[2])}</td><td class="g">${kac(v[3])}</td><td>${kac(v[4])}</td></tr>`).join('')}</tbody></table></div>`:'<p>Bu tablonun alan listesi henüz yok.</p>')+
+   `<p><a href="https://github.com/denizcankelle/netsis-tablo-rehberi/blob/main/moduller/${t.f}#${t.a.length?t.t.toLowerCase():''}">GitHub'da aç</a></p>`;
+   e.append(c)};
+  e.addEventListener('toggle',()=>e.open&&ac());
+  if(p===0&&k.length&&i===0){ac();e.open=true}
+  return e}));
+}
+fetch('veri.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(v=>{
+ V=v;T=v.t.map(([t,m,d,f,c])=>{const a=c.map(x=>({v:x,s:sade(x[0]+' '+x[5])}));return{t,m,d,f,a,ad:sade(t),s:sade(t+' '+d),h:a.map(x=>x.s).join(' ')}});
+ v.m.forEach((x,i)=>$('m').add(new Option(x,i)));
+ const u=new URLSearchParams(location.search);$('q').value=u.get('q')||'';const i=v.m.indexOf(u.get('m'));if(i>=0)$('m').value=i;
+ let z;$('q').addEventListener('input',()=>{clearTimeout(z);z=setTimeout(ara,120)});$('m').addEventListener('change',ara);ara();
+}).catch(()=>{$('d').textContent='Veri yüklenemedi. Sayfayı yenileyin.'});
+</script>
+</body>
+</html>
