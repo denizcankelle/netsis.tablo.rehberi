@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLMALIYETDETAIL table: Cost details | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLMALIYETDETAIL: Cost details. Descriptions and types of its 75 fields: INCKEYNO, ISLETME_KODU, TARIH, STOK_KODU, GRUP_KODU, ANAKOD.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLMALIYETDETAIL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLMALIYETDETAIL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLMALIYETDETAIL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLMALIYETDETAIL", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLMALIYETDETAIL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m26">Cost Accounting</a></nav>
+<h1><code>TBLMALIYETDETAIL</code> table</h1>
+<p>Cost details. Part of the Cost Accounting module in the Logo Netsis database.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>INCKEYNO</code></td><td>Auto-increment record number</td><td>TDBINTEGER</td></tr>
+<tr><td><code>ISLETME_KODU</code></td><td>Enterprise code</td><td>TDBSMALLINT</td></tr>
+<tr><td><code>TARIH</code></td><td>Transaction date</td><td>TDBDATETIME</td></tr>
+<tr><td><code>STOK_KODU</code></td><td>Stock code</td><td>TDBSTOKKOD</td></tr>
+<tr><td><code>GRUP_KODU</code></td><td>Group code</td><td>TDBSTOKKOD</td></tr>
+<tr><td><code>ANAKOD</code></td><td>Main group code</td><td>varchar</td></tr>
+<tr><td><code>HAT_KODU</code></td><td>Production line code</td><td>varchar</td></tr>
+<tr><td><code>SIPNO</code></td><td>Order number</td><td>TDBBELGENO</td></tr>
+<tr><td><code>SIPKONT</code></td><td>Sequence number of the order line *</td><td>TDBSMALLINT</td></tr>
+<tr><td><code>PROJE_KODU</code></td><td>Project code</td><td>TDBPROJEKOD</td></tr>
+<tr><td><code>URETMIK</code></td><td>Production quantity</td><td>TDBFLOAT</td></tr>
+<tr><td><code>HAMSTUT</code></td><td>Raw material consumption amount</td><td>TDBFLOAT</td></tr>
+<tr><td><code>ISCILIK</code></td><td>Labor</td><td>TDBFLOAT</td></tr>
+<tr><td><code>ISCILIK2</code></td><td>Labor 2</td><td>TDBFLOAT</td></tr>
+<tr><td><code>ENERJI</code></td><td>Energy</td><td>TDBFLOAT</td></tr>
+<tr><td><code>AMORTISMAN</code></td><td>Depreciation</td><td>TDBFLOAT</td></tr>
+<tr><td><code>AMBALAJ</code></td><td>Packaging</td><td>TDBFLOAT</td></tr>
+<tr><td><code>YARDSER</code></td><td>Auxiliary service</td><td>TDBFLOAT</td></tr>
+<tr><td><code>YEDEKP</code></td><td>Spare part cost</td><td>TDBFLOAT</td></tr>
+<tr><td><code>MALGIDER1</code></td><td>Cost expense 1</td><td>TDBFLOAT</td></tr>
+<tr><td><code>MALGIDER2</code></td><td>Cost expense 2</td><td>TDBFLOAT</td></tr>
+<tr><td><code>MALGIDER3</code></td><td>Cost expense 3</td><td>TDBFLOAT</td></tr>
+<tr><td><code>MALGIDER4</code></td><td>Cost expense 4</td><td>TDBFLOAT</td></tr>
+<tr><td><code>MALGIDER5</code></td><td>Cost expense 5</td><td>TDBFLOAT</td></tr>
+<tr><td><code>MALFIAT</code></td><td>Monthly cost price</td><td>TDBFLOAT</td></tr>
+<tr><td><code>SATIS_TUT</code></td><td>Sales amount</td><td>TDBFLOAT</td></tr>
+<tr><td><code>SATIS_MIK</code></td><td>Sales quantity</td><td>TDBFLOAT</td></tr>
+<tr><td><code>ORTSFIAT</code></td><td>Average sales price</td><td>TDBFLOAT</td></tr>
+<tr><td><code>ORTMAL</code></td><td>Average cost</td><td>TDBFLOAT</td></tr>
+<tr><td><code>IADETUT</code></td><td>Return amount</td><td>TDBFLOAT</td></tr>
+<tr><td><code>YARIMSARF</code></td><td>Semi-finished product consumption</td><td>TDBFLOAT</td></tr>
+<tr><td><code>IADEMIK</code></td><td>Return quantity</td><td>TDBFLOAT</td></tr>
+<tr><td><code>CURHAMSTUT</code></td><td>Foreign currency raw material consumption amount</td><td>TDBFLOAT</td></tr>
+<tr><td><code>CURISCILIK</code></td><td>Foreign currency labor</td><td>TDBFLOAT</td></tr>
+<tr><td><code>CURISCILIK2</code></td><td>Foreign currency labor 2</td><td>TDBFLOAT</td></tr>
+<tr><td><code>CURENERJI</code></td><td>Foreign currency energy</td><td>TDBFLOAT</td></tr>
+<tr><td><code>CURAMORTISMAN</code></td><td>Foreign currency depreciation</td><td>TDBFLOAT</td></tr>
+<tr><td><code>CURAMBALAJ</code></td><td>Foreign currency packaging</td><td>TDBFLOAT</td></tr>
+<tr><td><code>CURYARDSER</code></td><td>Foreign currency auxiliary service</td><td>TDBFLOAT</td></tr>
+<tr><td><code>CURYEDEKP</code></td><td>Foreign currency spare part</td><td>TDBFLOAT</td></tr>
+<tr><td><code>CURMALGIDER1</code></td><td>Foreign currency cost expense 1</td><td>TDBFLOAT</td></tr>
+<tr><td><code>CURMALGIDER2</code></td><td>Foreign currency cost expense 2</td><td>TDBFLOAT</td></tr>
+<tr><td><code>CURMALGIDER3</code></td><td>Foreign currency cost expense 3</td><td>TDBFLOAT</td></tr>
+<tr><td><code>CURMALGIDER4</code></td><td>Foreign currency cost expense 4</td><td>TDBFLOAT</td></tr>
+<tr><td><code>CURMALGIDER5</code></td><td>Foreign currency cost expense 5</td><td>TDBFLOAT</td></tr>
+<tr><td><code>CURMALFIAT</code></td><td>Foreign currency monthly cost price</td><td>TDBFLOAT</td></tr>
+<tr><td><code>CURSATIS_TUT</code></td><td>Foreign currency sales amount</td><td>TDBFLOAT</td></tr>
+<tr><td><code>CURORTSFIAT</code></td><td>Foreign currency average sales price</td><td>TDBFLOAT</td></tr>
+<tr><td><code>CURORTMAL</code></td><td>Foreign currency average cost</td><td>TDBFLOAT</td></tr>
+<tr><td><code>CURIADETUT</code></td><td>Foreign currency return amount</td><td>TDBFLOAT</td></tr>
+<tr><td><code>CURYARIMSARF</code></td><td>Foreign currency semi-finished product consumption</td><td>TDBFLOAT</td></tr>
+<tr><td><code>CURHAMORAN</code></td><td>Foreign currency raw material rate</td><td>TDBFLOAT</td></tr>
+<tr><td><code>HAMYUZ</code></td><td>Raw material percentage</td><td>TDBFLOAT</td></tr>
+<tr><td><code>ISCYUZ</code></td><td>Labor percentage</td><td>TDBFLOAT</td></tr>
+<tr><td><code>ENERJIYUZ</code></td><td>Energy percentage</td><td>TDBFLOAT</td></tr>
+<tr><td><code>AMORYUZ</code></td><td>Depreciation percentage</td><td>TDBFLOAT</td></tr>
+<tr><td><code>AMBYUZ</code></td><td>Packaging percentage</td><td>TDBFLOAT</td></tr>
+<tr><td><code>YARDSERYUZ</code></td><td>Auxiliary service percentage</td><td>TDBFLOAT</td></tr>
+<tr><td><code>YEDEKPYUZ</code></td><td>Spare part percentage</td><td>TDBFLOAT</td></tr>
+<tr><td><code>MALGIDER1_YUZ</code></td><td>Percentage of cost expense 1</td><td>TDBFLOAT</td></tr>
+<tr><td><code>MALGIDER2_YUZ</code></td><td>Percentage of cost expense 2</td><td>TDBFLOAT</td></tr>
+<tr><td><code>MALGIDER3_YUZ</code></td><td>Percentage of cost expense 3</td><td>TDBFLOAT</td></tr>
+<tr><td><code>MALGIDER4_YUZ</code></td><td>Percentage of cost expense 4</td><td>TDBFLOAT</td></tr>
+<tr><td><code>MALGIDER5_YUZ</code></td><td>Percentage of cost expense 5</td><td>TDBFLOAT</td></tr>
+<tr><td><code>MASRAFYUZ</code></td><td>Expense percentage</td><td>TDBFLOAT</td></tr>
+<tr><td><code>STOK_MIK</code></td><td>Stock quantity of the undelivered order</td><td>TDBFLOAT</td></tr>
+<tr><td><code>YAPKOD</code></td><td>Configuration code</td><td>varchar</td></tr>
+<tr><td><code>DEVIR</code></td><td>Set if the record is an opening entry *</td><td>char</td></tr>
+<tr><td><code>YEDEK1</code></td><td>Reserved field</td><td>varchar</td></tr>
+<tr><td><code>YEDEK2</code></td><td>Reserved field</td><td>varchar</td></tr>
+<tr><td><code>YEDEK3</code></td><td>Reserved field</td><td>TDBFLOAT</td></tr>
+<tr><td><code>YEDEK4</code></td><td>Reserved field</td><td>TDBFLOAT</td></tr>
+<tr><td><code>YEDEK5</code></td><td>Reserved field</td><td>TDBFLOAT</td></tr>
+<tr><td><code>YEDEK6</code></td><td>Reserved field</td><td>TDBFLOAT</td></tr>
+<tr><td><code>YEDEK7</code></td><td>Reserved field</td><td>TDBFLOAT</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/27-maliyet-muhasebesi.md#tblmaliyetdetail">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLMALIYETDETAIL.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

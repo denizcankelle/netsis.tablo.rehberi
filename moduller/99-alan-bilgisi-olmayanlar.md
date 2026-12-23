@@ -9,8 +9,6 @@ Bu tabloların adı biliniyor ama alan listesi hiçbir açık kaynakta bulunamad
 | Tablo | Açıklama |
 |---|---|
 | `TBLCRMANKSABITEK` | Anketin kullanıcı tanımlı alanları |
-| `TBLEFATOLCUBIRIM` | e-Fatura ölçü birimi eşleşmeleri * |
-| `TBLEFATURALOG` | e-Fatura logları * |
 | `TBLHESTEMP` | Devir ve maliyet işlemlerinde geçici hesap verisi |
 | `TBLPOSTEMP` | POS satış aktarımı geçici verileri |
 | `TBLIHREVRAKTAKIP` | İhracat evrak takibi * |
@@ -96,7 +94,6 @@ Bu tabloların adı biliniyor ama alan listesi hiçbir açık kaynakta bulunamad
 | `TBLKOSFATUSTANLZ` | Koşullu fatura üst bilgi analizi * |
 | `TBLMALIANAGHAT` | Maliyet ana grubu ve üretim hattı eşleşmeleri * |
 | `TBLMALISARFDETAIL` | Maliyet muhasebesi sarf detayları * |
-| `TBLMALIYETDETAIL` | Maliyet detayları * |
 | `TBLMPSMAS` | Ana üretim planı (MPS) başlıkları * |
 | `TBLMPSREZERVESTOK` | Ana üretim planında rezerve stoklar * |
 | `TBLMPSTRA` | Ana üretim planı (MPS) satırları * |

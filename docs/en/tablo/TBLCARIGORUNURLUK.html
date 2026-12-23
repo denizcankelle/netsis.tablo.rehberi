@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>TBLCARIGORUNURLUK table: Account visibility settings | Logo Netsis</title>
-<meta name="description" content="Logo Netsis table TBLCARIGORUNURLUK: Account visibility settings. Descriptions and types of its 1 fields: CARI_KODU.">
+<title>TBLCARIGORUNURLUK table: Account details used in foreign trade documents | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLCARIGORUNURLUK: Account details used in foreign trade documents. Descriptions and types of its 19 fields: CARI_KODU, GOZLEMCI_KODU, GUMRUK_KODU, ACENTA_KODU, TASIYICI_KODU, TEMSILCI_KODU.">
 <link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLCARIGORUNURLUK.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLCARIGORUNURLUK.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLCARIGORUNURLUK.html">
@@ -16,11 +16,29 @@
 <main>
 <nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m1">Customer/Vendor Accounts</a></nav>
 <h1><code>TBLCARIGORUNURLUK</code> table</h1>
-<p>Account visibility settings *. Part of the Customer/Vendor Accounts module in the Logo Netsis database.</p>
+<p>Account details used in foreign trade documents *. Part of the Customer/Vendor Accounts module in the Logo Netsis database.</p>
 <p>Primary key: <code>CARI_KODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>CARI_KODU</code></td><td>Account code</td><td>TDBCARIKOD (15)</td></tr>
+<tr><td><code>GOZLEMCI_KODU</code></td><td>Account code of the inspector *</td><td>TDBCARIKOD</td></tr>
+<tr><td><code>GUMRUK_KODU</code></td><td>Customs code</td><td>varchar</td></tr>
+<tr><td><code>ACENTA_KODU</code></td><td>Account code of the agency</td><td>TDBCARIKOD</td></tr>
+<tr><td><code>TASIYICI_KODU</code></td><td>Account code of the carrier</td><td>TDBCARIKOD</td></tr>
+<tr><td><code>TEMSILCI_KODU</code></td><td>Account code of the representative</td><td>TDBCARIKOD</td></tr>
+<tr><td><code>SIGORTACI_KODU</code></td><td>Account code of the insurer</td><td>TDBCARIKOD</td></tr>
+<tr><td><code>MENSEI</code></td><td>Origin</td><td>varchar</td></tr>
+<tr><td><code>SEVK_YERI</code></td><td>Place of shipment</td><td>varchar</td></tr>
+<tr><td><code>YUKLEME_YERI</code></td><td>Place of loading</td><td>varchar</td></tr>
+<tr><td><code>TRANSFER_YERI</code></td><td>Place of transshipment</td><td>varchar</td></tr>
+<tr><td><code>VARIS_YERI</code></td><td>Place of arrival</td><td>varchar</td></tr>
+<tr><td><code>NAKLIYE_TIPI</code></td><td>Transport type</td><td>varchar</td></tr>
+<tr><td><code>ODEME_SEKLI</code></td><td>Payment method</td><td>TDBINTEGER</td></tr>
+<tr><td><code>ODEMEACIK</code></td><td>Number of the payment description *</td><td>TDBINTEGER</td></tr>
+<tr><td><code>GOZLEMNO</code></td><td>Inspection number *</td><td>varchar</td></tr>
+<tr><td><code>BNKHESKOD</code></td><td>G/L account code of the bank</td><td>varchar</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>TDBSMALLINT</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>User who created the record</td><td>TDBNETSISKUL</td></tr>
 </tbody></table>
 <h2>Indexes</h2>
 <table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>

@@ -2,6 +2,11 @@
 
 [← Home](README.md) · [Türkçe](../DEGISIKLIKLER.md)
 
+## 1.6.0 (2026-12-23)
+
+- Field lists added for 3 tables: `TBLMALIYETDETAIL`, `TBLEFATURALOG`, `TBLEFATOLCUBIRIM`
+- 18 missing fields added to `TBLCARIGORUNURLUK`
+
 ## 1.5.0 (2026-12-23)
 
 - 3 new reports: profitability, purchasing performance, VAT check

@@ -44,7 +44,7 @@
 | [`TBLKOSVADEGUN`](#tblkosvadegun) | Vade iskontosu değerleri | 16 |
 | [`TBLKOSVADEMAS`](#tblkosvademas) | Vade iskontosu kodları | 17 |
 | [`TBLDUYURU`](#tblduyuru) | Cari e-posta duyuruları | 3 |
-| [`TBLCARIGORUNURLUK`](#tblcarigorunurluk) | Cari görünürlük ayarları * | 1 |
+| [`TBLCARIGORUNURLUK`](#tblcarigorunurluk) | Carinin dış ticaret belgelerinde kullanılan bilgileri * | 19 |
 | [`TBLCARIIHRINFO`](#tblcariihrinfo) | Carinin ihracat bilgileri | 32 |
 | [`TBLCARIIHRSOZLESME`](#tblcariihrsozlesme) | Carinin ihracat sözleşmeleri | 20 |
 | [`TBLEMUTABAKATMAS`](#tblemutabakatmas) | e-Mutabakat başlıkları | 27 |
@@ -1860,7 +1860,7 @@ Cari e-posta duyuruları
 
 ## TBLCARIGORUNURLUK
 
-Cari görünürlük ayarları *
+Carinin dış ticaret belgelerinde kullanılan bilgileri *
 
 **Birincil anahtar:** `CARI_KODU`
 
@@ -1869,6 +1869,24 @@ Cari görünürlük ayarları *
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `CARI_KODU` | TDBCARIKOD | 15 | hayır | PK/FK | Cari kodu |
+| `GOZLEMCI_KODU` | TDBCARIKOD |  |  |  | Gözlemcinin cari kodu * |
+| `GUMRUK_KODU` | varchar |  |  |  | Gümrük kodu |
+| `ACENTA_KODU` | TDBCARIKOD |  |  |  | Acentenin cari kodu |
+| `TASIYICI_KODU` | TDBCARIKOD |  |  |  | Taşıyıcının cari kodu |
+| `TEMSILCI_KODU` | TDBCARIKOD |  |  |  | Temsilcinin cari kodu |
+| `SIGORTACI_KODU` | TDBCARIKOD |  |  |  | Sigortacının cari kodu |
+| `MENSEI` | varchar |  |  |  | Menşe |
+| `SEVK_YERI` | varchar |  |  |  | Sevk yeri |
+| `YUKLEME_YERI` | varchar |  |  |  | Yükleme yeri |
+| `TRANSFER_YERI` | varchar |  |  |  | Aktarma yeri |
+| `VARIS_YERI` | varchar |  |  |  | Varış yeri |
+| `NAKLIYE_TIPI` | varchar |  |  |  | Nakliye tipi |
+| `ODEME_SEKLI` | TDBINTEGER |  |  |  | Ödeme şekli |
+| `ODEMEACIK` | TDBINTEGER |  |  |  | Ödeme açıklamasının numarası * |
+| `GOZLEMNO` | varchar |  |  |  | Gözlem numarası * |
+| `BNKHESKOD` | varchar |  |  |  | Banka hesap kodu |
+| `SUBE_KODU` | TDBSMALLINT |  |  |  | Şube kodu |
+| `KAYITYAPANKUL` | TDBNETSISKUL |  |  |  | Kaydı oluşturan kullanıcı |
 
 **İndeksler**
 

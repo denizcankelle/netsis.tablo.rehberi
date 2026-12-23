@@ -1,6 +1,6 @@
 # Maliyet Muhasebesi Modülü
 
-[← Ana sayfa](../README.md) · 8 tablo
+[← Ana sayfa](../README.md) · 9 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
@@ -12,6 +12,7 @@
 | [`TBLMALIYET`](#tblmaliyet) | Maliyet bilgi girişleri | 77 |
 | [`TBLMALITEMP`](#tblmalitemp) | Maliyet hesabı geçici verileri * | 8 |
 | [`TBLSTMGRUP`](#tblstmgrup) | Stokların maliyet mamul grupları | 6 |
+| [`TBLMALIYETDETAIL`](#tblmaliyetdetail) | Maliyet detayları | 75 |
 
 ## TBLMALIANAG
 
@@ -437,3 +438,82 @@ Stokların maliyet mamul grupları
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
+
+## TBLMALIYETDETAIL
+
+Maliyet detayları
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER |  |  |  | Otomatik artan kayıt numarası |
+| `ISLETME_KODU` | TDBSMALLINT |  |  |  | İşletme kodu |
+| `TARIH` | TDBDATETIME |  |  |  | İşlem tarihi |
+| `STOK_KODU` | TDBSTOKKOD |  |  |  | Stok kodu |
+| `GRUP_KODU` | TDBSTOKKOD |  |  |  | Grup kodu |
+| `ANAKOD` | varchar |  |  |  | Ana grup kodu |
+| `HAT_KODU` | varchar |  |  |  | Üretim hattı kodu |
+| `SIPNO` | TDBBELGENO |  |  |  | Sipariş numarası |
+| `SIPKONT` | TDBSMALLINT |  |  |  | Sipariş kalemi sıra numarası * |
+| `PROJE_KODU` | TDBPROJEKOD |  |  |  | Proje kodu |
+| `URETMIK` | TDBFLOAT |  |  |  | Üretim miktarı |
+| `HAMSTUT` | TDBFLOAT |  |  |  | Hammadde sarf tutarı |
+| `ISCILIK` | TDBFLOAT |  |  |  | İşçilik |
+| `ISCILIK2` | TDBFLOAT |  |  |  | 2. işçilik |
+| `ENERJI` | TDBFLOAT |  |  |  | Enerji |
+| `AMORTISMAN` | TDBFLOAT |  |  |  | Amortisman |
+| `AMBALAJ` | TDBFLOAT |  |  |  | Ambalaj |
+| `YARDSER` | TDBFLOAT |  |  |  | Yardımcı servis |
+| `YEDEKP` | TDBFLOAT |  |  |  | Yedek parça maliyeti |
+| `MALGIDER1` | TDBFLOAT |  |  |  | 1. maliyet gideri |
+| `MALGIDER2` | TDBFLOAT |  |  |  | 2. maliyet gideri |
+| `MALGIDER3` | TDBFLOAT |  |  |  | 3. maliyet gideri |
+| `MALGIDER4` | TDBFLOAT |  |  |  | 4. maliyet gideri |
+| `MALGIDER5` | TDBFLOAT |  |  |  | 5. maliyet gideri |
+| `MALFIAT` | TDBFLOAT |  |  |  | Aylık maliyet fiyatı |
+| `SATIS_TUT` | TDBFLOAT |  |  |  | Satış tutarı |
+| `SATIS_MIK` | TDBFLOAT |  |  |  | Satış miktarı |
+| `ORTSFIAT` | TDBFLOAT |  |  |  | Ortalama satış fiyatı |
+| `ORTMAL` | TDBFLOAT |  |  |  | Ortalama maliyet |
+| `IADETUT` | TDBFLOAT |  |  |  | İade tutarı |
+| `YARIMSARF` | TDBFLOAT |  |  |  | Yarı mamul sarfı |
+| `IADEMIK` | TDBFLOAT |  |  |  | İade miktarı |
+| `CURHAMSTUT` | TDBFLOAT |  |  |  | Dövizli hammadde sarf tutarı |
+| `CURISCILIK` | TDBFLOAT |  |  |  | Dövizli işçilik |
+| `CURISCILIK2` | TDBFLOAT |  |  |  | 2. dövizli işçilik |
+| `CURENERJI` | TDBFLOAT |  |  |  | Dövizli enerji |
+| `CURAMORTISMAN` | TDBFLOAT |  |  |  | Dövizli amortisman |
+| `CURAMBALAJ` | TDBFLOAT |  |  |  | Dövizli ambalaj |
+| `CURYARDSER` | TDBFLOAT |  |  |  | Dövizli yardımcı servis |
+| `CURYEDEKP` | TDBFLOAT |  |  |  | Dövizli yedek parça |
+| `CURMALGIDER1` | TDBFLOAT |  |  |  | 1. dövizli maliyet gideri |
+| `CURMALGIDER2` | TDBFLOAT |  |  |  | 2. dövizli maliyet gideri |
+| `CURMALGIDER3` | TDBFLOAT |  |  |  | 3. dövizli maliyet gideri |
+| `CURMALGIDER4` | TDBFLOAT |  |  |  | 4. dövizli maliyet gideri |
+| `CURMALGIDER5` | TDBFLOAT |  |  |  | 5. dövizli maliyet gideri |
+| `CURMALFIAT` | TDBFLOAT |  |  |  | Dövizli aylık maliyet fiyatı |
+| `CURSATIS_TUT` | TDBFLOAT |  |  |  | Dövizli satış tutarı |
+| `CURORTSFIAT` | TDBFLOAT |  |  |  | Dövizli ortalama satış fiyatı |
+| `CURORTMAL` | TDBFLOAT |  |  |  | Dövizli ortalama maliyet |
+| `CURIADETUT` | TDBFLOAT |  |  |  | Dövizli iade tutarı |
+| `CURYARIMSARF` | TDBFLOAT |  |  |  | Dövizli yarı mamul sarfı |
+| `CURHAMORAN` | TDBFLOAT |  |  |  | Dövizli hammadde oranı |
+| `HAMYUZ` | TDBFLOAT |  |  |  | Hammadde yüzdesi |
+| `ISCYUZ` | TDBFLOAT |  |  |  | İşçilik yüzdesi |
+| `ENERJIYUZ` | TDBFLOAT |  |  |  | Enerji yüzdesi |
+| `AMORYUZ` | TDBFLOAT |  |  |  | Amortisman yüzdesi |
+| `AMBYUZ` | TDBFLOAT |  |  |  | Ambalaj yüzdesi |
+| `YARDSERYUZ` | TDBFLOAT |  |  |  | Yardımcı servis yüzdesi |
+| `YEDEKPYUZ` | TDBFLOAT |  |  |  | Yedek parça yüzdesi |
+| `MALGIDER1_YUZ` | TDBFLOAT |  |  |  | 1. maliyet gideri yüzdesi |
+| `MALGIDER2_YUZ` | TDBFLOAT |  |  |  | 2. maliyet gideri yüzdesi |
+| `MALGIDER3_YUZ` | TDBFLOAT |  |  |  | 3. maliyet gideri yüzdesi |
+| `MALGIDER4_YUZ` | TDBFLOAT |  |  |  | 4. maliyet gideri yüzdesi |
+| `MALGIDER5_YUZ` | TDBFLOAT |  |  |  | 5. maliyet gideri yüzdesi |
+| `MASRAFYUZ` | TDBFLOAT |  |  |  | Masraf yüzdesi |
+| `STOK_MIK` | TDBFLOAT |  |  |  | Teslim edilmeyen siparişin stok miktarı |
+| `YAPKOD` | varchar |  |  |  | Yapılandırma kodu |
+| `DEVIR` | char |  |  |  | Kayıt devir girişiyse işaretli * |
+
+Yedek alanlar: `YEDEK1` (varchar), `YEDEK2` (varchar), `YEDEK3` (TDBFLOAT), `YEDEK4` (TDBFLOAT), `YEDEK5` (TDBFLOAT), `YEDEK6` (TDBFLOAT), `YEDEK7` (TDBFLOAT)

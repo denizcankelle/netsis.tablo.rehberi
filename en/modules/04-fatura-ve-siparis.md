@@ -1,6 +1,6 @@
 # Invoices and Orders
 
-[← Home](../README.md) · [Türkçe](../../moduller/04-fatura-ve-siparis.md) · 45 tables
+[← Home](../README.md) · [Türkçe](../../moduller/04-fatura-ve-siparis.md) · 47 tables
 
 | Table | Description |
 |---|---|
@@ -49,6 +49,8 @@
 | [`TBLEFATSERI`](#tblefatseri) | E-document series and unit codes |
 | [`TBLEFATUNO`](#tblefatuno) | Last numbers used on e-documents |
 | [`TBLTEVKIFATKOD`](#tbltevkifatkod) | Withholding codes and rates |
+| [`TBLEFATURALOG`](#tblefaturalog) | E-invoice logs |
+| [`TBLEFATOLCUBIRIM`](#tblefatolcubirim) | E-invoice unit of measure mappings |
 
 ## TBLSSATIRAC
 
@@ -1964,3 +1966,41 @@ Withholding codes and rates
 | `D_YEDEK8` | TDBDATETIME | 8 | Reserved field |
 | `S_YEDEK9` | varchar | 50 | Reserved field |
 | `S_YEDEK10` | varchar | 50 | Reserved field |
+
+## TBLEFATURALOG
+
+E-invoice logs
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `INCKEYNO` | int |  | Auto-increment record number |
+| `TARIH` | datetime |  | Transaction date |
+| `INFOLOG` | text |  | Log text |
+
+## TBLEFATOLCUBIRIM
+
+E-invoice unit of measure mappings
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER |  | Auto-increment record number |
+| `NETSISUNITCODE` | varchar |  | Unit of measure in Netsis |
+| `UNITCODE` | varchar |  | Matching unit of measure code in the e-invoice |
+| `KAYITYAPANKUL` | varchar |  | User who created the record |
+| `KAYITTARIHI` | datetime |  | Record creation date |
+| `DUZELTMEYAPANKUL` | varchar |  | Last modified by |
+| `DUZELTMETARIHI` | datetime |  | Last modification date |
+| `YEDEK1` | char |  | Reserved field |
+| `YEDEK2` | char |  | Reserved field |
+| `YEDEK3` | int |  | Reserved field |
+| `YEDEK4` | int |  | Reserved field |
+| `YEDEK5` | float |  | Reserved field |
+| `YEDEK6` | float |  | Reserved field |
+| `YEDEK7` | datetime |  | Reserved field |
+| `YEDEK8` | datetime |  | Reserved field |
+| `YEDEK9` | varchar |  | Reserved field |
+| `YEDEK10` | varchar |  | Reserved field |

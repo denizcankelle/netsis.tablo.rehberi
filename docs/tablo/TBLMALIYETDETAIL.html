@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLMALIYETDETAIL tablosu: Maliyet detayları | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLMALIYETDETAIL tablosu: Maliyet detayları. 75 alanın Türkçe açıklaması ve tipi: INCKEYNO, ISLETME_KODU, TARIH, STOK_KODU, GRUP_KODU, ANAKOD.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLMALIYETDETAIL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLMALIYETDETAIL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLMALIYETDETAIL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLMALIYETDETAIL", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLMALIYETDETAIL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m26">Maliyet Muhasebesi</a></nav>
+<h1><code>TBLMALIYETDETAIL</code> tablosu</h1>
+<p>Maliyet detayları. Logo Netsis veritabanında, Maliyet Muhasebesi modülünde yer alır.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>INCKEYNO</code></td><td>Otomatik artan kayıt numarası</td><td>TDBINTEGER</td></tr>
+<tr><td><code>ISLETME_KODU</code></td><td>İşletme kodu</td><td>TDBSMALLINT</td></tr>
+<tr><td><code>TARIH</code></td><td>İşlem tarihi</td><td>TDBDATETIME</td></tr>
+<tr><td><code>STOK_KODU</code></td><td>Stok kodu</td><td>TDBSTOKKOD</td></tr>
+<tr><td><code>GRUP_KODU</code></td><td>Grup kodu</td><td>TDBSTOKKOD</td></tr>
+<tr><td><code>ANAKOD</code></td><td>Ana grup kodu</td><td>varchar</td></tr>
+<tr><td><code>HAT_KODU</code></td><td>Üretim hattı kodu</td><td>varchar</td></tr>
+<tr><td><code>SIPNO</code></td><td>Sipariş numarası</td><td>TDBBELGENO</td></tr>
+<tr><td><code>SIPKONT</code></td><td>Sipariş kalemi sıra numarası *</td><td>TDBSMALLINT</td></tr>
+<tr><td><code>PROJE_KODU</code></td><td>Proje kodu</td><td>TDBPROJEKOD</td></tr>
+<tr><td><code>URETMIK</code></td><td>Üretim miktarı</td><td>TDBFLOAT</td></tr>
+<tr><td><code>HAMSTUT</code></td><td>Hammadde sarf tutarı</td><td>TDBFLOAT</td></tr>
+<tr><td><code>ISCILIK</code></td><td>İşçilik</td><td>TDBFLOAT</td></tr>
+<tr><td><code>ISCILIK2</code></td><td>2. işçilik</td><td>TDBFLOAT</td></tr>
+<tr><td><code>ENERJI</code></td><td>Enerji</td><td>TDBFLOAT</td></tr>
+<tr><td><code>AMORTISMAN</code></td><td>Amortisman</td><td>TDBFLOAT</td></tr>
+<tr><td><code>AMBALAJ</code></td><td>Ambalaj</td><td>TDBFLOAT</td></tr>
+<tr><td><code>YARDSER</code></td><td>Yardımcı servis</td><td>TDBFLOAT</td></tr>
+<tr><td><code>YEDEKP</code></td><td>Yedek parça maliyeti</td><td>TDBFLOAT</td></tr>
+<tr><td><code>MALGIDER1</code></td><td>1. maliyet gideri</td><td>TDBFLOAT</td></tr>
+<tr><td><code>MALGIDER2</code></td><td>2. maliyet gideri</td><td>TDBFLOAT</td></tr>
+<tr><td><code>MALGIDER3</code></td><td>3. maliyet gideri</td><td>TDBFLOAT</td></tr>
+<tr><td><code>MALGIDER4</code></td><td>4. maliyet gideri</td><td>TDBFLOAT</td></tr>
+<tr><td><code>MALGIDER5</code></td><td>5. maliyet gideri</td><td>TDBFLOAT</td></tr>
+<tr><td><code>MALFIAT</code></td><td>Aylık maliyet fiyatı</td><td>TDBFLOAT</td></tr>
+<tr><td><code>SATIS_TUT</code></td><td>Satış tutarı</td><td>TDBFLOAT</td></tr>
+<tr><td><code>SATIS_MIK</code></td><td>Satış miktarı</td><td>TDBFLOAT</td></tr>
+<tr><td><code>ORTSFIAT</code></td><td>Ortalama satış fiyatı</td><td>TDBFLOAT</td></tr>
+<tr><td><code>ORTMAL</code></td><td>Ortalama maliyet</td><td>TDBFLOAT</td></tr>
+<tr><td><code>IADETUT</code></td><td>İade tutarı</td><td>TDBFLOAT</td></tr>
+<tr><td><code>YARIMSARF</code></td><td>Yarı mamul sarfı</td><td>TDBFLOAT</td></tr>
+<tr><td><code>IADEMIK</code></td><td>İade miktarı</td><td>TDBFLOAT</td></tr>
+<tr><td><code>CURHAMSTUT</code></td><td>Dövizli hammadde sarf tutarı</td><td>TDBFLOAT</td></tr>
+<tr><td><code>CURISCILIK</code></td><td>Dövizli işçilik</td><td>TDBFLOAT</td></tr>
+<tr><td><code>CURISCILIK2</code></td><td>2. dövizli işçilik</td><td>TDBFLOAT</td></tr>
+<tr><td><code>CURENERJI</code></td><td>Dövizli enerji</td><td>TDBFLOAT</td></tr>
+<tr><td><code>CURAMORTISMAN</code></td><td>Dövizli amortisman</td><td>TDBFLOAT</td></tr>
+<tr><td><code>CURAMBALAJ</code></td><td>Dövizli ambalaj</td><td>TDBFLOAT</td></tr>
+<tr><td><code>CURYARDSER</code></td><td>Dövizli yardımcı servis</td><td>TDBFLOAT</td></tr>
+<tr><td><code>CURYEDEKP</code></td><td>Dövizli yedek parça</td><td>TDBFLOAT</td></tr>
+<tr><td><code>CURMALGIDER1</code></td><td>1. dövizli maliyet gideri</td><td>TDBFLOAT</td></tr>
+<tr><td><code>CURMALGIDER2</code></td><td>2. dövizli maliyet gideri</td><td>TDBFLOAT</td></tr>
+<tr><td><code>CURMALGIDER3</code></td><td>3. dövizli maliyet gideri</td><td>TDBFLOAT</td></tr>
+<tr><td><code>CURMALGIDER4</code></td><td>4. dövizli maliyet gideri</td><td>TDBFLOAT</td></tr>
+<tr><td><code>CURMALGIDER5</code></td><td>5. dövizli maliyet gideri</td><td>TDBFLOAT</td></tr>
+<tr><td><code>CURMALFIAT</code></td><td>Dövizli aylık maliyet fiyatı</td><td>TDBFLOAT</td></tr>
+<tr><td><code>CURSATIS_TUT</code></td><td>Dövizli satış tutarı</td><td>TDBFLOAT</td></tr>
+<tr><td><code>CURORTSFIAT</code></td><td>Dövizli ortalama satış fiyatı</td><td>TDBFLOAT</td></tr>
+<tr><td><code>CURORTMAL</code></td><td>Dövizli ortalama maliyet</td><td>TDBFLOAT</td></tr>
+<tr><td><code>CURIADETUT</code></td><td>Dövizli iade tutarı</td><td>TDBFLOAT</td></tr>
+<tr><td><code>CURYARIMSARF</code></td><td>Dövizli yarı mamul sarfı</td><td>TDBFLOAT</td></tr>
+<tr><td><code>CURHAMORAN</code></td><td>Dövizli hammadde oranı</td><td>TDBFLOAT</td></tr>
+<tr><td><code>HAMYUZ</code></td><td>Hammadde yüzdesi</td><td>TDBFLOAT</td></tr>
+<tr><td><code>ISCYUZ</code></td><td>İşçilik yüzdesi</td><td>TDBFLOAT</td></tr>
+<tr><td><code>ENERJIYUZ</code></td><td>Enerji yüzdesi</td><td>TDBFLOAT</td></tr>
+<tr><td><code>AMORYUZ</code></td><td>Amortisman yüzdesi</td><td>TDBFLOAT</td></tr>
+<tr><td><code>AMBYUZ</code></td><td>Ambalaj yüzdesi</td><td>TDBFLOAT</td></tr>
+<tr><td><code>YARDSERYUZ</code></td><td>Yardımcı servis yüzdesi</td><td>TDBFLOAT</td></tr>
+<tr><td><code>YEDEKPYUZ</code></td><td>Yedek parça yüzdesi</td><td>TDBFLOAT</td></tr>
+<tr><td><code>MALGIDER1_YUZ</code></td><td>1. maliyet gideri yüzdesi</td><td>TDBFLOAT</td></tr>
+<tr><td><code>MALGIDER2_YUZ</code></td><td>2. maliyet gideri yüzdesi</td><td>TDBFLOAT</td></tr>
+<tr><td><code>MALGIDER3_YUZ</code></td><td>3. maliyet gideri yüzdesi</td><td>TDBFLOAT</td></tr>
+<tr><td><code>MALGIDER4_YUZ</code></td><td>4. maliyet gideri yüzdesi</td><td>TDBFLOAT</td></tr>
+<tr><td><code>MALGIDER5_YUZ</code></td><td>5. maliyet gideri yüzdesi</td><td>TDBFLOAT</td></tr>
+<tr><td><code>MASRAFYUZ</code></td><td>Masraf yüzdesi</td><td>TDBFLOAT</td></tr>
+<tr><td><code>STOK_MIK</code></td><td>Teslim edilmeyen siparişin stok miktarı</td><td>TDBFLOAT</td></tr>
+<tr><td><code>YAPKOD</code></td><td>Yapılandırma kodu</td><td>varchar</td></tr>
+<tr><td><code>DEVIR</code></td><td>Kayıt devir girişiyse işaretli *</td><td>char</td></tr>
+<tr><td><code>YEDEK1</code></td><td>Yedek alan</td><td>varchar</td></tr>
+<tr><td><code>YEDEK2</code></td><td>Yedek alan</td><td>varchar</td></tr>
+<tr><td><code>YEDEK3</code></td><td>Yedek alan</td><td>TDBFLOAT</td></tr>
+<tr><td><code>YEDEK4</code></td><td>Yedek alan</td><td>TDBFLOAT</td></tr>
+<tr><td><code>YEDEK5</code></td><td>Yedek alan</td><td>TDBFLOAT</td></tr>
+<tr><td><code>YEDEK6</code></td><td>Yedek alan</td><td>TDBFLOAT</td></tr>
+<tr><td><code>YEDEK7</code></td><td>Yedek alan</td><td>TDBFLOAT</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/27-maliyet-muhasebesi.md#tblmaliyetdetail">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/TBLMALIYETDETAIL.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

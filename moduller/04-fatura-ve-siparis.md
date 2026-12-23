@@ -1,6 +1,6 @@
 # Fatura ve Sipariş Modülü
 
-[← Ana sayfa](../README.md) · 45 tablo
+[← Ana sayfa](../README.md) · 47 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
@@ -49,6 +49,8 @@
 | [`TBLEFATSERI`](#tblefatseri) | e-Belge serileri ve birim kodları | 13 |
 | [`TBLEFATUNO`](#tblefatuno) | e-Belgelerde son kullanılan numaralar | 4 |
 | [`TBLTEVKIFATKOD`](#tbltevkifatkod) | Tevkifat kod ve oranları | 20 |
+| [`TBLEFATURALOG`](#tblefaturalog) | e-Fatura logları | 3 |
+| [`TBLEFATOLCUBIRIM`](#tblefatolcubirim) | e-Fatura ölçü birimi eşleşmeleri | 17 |
 
 ## TBLSSATIRAC
 
@@ -2119,3 +2121,34 @@ Tevkifat kod ve oranları
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `D_YEDEK7` (TDBDATETIME 8), `D_YEDEK8` (TDBDATETIME 8), `S_YEDEK9` (varchar 50), `S_YEDEK10` (varchar 50)
 
+
+## TBLEFATURALOG
+
+e-Fatura logları
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `INCKEYNO` | int |  |  |  | Otomatik artan kayıt numarası |
+| `TARIH` | datetime |  |  |  | İşlem tarihi |
+| `INFOLOG` | text |  |  |  | Log metni |
+
+
+## TBLEFATOLCUBIRIM
+
+e-Fatura ölçü birimi eşleşmeleri
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER |  |  |  | Otomatik artan kayıt numarası |
+| `NETSISUNITCODE` | varchar |  |  |  | Netsis'teki ölçü birimi |
+| `UNITCODE` | varchar |  |  |  | e-Faturada karşılık gelen ölçü birimi kodu |
+| `KAYITYAPANKUL` | varchar |  |  |  | Kaydı oluşturan kullanıcı |
+| `KAYITTARIHI` | datetime |  |  |  | Kaydın oluşturulma tarihi |
+| `DUZELTMEYAPANKUL` | varchar |  |  |  | Son düzelten kullanıcı |
+| `DUZELTMETARIHI` | datetime |  |  |  | Son düzeltme tarihi |
+
+Yedek alanlar: `YEDEK1` (char), `YEDEK2` (char), `YEDEK3` (int), `YEDEK4` (int), `YEDEK5` (float), `YEDEK6` (float), `YEDEK7` (datetime), `YEDEK8` (datetime), `YEDEK9` (varchar), `YEDEK10` (varchar)

@@ -2,7 +2,7 @@
 
 # Netsis Tabloları
 
-Logo Netsis veritabanındaki tablolar için modüllere ayrılmış Türkçe başvuru kaynağı. 648 tablonun alan listesi, tipleri, anahtarları, indeksleri ve varsayılan değerleri burada.
+Logo Netsis veritabanındaki tablolar için modüllere ayrılmış Türkçe başvuru kaynağı. 651 tablonun alan listesi, tipleri, anahtarları, indeksleri ve varsayılan değerleri burada.
 
 > **Not:** Tablo ve alan açıklamaları yapay zekâ yardımıyla hazırlanmıştır. Bu proje Logo Yazılım'ın resmî dokümanı değildir ve hata içerebilir. Tablolar sürüme göre değişebilir; kullanmadan önce kendi veritabanınızda kontrol edin.
 
@@ -13,7 +13,7 @@ Logo Netsis veritabanındaki tablolar için modüllere ayrılmış Türkçe baş
 | [Genel](moduller/01-genel.md) | 8 |
 | [Cari](moduller/02-cari.md) | 45 |
 | [Stok](moduller/03-stok.md) | 59 |
-| [Fatura ve Sipariş](moduller/04-fatura-ve-siparis.md) | 45 |
+| [Fatura ve Sipariş](moduller/04-fatura-ve-siparis.md) | 47 |
 | [Çek ve Senet](moduller/05-cek-ve-senet.md) | 27 |
 | [Kasa](moduller/06-kasa.md) | 4 |
 | [Entegrasyon](moduller/07-entegrasyon.md) | 5 |
@@ -36,13 +36,13 @@ Logo Netsis veritabanındaki tablolar için modüllere ayrılmış Türkçe baş
 | [Üretim Akış Kontrol](moduller/24-uretim-akis-kontrol.md) | 4 |
 | [İş Akış Yönetimi](moduller/25-is-akis-yonetimi.md) | 4 |
 | [Dinamik Depo](moduller/26-dinamik-depo.md) | 9 |
-| [Maliyet Muhasebesi](moduller/27-maliyet-muhasebesi.md) | 8 |
+| [Maliyet Muhasebesi](moduller/27-maliyet-muhasebesi.md) | 9 |
 | [Dağıtım](moduller/28-dagitim.md) | 28 |
 | [Makine Bakım](moduller/29-makine-bakim.md) | 24 |
 | [Süreç Yönetimi](moduller/30-surec-yonetimi.md) | 15 |
 | [Dış Ticaret](moduller/31-dis-ticaret.md) | 32 |
 
-Alan listesi olmayan 228 tablo: [liste](moduller/99-alan-bilgisi-olmayanlar.md)
+Alan listesi olmayan 225 tablo: [liste](moduller/99-alan-bilgisi-olmayanlar.md)
 
 ## Diğer dosyalar
 
