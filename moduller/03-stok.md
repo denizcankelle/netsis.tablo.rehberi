@@ -1023,7 +1023,7 @@ Sipariş önerisi sonuçları
 | `SIP_MIK` | TDBFLOAT | 13 | evet |  | Sipariş miktarı |
 | `MAD` | TDBFLOAT | 13 | evet |  | Ortalama kullanım miktarı |
 | `ABC_KODU` | varchar | 8 | evet |  | ABC kodu |
-| `SOQ` | TDBFLOAT | 13 | evet |  |  |
+| `SOQ` | TDBFLOAT | 13 | evet |  | Önerilen sipariş miktarı † |
 | `MUSBAK` | TDBFLOAT | 13 | evet |  | Müşteri sipariş bakiyesi |
 | `SATBAK` | TDBFLOAT | 13 | evet |  | Satıcı sipariş bakiyesi |
 | `STOKBAK` | TDBFLOAT | 13 | evet |  | Stok bakiyesi |

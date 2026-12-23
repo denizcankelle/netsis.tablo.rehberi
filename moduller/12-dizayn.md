@@ -21,10 +21,10 @@ Modül dizaynları
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | Şube kodu |
-| `MODULID` | TDBBYTE | 1 | hayır | FK |  |
-| `DIZAYNADI` | varchar | 8 | hayır |  |  |
-| `SORULSUN` | TDBBYTE | 1 | evet |  |  |
-| `LOGTUTULSUN` | char | 1 | evet |  |  |
+| `MODULID` | TDBBYTE | 1 | hayır | FK | Modül numarası |
+| `DIZAYNADI` | varchar | 8 | hayır |  | Dizayn adı † |
+| `SORULSUN` | TDBBYTE | 1 | evet |  | Birden fazla koşulda kullanıcıya sorulsun |
+| `LOGTUTULSUN` | char | 1 | evet |  | Log tutulsun † |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -41,11 +41,11 @@ Belge dizaynı alanları
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `DIZAYNNO` | TDBINTEGER | 4 | hayır | PK |  |
+| `DIZAYNNO` | TDBINTEGER | 4 | hayır | PK | Dizayn numarası † |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
-| `DIZAYNTIPI` | TDBINTEGER | 4 | hayır |  |  |
-| `DZNADI` | varchar | 8 | hayır |  |  |
-| `DZNACIK` | varchar | 50 | evet |  |  |
+| `DIZAYNTIPI` | TDBINTEGER | 4 | hayır |  | Dizayn tipi † |
+| `DZNADI` | varchar | 8 | hayır |  | Dizayn adı |
+| `DZNACIK` | varchar | 50 | evet |  | Dizayn açıklaması |
 
 
 ## TBLDZNBASIMLOG
@@ -58,21 +58,21 @@ Dizayn basım logları
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `KAYITNO` | TDBINTEGER | 4 | hayır | PK |  |
+| `KAYITNO` | TDBINTEGER | 4 | hayır | PK | Kayıt numarası † |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `TARIH` | TDBDATETIME | 8 | evet |  | İşlem tarihi |
-| `MODULNO` | TDBSMALLINT | 2 | hayır |  |  |
-| `PROGRAMNO` | TDBSMALLINT | 2 | hayır |  |  |
-| `KULLANICINO` | TDBSMALLINT | 2 | hayır |  |  |
-| `ISTEMCIADI` | varchar | 100 | hayır |  |  |
-| `YAZICIADI` | varchar | 100 | evet |  |  |
-| `UYGULAMAADI` | varchar | 50 | hayır |  |  |
-| `DIZAYNTIPI` | TDBINTEGER | 4 | hayır |  |  |
-| `DIZAYNNO` | TDBINTEGER | 4 | hayır |  |  |
-| `ANAHTAR` | varchar | 100 | hayır |  |  |
+| `MODULNO` | TDBSMALLINT | 2 | hayır |  | Modül numarası |
+| `PROGRAMNO` | TDBSMALLINT | 2 | hayır |  | Program numarası † |
+| `KULLANICINO` | TDBSMALLINT | 2 | hayır |  | Kullanıcı numarası † |
+| `ISTEMCIADI` | varchar | 100 | hayır |  | İstemci adı † |
+| `YAZICIADI` | varchar | 100 | evet |  | Yazıcı adı † |
+| `UYGULAMAADI` | varchar | 50 | hayır |  | Uygulama adı † |
+| `DIZAYNTIPI` | TDBINTEGER | 4 | hayır |  | Dizayn tipi † |
+| `DIZAYNNO` | TDBINTEGER | 4 | hayır |  | Dizayn numarası † |
+| `ANAHTAR` | varchar | 100 | hayır |  | Belge ve sıra numarası anahtarı |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
-| `HATA` | varchar | 255 | evet |  |  |
+| `HATA` | varchar | 255 | evet |  | Hata † |
 
 
 ## TBLDIZAYNGENEL
@@ -85,28 +85,28 @@ Belge dizaynı genel bilgileri
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `GENELID` | TDBINTEGER | 4 | hayır | PK |  |
-| `SABITID` | TDBINTEGER | 4 | hayır | FK |  |
-| `SATSAY` | TDBBYTE | 1 | hayır |  |  |
-| `SUTSAY` | TDBBYTE | 1 | hayır |  |  |
-| `MAXKALADEDI` | TDBBYTE | 1 | evet |  |  |
-| `KALBASSAT` | TDBBYTE | 1 | evet |  |  |
-| `NAKLIYEKSAT` | TDBBYTE | 1 | evet |  |  |
-| `TOPKALSONUNDA` | char | 1 | evet |  |  |
-| `TOPBASSAT` | TDBBYTE | 1 | evet |  |  |
-| `BASIMADEDI` | TDBSMALLINT | 2 | evet |  |  |
-| `KDVDAHILMI` | char | 1 | evet |  |  |
-| `PRINTERPORT` | TDBBYTE | 1 | evet |  |  |
-| `BASMAMODU` | char | 1 | hayır |  |  |
-| `YAZICIKODU` | varchar | 2 | hayır |  |  |
-| `NUMARAARTSIN` | char | 1 | evet |  |  |
-| `DBNAKYEKACIK` | varchar | 30 | evet |  |  |
-| `NORMALFONTBUYUKLUK` | TDBBYTE | 1 | evet |  |  |
-| `CONDENSEFONTBUYUKLUK` | TDBBYTE | 1 | evet |  |  |
-| `SATIRARALIK` | TDBFLOAT | 13 | evet |  |  |
-| `BASKIONIZLEME` | char | 1 | evet |  |  |
-| `SABLONDOSYAPATH` | varchar | 255 | evet |  |  |
-| `BASVESAKLA` | TDBBYTE | 1 | evet |  |  |
+| `GENELID` | TDBINTEGER | 4 | hayır | PK | Genel bilgi kayıt numarası |
+| `SABITID` | TDBINTEGER | 4 | hayır | FK | Dizayn alanı kayıt numarası |
+| `SATSAY` | TDBBYTE | 1 | hayır |  | Satır sayısı |
+| `SUTSAY` | TDBBYTE | 1 | hayır |  | Sütun sayısı |
+| `MAXKALADEDI` | TDBBYTE | 1 | evet |  | Sayfadaki en çok kalem sayısı |
+| `KALBASSAT` | TDBBYTE | 1 | evet |  | Kalemlerin başladığı satır |
+| `NAKLIYEKSAT` | TDBBYTE | 1 | evet |  | Nakli yekûn satırı |
+| `TOPKALSONUNDA` | char | 1 | evet |  | Toplamlar kalemlerin sonunda |
+| `TOPBASSAT` | TDBBYTE | 1 | evet |  | Toplamların başladığı satır |
+| `BASIMADEDI` | TDBSMALLINT | 2 | evet |  | Nüsha sayısı |
+| `KDVDAHILMI` | char | 1 | evet |  | KDV dahil mi |
+| `PRINTERPORT` | TDBBYTE | 1 | evet |  | Yazıcı portu |
+| `BASMAMODU` | char | 1 | hayır |  | Basım modu |
+| `YAZICIKODU` | varchar | 2 | hayır |  | Yazıcı kodu † |
+| `NUMARAARTSIN` | char | 1 | evet |  | Numara artsın † |
+| `DBNAKYEKACIK` | varchar | 30 | evet |  | Nakli yekûn açıklaması |
+| `NORMALFONTBUYUKLUK` | TDBBYTE | 1 | evet |  | Normal yazı tipi büyüklüğü |
+| `CONDENSEFONTBUYUKLUK` | TDBBYTE | 1 | evet |  | Dar yazı tipi büyüklüğü |
+| `SATIRARALIK` | TDBFLOAT | 13 | evet |  | Satır aralık † |
+| `BASKIONIZLEME` | char | 1 | evet |  | Baskı ön izleme yapılsın |
+| `SABLONDOSYAPATH` | varchar | 255 | evet |  | Şablon dosya yolu |
+| `BASVESAKLA` | TDBBYTE | 1 | evet |  | Basıp sakla |
 
 Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`
 
@@ -121,82 +121,82 @@ Belge dizaynı kalem alanları
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `GENELID` | TDBINTEGER | 4 | hayır | PK/FK |  |
-| `KOSULHASH` | TDBFLOAT | 13 | hayır | PK |  |
-| `SAHAYERI` | char | 1 | hayır | PK |  |
-| `SAHATIPI` | char | 1 | evet |  |  |
-| `BASLIKYAZ` | char | 1 | evet |  |  |
+| `GENELID` | TDBINTEGER | 4 | hayır | PK/FK | Genel bilgi kayıt numarası |
+| `KOSULHASH` | TDBFLOAT | 13 | hayır | PK | Koşul anahtarı |
+| `SAHAYERI` | char | 1 | hayır | PK | Alanın yeri (1 üst, 2 kalem, 3 alt) |
+| `SAHATIPI` | char | 1 | evet |  | Alan tipi † |
+| `BASLIKYAZ` | char | 1 | evet |  | Başlık yazılsın |
 | `ACIKLAMA` | varchar | 200 | evet |  | Açıklama |
-| `SATIR` | TDBBYTE | 1 | hayır | PK |  |
-| `SUTUN` | TDBBYTE | 1 | hayır | PK |  |
-| `TOPLAMAL` | char | 1 | evet |  |  |
-| `BASLANGIC` | TDBBYTE | 1 | evet |  |  |
-| `UZUNLUK` | TDBBYTE | 1 | evet |  |  |
-| `BASMAMODU` | char | 1 | evet |  |  |
-| `ONDALIK` | TDBBYTE | 1 | evet |  |  |
-| `ALANNO` | TDBINTEGER | 4 | evet |  |  |
-| `ILKTIP1` | char | 1 | evet |  |  |
-| `ILKCELL1` | char | 1 | evet |  |  |
-| `ILKALAN1` | TDBINTEGER | 4 | evet |  |  |
-| `ILKSAYI1` | TDBFLOAT | 13 | evet |  |  |
-| `ISLEM1` | char | 1 | evet |  |  |
-| `SONCELL1` | char | 1 | evet |  |  |
-| `SONTIP1` | char | 1 | evet |  |  |
-| `SONALAN1` | TDBINTEGER | 4 | evet |  |  |
-| `SONSAYI1` | TDBFLOAT | 13 | evet |  |  |
-| `ILKTIP2` | char | 1 | evet |  |  |
-| `ILKCELL2` | char | 1 | evet |  |  |
-| `ILKALAN2` | TDBINTEGER | 4 | evet |  |  |
-| `ILKSAYI2` | TDBFLOAT | 13 | evet |  |  |
-| `ISLEM2` | char | 1 | evet |  |  |
-| `SONCELL2` | char | 1 | evet |  |  |
-| `SONTIP2` | char | 1 | evet |  |  |
-| `SONALAN2` | TDBINTEGER | 4 | evet |  |  |
-| `SONSAYI2` | TDBFLOAT | 13 | evet |  |  |
-| `ILKTIP3` | char | 1 | evet |  |  |
-| `ILKCELL3` | char | 1 | evet |  |  |
-| `ILKALAN3` | TDBINTEGER | 4 | evet |  |  |
-| `ILKSAYI3` | TDBFLOAT | 13 | evet |  |  |
-| `ISLEM3` | char | 1 | evet |  |  |
-| `SONCELL3` | char | 1 | evet |  |  |
-| `SONTIP3` | char | 1 | evet |  |  |
-| `SONALAN3` | TDBINTEGER | 4 | evet |  |  |
-| `SONSAYI3` | TDBFLOAT | 13 | evet |  |  |
-| `ILKTIP4` | char | 1 | evet |  |  |
-| `ILKCELL4` | char | 1 | evet |  |  |
-| `ILKALAN4` | TDBINTEGER | 4 | evet |  |  |
-| `ILKSAYI4` | TDBFLOAT | 13 | evet |  |  |
-| `ISLEM4` | char | 1 | evet |  |  |
-| `SONCELL4` | char | 1 | evet |  |  |
-| `SONTIP4` | char | 1 | evet |  |  |
-| `SONALAN4` | TDBINTEGER | 4 | evet |  |  |
-| `SONSAYI4` | TDBFLOAT | 13 | evet |  |  |
-| `ILKTIP5` | char | 1 | evet |  |  |
-| `ILKCELL5` | char | 1 | evet |  |  |
-| `ILKALAN5` | TDBINTEGER | 4 | evet |  |  |
-| `ILKSAYI5` | TDBFLOAT | 13 | evet |  |  |
-| `ISLEM5` | char | 1 | evet |  |  |
-| `SONCELL5` | char | 1 | evet |  |  |
-| `SONTIP5` | char | 1 | evet |  |  |
-| `SONALAN5` | TDBINTEGER | 4 | evet |  |  |
-| `SONSAYI5` | TDBFLOAT | 13 | evet |  |  |
-| `KOSULVARMI` | char | 1 | evet |  |  |
-| `KILKTIP` | char | 1 | evet |  |  |
-| `KILKALAN` | TDBINTEGER | 4 | evet |  |  |
-| `KILKSTR` | varchar | 50 | evet |  |  |
-| `KISLEM` | char | 1 | evet |  |  |
-| `KSONTIP` | char | 1 | evet |  |  |
-| `KSONALAN` | TDBINTEGER | 4 | evet |  |  |
-| `KSONSTR` | varchar | 50 | evet |  |  |
-| `SAYISAL` | TDBBYTE | 1 | hayır |  |  |
-| `SONSAYFATOP` | char | 1 | evet |  |  |
-| `KOORKORU` | char | 1 | evet |  |  |
-| `GERCEKSATIR` | char | 1 | evet |  |  |
-| `ACIKALANNO` | TDBINTEGER | 4 | evet |  |  |
-| `EKALANUZ` | TDBBYTE | 1 | evet |  |  |
-| `EKALANONDALIK` | TDBBYTE | 1 | evet |  |  |
-| `SQLKISIT` | TDBMEMO | 16 | evet |  |  |
-| `WORDKEY` | varchar | 50 | evet |  |  |
+| `SATIR` | TDBBYTE | 1 | hayır | PK | Satır † |
+| `SUTUN` | TDBBYTE | 1 | hayır | PK | Sütun † |
+| `TOPLAMAL` | char | 1 | evet |  | Toplam alınsın |
+| `BASLANGIC` | TDBBYTE | 1 | evet |  | Seri başlangıcı |
+| `UZUNLUK` | TDBBYTE | 1 | evet |  | Kod uzunluğu |
+| `BASMAMODU` | char | 1 | evet |  | Basım modu |
+| `ONDALIK` | TDBBYTE | 1 | evet |  | Ondalık hane |
+| `ALANNO` | TDBINTEGER | 4 | evet |  | Alan numarası |
+| `ILKTIP1` | char | 1 | evet |  | 1. hesap satırı, ilk terim tipi |
+| `ILKCELL1` | char | 1 | evet |  | 1. hesap satırı, ilk terim hücresi |
+| `ILKALAN1` | TDBINTEGER | 4 | evet |  | 1. hesap satırı, ilk terim alanı |
+| `ILKSAYI1` | TDBFLOAT | 13 | evet |  | 1. hesap satırı, ilk terim sabiti |
+| `ISLEM1` | char | 1 | evet |  | 1. hesap satırının işlemi |
+| `SONCELL1` | char | 1 | evet |  | 1. hesap satırı, ikinci terim hücresi |
+| `SONTIP1` | char | 1 | evet |  | 1. hesap satırı, ikinci terim tipi |
+| `SONALAN1` | TDBINTEGER | 4 | evet |  | 1. hesap satırı, ikinci terim alanı |
+| `SONSAYI1` | TDBFLOAT | 13 | evet |  | 1. hesap satırı, ikinci terim sabiti |
+| `ILKTIP2` | char | 1 | evet |  | 2. hesap satırı, ilk terim tipi |
+| `ILKCELL2` | char | 1 | evet |  | 2. hesap satırı, ilk terim hücresi |
+| `ILKALAN2` | TDBINTEGER | 4 | evet |  | 2. hesap satırı, ilk terim alanı |
+| `ILKSAYI2` | TDBFLOAT | 13 | evet |  | 2. hesap satırı, ilk terim sabiti |
+| `ISLEM2` | char | 1 | evet |  | 2. hesap satırının işlemi |
+| `SONCELL2` | char | 1 | evet |  | 2. hesap satırı, ikinci terim hücresi |
+| `SONTIP2` | char | 1 | evet |  | 2. hesap satırı, ikinci terim tipi |
+| `SONALAN2` | TDBINTEGER | 4 | evet |  | 2. hesap satırı, ikinci terim alanı |
+| `SONSAYI2` | TDBFLOAT | 13 | evet |  | 2. hesap satırı, ikinci terim sabiti |
+| `ILKTIP3` | char | 1 | evet |  | 3. hesap satırı, ilk terim tipi |
+| `ILKCELL3` | char | 1 | evet |  | 3. hesap satırı, ilk terim hücresi |
+| `ILKALAN3` | TDBINTEGER | 4 | evet |  | 3. hesap satırı, ilk terim alanı |
+| `ILKSAYI3` | TDBFLOAT | 13 | evet |  | 3. hesap satırı, ilk terim sabiti |
+| `ISLEM3` | char | 1 | evet |  | 3. hesap satırının işlemi |
+| `SONCELL3` | char | 1 | evet |  | 3. hesap satırı, ikinci terim hücresi |
+| `SONTIP3` | char | 1 | evet |  | 3. hesap satırı, ikinci terim tipi |
+| `SONALAN3` | TDBINTEGER | 4 | evet |  | 3. hesap satırı, ikinci terim alanı |
+| `SONSAYI3` | TDBFLOAT | 13 | evet |  | 3. hesap satırı, ikinci terim sabiti |
+| `ILKTIP4` | char | 1 | evet |  | 4. hesap satırı, ilk terim tipi |
+| `ILKCELL4` | char | 1 | evet |  | 4. hesap satırı, ilk terim hücresi |
+| `ILKALAN4` | TDBINTEGER | 4 | evet |  | 4. hesap satırı, ilk terim alanı |
+| `ILKSAYI4` | TDBFLOAT | 13 | evet |  | 4. hesap satırı, ilk terim sabiti |
+| `ISLEM4` | char | 1 | evet |  | 4. hesap satırının işlemi |
+| `SONCELL4` | char | 1 | evet |  | 4. hesap satırı, ikinci terim hücresi |
+| `SONTIP4` | char | 1 | evet |  | 4. hesap satırı, ikinci terim tipi |
+| `SONALAN4` | TDBINTEGER | 4 | evet |  | 4. hesap satırı, ikinci terim alanı |
+| `SONSAYI4` | TDBFLOAT | 13 | evet |  | 4. hesap satırı, ikinci terim sabiti |
+| `ILKTIP5` | char | 1 | evet |  | 5. hesap satırı, ilk terim tipi |
+| `ILKCELL5` | char | 1 | evet |  | 5. hesap satırı, ilk terim hücresi |
+| `ILKALAN5` | TDBINTEGER | 4 | evet |  | 5. hesap satırı, ilk terim alanı |
+| `ILKSAYI5` | TDBFLOAT | 13 | evet |  | 5. hesap satırı, ilk terim sabiti |
+| `ISLEM5` | char | 1 | evet |  | 5. hesap satırının işlemi |
+| `SONCELL5` | char | 1 | evet |  | 5. hesap satırı, ikinci terim hücresi |
+| `SONTIP5` | char | 1 | evet |  | 5. hesap satırı, ikinci terim tipi |
+| `SONALAN5` | TDBINTEGER | 4 | evet |  | 5. hesap satırı, ikinci terim alanı |
+| `SONSAYI5` | TDBFLOAT | 13 | evet |  | 5. hesap satırı, ikinci terim sabiti |
+| `KOSULVARMI` | char | 1 | evet |  | Koşul var mı |
+| `KILKTIP` | char | 1 | evet |  | Koşulda ilk terim tipi |
+| `KILKALAN` | TDBINTEGER | 4 | evet |  | Koşulda ilk terim alanı |
+| `KILKSTR` | varchar | 50 | evet |  | Koşulda ilk terim sabiti |
+| `KISLEM` | char | 1 | evet |  | Koşul işleci |
+| `KSONTIP` | char | 1 | evet |  | Koşulda ikinci terim tipi |
+| `KSONALAN` | TDBINTEGER | 4 | evet |  | Koşulda ikinci terim alanı |
+| `KSONSTR` | varchar | 50 | evet |  | Koşulda ikinci terim sabiti |
+| `SAYISAL` | TDBBYTE | 1 | hayır |  | Alan türü (0, 1, 2) |
+| `SONSAYFATOP` | char | 1 | evet |  | Toplam son sayfada alınsın |
+| `KOORKORU` | char | 1 | evet |  | Koordinat korunsun |
+| `GERCEKSATIR` | char | 1 | evet |  | Gerçek satır mı |
+| `ACIKALANNO` | TDBINTEGER | 4 | evet |  | Ek alan numarası |
+| `EKALANUZ` | TDBBYTE | 1 | evet |  | Ek alan uzunluğu |
+| `EKALANONDALIK` | TDBBYTE | 1 | evet |  | Ek alan ondalık † |
+| `SQLKISIT` | TDBMEMO | 16 | evet |  | Sorgu kısıtı † |
+| `WORDKEY` | varchar | 50 | evet |  | Şablondaki alan adı |
 
 Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`, `YEDEK7`, `YEDEK8`, `YEDEK9`, `YEDEK10`, `YEDEK11`, `YEDEK12`
 

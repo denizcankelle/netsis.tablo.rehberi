@@ -20,7 +20,7 @@ Kasa fiş numaraları
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `KSMAS_KOD` | varchar | 8 | hayır | PK/FK | Kasa kodu |
-| `IO` | char | 1 | hayır | PK |  |
+| `IO` | char | 1 | hayır | PK | Yön (G gelir, C gider) |
 | `TIP` | char | 1 | hayır | PK | Tip |
 | `FISNO` | TDBBELGENO | 15 | evet |  | Fiş / belge numarası |
 
@@ -40,24 +40,24 @@ Kasa hareketleri
 | `KSMAS_KOD` |  |  | hayır | FK | Kasa kodu |
 | `TARIH` |  |  | evet |  | İşlem tarihi |
 | `FISNO` |  |  | evet |  | Fiş / belge numarası |
-| `IO` |  |  | evet |  |  |
+| `IO` |  |  | evet |  | Yön (G gelir, C gider) |
 | `TIP` |  |  | evet |  | Tip |
 | `ACIKLAMA` |  |  | evet |  | Açıklama |
 | `TUTAR` |  |  | evet |  | Tutar |
-| `CARI_MUH` |  |  | evet |  |  |
+| `CARI_MUH` |  |  | evet |  | Karşı hesap türü (C cari, M muhasebe, B banka) |
 | `KOD` |  |  | evet |  | Kod |
 | `DOVIZTUT` |  |  | evet |  | Döviz tutarı |
 | `KUR` |  |  | evet |  | Döviz kuru |
 | `PLASIYER_KODU` |  |  | evet |  | Plasiyer kodu |
-| `ODEMETURU` |  |  | evet |  |  |
+| `ODEMETURU` |  |  | evet |  | Yedek alan |
 | `UPDATE_KODU` |  |  | evet |  | Güncelleme kodu |
-| `ZAMAN` |  |  | evet |  |  |
-| `KULL_ID` |  |  | evet |  |  |
+| `ZAMAN` |  |  | evet |  | Zaman |
+| `KULL_ID` |  |  | evet |  | Kaydı yapan kullanıcı |
 | `SIRA` |  |  | evet | PK | Sıra numarası |
 | `SUBE_KODU` |  |  | evet | FK | Şube kodu |
-| `KREDI_KART_NO` |  |  | hayır |  |  |
-| `KDV_ORAN` |  |  | evet |  |  |
-| `KDV_DAHIL` |  |  | evet |  |  |
+| `KREDI_KART_NO` |  |  | hayır |  | Kredi kart numarası † |
+| `KDV_ORAN` |  |  | evet |  | KDV oranı † |
+| `KDV_DAHIL` |  |  | evet |  | Yedek alan |
 | `PROJE_KODU` |  |  | evet | FK | Proje kodu |
 | `KAYITYAPANKUL` |  |  | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` |  |  | evet |  | Kaydın oluşturulma tarihi |
@@ -65,13 +65,13 @@ Kasa hareketleri
 | `DUZELTMETARIHI` |  |  | evet |  | Son düzeltme tarihi |
 | `ONAYTIPI` |  |  | hayır |  | Onay durumu |
 | `ONAYNUM` |  |  | evet |  | Onay numarası |
-| `KAYNAK` |  |  | evet |  |  |
-| `ENTEGREFKEY` |  |  | evet |  |  |
-| `KRTSOZMASINCKEYNO` |  |  | evet |  |  |
-| `TAKSIT` |  |  | evet |  |  |
-| `GECERLI` |  |  | evet |  |  |
-| `BFORMCARIKODU` |  |  | evet |  |  |
-| `REFKOD` |  |  | evet |  |  |
+| `KAYNAK` |  |  | evet |  | Kayıt kaynağı |
+| `ENTEGREFKEY` |  |  | evet |  | Entegrasyon referans anahtarı |
+| `KRTSOZMASINCKEYNO` |  |  | evet |  | Kart sözleşmesi kayıt numarası |
+| `TAKSIT` |  |  | evet |  | Taksit bilgisi |
+| `GECERLI` |  |  | evet |  | Geçerlilik bilgisi |
+| `BFORMCARIKODU` |  |  | evet |  | B formu cari kodu |
+| `REFKOD` |  |  | evet |  | Belgede referans kodu sorulsun |
 
 Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`, `YEDEK7`, `YEDEK8`, `YEDEK9`, `YEDEK10`
 
@@ -88,17 +88,17 @@ Kasa kartları
 |---|---|---|---|---|---|
 | `KSMAS_KOD` | varchar | 8 | hayır | PK | Kasa kodu |
 | `KSMAS_NAME` | varchar | 50 | evet |  | Kasa adı |
-| `DOVIZLI` | char | 1 | evet |  |  |
-| `MUH_KOD` | TDBMUHKOD | 35 | evet |  |  |
-| `KSSONDEV_D` | TDBDATETIME | 8 | evet |  |  |
-| `KSSONDEV_T` | TDBFLOAT | 13 | evet |  |  |
-| `KSMAKBUZ_BAS` | char | 1 | evet |  |  |
-| `KS_DEFBAS_TIP` | char | 1 | evet |  |  |
+| `DOVIZLI` | char | 1 | evet |  | Kullanılmıyor |
+| `MUH_KOD` | TDBMUHKOD | 35 | evet |  | Muhasebe hesap kodu |
+| `KSSONDEV_D` | TDBDATETIME | 8 | evet |  | Son devir tarihi |
+| `KSSONDEV_T` | TDBFLOAT | 13 | evet |  | Son devir tutarı |
+| `KSMAKBUZ_BAS` | char | 1 | evet |  | Makbuz basım türü |
+| `KS_DEFBAS_TIP` | char | 1 | evet |  | Kasa defteri basım tipi |
 | `DOVIZTIPI` | TDBBYTE | 1 | evet |  | Döviz tipi |
-| `CEVRIMTIPI` | TDBBYTE | 1 | evet |  |  |
-| `KURFARKIGELIRKODU` | TDBMUHKOD | 35 | evet |  |  |
-| `KURFARKIGIDERKODU` | TDBMUHKOD | 35 | evet |  |  |
-| `KSSONDEV_DOVIZ` | TDBFLOAT | 13 | evet |  |  |
+| `CEVRIMTIPI` | TDBBYTE | 1 | evet |  | Döviz çevrim tipi |
+| `KURFARKIGELIRKODU` | TDBMUHKOD | 35 | evet |  | Kur farkı gelir hesabı |
+| `KURFARKIGIDERKODU` | TDBMUHKOD | 35 | evet |  | Kur farkı gider hesabı |
+| `KSSONDEV_DOVIZ` | TDBFLOAT | 13 | evet |  | Son devir döviz tutarı |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
@@ -118,20 +118,20 @@ Kasa hareketi ek bilgileri *
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `INCKEY_NO` | TDBINTEGER | 4 | hayır | PK |  |
+| `INCKEY_NO` | TDBINTEGER | 4 | hayır | PK | Kayıt numarası |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `KSMAS_KOD` | varchar | 8 | hayır |  | Kasa kodu |
-| `KASATARIH` | TDBDATETIME | 8 | hayır |  |  |
-| `KASAIO` | char | 1 | hayır |  |  |
-| `KASASIRA` | TDBINTEGER | 4 | hayır |  |  |
-| `FTSERI_NO` | char | 2 | evet |  |  |
-| `CARIUNVAN` | varchar | 100 | evet |  |  |
-| `CARIKIMLIKVERGI_NO` | varchar | 15 | evet |  |  |
-| `MALCINS` | TDBMEMO | 16 | evet |  |  |
-| `MALMIKTAR` | TDBMEMO | 16 | evet |  |  |
-| `GGB_NO` | varchar | 16 | evet |  |  |
-| `ARACIKIMLIKVERGI_NO` | varchar | 15 | evet |  |  |
-| `KDVDONEMI` | varchar | 6 | evet |  |  |
+| `KASATARIH` | TDBDATETIME | 8 | hayır |  | Kasa kaydının tarihi |
+| `KASAIO` | char | 1 | hayır |  | Kasa kaydının yönü |
+| `KASASIRA` | TDBINTEGER | 4 | hayır |  | Kasa kaydının sıra numarası |
+| `FTSERI_NO` | char | 2 | evet |  | Fatura serisi |
+| `CARIUNVAN` | varchar | 100 | evet |  | Cari unvanı |
+| `CARIKIMLIKVERGI_NO` | varchar | 15 | evet |  | Cari vergi/kimlik numarası |
+| `MALCINS` | TDBMEMO | 16 | evet |  | Mal cinsi |
+| `MALMIKTAR` | TDBMEMO | 16 | evet |  | Mal miktarı |
+| `GGB_NO` | varchar | 16 | evet |  | Gümrük beyannamesi numarası |
+| `ARACIKIMLIKVERGI_NO` | varchar | 15 | evet |  | Aracı firmanın vergi/kimlik numarası |
+| `KDVDONEMI` | varchar | 6 | evet |  | KDV indirim dönemi |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |

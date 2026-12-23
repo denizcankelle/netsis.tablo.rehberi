@@ -17,29 +17,29 @@ Kantar tartım kayıtları
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `TARTIM_NO` | TDBINTEGER | 4 | hayır | PK |  |
-| `PLAKA` | varchar | 15 | evet |  |  |
-| `KANTARKOD` | varchar | 8 | hayır |  |  |
-| `GEL_TARIH` | TDBDATETIME | 8 | evet |  |  |
-| `GIT_TARIH` | TDBDATETIME | 8 | evet |  |  |
-| `ILK` | TDBFLOAT | 13 | evet |  |  |
-| `SON` | TDBFLOAT | 13 | evet |  |  |
-| `URUN_KODU` | TDBSTOKKOD | 35 | evet |  |  |
+| `TARTIM_NO` | TDBINTEGER | 4 | hayır | PK | Tartım numarası |
+| `PLAKA` | varchar | 15 | evet |  | Plaka |
+| `KANTARKOD` | varchar | 8 | hayır |  | Kantar kodu |
+| `GEL_TARIH` | TDBDATETIME | 8 | evet |  | Geliş tarihi † |
+| `GIT_TARIH` | TDBDATETIME | 8 | evet |  | Gidiş tarihi † |
+| `ILK` | TDBFLOAT | 13 | evet |  | İlk tartım |
+| `SON` | TDBFLOAT | 13 | evet |  | Son tartım |
+| `URUN_KODU` | TDBSTOKKOD | 35 | evet |  | Ürün kodu † |
 | `CARI_KODU` | TDBCARIKOD | 15 | evet |  | Cari kodu |
-| `IRSALIYE_KESILDI` | char | 1 | evet |  |  |
+| `IRSALIYE_KESILDI` | char | 1 | evet |  | İrsaliye kesildi mi † |
 | `IRSALIYE_NO` | TDBBELGENO | 15 | evet |  | İrsaliye numarası |
-| `KAPATMA` | char | 1 | evet |  |  |
-| `KAPATMA_ACIKLAMA` | varchar | 50 | evet |  |  |
+| `KAPATMA` | char | 1 | evet |  | Kapatma † |
+| `KAPATMA_ACIKLAMA` | varchar | 50 | evet |  | Kapatma açıklaması † |
 | `ISIM` | varchar | 20 | evet |  | Ad |
-| `MODEL` | varchar | 20 | evet |  |  |
-| `OPERATOR` | varchar | 30 | evet |  |  |
-| `DISTARTIM` | TDBFLOAT | 13 | evet |  |  |
-| `FARKLI_TESLIM` | char | 1 | evet |  |  |
+| `MODEL` | varchar | 20 | evet |  | Model |
+| `OPERATOR` | varchar | 30 | evet |  | Tartımı yapan kullanıcı |
+| `DISTARTIM` | TDBFLOAT | 13 | evet |  | Dış tartım † |
+| `FARKLI_TESLIM` | char | 1 | evet |  | Farklı teslim carisi |
 | `ACIKLAMA1` | varchar | 50 | evet |  | Açıklama 1 |
 | `ACIKLAMA2` | varchar | 50 | evet |  | Açıklama 2 |
-| `ACIKLAMA3` | varchar | 50 | evet |  |  |
-| `SONKANTARKOD` | varchar | 8 | evet |  |  |
-| `SONOPERATOR` | varchar | 30 | evet |  |  |
+| `ACIKLAMA3` | varchar | 50 | evet |  | Açıklama 3 |
+| `SONKANTARKOD` | varchar | 8 | evet |  | Son kantar kodu † |
+| `SONOPERATOR` | varchar | 30 | evet |  | Son operatör † |
 
 Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `C_YEDEK3`, `S_YEDEK1`, `S_YEDEK2`, `S_YEDEK3`, `F_YEDEK1`, `F_YEDEK2`, `F_YEDEK3`
 
@@ -55,35 +55,35 @@ Kantar parametreleri
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
-| `KANTARKOD` | varchar | 8 | hayır | PK |  |
-| `MIKTAR_SORGULA` | char | 1 | evet |  |  |
-| `SIPARIS_ENTEGRE` | char | 1 | evet |  |  |
-| `SIP_BOS_GECSIN` | char | 1 | evet |  |  |
-| `MIKTAR_DUZELT` | char | 1 | evet |  |  |
-| `TESLIMAT_SORGULANSIN` | char | 1 | evet |  |  |
-| `SON_TARTIM` | char | 1 | evet |  |  |
-| `FIS_BASILSIN` | char | 1 | evet |  |  |
-| `FIS_PORTU` | TDBINTEGER | 4 | evet |  |  |
-| `FATURA_BAS` | char | 1 | evet |  |  |
-| `FIS_BASILSIN2` | char | 1 | evet |  |  |
-| `DARA_AKTARILSIN` | char | 1 | evet |  |  |
-| `HANGI_SERI` | char | 1 | evet |  |  |
-| `MULTISERI` | char | 1 | evet |  |  |
-| `SERIEDIT` | char | 1 | evet |  |  |
-| `COMPORT` | TDBINTEGER | 4 | evet |  |  |
-| `BPS` | TDBINTEGER | 4 | evet |  |  |
-| `DATABIT` | TDBINTEGER | 4 | evet |  |  |
-| `STOPBIT` | TDBINTEGER | 4 | evet |  |  |
-| `PARITY` | char | 1 | evet |  |  |
-| `BASLIK1` | varchar | 50 | evet |  |  |
-| `BASLIK2` | varchar | 50 | evet |  |  |
-| `BASLIK3` | varchar | 50 | evet |  |  |
-| `BASLIK4` | varchar | 50 | evet |  |  |
+| `KANTARKOD` | varchar | 8 | hayır | PK | Kantar kodu |
+| `MIKTAR_SORGULA` | char | 1 | evet |  | Miktar okunsun † |
+| `SIPARIS_ENTEGRE` | char | 1 | evet |  | Sipariş entegre edilsin † |
+| `SIP_BOS_GECSIN` | char | 1 | evet |  | Sipariş numarası boş geçilebilsin |
+| `MIKTAR_DUZELT` | char | 1 | evet |  | Miktar düzeltilebilsin † |
+| `TESLIMAT_SORGULANSIN` | char | 1 | evet |  | Farklı cari/teslimat sorgulansın |
+| `SON_TARTIM` | char | 1 | evet |  | Son tartım † |
+| `FIS_BASILSIN` | char | 1 | evet |  | Fiş basılsın † |
+| `FIS_PORTU` | TDBINTEGER | 4 | evet |  | Fiş portu † |
+| `FATURA_BAS` | char | 1 | evet |  | Fatura basılsın |
+| `FIS_BASILSIN2` | char | 1 | evet |  | 2. fiş basılsın † |
+| `DARA_AKTARILSIN` | char | 1 | evet |  | Dara aktarılsın † |
+| `HANGI_SERI` | char | 1 | evet |  | Hangi serisi † |
+| `MULTISERI` | char | 1 | evet |  | Çoklu seri |
+| `SERIEDIT` | char | 1 | evet |  | İrsaliye numarası düzeltilebilsin |
+| `COMPORT` | TDBINTEGER | 4 | evet |  | Seri port |
+| `BPS` | TDBINTEGER | 4 | evet |  | Bağlantı hızı (bps) |
+| `DATABIT` | TDBINTEGER | 4 | evet |  | Veri biti |
+| `STOPBIT` | TDBINTEGER | 4 | evet |  | Dur biti |
+| `PARITY` | char | 1 | evet |  | Eşlik biti |
+| `BASLIK1` | varchar | 50 | evet |  | Sayısal 1. ek alan başlığı |
+| `BASLIK2` | varchar | 50 | evet |  | Sayısal 2. ek alan başlığı |
+| `BASLIK3` | varchar | 50 | evet |  | Sayısal 3. ek alan başlığı |
+| `BASLIK4` | varchar | 50 | evet |  | Sayısal 4. ek alan başlığı |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
-| `FIRE_GIRILSIN` | char | 1 | evet |  |  |
+| `FIRE_GIRILSIN` | char | 1 | evet |  | Fire girilsin † |
 
 Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `C_YEDEK3`, `C_YEDEK4`, `S_YEDEK1`, `S_YEDEK2`, `S_YEDEK3`, `S_YEDEK4`, `F_YEDEK1`, `F_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `B_YEDEK1`, `B_YEDEK2`, `B_YEDEK3`, `L_YEDEK1`, `L_YEDEK2`, `L_YEDEK3`, `D_YEDEK1`
 

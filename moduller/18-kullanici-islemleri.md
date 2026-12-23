@@ -25,9 +25,9 @@ Satır bazı güvenlik tanımları
 |---|---|---|---|---|---|
 | `KULLANICI_NO` | TDBSMALLINT | 2 | hayır |  | Kullanıcı numarası |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | Şube kodu |
-| `NESNEADI` | varchar | 50 | hayır | PK |  |
-| `RESTRICTION` | TDBMEMO | 16 | evet |  |  |
-| `HATAACK` | varchar | 255 | evet |  |  |
+| `NESNEADI` | varchar | 50 | hayır | PK | Kısıtlanan nesne |
+| `RESTRICTION` | TDBMEMO | 16 | evet |  | Uygulanan kısıt |
+| `HATAACK` | varchar | 255 | evet |  | Hata mesajı |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -47,10 +47,10 @@ Kullanıcı e-posta tanımları
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
-| `ISLEMTIPI` | char | 1 | hayır | PK |  |
-| `EMAILKULID` | varchar | 100 | evet |  |  |
-| `CCMAILKULID` | varchar | 100 | evet |  |  |
-| `SMSKULID` | varchar | 100 | evet |  |  |
+| `ISLEMTIPI` | char | 1 | hayır | PK | İşlem tipi |
+| `EMAILKULID` | varchar | 100 | evet |  | E-posta gönderilecek kullanıcı |
+| `CCMAILKULID` | varchar | 100 | evet |  | CC'ye eklenecek kullanıcı |
+| `SMSKULID` | varchar | 100 | evet |  | SMS gönderilecek kullanıcı |
 
 
 ## TBLKULLANHAKP
@@ -65,11 +65,11 @@ Kullanıcı modül yetkileri
 |---|---|---|---|---|---|
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | Şube kodu |
 | `KULLANICI_NO` | TDBSMALLINT | 2 | hayır | PK/FK | Kullanıcı numarası |
-| `MODUL_NO` | TDBINTEGER | 4 | hayır | PK |  |
-| `SORGU` | char | 1 | evet |  |  |
-| `KAYIT` | char | 1 | evet |  |  |
-| `DUZELTME` | char | 1 | evet |  |  |
-| `SILME` | char | 1 | evet |  |  |
+| `MODUL_NO` | TDBINTEGER | 4 | hayır | PK | Modül numarası |
+| `SORGU` | char | 1 | evet |  | İzleme yetkisi (E/H) |
+| `KAYIT` | char | 1 | evet |  | Kaydetme yetkisi (E/H) |
+| `DUZELTME` | char | 1 | evet |  | Düzeltme yetkisi (E/H) |
+| `SILME` | char | 1 | evet |  | Silme yetkisi (E/H) |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -90,45 +90,45 @@ Kullanıcılar
 |---|---|---|---|---|---|
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | Şube kodu |
 | `KULLANICI_NO` | TDBSMALLINT | 2 | hayır | PK | Kullanıcı numarası |
-| `KULLANICI_ISIM` | TDBNETSISKUL | 12 | hayır |  |  |
-| `ISIM_SOYAD` | varchar | 30 | evet |  |  |
-| `SICIL_NO` | varchar | 45 | evet |  |  |
-| `SIFRE` | varchar | 20 | evet |  |  |
-| `SIFRE1` | varchar | 20 | evet |  |  |
-| `SIFRE2` | varchar | 20 | evet |  |  |
-| `SIFRE3` | varchar | 20 | evet |  |  |
-| `SIFRE4` | varchar | 20 | evet |  |  |
-| `SIFRE5` | varchar | 20 | evet |  |  |
-| `SIFRE6` | varchar | 20 | evet |  |  |
-| `SIFRE7` | varchar | 20 | evet |  |  |
-| `SIFRE8` | varchar | 20 | evet |  |  |
-| `ENSON_SIFRETAR` | TDBDATETIME | 8 | evet |  |  |
-| `ENSON_SIFRESAAT` | TDBDATETIME | 8 | evet |  |  |
-| `ENSON_LOGINTAR` | TDBDATETIME | 8 | evet |  |  |
-| `ENSON_LOGINSAAT` | TDBDATETIME | 8 | evet |  |  |
-| `EXPPERIOD` | TDBBYTE | 1 | evet |  |  |
-| `MAX_SIFRE_TAR` | TDBDATETIME | 8 | evet |  |  |
-| `CONNECTION` | TDBBYTE | 1 | evet |  |  |
-| `GSIZ_LOGIN_SAYISI` | TDBBYTE | 1 | evet |  |  |
-| `GSIZ_LOGIN_TARIHI` | TDBDATETIME | 8 | evet |  |  |
-| `GSIZ_LOGIN_SAATI` | TDBDATETIME | 8 | evet |  |  |
-| `KILIT_TARIHI` | TDBDATETIME | 8 | evet |  |  |
-| `KILIT_ZAMANI` | TDBDATETIME | 8 | evet |  |  |
-| `TRH_KILIT_BAS` | TDBDATETIME | 8 | evet |  |  |
-| `TRH_KILIT_BIT` | TDBDATETIME | 8 | evet |  |  |
-| `SIFRE_DEGIS` | char | 1 | evet |  |  |
+| `KULLANICI_ISIM` | TDBNETSISKUL | 12 | hayır |  | Kullanıcı adı † |
+| `ISIM_SOYAD` | varchar | 30 | evet |  | Ad soyadı † |
+| `SICIL_NO` | varchar | 45 | evet |  | Sicil numarası † |
+| `SIFRE` | varchar | 20 | evet |  | Kullanılmıyor |
+| `SIFRE1` | varchar | 20 | evet |  | 1. şifre (geçmiş) |
+| `SIFRE2` | varchar | 20 | evet |  | 2. şifre (geçmiş) |
+| `SIFRE3` | varchar | 20 | evet |  | 3. şifre (geçmiş) |
+| `SIFRE4` | varchar | 20 | evet |  | 4. şifre (geçmiş) |
+| `SIFRE5` | varchar | 20 | evet |  | 5. şifre (geçmiş) |
+| `SIFRE6` | varchar | 20 | evet |  | 6. şifre (geçmiş) |
+| `SIFRE7` | varchar | 20 | evet |  | 7. şifre (geçmiş) |
+| `SIFRE8` | varchar | 20 | evet |  | 8. şifre (geçmiş) |
+| `ENSON_SIFRETAR` | TDBDATETIME | 8 | evet |  | Şifrenin son değişim tarihi |
+| `ENSON_SIFRESAAT` | TDBDATETIME | 8 | evet |  | Şifrenin son değişim saati |
+| `ENSON_LOGINTAR` | TDBDATETIME | 8 | evet |  | Son giriş tarihi |
+| `ENSON_LOGINSAAT` | TDBDATETIME | 8 | evet |  | Son giriş saati |
+| `EXPPERIOD` | TDBBYTE | 1 | evet |  | Şifre değiştirme süresi |
+| `MAX_SIFRE_TAR` | TDBDATETIME | 8 | evet |  | Şifre geçerlilik tarihi |
+| `CONNECTION` | TDBBYTE | 1 | evet |  | Kullanılmıyor |
+| `GSIZ_LOGIN_SAYISI` | TDBBYTE | 1 | evet |  | Geçersiz giriş sayısı |
+| `GSIZ_LOGIN_TARIHI` | TDBDATETIME | 8 | evet |  | Geçersiz giriş tarihi |
+| `GSIZ_LOGIN_SAATI` | TDBDATETIME | 8 | evet |  | Geçersiz giriş saati |
+| `KILIT_TARIHI` | TDBDATETIME | 8 | evet |  | Kilit tarihi † |
+| `KILIT_ZAMANI` | TDBDATETIME | 8 | evet |  | Kilit zamanı † |
+| `TRH_KILIT_BAS` | TDBDATETIME | 8 | evet |  | Açık tarih aralığı başlangıcı |
+| `TRH_KILIT_BIT` | TDBDATETIME | 8 | evet |  | Açık tarih aralığı bitişi |
+| `SIFRE_DEGIS` | char | 1 | evet |  | Şifre değiştirme zorunluluğu |
 | `EMAIL` | varchar | 50 | evet |  | E-posta adresi |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 | `GRUPKODU` | TDBSMALLINT | 2 | evet |  | Grup kodu |
-| `ADMINMI` | char | 1 | evet |  |  |
-| `KAYITRENGI` | TDBINTEGER | 4 | evet |  |  |
-| `XISYERI` | TDBISYERI | 8 | evet |  |  |
-| `FORCECARD` | TDBBYTE | 1 | evet |  |  |
-| `CARDID` | varchar | 30 | evet |  |  |
-| `CEPTEL` | varchar | 20 | evet |  |  |
+| `ADMINMI` | char | 1 | evet |  | Yönetici mi |
+| `KAYITRENGI` | TDBINTEGER | 4 | evet |  | Kullanıcının kayıt rengi |
+| `XISYERI` | TDBISYERI | 8 | evet |  | Kullanılmıyor |
+| `FORCECARD` | TDBBYTE | 1 | evet |  | Girişte kart zorunlu |
+| `CARDID` | varchar | 30 | evet |  | Kart seri numarası |
+| `CEPTEL` | varchar | 20 | evet |  | Cep telefonu |
 
 Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`
 
@@ -145,12 +145,12 @@ Kullanıcı program yetkileri
 |---|---|---|---|---|---|
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | Şube kodu |
 | `KULLANICI_NO` | TDBSMALLINT | 2 | hayır | PK/FK | Kullanıcı numarası |
-| `MODUL_NO` | TDBINTEGER | 4 | hayır | PK/FK |  |
-| `PROGRAM_NO` | TDBSMALLINT | 2 | hayır | PK |  |
-| `SORGU` | char | 1 | evet |  |  |
-| `KAYIT` | char | 1 | evet |  |  |
-| `DUZELTME` | char | 1 | evet |  |  |
-| `SILME` | char | 1 | evet |  |  |
+| `MODUL_NO` | TDBINTEGER | 4 | hayır | PK/FK | Modül numarası |
+| `PROGRAM_NO` | TDBSMALLINT | 2 | hayır | PK | Program numarası † |
+| `SORGU` | char | 1 | evet |  | İzleme yetkisi (E/H) |
+| `KAYIT` | char | 1 | evet |  | Kaydetme yetkisi (E/H) |
+| `DUZELTME` | char | 1 | evet |  | Düzeltme yetkisi (E/H) |
+| `SILME` | char | 1 | evet |  | Silme yetkisi (E/H) |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -170,18 +170,18 @@ Kullanıcı parametreleri
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | Şube kodu |
-| `MIN_KUL_ISMI` | TDBBYTE | 1 | evet |  |  |
-| `MIN_SIFRE_UZ` | TDBBYTE | 1 | evet |  |  |
-| `MAX_SIFRE_DS` | TDBINTEGER | 4 | evet |  |  |
-| `MAX_GIRIS_SAYI` | TDBINTEGER | 4 | evet |  |  |
-| `IZINSIZ_GIRIS` | char | 1 | evet |  |  |
-| `MAX_GSIZ_LOG_SAY` | TDBBYTE | 1 | evet |  |  |
-| `GSIZ_LOG_ARA_IP_SURE` | TDBINTEGER | 4 | evet |  |  |
-| `LOGIN_KILIT_SURE` | TDBINTEGER | 4 | evet |  |  |
-| `LOGIN30_GUN` | char | 1 | evet |  |  |
-| `KACGUN` | TDBBYTE | 1 | evet |  |  |
-| `SIFRE24_SAAT` | char | 1 | evet |  |  |
-| `KACSAAT` | TDBINTEGER | 4 | evet |  |  |
+| `MIN_KUL_ISMI` | TDBBYTE | 1 | evet |  | En az kullanıcı adı uzunluğu |
+| `MIN_SIFRE_UZ` | TDBBYTE | 1 | evet |  | En az şifre uzunluğu |
+| `MAX_SIFRE_DS` | TDBINTEGER | 4 | evet |  | En çok şifre kullanım süresi |
+| `MAX_GIRIS_SAYI` | TDBINTEGER | 4 | evet |  | En çok kullanıcı sayısı |
+| `IZINSIZ_GIRIS` | char | 1 | evet |  | İzinsiz girişler izlensin |
+| `MAX_GSIZ_LOG_SAY` | TDBBYTE | 1 | evet |  | En çok hatalı giriş sayısı |
+| `GSIZ_LOG_ARA_IP_SURE` | TDBINTEGER | 4 | evet |  | Hatalı giriş sayacının sıfırlanma süresi |
+| `LOGIN_KILIT_SURE` | TDBINTEGER | 4 | evet |  | Kilitli kalma süresi |
+| `LOGIN30_GUN` | char | 1 | evet |  | Giriş yapmayan kullanıcı izlensin |
+| `KACGUN` | TDBBYTE | 1 | evet |  | Giriş yapılmayan gün sınırı |
+| `SIFRE24_SAAT` | char | 1 | evet |  | Kullanılmıyor |
+| `KACSAAT` | TDBINTEGER | 4 | evet |  | Kullanılmıyor |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -202,8 +202,8 @@ e-Netsis kullanıcı güvenlik sorusu bilgileri
 |---|---|---|---|---|---|
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | Şube kodu |
 | `KULLANICI_NO` | TDBSMALLINT | 2 | hayır | PK/FK | Kullanıcı numarası |
-| `SIFRE_SORU` | varchar | 200 | evet |  |  |
-| `SIFRE_CEVAP` | varchar | 200 | evet |  |  |
+| `SIFRE_SORU` | varchar | 200 | evet |  | Gizli soru |
+| `SIFRE_CEVAP` | varchar | 200 | evet |  | Gizli sorunun cevabı |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -224,12 +224,12 @@ Kolon bazında geçerli değerler
 |---|---|---|---|---|---|
 | `KULLANICI_NO` | TDBSMALLINT | 2 | hayır | PK/FK | Kullanıcı numarası |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | Şube kodu |
-| `NESNEADI` | varchar | 50 | hayır | PK |  |
-| `KOLONADI` | varchar | 50 | hayır | PK |  |
-| `VALIDATIONSQL` | TDBMEMO | 16 | evet |  |  |
-| `HATAACK` | varchar | 255 | evet |  |  |
-| `NULLKONTROLYAPILSINMI` | char | 1 | evet |  |  |
-| `VALIDATIONKOLON` | varchar | 90 | evet |  |  |
+| `NESNEADI` | varchar | 50 | hayır | PK | Kısıtlanan nesne |
+| `KOLONADI` | varchar | 50 | hayır | PK | Kolon adı |
+| `VALIDATIONSQL` | TDBMEMO | 16 | evet |  | Kısıt sorgusu |
+| `HATAACK` | varchar | 255 | evet |  | Hata mesajı |
+| `NULLKONTROLYAPILSINMI` | char | 1 | evet |  | Boş değer kontrolü yapılsın |
+| `VALIDATIONKOLON` | varchar | 90 | evet |  | Kontrol edilen kolon |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |

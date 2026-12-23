@@ -687,7 +687,7 @@ Cariye özel stok kodu ve planlama bilgileri
 | `FASON_ISEMRI` | char | 1 | evet |  | Fason iş emri bilgisi |
 | `KABULYUZDESI` | TDBFLOAT | 13 | evet |  | Kabul yüzdesi |
 | `REZERV_BAK_TAKIP` | char | 1 | hayır |  | Rezerv bakiye takibi |
-| `ONEMSIZ_STOK` | char | 1 | hayır |  |  |
+| `ONEMSIZ_STOK` | char | 1 | hayır |  | Önemsiz stok mu † |
 | `KESINLESEN_GUNCELLENMESIN` | char | 1 | hayır |  | Kesinleşen kayıt güncellenmesin |
 | `SIPARIS_ONAYLI` | char | 1 | hayır |  | Sipariş onaylı mı |
 | `REC_ISEM_OLUS` | char | 1 | hayır |  | Reçeteden iş emri oluşturmaya dahil mi |

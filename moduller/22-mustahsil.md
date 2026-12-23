@@ -27,38 +27,38 @@ Müstahsil makbuzları
 | `CARI_ADRES` | varchar | 50 | evet |  | Adres |
 | `CARI_IL` | varchar | 15 | evet |  | İl |
 | `CARI_ILCE` | varchar | 15 | evet |  | İlçe |
-| `CARI_VERGI_DAIRE` | varchar | 15 | evet |  |  |
-| `CARI_VERGI_NO` | varchar | 15 | evet |  |  |
+| `CARI_VERGI_DAIRE` | varchar | 15 | evet |  | Cari vergi dairesi |
+| `CARI_VERGI_NO` | varchar | 15 | evet |  | Cari vergi numarası † |
 | `TARIH` | TDBDATETIME | 8 | hayır |  | İşlem tarihi |
 | `CARI_KODU` | TDBCARIKOD | 15 | evet |  | Cari kodu |
 | `BRUTTUTAR` | TDBFLOAT | 13 | evet |  | Brüt tutar |
-| `FATKALEM_ADEDI` | TDBSMALLINT | 2 | evet |  |  |
-| `FON` | TDBFLOAT | 13 | evet |  |  |
-| `STOPAJ` | TDBFLOAT | 13 | evet |  |  |
-| `BORSA` | TDBFLOAT | 13 | evet |  |  |
-| `AVANS` | TDBFLOAT | 13 | evet |  |  |
-| `CEK_NO` | TDBBELGENO | 15 | evet |  |  |
-| `BANKA` | varchar | 9 | evet |  |  |
-| `CEK_TARIH` | TDBDATETIME | 8 | evet |  |  |
-| `CEK_TUTAR` | TDBFLOAT | 13 | evet |  |  |
-| `BAGKURNO` | TDBFLOAT | 13 | evet |  |  |
-| `MERA` | TDBFLOAT | 13 | evet |  |  |
+| `FATKALEM_ADEDI` | TDBSMALLINT | 2 | evet |  | Kalem sayısı |
+| `FON` | TDBFLOAT | 13 | evet |  | Fon kesintisi |
+| `STOPAJ` | TDBFLOAT | 13 | evet |  | Stopaj † |
+| `BORSA` | TDBFLOAT | 13 | evet |  | Borsa kesintisi |
+| `AVANS` | TDBFLOAT | 13 | evet |  | Avans † |
+| `CEK_NO` | TDBBELGENO | 15 | evet |  | Çek numarası † |
+| `BANKA` | varchar | 9 | evet |  | Banka † |
+| `CEK_TARIH` | TDBDATETIME | 8 | evet |  | Çek tarihi † |
+| `CEK_TUTAR` | TDBFLOAT | 13 | evet |  | Çek tutarı † |
+| `BAGKURNO` | TDBFLOAT | 13 | evet |  | Bağkur numarası † |
+| `MERA` | TDBFLOAT | 13 | evet |  | Mera kesintisi |
 | `ODEMEGUNU` | TDBBYTE | 1 | evet |  | Ödeme günü |
-| `BAGKUR` | varchar | 50 | evet |  |  |
-| `BABA_ADI` | varchar | 50 | evet |  |  |
-| `DOGUMYT` | varchar | 50 | evet |  |  |
+| `BAGKUR` | varchar | 50 | evet |  | Bağkur † |
+| `BABA_ADI` | varchar | 50 | evet |  | Baba adı † |
+| `DOGUMYT` | varchar | 50 | evet |  | Doğum yeri/tarihi |
 | `MIKTAR` | TDBFLOAT | 13 | evet |  | Miktar |
-| `URUN_KODU` | TDBSTOKKOD | 35 | evet |  |  |
-| `URUN_ISMI` | varchar | 50 | evet |  |  |
-| `URUN_FIATI` | TDBFLOAT | 13 | evet |  |  |
-| `TESMNO` | TDBCARIKOD | 15 | evet |  |  |
-| `KASA_KODU` | varchar | 8 | evet |  |  |
+| `URUN_KODU` | TDBSTOKKOD | 35 | evet |  | Ürün kodu † |
+| `URUN_ISMI` | varchar | 50 | evet |  | Ürün adı † |
+| `URUN_FIATI` | TDBFLOAT | 13 | evet |  | Ürün fiyatı † |
+| `TESMNO` | TDBCARIKOD | 15 | evet |  | Teslim makbuzu numarası |
+| `KASA_KODU` | varchar | 8 | evet |  | Kasa kodu † |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 | `PROJE_KODU` | TDBPROJEKOD | 15 | evet | FK | Proje kodu |
-| `TCNO` | varchar | 15 | evet |  |  |
+| `TCNO` | varchar | 15 | evet |  | TC kimlik numarası |
 
 Yedek alanlar: `S_YEDEK1`, `S_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `F_YEDEK5`, `C_YEDEK6`, `B_YEDEK7`, `I_YEDEK8`, `L_YEDEK9`, `D_YEDEK10`
 
@@ -73,7 +73,7 @@ Müstahsil makbuzu numaraları
 |---|---|---|---|---|---|
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `SERI` | char | 1 | evet |  | Seri |
-| `NUMARA` | TDBBELGENO | 15 | evet |  |  |
+| `NUMARA` | TDBBELGENO | 15 | evet |  | Belge numarası |
 
 
 ## TBLMUSTPRM
@@ -87,26 +87,26 @@ Müstahsil parametreleri
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | Şube kodu |
-| `STOPAJ` | TDBFLOAT | 13 | evet |  |  |
-| `STOPAJ_MUHASEBE_KODU` | TDBMUHKOD | 35 | evet |  |  |
-| `FON` | TDBFLOAT | 13 | evet |  |  |
-| `FON_MUHASEBE_KODU` | TDBMUHKOD | 35 | evet |  |  |
-| `BORSA` | TDBFLOAT | 13 | evet |  |  |
-| `BORSA_MUHASEBE_KODU` | TDBMUHKOD | 35 | evet |  |  |
-| `BAGKUR_ORANI` | TDBBYTE | 1 | evet |  |  |
-| `BAGKUR_OND` | TDBBYTE | 1 | evet |  |  |
-| `BAGKUR_KODU` | varchar | 35 | evet |  |  |
-| `MBAZ_SORAN` | char | 1 | evet |  |  |
-| `ZEYTIN` | char | 1 | evet |  |  |
-| `IRSALIYE` | char | 1 | evet |  |  |
-| `TUTARDAN_BIRIM_FIATA` | char | 1 | evet |  |  |
-| `MERA` | TDBFLOAT | 13 | evet |  |  |
-| `MERA_MUHASEBE_KODU` | TDBMUHKOD | 35 | evet |  |  |
+| `STOPAJ` | TDBFLOAT | 13 | evet |  | Stopaj † |
+| `STOPAJ_MUHASEBE_KODU` | TDBMUHKOD | 35 | evet |  | Stopaj hesap kodu |
+| `FON` | TDBFLOAT | 13 | evet |  | Fon kesintisi |
+| `FON_MUHASEBE_KODU` | TDBMUHKOD | 35 | evet |  | Fon kesintisi hesap kodu |
+| `BORSA` | TDBFLOAT | 13 | evet |  | Borsa kesintisi |
+| `BORSA_MUHASEBE_KODU` | TDBMUHKOD | 35 | evet |  | Borsa kesintisi hesap kodu |
+| `BAGKUR_ORANI` | TDBBYTE | 1 | evet |  | Bağkur oranı † |
+| `BAGKUR_OND` | TDBBYTE | 1 | evet |  | Bağkur oranı yüzde/binde |
+| `BAGKUR_KODU` | varchar | 35 | evet |  | Bağkur kodu † |
+| `MBAZ_SORAN` | char | 1 | evet |  | Mal bazında stopaj oranı |
+| `ZEYTIN` | char | 1 | evet |  | Zeytinyağı fiyat uygulaması |
+| `IRSALIYE` | char | 1 | evet |  | İrsaliye bağlantısı kullanılsın |
+| `TUTARDAN_BIRIM_FIATA` | char | 1 | evet |  | Tutardan birim fiyat hesaplansın |
+| `MERA` | TDBFLOAT | 13 | evet |  | Mera kesintisi |
+| `MERA_MUHASEBE_KODU` | TDBMUHKOD | 35 | evet |  | Mera kesintisi hesap kodu |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
-| `EMANETSIRANO` | char | 1 | evet |  |  |
+| `EMANETSIRANO` | char | 1 | evet |  | Emanet takibi ayarı/sıra numarası |
 
 Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`, `YEDEK7`, `YEDEK8`
 
@@ -122,11 +122,11 @@ Müstahsil makbuzu geçici cari verileri
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | Şube kodu |
-| `ADSOY` | varchar | 50 | evet |  |  |
-| `VERGID` | varchar | 50 | evet |  |  |
-| `VERGIS` | varchar | 50 | evet |  |  |
-| `ADRES` | varchar | 50 | evet |  |  |
-| `DONEM` | varchar | 50 | evet |  |  |
+| `ADSOY` | varchar | 50 | evet |  | Adı soyadı |
+| `VERGID` | varchar | 50 | evet |  | Vergi dairesi |
+| `VERGIS` | varchar | 50 | evet |  | Vergi numarası † |
+| `ADRES` | varchar | 50 | evet |  | Adres |
+| `DONEM` | varchar | 50 | evet |  | Dönem † |
 
 Yedek alanlar: `YEDEK1`, `YEDEK2`
 
@@ -144,8 +144,8 @@ Müstahsil makbuzu ek bilgileri *
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | FK | Otomatik artan kayıt numarası |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK | Şube kodu |
 | `FATIRS_NO` | TDBBELGENO | 15 | hayır |  | Belge numarası |
-| `KES_INCKEYNO` | TDBINTEGER | 4 | hayır | PK |  |
-| `KESINTI_TUTAR` | TDBFLOAT | 13 | evet |  |  |
+| `KES_INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Kesinti kayıt numarası |
+| `KESINTI_TUTAR` | TDBFLOAT | 13 | evet |  | Kesinti tutarı † |
 
 Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `I_YEDEK1`, `I_YEDEK2`, `I_YEDEK3`, `I_YEDEK4`, `F_YEDEK1`, `F_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `D_YEDEK1`, `D_YEDEK2`, `D_YEDEK3`, `D_YEDEK4`
 
