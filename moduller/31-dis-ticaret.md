@@ -49,7 +49,7 @@ Dış ticaret ödeme tipleri
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `INCKEYNO` |  | no |  |  | Otomatik artan kayıt numarası |
-| `ODEMETIP` |  | no |  |  |  |
+| `ODEMETIP` |  | no |  |  | Ödeme tipi † |
 | `ACIKLAMA` |  | no |  |  | Açıklama |
 | `SUBE_KODU` |  | no |  |  | Şube kodu |
 | `KAYITYAPANKUL` |  | no |  |  | Kaydı oluşturan kullanıcı |
@@ -69,9 +69,9 @@ Dış ticaret ödeme açıklamaları
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `INCKEYNO` |  | no |  |  | Otomatik artan kayıt numarası |
-| `ODEMETIP` |  | no |  |  |  |
-| `ACIKTR` |  | no |  |  |  |
-| `ACIKEN` |  | no |  |  |  |
+| `ODEMETIP` |  | no |  |  | Ödeme tipi † |
+| `ACIKTR` |  | no |  |  | Açıklama (Türkçe) |
+| `ACIKEN` |  | no |  |  | Açıklama (İngilizce) |
 | `SUBE_KODU` |  | no |  |  | Şube kodu |
 | `KAYITYAPANKUL` |  | no |  |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` |  | no |  |  | Kaydın oluşturulma tarihi |
@@ -89,9 +89,9 @@ Gümrük ofisleri
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `GUMRUK_KODU` |  | no |  |  |  |
-| `GUMRUK_ADI` |  | no |  |  |  |
-| `YURTDISI` |  | no |  |  |  |
+| `GUMRUK_KODU` |  | no |  |  | Gümrük kodu |
+| `GUMRUK_ADI` |  | no |  |  | Gümrük adı † |
+| `YURTDISI` |  | no |  |  | Yurt dışı bankası mı |
 | `SUBE_KODU` |  | no |  |  | Şube kodu |
 | `KAYITYAPANKUL` |  | no |  |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` |  | no |  |  | Kaydın oluşturulma tarihi |
@@ -109,12 +109,12 @@ Paket (ambalaj) tanımları
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `PAKET_KODU` |  | no |  |  |  |
+| `PAKET_KODU` |  | no |  |  | Paket kodu † |
 | `ACIKLAMA` |  | no |  |  | Açıklama |
-| `BOS_AGIRLIK` |  | no |  |  |  |
+| `BOS_AGIRLIK` |  | no |  |  | Boş ağırlık † |
 | `GRUP` |  | no |  |  | Grup |
-| `MAX_AD` |  | no |  |  |  |
-| `MAX_KG` |  | no |  |  |  |
+| `MAX_AD` |  | no |  |  | En çok adet † |
+| `MAX_KG` |  | no |  |  | En çok kg † |
 | `SUBE_KODU` |  | no |  |  | Şube kodu |
 | `KAYITYAPANKUL` |  | no |  |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` |  | no |  |  | Kaydın oluşturulma tarihi |
@@ -133,9 +133,9 @@ Konteyner tipleri
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `TIP_KODU` |  | no |  |  |  |
+| `TIP_KODU` |  | no |  |  | Tip kodu † |
 | `ACIKLAMA` |  | no |  |  | Açıklama |
-| `HACIM` |  | no |  |  |  |
+| `HACIM` |  | no |  |  | Hacim † |
 | `SUBE_KODU` |  | no |  |  | Şube kodu |
 | `KAYITYAPANKUL` |  | no |  |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` |  | no |  |  | Kaydın oluşturulma tarihi |
@@ -155,7 +155,7 @@ Cari kaşe bilgileri
 |---|---|---|---|---|---|
 | `DOVTIP` |  | no |  |  | Döviz tipi |
 | `CARI_KOD` |  | no |  |  | Cari kodu |
-| `KASE` |  | no |  |  |  |
+| `KASE` |  | no |  |  | Kaşe † |
 | `SUBE_KODU` |  | no |  |  | Şube kodu |
 | `KAYITYAPANKUL` |  | no |  |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` |  | no |  |  | Kaydın oluşturulma tarihi |
@@ -174,7 +174,7 @@ Carinin ihracat sözleşmeleri
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `CARI_KODU` |  | no |  |  | Cari kodu |
-| `SOZLESMENO` |  | no |  |  |  |
+| `SOZLESMENO` |  | no |  |  | Sözleşme numarası |
 | `BASTAR` |  | no |  |  | Başlangıç tarihi |
 | `BITTAR` |  | no |  |  | Bitiş tarihi |
 | `ACIKLAMA` |  | no |  |  | Açıklama |
@@ -196,22 +196,22 @@ Carinin ihracat bilgileri
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `CARI_KODU` |  | no |  |  | Cari kodu |
-| `GOZLEMCI_KODU` |  | no |  |  |  |
-| `GUMRUK_KODU` |  | no |  |  |  |
-| `ACENTA_KODU` |  | no |  |  |  |
-| `TASIYICI_KODU` |  | no |  |  |  |
-| `TEMSILCI_KODU` |  | no |  |  |  |
-| `SIGORTACI_KODU` |  | no |  |  |  |
-| `MENSEI` |  | no |  |  |  |
-| `SEVK_YERI` |  | no |  |  |  |
-| `YUKLEME_YERI` |  | no |  |  |  |
-| `TRANSFER_YERI` |  | no |  |  |  |
-| `VARIS_YERI` |  | no |  |  |  |
-| `NAKLIYE_TIPI` |  | no |  |  |  |
-| `ODEME_SEKLI` |  | no |  |  |  |
-| `ODEMEACIK` |  | no |  |  |  |
-| `GOZLEMNO` |  | no |  |  |  |
-| `BNKHESKOD` |  | no |  |  |  |
+| `GOZLEMCI_KODU` |  | no |  |  | Gözlemci kodu |
+| `GUMRUK_KODU` |  | no |  |  | Gümrük kodu |
+| `ACENTA_KODU` |  | no |  |  | Acente kodu |
+| `TASIYICI_KODU` |  | no |  |  | Taşıyıcı kodu |
+| `TEMSILCI_KODU` |  | no |  |  | Temsilci kodu |
+| `SIGORTACI_KODU` |  | no |  |  | Sigortacı kodu |
+| `MENSEI` |  | no |  |  | Menşei |
+| `SEVK_YERI` |  | no |  |  | Sevk yeri |
+| `YUKLEME_YERI` |  | no |  |  | Yükleme yeri |
+| `TRANSFER_YERI` |  | no |  |  | Aktarma yeri |
+| `VARIS_YERI` |  | no |  |  | Varış yeri |
+| `NAKLIYE_TIPI` |  | no |  |  | Nakliye tipi |
+| `ODEME_SEKLI` |  | no |  |  | Ödeme şekli |
+| `ODEMEACIK` |  | no |  |  | Ödeme açıklaması |
+| `GOZLEMNO` |  | no |  |  | Gözlem numarası |
+| `BNKHESKOD` |  | no |  |  | Banka hesap kodu |
 | `SUBE_KODU` |  | no |  |  | Şube kodu |
 | `KAYITYAPANKUL` |  | no |  |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` |  | no |  |  | Kaydın oluşturulma tarihi |
@@ -229,15 +229,15 @@ DİİB ve yatırım teşvik belgeleri
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `DIIB_NO` |  | no |  |  |  |
-| `GTIP_NO` |  | no |  |  |  |
-| `BELGE_TARIH` |  | no |  |  |  |
-| `BAS_TAR` |  | no |  |  |  |
-| `BIT_TAR` |  | no |  |  |  |
-| `ADET` |  | no |  |  |  |
+| `DIIB_NO` |  | no |  |  | DİİB numarası † |
+| `GTIP_NO` |  | no |  |  | GTİP numarası † |
+| `BELGE_TARIH` |  | no |  |  | Belge tarihi † |
+| `BAS_TAR` |  | no |  |  | Başlangıç tarihi † |
+| `BIT_TAR` |  | no |  |  | Bitiş tarihi † |
+| `ADET` |  | no |  |  | Adet † |
 | `ACIKLAMA` |  | no |  |  | Açıklama |
-| `GRUP1` |  | no |  |  |  |
-| `GRUP2` |  | no |  |  |  |
+| `GRUP1` |  | no |  |  | 1. grup |
+| `GRUP2` |  | no |  |  | 2. grup |
 | `SUBE_KODU` |  | no |  |  | Şube kodu |
 | `KAYITYAPANKUL` |  | no |  |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` |  | no |  |  | Kaydın oluşturulma tarihi |
@@ -258,12 +258,12 @@ Dış ticaret masraf tipleri
 | `KOD` |  | no |  |  | Kod |
 | `GRUP` |  | no |  |  | Grup |
 | `ACIKLAMA` |  | no |  |  | Açıklama |
-| `MUH_KOD` |  | no |  |  |  |
-| `KDVORAN` |  | no |  |  |  |
-| `INDKDV` |  | no |  |  |  |
-| `MALBEDELHESABI` |  | no |  |  |  |
-| `ITHIHRTIP` |  | no |  |  |  |
-| `BEYANNAMEDEGOSTER` |  | no |  |  |  |
+| `MUH_KOD` |  | no |  |  | Muhasebe hesap kodu |
+| `KDVORAN` |  | no |  |  | KDV oranı † |
+| `INDKDV` |  | no |  |  | İndirilecek KDV'de kullanılsın |
+| `MALBEDELHESABI` |  | no |  |  | Mal bedeli hesabı mı |
+| `ITHIHRTIP` |  | no |  |  | İthalat/ihracat kullanımı |
+| `BEYANNAMEDEGOSTER` |  | no |  |  | Beyanname masraflarında gösterilsin |
 | `SUBE_KODU` |  | no |  |  | Şube kodu |
 | `KAYITYAPANKUL` |  | no |  |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` |  | no |  |  | Kaydın oluşturulma tarihi |
@@ -283,8 +283,8 @@ Dış ticaret ölçü birimi eşleşmeleri
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `INCKEYNO` |  | no |  |  | Otomatik artan kayıt numarası |
-| `NETSISUNITCODE` |  | no |  |  |  |
-| `UNITCODE` |  | no |  |  |  |
+| `NETSISUNITCODE` |  | no |  |  | Netsis ölçü birimi |
+| `UNITCODE` |  | no |  |  | Uluslararası ölçü birimi kodu |
 | `KAYITYAPANKUL` |  | no |  |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` |  | no |  |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` |  | no |  |  | Son düzelten kullanıcı |
@@ -301,31 +301,31 @@ Dış ticaret parametreleri
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `DIS_TIC_TIPI` |  | no |  |  |  |
-| `MASRAF_DEKONT_SERI` |  | no |  |  |  |
-| `FAK_DEKONT_SERI` |  | no |  |  |  |
-| `DOSYANO_PREFIX` |  | no |  |  |  |
-| `EK_MALIYET` |  | no |  |  |  |
-| `FOBTOCIF_ALGORITHM` |  | no |  |  |  |
-| `FOBTOCIF_TIPI` |  | no |  |  |  |
-| `CIFTOFOB_ALGORITHM` |  | no |  |  |  |
-| `CIFTOFOB_TIPI` |  | no |  |  |  |
+| `DIS_TIC_TIPI` |  | no |  |  | Dış ticaret tipi (0 ihracat, 1 ithalat) |
+| `MASRAF_DEKONT_SERI` |  | no |  |  | Masraf dekont serisi † |
+| `FAK_DEKONT_SERI` |  | no |  |  | Faktoring dekont serisi |
+| `DOSYANO_PREFIX` |  | no |  |  | Dosya numarası ön eki |
+| `EK_MALIYET` |  | no |  |  | Ek maliyet † |
+| `FOBTOCIF_ALGORITHM` |  | no |  |  | FOB'dan CIF'e hesap yöntemi † |
+| `FOBTOCIF_TIPI` |  | no |  |  | FOB'dan CIF'e hesap tipi † |
+| `CIFTOFOB_ALGORITHM` |  | no |  |  | CIF'ten FOB'a hesap yöntemi † |
+| `CIFTOFOB_TIPI` |  | no |  |  | CIF'ten FOB'a hesap tipi † |
 | `SUBE_KODU` |  | no |  |  | Şube kodu |
-| `FAKTORINGVARMI` |  | no |  |  |  |
-| `NAVMUH` |  | no |  |  |  |
-| `SIGMUH` |  | no |  |  |  |
-| `IHRBASLANGICMODUL` |  | no |  |  |  |
-| `PRINTFOLDER` |  | no |  |  |  |
-| `CEKITOIRS` |  | no |  |  |  |
-| `IPTALOG` |  | no |  |  |  |
-| `SEVKNOKONTROL` |  | no |  |  |  |
-| `HACIMKALEMTIP` |  | no |  |  |  |
-| `CEKILISTHACIMKONTROL` |  | no |  |  |  |
-| `SIPCEKILIST` |  | no |  |  |  |
-| `DOVIZ_TAKIP_HANGISI` |  | no |  |  |  |
-| `DIIBBAKIYEKONT` |  | no |  |  |  |
-| `CEKILIST2IRSIPMAKEKUMULE` |  | no |  |  |  |
-| `MASRAFKUMULE` |  | no |  |  |  |
+| `FAKTORINGVARMI` |  | no |  |  | Faktoring var mı † |
+| `NAVMUH` |  | no |  |  | Navlun hesap kodu |
+| `SIGMUH` |  | no |  |  | Sigorta hesap kodu |
+| `IHRBASLANGICMODUL` |  | no |  |  | İhracatın başlangıç belgesi |
+| `PRINTFOLDER` |  | no |  |  | Çıktı dizini † |
+| `CEKITOIRS` |  | no |  |  | Çeki listesinden irsaliye oluşturulsun |
+| `IPTALOG` |  | no |  |  | İptal belgeleri loglansın |
+| `SEVKNOKONTROL` |  | no |  |  | Sevk no kontrolü † |
+| `HACIMKALEMTIP` |  | no |  |  | Hacim kontrolünün alanı |
+| `CEKILISTHACIMKONTROL` |  | no |  |  | Çeki listesinde hacim kontrolü yapılsın |
+| `SIPCEKILIST` |  | no |  |  | Siparişten ön çeki listesi oluşturulsun |
+| `DOVIZ_TAKIP_HANGISI` |  | no |  |  | Takip edilen döviz türü |
+| `DIIBBAKIYEKONT` |  | no |  |  | DİİB bakiye kontrolü † |
+| `CEKILIST2IRSIPMAKEKUMULE` |  | no |  |  | Çeki listesinden belge kümüle oluşturulsun |
+| `MASRAFKUMULE` |  | no |  |  | Masraf dekontları kümüle edilsin |
 
 Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `C_YEDEK3`, `C_YEDEK4`, `C_YEDEK5`, `C_YEDEK6`
 
@@ -342,16 +342,16 @@ Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `C_YEDEK3`, `C_YEDEK4`, `C_YEDEK5`, `C_YE
 | `FATIRS_NO` |  | no |  |  | Belge numarası |
 | `CARI_KOD` |  | no |  |  | Cari kodu |
 | `FTIRSIP` |  | no |  |  | Belge tipi (1 satış fat., 2 alış fat., 3 satış irs., 4 alış irs., 6 müşteri sip., 7 satıcı sip.) |
-| `AKREDETIFNO` |  | no |  |  |  |
-| `MUHABIR_BANKA` |  | no |  |  |  |
-| `REFERANS` |  | no |  |  |  |
-| `BAS_TARIH` |  | no |  |  |  |
-| `BIT_TARIH` |  | no |  |  |  |
-| `SONYUKLEMETARIH` |  | no |  |  |  |
-| `ALICI` |  | no |  |  |  |
-| `ADINA` |  | no |  |  |  |
-| `ODEME_SEKLI` |  | no |  |  |  |
-| `ODEMEACIK` |  | no |  |  |  |
+| `AKREDETIFNO` |  | no |  |  | Akreditif numarası † |
+| `MUHABIR_BANKA` |  | no |  |  | Muhabir banka |
+| `REFERANS` |  | no |  |  | Referans |
+| `BAS_TARIH` |  | no |  |  | Başlangıç tarihi † |
+| `BIT_TARIH` |  | no |  |  | Bitiş tarihi † |
+| `SONYUKLEMETARIH` |  | no |  |  | Son yükleme tarihi † |
+| `ALICI` |  | no |  |  | Alıcı (consignee) |
+| `ADINA` |  | no |  |  | İhbar edilecek taraf (notify) |
+| `ODEME_SEKLI` |  | no |  |  | Ödeme şekli |
+| `ODEMEACIK` |  | no |  |  | Ödeme açıklaması |
 | `ACIKLAMA2` |  | no |  |  | Açıklama 2 |
 | `SUBE_KODU` |  | no |  |  | Şube kodu |
 | `KAYITYAPANKUL` |  | no |  |  | Kaydı oluşturan kullanıcı |
@@ -377,9 +377,9 @@ Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `S_YEDEK1`, `S_YEDEK2`, `I_YEDEK1`, `I_YE
 | `CARI_KOD` |  | no |  |  | Cari kodu |
 | `BANKAKODU` |  | no |  |  | Banka kodu |
 | `HESAP_KODU` |  | no |  |  | Muhasebe hesap kodu |
-| `SWIFT` |  | no |  |  |  |
-| `KREDINOTU` |  | no |  |  |  |
-| `GONDERIMNOTU` |  | no |  |  |  |
+| `SWIFT` |  | no |  |  | SWIFT kodu † |
+| `KREDINOTU` |  | no |  |  | Kredi notu † |
+| `GONDERIMNOTU` |  | no |  |  | Gönderim notu |
 | `INCKEYNO` |  | no |  |  | Otomatik artan kayıt numarası |
 | `SUBE_KODU` |  | no |  |  | Şube kodu |
 | `KAYITYAPANKUL` |  | no |  |  | Kaydı oluşturan kullanıcı |
@@ -399,13 +399,13 @@ Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `S_YEDEK1`, `S_YEDEK2`, `I_YEDEK1`, `I_YE
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `DOSYANO` |  | no |  |  | Dosya numarası |
-| `GB_NUMARA` |  | no |  |  |  |
-| `MENSEI` |  | no |  |  |  |
-| `GTIP` |  | no |  |  |  |
-| `REJIMKODU` |  | no |  |  |  |
-| `KIYMETBEDELI` |  | no |  |  |  |
-| `NETKG` |  | no |  |  |  |
-| `BRTKG` |  | no |  |  |  |
+| `GB_NUMARA` |  | no |  |  | Gümrük beyannamesi numarası |
+| `MENSEI` |  | no |  |  | Menşei |
+| `GTIP` |  | no |  |  | GTİP † |
+| `REJIMKODU` |  | no |  |  | Rejim kodu † |
+| `KIYMETBEDELI` |  | no |  |  | İstatistiki kıymet |
+| `NETKG` |  | no |  |  | Net kg |
+| `BRTKG` |  | no |  |  | Brüt kg |
 | `ACIK1` |  | no |  |  | Açıklama 1 |
 | `ACIK2` |  | no |  |  | Açıklama 2 |
 | `INCKEYNO` |  | no |  |  | Otomatik artan kayıt numarası |
@@ -428,15 +428,15 @@ Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `S_YEDEK1`, `S_YEDEK2`, `I_YEDEK1`, `I_YE
 |---|---|---|---|---|---|
 | `DOSYANO` |  | no |  |  | Dosya numarası |
 | `CARI_KOD` |  | no |  |  | Cari kodu |
-| `CARI_KOD2` |  | no |  |  |  |
+| `CARI_KOD2` |  | no |  |  | Teslim cari kodu |
 | `FATIRS_NO` |  | no |  |  | Belge numarası |
 | `FTIRSIP` |  | no |  |  | Belge tipi (1 satış fat., 2 alış fat., 3 satış irs., 4 alış irs., 6 müşteri sip., 7 satıcı sip.) |
 | `TARIH` |  | no |  |  | İşlem tarihi |
 | `TIP` |  | no |  |  | Tip |
-| `ODENDI` |  | no |  |  |  |
-| `KAPALI` |  | no |  |  |  |
-| `REF_DOSYANO` |  | no |  |  |  |
-| `BELGE_TIP` |  | no |  |  |  |
+| `ODENDI` |  | no |  |  | Ödendi mi |
+| `KAPALI` |  | no |  |  | Kapalı mı |
+| `REF_DOSYANO` |  | no |  |  | Referans dosya numarası † |
+| `BELGE_TIP` |  | no |  |  | Belge tipi † |
 | `ACIKLAMA` |  | no |  |  | Açıklama |
 | `SUBE_KODU` |  | no |  |  | Şube kodu |
 | `KAYITYAPANKUL` |  | no |  |  | Kaydı oluşturan kullanıcı |
@@ -456,25 +456,25 @@ Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `D_YEDEK1`, `D_YEDEK2`, `F_YEDEK1`, `F_YE
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `DOSYANO` |  | no |  |  | Dosya numarası |
-| `GB_NUMARA` |  | no |  |  |  |
-| `GUMRUK_KODU` |  | no |  |  |  |
-| `GUMRUKCU_KODU` |  | no |  |  |  |
-| `GB_TARIHI` |  | no |  |  |  |
-| `GB_INTAC_TARIHI` |  | no |  |  |  |
-| `GB_GELIS_TARIHI` |  | no |  |  |  |
-| `ATR_NO` |  | no |  |  |  |
-| `EUR1_NO` |  | no |  |  |  |
-| `FORM_A_NO` |  | no |  |  |  |
-| `MENSE_SERT_NO` |  | no |  |  |  |
-| `IMALATCI` |  | no |  |  |  |
-| `IHRACATCI` |  | no |  |  |  |
-| `ETIKETTIP` |  | no |  |  |  |
-| `ETIKETVAR` |  | no |  |  |  |
-| `TEV_TARIHI` |  | no |  |  |  |
-| `TEVODENDI` |  | no |  |  |  |
-| `TESLIMSEKLI` |  | no |  |  |  |
-| `GB_KUR` |  | no |  |  |  |
-| `GB_ODEMETIP` |  | no |  |  |  |
+| `GB_NUMARA` |  | no |  |  | Gümrük beyannamesi numarası |
+| `GUMRUK_KODU` |  | no |  |  | Gümrük kodu |
+| `GUMRUKCU_KODU` |  | no |  |  | Gümrükçü kodu |
+| `GB_TARIHI` |  | no |  |  | Gümrük beyannamesi tarihi † |
+| `GB_INTAC_TARIHI` |  | no |  |  | Beyanname intaç tarihi |
+| `GB_GELIS_TARIHI` |  | no |  |  | Beyanname geliş tarihi |
+| `ATR_NO` |  | no |  |  | ATR belgesi numarası |
+| `EUR1_NO` |  | no |  |  | EUR.1 belgesi numarası |
+| `FORM_A_NO` |  | no |  |  | Form A numarası |
+| `MENSE_SERT_NO` |  | no |  |  | Menşe şahadetnamesi numarası |
+| `IMALATCI` |  | no |  |  | İmalatçı † |
+| `IHRACATCI` |  | no |  |  | İhracatçı † |
+| `ETIKETTIP` |  | no |  |  | Etiket tipi † |
+| `ETIKETVAR` |  | no |  |  | Etiket var mı |
+| `TEV_TARIHI` |  | no |  |  | Telafi edici vergi tarihi |
+| `TEVODENDI` |  | no |  |  | Telafi edici vergi ödendi mi |
+| `TESLIMSEKLI` |  | no |  |  | Teslim şekli † |
+| `GB_KUR` |  | no |  |  | Gümrük beyannamesi kuru † |
+| `GB_ODEMETIP` |  | no |  |  | Gümrük beyannamesi ödeme tipi † |
 | `SUBE_KODU` |  | no |  |  | Şube kodu |
 | `KAYITYAPANKUL` |  | no |  |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` |  | no |  |  | Kaydın oluşturulma tarihi |
@@ -496,14 +496,14 @@ Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `S_YEDEK1`, `S_YEDEK2`, `I_YEDEK1`, `I_YE
 | `FATIRS_NO` |  | no |  |  | Belge numarası |
 | `FTIRSIP` |  | no |  |  | Belge tipi (1 satış fat., 2 alış fat., 3 satış irs., 4 alış irs., 6 müşteri sip., 7 satıcı sip.) |
 | `CARI_KOD` |  | no |  |  | Cari kodu |
-| `KONSIMENTONO` |  | no |  |  |  |
-| `MAL_CINSI` |  | no |  |  |  |
+| `KONSIMENTONO` |  | no |  |  | Konşimento numarası † |
+| `MAL_CINSI` |  | no |  |  | Mal cinsi † |
 | `TARIH` |  | no |  |  | İşlem tarihi |
 | `ACIKLAMA` |  | no |  |  | Açıklama |
 | `ACIKLAMA2` |  | no |  |  | Açıklama 2 |
 | `INCKEYNO` |  | no |  |  | Otomatik artan kayıt numarası |
-| `SAYFA_ASIL` |  | no |  |  |  |
-| `SAYFA_NUSA` |  | no |  |  |  |
+| `SAYFA_ASIL` |  | no |  |  | Asıl nüsha sayısı |
+| `SAYFA_NUSA` |  | no |  |  | Kopya sayısı |
 | `SUBE_KODU` |  | no |  |  | Şube kodu |
 | `KAYITYAPANKUL` |  | no |  |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` |  | no |  |  | Kaydın oluşturulma tarihi |
@@ -546,29 +546,29 @@ Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `D_YEDEK1`, `D_YEDEK2`, `F_YEDEK1`, `F_YE
 |---|---|---|---|---|---|
 | `INCKEYNO` |  | no |  |  | Otomatik artan kayıt numarası |
 | `SERI_NO` |  | no |  |  | Seri numarası |
-| `DEKONT_NO` |  | no |  |  |  |
+| `DEKONT_NO` |  | no |  |  | Dekont numarası † |
 | `CARI_KODU` |  | no |  |  | Cari kodu |
-| `MASRAFKOD` |  | no |  |  |  |
+| `MASRAFKOD` |  | no |  |  | Masraf kodu † |
 | `TARIH` |  | no |  |  | İşlem tarihi |
 | `VADE_TARIHI` |  | no |  |  | Vade tarihi |
-| `DOV_TIP` |  | no |  |  |  |
-| `DOV_TUT` |  | no |  |  |  |
+| `DOV_TIP` |  | no |  |  | Döviz tipi † |
+| `DOV_TUT` |  | no |  |  | Döviz tutarı † |
 | `TUTAR` |  | no |  |  | Tutar |
 | `KDV` |  | no |  |  | KDV |
-| `FATIRSNO` |  | no |  |  |  |
-| `MAKBUZNO` |  | no |  |  |  |
+| `FATIRSNO` |  | no |  |  | Belge numarası |
+| `MAKBUZNO` |  | no |  |  | Makbuz numarası † |
 | `ACIKLAMA2` |  | no |  |  | Açıklama 2 |
-| `BFORMCARI_KODU` |  | no |  |  |  |
+| `BFORMCARI_KODU` |  | no |  |  | B formu cari kodu |
 | `ACIKLAMA` |  | no |  |  | Açıklama |
 | `PROJE_KODU` |  | no |  |  | Proje kodu |
-| `REFERANS` |  | no |  |  |  |
-| `EXPORTREFNO` |  | no |  |  |  |
+| `REFERANS` |  | no |  |  | Referans |
+| `EXPORTREFNO` |  | no |  |  | İhracat referans numarası |
 | `SUBE_KODU` |  | no |  |  | Şube kodu |
 | `KAYITYAPANKUL` |  | no |  |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` |  | no |  |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` |  | no |  |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` |  | no |  |  | Son düzeltme tarihi |
-| `BELGE_TIPI` |  | no |  |  |  |
+| `BELGE_TIPI` |  | no |  |  | Belge tipi † |
 
 Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `D_YEDEK1`, `D_YEDEK2`, `F_YEDEK1`, `F_YEDEK2`, `I_YEDEK1`, `I_YEDEK2`, `S_YEDEK1`, `S_YEDEK2`
 
@@ -585,45 +585,45 @@ Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `D_YEDEK1`, `D_YEDEK2`, `F_YEDEK1`, `F_YE
 | `FATIRS_NO` |  | no |  |  | Belge numarası |
 | `CARI_KOD` |  | no |  |  | Cari kodu |
 | `FTIRSIP` |  | no |  |  | Belge tipi (1 satış fat., 2 alış fat., 3 satış irs., 4 alış irs., 6 müşteri sip., 7 satıcı sip.) |
-| `ACENTA_KODU` |  | no |  |  |  |
-| `TASIYICI_KODU` |  | no |  |  |  |
-| `TEMSILCI_KODU` |  | no |  |  |  |
-| `SIGORTACI_KODU` |  | no |  |  |  |
-| `GOZLEMCI_KODU` |  | no |  |  |  |
-| `SEVK_YERI` |  | no |  |  |  |
-| `SEVK_TARIHI` |  | no |  |  |  |
-| `YUKLEME_YERI` |  | no |  |  |  |
-| `YUKLEME_TARIHI` |  | no |  |  |  |
-| `TRANSFER_YERI` |  | no |  |  |  |
-| `TRANSFER_TARIHI` |  | no |  |  |  |
-| `VARIS_TARIHI` |  | no |  |  |  |
-| `BOSLATMA_TARIHI` |  | no |  |  |  |
-| `ARAC_ISMI` |  | no |  |  |  |
-| `BAYRAK` |  | no |  |  |  |
-| `SEFERNO` |  | no |  |  |  |
-| `NAKLIYETIPI` |  | no |  |  |  |
-| `VARIS_YERI` |  | no |  |  |  |
-| `VARIS_LIMAN` |  | no |  |  |  |
+| `ACENTA_KODU` |  | no |  |  | Acente kodu |
+| `TASIYICI_KODU` |  | no |  |  | Taşıyıcı kodu |
+| `TEMSILCI_KODU` |  | no |  |  | Temsilci kodu |
+| `SIGORTACI_KODU` |  | no |  |  | Sigortacı kodu |
+| `GOZLEMCI_KODU` |  | no |  |  | Gözlemci kodu |
+| `SEVK_YERI` |  | no |  |  | Sevk yeri |
+| `SEVK_TARIHI` |  | no |  |  | Sevk tarihi † |
+| `YUKLEME_YERI` |  | no |  |  | Yükleme yeri |
+| `YUKLEME_TARIHI` |  | no |  |  | Yükleme tarihi † |
+| `TRANSFER_YERI` |  | no |  |  | Aktarma yeri |
+| `TRANSFER_TARIHI` |  | no |  |  | Transfer tarihi † |
+| `VARIS_TARIHI` |  | no |  |  | Varış tarihi † |
+| `BOSLATMA_TARIHI` |  | no |  |  | Boşaltma tarihi † |
+| `ARAC_ISMI` |  | no |  |  | Araç adı † |
+| `BAYRAK` |  | no |  |  | Bayrak † |
+| `SEFERNO` |  | no |  |  | Sefer numarası † |
+| `NAKLIYETIPI` |  | no |  |  | Nakliye tipi |
+| `VARIS_YERI` |  | no |  |  | Varış yeri |
+| `VARIS_LIMAN` |  | no |  |  | Varış limanı † |
 | `TARIH` |  | no |  |  | İşlem tarihi |
 | `DOVIZ_TIPI` |  | no |  |  | Döviz tipi |
-| `DOV_TUT` |  | no |  |  |  |
+| `DOV_TUT` |  | no |  |  | Döviz tutarı † |
 | `TUTAR` |  | no |  |  | Tutar |
-| `BEYAN_DOVIZ_TIPI` |  | no |  |  |  |
-| `BEYAN_DOV_TUT` |  | no |  |  |  |
-| `BEYAN_TUTAR` |  | no |  |  |  |
-| `GOZLEMNO` |  | no |  |  |  |
-| `GUMRUK_KODU` |  | no |  |  |  |
+| `BEYAN_DOVIZ_TIPI` |  | no |  |  | Beyan döviz tipi † |
+| `BEYAN_DOV_TUT` |  | no |  |  | Beyan döviz tutarı † |
+| `BEYAN_TUTAR` |  | no |  |  | Beyan tutarı † |
+| `GOZLEMNO` |  | no |  |  | Gözlem numarası |
+| `GUMRUK_KODU` |  | no |  |  | Gümrük kodu |
 | `ACIKLAMA` |  | no |  |  | Açıklama |
-| `KONTEYNERTIP1` |  | no |  |  |  |
-| `KONTEYNERTIP2` |  | no |  |  |  |
-| `KONTEYNERTIP3` |  | no |  |  |  |
-| `KONTEYNERTIP4` |  | no |  |  |  |
-| `KONTEYNERTIP5` |  | no |  |  |  |
-| `KONTEYNERADET1` |  | no |  |  |  |
-| `KONTEYNERADET2` |  | no |  |  |  |
-| `KONTEYNERADET3` |  | no |  |  |  |
-| `KONTEYNERADET4` |  | no |  |  |  |
-| `KONTEYNERADET5` |  | no |  |  |  |
+| `KONTEYNERTIP1` |  | no |  |  | 1. konteyner tipi † |
+| `KONTEYNERTIP2` |  | no |  |  | 2. konteyner tipi † |
+| `KONTEYNERTIP3` |  | no |  |  | 3. konteyner tipi † |
+| `KONTEYNERTIP4` |  | no |  |  | 4. konteyner tipi † |
+| `KONTEYNERTIP5` |  | no |  |  | 5. konteyner tipi † |
+| `KONTEYNERADET1` |  | no |  |  | 1. konteyner adedi † |
+| `KONTEYNERADET2` |  | no |  |  | 2. konteyner adedi † |
+| `KONTEYNERADET3` |  | no |  |  | 3. konteyner adedi † |
+| `KONTEYNERADET4` |  | no |  |  | 4. konteyner adedi † |
+| `KONTEYNERADET5` |  | no |  |  | 5. konteyner adedi † |
 | `INCKEYNO` |  | no |  |  | Otomatik artan kayıt numarası |
 | `SUBE_KODU` |  | no |  |  | Şube kodu |
 | `KAYITYAPANKUL` |  | no |  |  | Kaydı oluşturan kullanıcı |
@@ -648,10 +648,10 @@ Yedek alanlar: `D_YEDEK1`, `D_YEDEK2`, `F_YEDEK1`, `F_YEDEK2`, `I_YEDEK1`, `I_YE
 | `FTIRSIP` |  | no |  |  | Belge tipi (1 satış fat., 2 alış fat., 3 satış irs., 4 alış irs., 6 müşteri sip., 7 satıcı sip.) |
 | `TARIH` |  | no |  |  | İşlem tarihi |
 | `DOVIZ_TIPI` |  | no |  |  | Döviz tipi |
-| `DOV_TUT` |  | no |  |  |  |
+| `DOV_TUT` |  | no |  |  | Döviz tutarı † |
 | `TUTAR` |  | no |  |  | Tutar |
-| `BEYAN_DOV_TUT` |  | no |  |  |  |
-| `BEYAN_TUTAR` |  | no |  |  |  |
+| `BEYAN_DOV_TUT` |  | no |  |  | Beyan döviz tutarı † |
+| `BEYAN_TUTAR` |  | no |  |  | Beyan tutarı † |
 | `INCKEYNO` |  | no |  |  | Otomatik artan kayıt numarası |
 | `SUBE_KODU` |  | no |  |  | Şube kodu |
 | `KAYITYAPANKUL` |  | no |  |  | Kaydı oluşturan kullanıcı |
@@ -671,18 +671,18 @@ Yedek alanlar: `D_YEDEK1`, `D_YEDEK2`, `F_YEDEK1`, `F_YEDEK2`, `I_YEDEK1`, `I_YE
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `DOSYANO` |  | no |  |  | Dosya numarası |
-| `GB_NUMARA` |  | no |  |  |  |
-| `MENSEI` |  | no |  |  |  |
-| `GTIP` |  | no |  |  |  |
-| `REJIMKODU` |  | no |  |  |  |
-| `KIYMETBEDELI` |  | no |  |  |  |
+| `GB_NUMARA` |  | no |  |  | Gümrük beyannamesi numarası |
+| `MENSEI` |  | no |  |  | Menşei |
+| `GTIP` |  | no |  |  | GTİP † |
+| `REJIMKODU` |  | no |  |  | Rejim kodu † |
+| `KIYMETBEDELI` |  | no |  |  | İstatistiki kıymet |
 | `TUTAR` |  | no |  |  | Tutar |
-| `NETKG` |  | no |  |  |  |
-| `BRTKG` |  | no |  |  |  |
-| `GVORAN` |  | no |  |  |  |
+| `NETKG` |  | no |  |  | Net kg |
+| `BRTKG` |  | no |  |  | Brüt kg |
+| `GVORAN` |  | no |  |  | Gümrük vergisi oranı |
 | `ACIK1` |  | no |  |  | Açıklama 1 |
 | `ACIK2` |  | no |  |  | Açıklama 2 |
-| `DIIBNO` |  | no |  |  |  |
+| `DIIBNO` |  | no |  |  | DİİB numarası |
 | `INCKEYNO` |  | no |  |  | Otomatik artan kayıt numarası |
 | `SUBE_KODU` |  | no |  |  | Şube kodu |
 | `KAYITYAPANKUL` |  | no |  |  | Kaydı oluşturan kullanıcı |
@@ -704,12 +704,12 @@ Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `S_YEDEK1`, `S_YEDEK2`, `I_YEDEK1`, `I_YE
 | `INCKEYNO` |  | no |  |  | Otomatik artan kayıt numarası |
 | `DOSYANO` |  | no |  |  | Dosya numarası |
 | `TIP` |  | no |  |  | Tip |
-| `DUZENLEYEN` |  | no |  |  |  |
-| `DEBITNOTE` |  | no |  |  |  |
+| `DUZENLEYEN` |  | no |  |  | Düzenleyen † |
+| `DEBITNOTE` |  | no |  |  | Debit/credit note numarası |
 | `DOVTIP` |  | no |  |  | Döviz tipi |
 | `TUTAR` |  | no |  |  | Tutar |
 | `DOVTUT` |  | no |  |  | Döviz tutarı |
-| `ODEMETARIH` |  | no |  |  |  |
+| `ODEMETARIH` |  | no |  |  | Ödeme tarihi † |
 | `TARIH` |  | no |  |  | İşlem tarihi |
 | `ACIKLAMA1` |  | no |  |  | Açıklama 1 |
 | `ACIKLAMA2` |  | no |  |  | Açıklama 2 |
@@ -732,16 +732,16 @@ Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `D_YEDEK1`, `D_YEDEK2`, `F_YEDEK1`, `F_YE
 |---|---|---|---|---|---|
 | `DOSYANO` |  | no |  |  | Dosya numarası |
 | `CARI_KOD` |  | no |  |  | Cari kodu |
-| `CARI_KOD2` |  | no |  |  |  |
+| `CARI_KOD2` |  | no |  |  | Teslim cari kodu |
 | `FATIRS_NO` |  | no |  |  | Belge numarası |
 | `FTIRSIP` |  | no |  |  | Belge tipi (1 satış fat., 2 alış fat., 3 satış irs., 4 alış irs., 6 müşteri sip., 7 satıcı sip.) |
 | `TARIH` |  | no |  |  | İşlem tarihi |
 | `TIP` |  | no |  |  | Tip |
-| `TESLIMSEKLI` |  | no |  |  |  |
-| `ODENDI` |  | no |  |  |  |
-| `KAPALI` |  | no |  |  |  |
-| `REF_DOSYANO` |  | no |  |  |  |
-| `BELGE_TIP` |  | no |  |  |  |
+| `TESLIMSEKLI` |  | no |  |  | Teslim şekli † |
+| `ODENDI` |  | no |  |  | Ödendi mi |
+| `KAPALI` |  | no |  |  | Kapalı mı |
+| `REF_DOSYANO` |  | no |  |  | Referans dosya numarası † |
+| `BELGE_TIP` |  | no |  |  | Belge tipi † |
 | `ACIKLAMA` |  | no |  |  | Açıklama |
 | `SUBE_KODU` |  | no |  |  | Şube kodu |
 | `KAYITYAPANKUL` |  | no |  |  | Kaydı oluşturan kullanıcı |
@@ -787,34 +787,34 @@ Yedek alanlar: `D_YEDEK1`, `D_YEDEK2`, `F_YEDEK1`, `F_YEDEK2`, `I_YEDEK1`, `I_YE
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `DOSYANO` |  | no |  |  | Dosya numarası |
-| `GB_NUMARA` |  | no |  |  |  |
-| `GUMRUK_KODU` |  | no |  |  |  |
-| `GUMRUKCU_KODU` |  | no |  |  |  |
-| `GB_TARIHI` |  | no |  |  |  |
-| `GB_INTAC_TARIHI` |  | no |  |  |  |
-| `GB_GELIS_TARIHI` |  | no |  |  |  |
-| `GB_FIILI_TARIH` |  | no |  |  |  |
-| `GB_ODEMETIP` |  | no |  |  |  |
-| `GB_KUR` |  | no |  |  |  |
+| `GB_NUMARA` |  | no |  |  | Gümrük beyannamesi numarası |
+| `GUMRUK_KODU` |  | no |  |  | Gümrük kodu |
+| `GUMRUKCU_KODU` |  | no |  |  | Gümrükçü kodu |
+| `GB_TARIHI` |  | no |  |  | Gümrük beyannamesi tarihi † |
+| `GB_INTAC_TARIHI` |  | no |  |  | Beyanname intaç tarihi |
+| `GB_GELIS_TARIHI` |  | no |  |  | Beyanname geliş tarihi |
+| `GB_FIILI_TARIH` |  | no |  |  | Beyanname fiili tarihi |
+| `GB_ODEMETIP` |  | no |  |  | Gümrük beyannamesi ödeme tipi † |
+| `GB_KUR` |  | no |  |  | Gümrük beyannamesi kuru † |
 | `ULKE_KODU` |  | no |  |  | Ülke kodu |
-| `TESLIMSEKLI` |  | no |  |  |  |
-| `RAPOR_KODU` |  | no |  |  |  |
-| `ATR_NO` |  | no |  |  |  |
-| `EUR1_NO` |  | no |  |  |  |
-| `FORM_A_NO` |  | no |  |  |  |
-| `MENSE_SERT_NO` |  | no |  |  |  |
-| `IMALATCI` |  | no |  |  |  |
-| `IHRACATCI` |  | no |  |  |  |
-| `ANTREPO_BEYANNAME_TARIH` |  | no |  |  |  |
-| `ANTREPO_BEYANNAMENO` |  | no |  |  |  |
-| `KATI_GB_NO` |  | no |  |  |  |
-| `KATI_GB_TARIH` |  | no |  |  |  |
+| `TESLIMSEKLI` |  | no |  |  | Teslim şekli † |
+| `RAPOR_KODU` |  | no |  |  | Rapor kodu |
+| `ATR_NO` |  | no |  |  | ATR belgesi numarası |
+| `EUR1_NO` |  | no |  |  | EUR.1 belgesi numarası |
+| `FORM_A_NO` |  | no |  |  | Form A numarası |
+| `MENSE_SERT_NO` |  | no |  |  | Menşe şahadetnamesi numarası |
+| `IMALATCI` |  | no |  |  | İmalatçı † |
+| `IHRACATCI` |  | no |  |  | İhracatçı † |
+| `ANTREPO_BEYANNAME_TARIH` |  | no |  |  | Antrepo beyanname tarihi † |
+| `ANTREPO_BEYANNAMENO` |  | no |  |  | Antrepo beyanname numarası † |
+| `KATI_GB_NO` |  | no |  |  | Kati beyanname numarası |
+| `KATI_GB_TARIH` |  | no |  |  | Kati beyanname tarihi |
 | `SUBE_KODU` |  | no |  |  | Şube kodu |
 | `KAYITYAPANKUL` |  | no |  |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` |  | no |  |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` |  | no |  |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` |  | no |  |  | Son düzeltme tarihi |
-| `PARCALI_DOSYANO` |  | no |  |  |  |
+| `PARCALI_DOSYANO` |  | no |  |  | Parçalı dosya numarası † |
 
 Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `S_YEDEK1`, `S_YEDEK2`, `S_YEDEK3`, `S_YEDEK4`, `I_YEDEK1`, `I_YEDEK2`, `F_YEDEK1`, `F_YEDEK2`, `D_YEDEK1`, `D_YEDEK2`
 
@@ -831,21 +831,21 @@ Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `S_YEDEK1`, `S_YEDEK2`, `S_YEDEK3`, `S_YE
 | `FATIRS_NO` |  | no |  |  | Belge numarası |
 | `FTIRSIP` |  | no |  |  | Belge tipi (1 satış fat., 2 alış fat., 3 satış irs., 4 alış irs., 6 müşteri sip., 7 satıcı sip.) |
 | `CARI_KOD` |  | no |  |  | Cari kodu |
-| `KONSIMENTONO` |  | no |  |  |  |
-| `MAL_CINSI` |  | no |  |  |  |
+| `KONSIMENTONO` |  | no |  |  | Konşimento numarası † |
+| `MAL_CINSI` |  | no |  |  | Mal cinsi † |
 | `TARIH` |  | no |  |  | İşlem tarihi |
 | `ACIKLAMA` |  | no |  |  | Açıklama |
 | `ACIKLAMA2` |  | no |  |  | Açıklama 2 |
-| `SAYFA_ASIL` |  | no |  |  |  |
-| `SAYFA_NUSA` |  | no |  |  |  |
-| `KONSIMENTOTIP` |  | no |  |  |  |
-| `SUPALAN` |  | no |  |  |  |
-| `GECICIKABUL` |  | no |  |  |  |
-| `BAYRAK` |  | no |  |  |  |
-| `SEFERNO` |  | no |  |  |  |
-| `ARAC_ISMI` |  | no |  |  |  |
-| `LINEROUT` |  | no |  |  |  |
-| `FREEOUT` |  | no |  |  |  |
+| `SAYFA_ASIL` |  | no |  |  | Asıl nüsha sayısı |
+| `SAYFA_NUSA` |  | no |  |  | Kopya sayısı |
+| `KONSIMENTOTIP` |  | no |  |  | Konşimento tipi † |
+| `SUPALAN` |  | no |  |  | Supalan mı |
+| `GECICIKABUL` |  | no |  |  | Geçici kabul mü |
+| `BAYRAK` |  | no |  |  | Bayrak † |
+| `SEFERNO` |  | no |  |  | Sefer numarası † |
+| `ARAC_ISMI` |  | no |  |  | Araç adı † |
+| `LINEROUT` |  | no |  |  | Liner out mu |
+| `FREEOUT` |  | no |  |  | Free out mu |
 | `SUBE_KODU` |  | no |  |  | Şube kodu |
 | `INCKEYNO` |  | no |  |  | Otomatik artan kayıt numarası |
 | `KAYITYAPANKUL` |  | no |  |  | Kaydı oluşturan kullanıcı |
@@ -868,47 +868,47 @@ Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `S_YEDEK1`, `S_YEDEK2`, `I_YEDEK1`, `I_YE
 | `FATIRS_NO` |  | no |  |  | Belge numarası |
 | `CARI_KOD` |  | no |  |  | Cari kodu |
 | `FTIRSIP` |  | no |  |  | Belge tipi (1 satış fat., 2 alış fat., 3 satış irs., 4 alış irs., 6 müşteri sip., 7 satıcı sip.) |
-| `ACENTA_KODU` |  | no |  |  |  |
-| `TASIYICI_KODU` |  | no |  |  |  |
-| `TEMSILCI_KODU` |  | no |  |  |  |
-| `SIGORTACI_KODU` |  | no |  |  |  |
-| `SEVK_YERI` |  | no |  |  |  |
-| `SEVK_TARIHI` |  | no |  |  |  |
-| `YUKLEME_YERI` |  | no |  |  |  |
-| `YUKLEME_TARIHI` |  | no |  |  |  |
-| `TRANSFER_YERI` |  | no |  |  |  |
-| `TRANSFER_TARIHI` |  | no |  |  |  |
-| `VARIS_TARIHI` |  | no |  |  |  |
-| `BOSLATMA_TARIHI` |  | no |  |  |  |
-| `ARAC_ISMI` |  | no |  |  |  |
-| `BAYRAK` |  | no |  |  |  |
-| `SEFERNO` |  | no |  |  |  |
-| `NAKLIYETIPI` |  | no |  |  |  |
-| `VARIS_YERI` |  | no |  |  |  |
-| `VARIS_LIMAN` |  | no |  |  |  |
+| `ACENTA_KODU` |  | no |  |  | Acente kodu |
+| `TASIYICI_KODU` |  | no |  |  | Taşıyıcı kodu |
+| `TEMSILCI_KODU` |  | no |  |  | Temsilci kodu |
+| `SIGORTACI_KODU` |  | no |  |  | Sigortacı kodu |
+| `SEVK_YERI` |  | no |  |  | Sevk yeri |
+| `SEVK_TARIHI` |  | no |  |  | Sevk tarihi † |
+| `YUKLEME_YERI` |  | no |  |  | Yükleme yeri |
+| `YUKLEME_TARIHI` |  | no |  |  | Yükleme tarihi † |
+| `TRANSFER_YERI` |  | no |  |  | Aktarma yeri |
+| `TRANSFER_TARIHI` |  | no |  |  | Transfer tarihi † |
+| `VARIS_TARIHI` |  | no |  |  | Varış tarihi † |
+| `BOSLATMA_TARIHI` |  | no |  |  | Boşaltma tarihi † |
+| `ARAC_ISMI` |  | no |  |  | Araç adı † |
+| `BAYRAK` |  | no |  |  | Bayrak † |
+| `SEFERNO` |  | no |  |  | Sefer numarası † |
+| `NAKLIYETIPI` |  | no |  |  | Nakliye tipi |
+| `VARIS_YERI` |  | no |  |  | Varış yeri |
+| `VARIS_LIMAN` |  | no |  |  | Varış limanı † |
 | `TARIH` |  | no |  |  | İşlem tarihi |
 | `DOVIZ_TIPI` |  | no |  |  | Döviz tipi |
-| `DOV_TUT` |  | no |  |  |  |
+| `DOV_TUT` |  | no |  |  | Döviz tutarı † |
 | `TUTAR` |  | no |  |  | Tutar |
-| `BEYAN_DOVIZ_TIPI` |  | no |  |  |  |
-| `BEYAN_DOV_TUT` |  | no |  |  |  |
-| `BEYAN_TUTAR` |  | no |  |  |  |
-| `GOZLEMCI_KODU` |  | no |  |  |  |
-| `GOZLEMNO` |  | no |  |  |  |
-| `GUMRUK_KODU` |  | no |  |  |  |
+| `BEYAN_DOVIZ_TIPI` |  | no |  |  | Beyan döviz tipi † |
+| `BEYAN_DOV_TUT` |  | no |  |  | Beyan döviz tutarı † |
+| `BEYAN_TUTAR` |  | no |  |  | Beyan tutarı † |
+| `GOZLEMCI_KODU` |  | no |  |  | Gözlemci kodu |
+| `GOZLEMNO` |  | no |  |  | Gözlem numarası |
+| `GUMRUK_KODU` |  | no |  |  | Gümrük kodu |
 | `ACIKLAMA` |  | no |  |  | Açıklama |
-| `GOZETIMMIK` |  | no |  |  |  |
-| `GUMRUKMIK` |  | no |  |  |  |
-| `GOZETIMFARK` |  | no |  |  |  |
-| `LINEROUT` |  | no |  |  |  |
-| `FREEOUT` |  | no |  |  |  |
-| `GOZETIMACIK` |  | no |  |  |  |
-| `ICNAKLIYE_ACENTA` |  | no |  |  |  |
-| `ICNAKLIYE_TUTAR` |  | no |  |  |  |
-| `ICNAKLIYE_TIRADET` |  | no |  |  |  |
-| `ICNAKLIYE_KAMYONADET` |  | no |  |  |  |
-| `TAHMINI_VARISTARIH` |  | no |  |  |  |
-| `GOZETIMBIRIM` |  | no |  |  |  |
+| `GOZETIMMIK` |  | no |  |  | Gözetim miktarı † |
+| `GUMRUKMIK` |  | no |  |  | Gümrük miktarı † |
+| `GOZETIMFARK` |  | no |  |  | Gözetim farkı † |
+| `LINEROUT` |  | no |  |  | Liner out mu |
+| `FREEOUT` |  | no |  |  | Free out mu |
+| `GOZETIMACIK` |  | no |  |  | Gözetim açıklaması † |
+| `ICNAKLIYE_ACENTA` |  | no |  |  | Dahili nakliye acentesi |
+| `ICNAKLIYE_TUTAR` |  | no |  |  | Dahili nakliye tutarı |
+| `ICNAKLIYE_TIRADET` |  | no |  |  | Dahili nakliye tır adedi |
+| `ICNAKLIYE_KAMYONADET` |  | no |  |  | Dahili nakliye kamyon adedi |
+| `TAHMINI_VARISTARIH` |  | no |  |  | Tahmini varış tarihi † |
+| `GOZETIMBIRIM` |  | no |  |  | Gözetim birimi † |
 | `SUBE_KODU` |  | no |  |  | Şube kodu |
 | `INCKEYNO` |  | no |  |  | Otomatik artan kayıt numarası |
 | `KAYITTARIHI` |  | no |  |  | Kaydın oluşturulma tarihi |
@@ -928,12 +928,12 @@ Yedek alanlar: `D_YEDEK1`, `D_YEDEK2`, `F_YEDEK1`, `F_YEDEK2`, `I_YEDEK1`, `I_YE
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `INCKEYNO` |  | no |  |  | Otomatik artan kayıt numarası |
-| `KONSIMENTONO` |  | no |  |  |  |
-| `ADET` |  | no |  |  |  |
+| `KONSIMENTONO` |  | no |  |  | Konşimento numarası † |
+| `ADET` |  | no |  |  | Adet † |
 | `TIP` |  | no |  |  | Tip |
-| `PLAKA1` |  | no |  |  |  |
-| `PLAKA2` |  | no |  |  |  |
-| `KONTROLNO` |  | no |  |  |  |
+| `PLAKA1` |  | no |  |  | 1. plaka † |
+| `PLAKA2` |  | no |  |  | 2. plaka † |
+| `KONTROLNO` |  | no |  |  | Konteyner numarası |
 | `ACIK1` |  | no |  |  | Açıklama 1 |
 | `ACIK2` |  | no |  |  | Açıklama 2 |
 | `SUBE_KODU` |  | no |  |  | Şube kodu |
@@ -955,29 +955,29 @@ Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `S_YEDEK1`, `S_YEDEK2`, `I_YEDEK1`, `I_YE
 |---|---|---|---|---|---|
 | `INCKEYNO` |  | no |  |  | Otomatik artan kayıt numarası |
 | `DOSYANO` |  | no |  |  | Dosya numarası |
-| `ODEMETIP` |  | no |  |  |  |
-| `ODEME_ACIKLAMA` |  | no |  |  |  |
-| `ODEME_TARIH` |  | no |  |  |  |
-| `TRASFER_TARIH` |  | no |  |  |  |
+| `ODEMETIP` |  | no |  |  | Ödeme tipi † |
+| `ODEME_ACIKLAMA` |  | no |  |  | Ödeme açıklaması † |
+| `ODEME_TARIH` |  | no |  |  | Ödeme tarihi † |
+| `TRASFER_TARIH` |  | no |  |  | Transfer tarihi † |
 | `DOVTIP` |  | no |  |  | Döviz tipi |
 | `TUTAR` |  | no |  |  | Tutar |
-| `MUH_BANKA` |  | no |  |  |  |
-| `BANKA_KODU` |  | no |  |  |  |
+| `MUH_BANKA` |  | no |  |  | Muhabir banka |
+| `BANKA_KODU` |  | no |  |  | Banka hesap kodu |
 | `HESAP_KODU` |  | no |  |  | Muhasebe hesap kodu |
-| `REFERANS_NO` |  | no |  |  |  |
-| `AKREDETIF_NO` |  | no |  |  |  |
-| `ACILIS_TUTAR` |  | no |  |  |  |
-| `AMIR_BANKA` |  | no |  |  |  |
-| `TEYIT_BANKA` |  | no |  |  |  |
-| `ISKONTO_BANKA` |  | no |  |  |  |
-| `BAS_TARIH` |  | no |  |  |  |
-| `BIT_TARIH` |  | no |  |  |  |
-| `SONYUKLEMETARIH` |  | no |  |  |  |
-| `TEYITLI` |  | no |  |  |  |
-| `KIRDIRMALI` |  | no |  |  |  |
+| `REFERANS_NO` |  | no |  |  | Referans numarası † |
+| `AKREDETIF_NO` |  | no |  |  | Akreditif numarası † |
+| `ACILIS_TUTAR` |  | no |  |  | Açılış tutarı † |
+| `AMIR_BANKA` |  | no |  |  | Amir bankası † |
+| `TEYIT_BANKA` |  | no |  |  | Teyit bankası † |
+| `ISKONTO_BANKA` |  | no |  |  | İskonto bankası † |
+| `BAS_TARIH` |  | no |  |  | Başlangıç tarihi † |
+| `BIT_TARIH` |  | no |  |  | Bitiş tarihi † |
+| `SONYUKLEMETARIH` |  | no |  |  | Son yükleme tarihi † |
+| `TEYITLI` |  | no |  |  | Teyitli mi † |
+| `KIRDIRMALI` |  | no |  |  | Kırdırmalı mı |
 | `ACIKLAMA1` |  | no |  |  | Açıklama 1 |
 | `ACIKLAMA2` |  | no |  |  | Açıklama 2 |
-| `ACIKLAMA3` |  | no |  |  |  |
+| `ACIKLAMA3` |  | no |  |  | Açıklama 3 |
 | `SUBE_KODU` |  | no |  |  | Şube kodu |
 | `KAYITYAPANKUL` |  | no |  |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` |  | no |  |  | Kaydın oluşturulma tarihi |
@@ -1002,71 +1002,71 @@ Proforma fatura başlıkları
 | `TARIH` |  | no |  |  | İşlem tarihi |
 | `TIPI` |  | no |  |  | Tip |
 | `BRUTTUTAR` |  | no |  |  | Brüt tutar |
-| `SAT_ISKT` |  | no |  |  |  |
-| `MFAZ_ISKT` |  | no |  |  |  |
-| `GEN_ISK1T` |  | no |  |  |  |
-| `GEN_ISK2T` |  | no |  |  |  |
-| `GEN_ISK3T` |  | no |  |  |  |
-| `GEN_ISK1O` |  | no |  |  |  |
-| `GEN_ISK2O` |  | no |  |  |  |
-| `GEN_ISK3O` |  | no |  |  |  |
+| `SAT_ISKT` |  | no |  |  | Satır iskontoları toplamı |
+| `MFAZ_ISKT` |  | no |  |  | Mal fazlası iskontosu |
+| `GEN_ISK1T` |  | no |  |  | 1. genel iskonto tutarı |
+| `GEN_ISK2T` |  | no |  |  | 2. genel iskonto tutarı |
+| `GEN_ISK3T` |  | no |  |  | 3. genel iskonto tutarı |
+| `GEN_ISK1O` |  | no |  |  | 1. genel iskonto oranı |
+| `GEN_ISK2O` |  | no |  |  | 2. genel iskonto oranı |
+| `GEN_ISK3O` |  | no |  |  | 3. genel iskonto oranı |
 | `KDV` |  | no |  |  | KDV |
-| `FAT_ALTM1` |  | no |  |  |  |
-| `FAT_ALTM2` |  | no |  |  |  |
+| `FAT_ALTM1` |  | no |  |  | Ek maliyet 1 |
+| `FAT_ALTM2` |  | no |  |  | Ek maliyet 2 |
 | `ACIKLAMA` |  | no |  |  | Açıklama |
-| `KOD1` |  | no |  |  |  |
-| `KOD2` |  | no |  |  |  |
+| `KOD1` |  | no |  |  | Kod 1 |
+| `KOD2` |  | no |  |  | Kod 2 |
 | `ODEMEGUNU` |  | no |  |  | Ödeme günü |
 | `ODEMETARIHI` |  | no |  |  | Ödeme tarihi |
 | `KDV_DAHILMI` |  | no |  |  | KDV dahil mi |
-| `FATKALEM_ADEDI` |  | no |  |  |  |
-| `SIPARIS_TEST` |  | no |  |  |  |
-| `TOPLAM_MIK` |  | no |  |  |  |
-| `TOPDEPO` |  | no |  |  |  |
-| `CARI_KOD2` |  | no |  |  |  |
+| `FATKALEM_ADEDI` |  | no |  |  | Kalem sayısı |
+| `SIPARIS_TEST` |  | no |  |  | Bağlı sipariş/teslim tarihi |
+| `TOPLAM_MIK` |  | no |  |  | Toplam ağırlık/miktar |
+| `TOPDEPO` |  | no |  |  | Toplu depo kodu |
+| `CARI_KOD2` |  | no |  |  | Teslim cari kodu |
 | `UPDATE_KODU` |  | no |  |  | Güncelleme kodu |
 | `SIRANO` |  | no |  |  | Sıra numarası |
-| `KDV_DAHIL_BRUT_TOP` |  | no |  |  |  |
-| `KDV_TENZIL` |  | no |  |  |  |
-| `MALFAZLASIKDVSI` |  | no |  |  |  |
+| `KDV_DAHIL_BRUT_TOP` |  | no |  |  | KDV dahil brüt toplam (sipariş başlığında kullanılmaz) |
+| `KDV_TENZIL` |  | no |  |  | KDV tenzili (ecza deposu) |
+| `MALFAZLASIKDVSI` |  | no |  |  | Mal fazlası KDV'si (ecza deposu) |
 | `GENELTOPLAM` |  | no |  |  | Belge genel toplamı |
-| `YUVARLAMA` |  | no |  |  |  |
-| `SATIS_KOND` |  | no |  |  |  |
-| `PLA_KODU` |  | no |  |  |  |
+| `YUVARLAMA` |  | no |  |  | Yuvarlama tutarı |
+| `SATIS_KOND` |  | no |  |  | Satış kondisyonu |
+| `PLA_KODU` |  | no |  |  | Plasiyer kodu |
 | `DOVIZTIP` |  | no |  |  | Döviz tipi |
 | `DOVIZTUT` |  | no |  |  | Döviz tutarı |
-| `KS_KODU` |  | no |  |  |  |
-| `BAG_TUTAR` |  | no |  |  |  |
-| `HIZMET_FAT` |  | no |  |  |  |
-| `VADEBAZT` |  | no |  |  |  |
-| `KAPATILMIS` |  | no |  |  |  |
-| `AMBAR_KBLNO` |  | no |  |  |  |
+| `KS_KODU` |  | no |  |  | Kasa kodu |
+| `BAG_TUTAR` |  | no |  |  | Cari bağlantı bilgisi |
+| `HIZMET_FAT` |  | no |  |  | Hizmet faturası mı (E/H) |
+| `VADEBAZT` |  | no |  |  | Vade baz tarihi |
+| `KAPATILMIS` |  | no |  |  | Kapatıldı mı |
+| `AMBAR_KBLNO` |  | no |  |  | Ambar kabul / talep-teklif numarası |
 | `PROJE_KODU` |  | no |  |  | Proje kodu |
 | `KOSULKODU` |  | no |  |  | Koşul kodu |
 | `FIYATTARIHI` |  | no |  |  | Fiyatın geçerlilik tarihi |
 | `KOSULTARIHI` |  | no |  |  | Koşulun geçerlilik tarihi |
-| `GENISK1TIP` |  | no |  |  |  |
-| `GENISK2TIP` |  | no |  |  |  |
-| `GENISK3TIP` |  | no |  |  |  |
-| `EXPORTTYPE` |  | no |  |  |  |
-| `EXGUMRUKNO` |  | no |  |  |  |
-| `EXGUMTARIH` |  | no |  |  |  |
-| `EXFIILITARIH` |  | no |  |  |  |
-| `EXPORTREFNO` |  | no |  |  |  |
+| `GENISK1TIP` |  | no |  |  | 1. genel iskonto tipi |
+| `GENISK2TIP` |  | no |  |  | 2. genel iskonto tipi |
+| `GENISK3TIP` |  | no |  |  | 3. genel iskonto tipi |
+| `EXPORTTYPE` |  | no |  |  | İhracat tipi |
+| `EXGUMRUKNO` |  | no |  |  | İhracat gümrük numarası |
+| `EXGUMTARIH` |  | no |  |  | İhracat gümrük tarihi |
+| `EXFIILITARIH` |  | no |  |  | Fiili ihracat tarihi |
+| `EXPORTREFNO` |  | no |  |  | İhracat referans numarası |
 | `KAYITYAPANKUL` |  | no |  |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` |  | no |  |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` |  | no |  |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` |  | no |  |  | Son düzeltme tarihi |
-| `GELSUBE_KODU` |  | no |  |  |  |
-| `GITSUBE_KODU` |  | no |  |  |  |
+| `GELSUBE_KODU` |  | no |  |  | Geldiği şube kodu |
+| `GITSUBE_KODU` |  | no |  |  | Gittiği şube kodu |
 | `ONAYTIPI` |  | no |  |  | Onay durumu |
 | `ONAYNUM` |  | no |  |  | Onay numarası |
 | `ISLETME_KODU` |  | no |  |  | İşletme kodu |
-| `ODEKOD` |  | no |  |  |  |
-| `BRMALIYET` |  | no |  |  |  |
-| `KOSVADEGUNU` |  | no |  |  |  |
+| `ODEKOD` |  | no |  |  | Ödeme planı kodu |
+| `BRMALIYET` |  | no |  |  | Birim maliyet |
+| `KOSVADEGUNU` |  | no |  |  | Koşul vade günü |
 | `YAPKOD` |  | no |  |  | Esnek yapılandırma kodu |
-| `GIB_FATIRS_NO` |  | no |  |  |  |
+| `GIB_FATIRS_NO` |  | no |  |  | e-Belge numarası (sipariş başlığında kullanılmaz) |
 
 Yedek alanlar: `YEDEK22`, `YEDEK`, `YEDEK2`, `S_YEDEK1`, `S_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `F_YEDEK5`, `C_YEDEK6`, `B_YEDEK7`, `I_YEDEK8`, `L_YEDEK9`, `D_YEDEK10`
 
@@ -1083,78 +1083,78 @@ Proforma fatura kalemleri
 | `FISNO` |  | no |  |  | Fiş / belge numarası |
 | `STHAR_GCMIK` |  | no |  |  | Hareket miktarı |
 | `STHAR_GCMIK2` |  | no |  |  | 2. miktar |
-| `CEVRIM` |  | no |  |  |  |
+| `CEVRIM` |  | no |  |  | Birim çevrim değeri |
 | `STHAR_GCKOD` |  | no |  |  | Yön (G giriş, C çıkış) |
 | `STHAR_TARIH` |  | no |  |  | Hareket tarihi |
 | `STHAR_NF` |  | no |  |  | Net birim fiyat |
 | `STHAR_BF` |  | no |  |  | Brüt birim fiyat |
-| `STHAR_IAF` |  | no |  |  |  |
+| `STHAR_IAF` |  | no |  |  | İade fiyatı |
 | `STHAR_KDV` |  | no |  |  | KDV oranı |
 | `DEPO_KODU` |  | no |  |  | Depo kodu |
 | `STHAR_ACIKLAMA` |  | no |  |  | Açıklama |
-| `STHAR_SATISK` |  | no |  |  |  |
-| `STHAR_MALFISK` |  | no |  |  |  |
+| `STHAR_SATISK` |  | no |  |  | 1. satır iskontosu |
+| `STHAR_MALFISK` |  | no |  |  | Mal fazlası iskontosu |
 | `STHAR_FTIRSIP` |  | no |  |  | Belge tipi (FTIRSIP ile aynı kodlar) |
-| `STHAR_SATISK2` |  | no |  |  |  |
-| `LISTE_FIAT` |  | no |  |  |  |
+| `STHAR_SATISK2` |  | no |  |  | 2. satır iskontosu |
+| `LISTE_FIAT` |  | no |  |  | Kullanılan liste fiyatı |
 | `STHAR_HTUR` |  | no |  |  | Hareket türü |
-| `STHAR_DOVTIP` |  | no |  |  |  |
-| `PROMASYON_KODU` |  | no |  |  |  |
-| `STHAR_DOVFIAT` |  | no |  |  |  |
-| `STHAR_ODEGUN` |  | no |  |  |  |
-| `STRA_SATISK3` |  | no |  |  |  |
-| `STRA_SATISK4` |  | no |  |  |  |
-| `STRA_SATISK5` |  | no |  |  |  |
-| `STRA_SATISK6` |  | no |  |  |  |
-| `STHAR_BGTIP` |  | no |  |  |  |
-| `STHAR_KOD1` |  | no |  |  |  |
-| `STHAR_KOD2` |  | no |  |  |  |
+| `STHAR_DOVTIP` |  | no |  |  | Döviz tipi |
+| `PROMASYON_KODU` |  | no |  |  | Promosyon kodu |
+| `STHAR_DOVFIAT` |  | no |  |  | Döviz fiyatı |
+| `STHAR_ODEGUN` |  | no |  |  | Ödeme günü |
+| `STRA_SATISK3` |  | no |  |  | 3. satır iskontosu |
+| `STRA_SATISK4` |  | no |  |  | 4. satır iskontosu |
+| `STRA_SATISK5` |  | no |  |  | 5. satır iskontosu |
+| `STRA_SATISK6` |  | no |  |  | 6. satır iskontosu |
+| `STHAR_BGTIP` |  | no |  |  | Kaynak belge (F fatura, I irsaliye) |
+| `STHAR_KOD1` |  | no |  |  | Özel kod 1 |
+| `STHAR_KOD2` |  | no |  |  | Özel kod 2 |
 | `STHAR_SIPNUM` |  | no |  |  | Bağlı sipariş numarası |
 | `STHAR_CARIKOD` |  | no |  |  | Cari kodu |
-| `STHAR_SIP_TURU` |  | no |  |  |  |
+| `STHAR_SIP_TURU` |  | no |  |  | Bağlı sipariş türü |
 | `PLASIYER_KODU` |  | no |  |  | Plasiyer kodu |
-| `EKALAN_NEDEN` |  | no |  |  |  |
-| `EKALAN` |  | no |  |  |  |
-| `EKALAN1` |  | no |  |  |  |
-| `REDMIK` |  | no |  |  |  |
-| `REDNEDEN` |  | no |  |  |  |
+| `EKALAN_NEDEN` |  | no |  |  | Ek alan nedeni |
+| `EKALAN` |  | no |  |  | Ek alan |
+| `EKALAN1` |  | no |  |  | Ek alan |
+| `REDMIK` |  | no |  |  | Ret miktarı / ÖTV bilgisi |
+| `REDNEDEN` |  | no |  |  | Ret nedeni |
 | `SIRA` |  | no |  |  | Sıra numarası |
-| `STRA_SIPKONT` |  | no |  |  |  |
-| `AMBAR_KABULNO` |  | no |  |  |  |
-| `FIRMA_DOVTIP` |  | no |  |  |  |
-| `FIRMA_DOVTUT` |  | no |  |  |  |
-| `FIRMA_DOVMAL` |  | no |  |  |  |
+| `STRA_SIPKONT` |  | no |  |  | Siparişteki satır numarası |
+| `AMBAR_KABULNO` |  | no |  |  | Ambar kabul / talep-teklif numarası |
+| `FIRMA_DOVTIP` |  | no |  |  | Firma döviz tipi |
+| `FIRMA_DOVTUT` |  | no |  |  | Siparişte teslim edilen miktar |
+| `FIRMA_DOVMAL` |  | no |  |  | Firma döviz maliyeti |
 | `UPDATE_KODU` |  | no |  |  | Güncelleme kodu |
 | `IRSALIYE_NO` |  | no |  |  | İrsaliye numarası |
 | `IRSALIYE_TARIH` |  | no |  |  | İrsaliye tarihi |
 | `KOSULKODU` |  | no |  |  | Koşul kodu |
-| `ECZA_FAT_TIP` |  | no |  |  |  |
-| `STHAR_TESTAR` |  | no |  |  |  |
+| `ECZA_FAT_TIP` |  | no |  |  | Fatura tipi (ecza deposu) |
+| `STHAR_TESTAR` |  | no |  |  | Teslim tarihi |
 | `OLCUBR` |  | no |  |  | Ölçü birimi |
 | `INCKEYNO` |  | no |  |  | Otomatik artan kayıt numarası |
 | `VADE_TARIHI` |  | no |  |  | Vade tarihi |
-| `LISTE_NO` |  | no |  |  |  |
-| `BAGLANTI_NO` |  | no |  |  |  |
+| `LISTE_NO` |  | no |  |  | Fiyat listesi numarası |
+| `BAGLANTI_NO` |  | no |  |  | Cari bağlantı numarası |
 | `SUBE_KODU` |  | no |  |  | Şube kodu |
 | `MUH_KODU` |  | no |  |  | Muhasebe hesap kodu |
 | `PROJE_KODU` |  | no |  |  | Proje kodu |
 | `FIYATTARIHI` |  | no |  |  | Fiyatın geçerlilik tarihi |
 | `KOSULTARIHI` |  | no |  |  | Koşulun geçerlilik tarihi |
-| `SATISK1TIP` |  | no |  |  |  |
-| `SATISK2TIP` |  | no |  |  |  |
-| `SATISK3TIP` |  | no |  |  |  |
-| `SATISK4TIP` |  | no |  |  |  |
-| `SATISK5TIP` |  | no |  |  |  |
-| `SATISK6TIP` |  | no |  |  |  |
-| `EXPORTTYPE` |  | no |  |  |  |
-| `EXPORTMIK` |  | no |  |  |  |
+| `SATISK1TIP` |  | no |  |  | 1. satır iskontosu tipi |
+| `SATISK2TIP` |  | no |  |  | 2. satır iskontosu tipi |
+| `SATISK3TIP` |  | no |  |  | 3. satır iskontosu tipi |
+| `SATISK4TIP` |  | no |  |  | 4. satır iskontosu tipi |
+| `SATISK5TIP` |  | no |  |  | 5. satır iskontosu tipi |
+| `SATISK6TIP` |  | no |  |  | 6. satır iskontosu tipi |
+| `EXPORTTYPE` |  | no |  |  | İhracat tipi |
+| `EXPORTMIK` |  | no |  |  | İhracat miktarı |
 | `ONAYTIPI` |  | no |  |  | Onay durumu |
 | `ONAYNUM` |  | no |  |  | Onay numarası |
-| `KKMALF` |  | no |  |  |  |
-| `STRA_IRSKONT` |  | no |  |  |  |
+| `KKMALF` |  | no |  |  | Kalite kontrol mal fazlası |
+| `STRA_IRSKONT` |  | no |  |  | İrsaliyedeki satır numarası |
 | `YAPKOD` |  | no |  |  | Esnek yapılandırma kodu |
 | `MAMYAPKOD` |  | no |  |  | Mamulün yapılandırma kodu |
-| `OTVFIYAT` |  | no |  |  |  |
+| `OTVFIYAT` |  | no |  |  | ÖTV fiyatı |
 
 Yedek alanlar: `S_YEDEK1`, `S_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `F_YEDEK5`, `C_YEDEK6`, `B_YEDEK7`, `I_YEDEK8`, `L_YEDEK9`, `D_YEDEK10`
 
@@ -1168,33 +1168,33 @@ Yedek alanlar: `S_YEDEK1`, `S_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `F_YEDEK5`, `C_YE
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `DOSYANO` |  | no |  |  | Dosya numarası |
-| `CEKILISTNO` |  | no |  |  |  |
+| `CEKILISTNO` |  | no |  |  | Çeki listesi numarası |
 | `FATIRS_NO` |  | no |  |  | Belge numarası |
 | `FTIRSIP` |  | no |  |  | Belge tipi (1 satış fat., 2 alış fat., 3 satış irs., 4 alış irs., 6 müşteri sip., 7 satıcı sip.) |
 | `CARI_KOD` |  | no |  |  | Cari kodu |
-| `IRSALIYENO` |  | no |  |  |  |
+| `IRSALIYENO` |  | no |  |  | İrsaliye numarası |
 | `STOK_KODU` |  | no |  |  | Stok kodu |
 | `SIRA` |  | no |  |  | Sıra numarası |
-| `GTIP` |  | no |  |  |  |
-| `ADET` |  | no |  |  |  |
-| `BRT_AGIRLIK` |  | no |  |  |  |
-| `NET_AGIRLIK` |  | no |  |  |  |
-| `PAKET_KODU` |  | no |  |  |  |
-| `PAKET_NO` |  | no |  |  |  |
-| `KONTEYNER_KODU` |  | no |  |  |  |
-| `KONTEYNER_NO` |  | no |  |  |  |
-| `PAKET_AGIRLIK` |  | no |  |  |  |
-| `MIKTAR2` |  | no |  |  |  |
-| `MUHURNO` |  | no |  |  |  |
-| `SEVKNO` |  | no |  |  |  |
+| `GTIP` |  | no |  |  | GTİP † |
+| `ADET` |  | no |  |  | Adet † |
+| `BRT_AGIRLIK` |  | no |  |  | Brüt ağırlık |
+| `NET_AGIRLIK` |  | no |  |  | Net ağırlık † |
+| `PAKET_KODU` |  | no |  |  | Paket kodu † |
+| `PAKET_NO` |  | no |  |  | Paket numarası † |
+| `KONTEYNER_KODU` |  | no |  |  | Konteyner kodu † |
+| `KONTEYNER_NO` |  | no |  |  | Konteyner numarası † |
+| `PAKET_AGIRLIK` |  | no |  |  | Paket ağırlığı † |
+| `MIKTAR2` |  | no |  |  | 2. miktar sınırı |
+| `MUHURNO` |  | no |  |  | Mühür numarası † |
+| `SEVKNO` |  | no |  |  | Sevk numarası † |
 | `INCKEYNO` |  | no |  |  | Otomatik artan kayıt numarası |
 | `SUBE_KODU` |  | no |  |  | Şube kodu |
 | `KAYITYAPANKUL` |  | no |  |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` |  | no |  |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` |  | no |  |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` |  | no |  |  | Son düzeltme tarihi |
-| `BRT_AGIRLIK2` |  | no |  |  |  |
-| `NET_AGIRLIK2` |  | no |  |  |  |
+| `BRT_AGIRLIK2` |  | no |  |  | 2. brüt ağırlık |
+| `NET_AGIRLIK2` |  | no |  |  | 2. net ağırlık † |
 
 Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `D_YEDEK1`, `D_YEDEK2`, `F_YEDEK1`, `F_YEDEK2`, `I_YEDEK1`, `I_YEDEK2`, `S_YEDEK1`, `S_YEDEK2`
 
@@ -1213,9 +1213,9 @@ Belge üst döviz bilgileri
 | `FATIRS_NO` |  | no |  |  | Belge numarası |
 | `CARI_KODU` |  | no |  |  | Cari kodu |
 | `DOVIZTIP` |  | no |  |  | Döviz tipi |
-| `GEN_ISK1T` |  | no |  |  |  |
-| `GEN_ISK2T` |  | no |  |  |  |
-| `GEN_ISK3T` |  | no |  |  |  |
+| `GEN_ISK1T` |  | no |  |  | 1. genel iskonto tutarı |
+| `GEN_ISK2T` |  | no |  |  | 2. genel iskonto tutarı |
+| `GEN_ISK3T` |  | no |  |  | 3. genel iskonto tutarı |
 | `BRUTTUTAR` |  | no |  |  | Brüt tutar |
 | `GENELTOPLAM` |  | no |  |  | Belge genel toplamı |
 

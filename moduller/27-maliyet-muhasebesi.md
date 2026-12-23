@@ -24,44 +24,44 @@ Mamul ana grupları
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
-| `ANAKOD` | varchar | 15 | hayır | PK |  |
-| `ANAISMI` | varchar | 50 | evet |  |  |
-| `REFKOD` | TDBREFKOD | 15 | evet |  |  |
-| `ISCI1KOD` | TDBMUHKOD | 35 | evet |  |  |
-| `ISCI2KOD` | TDBMUHKOD | 35 | evet |  |  |
-| `ENERJI1KOD` | TDBMUHKOD | 35 | evet |  |  |
-| `ENERJI2KOD` | TDBMUHKOD | 35 | evet |  |  |
-| `AMORTISMAN1KOD` | TDBMUHKOD | 35 | evet |  |  |
-| `AMORTISMAN2KOD` | TDBMUHKOD | 35 | evet |  |  |
-| `YARDSER1KOD` | TDBMUHKOD | 35 | evet |  |  |
-| `YARDSER2KOD` | TDBMUHKOD | 35 | evet |  |  |
-| `YEDPARCA1KOD` | TDBMUHKOD | 35 | evet |  |  |
-| `YEDPARCA2KOD` | TDBMUHKOD | 35 | evet |  |  |
-| `MALGIDER1_1KOD` | TDBMUHKOD | 35 | evet |  |  |
-| `MALGIDER1_2KOD` | TDBMUHKOD | 35 | evet |  |  |
-| `MALGIDER2_1KOD` | TDBMUHKOD | 35 | evet |  |  |
-| `MALGIDER2_2KOD` | TDBMUHKOD | 35 | evet |  |  |
-| `MALGIDER3_1KOD` | TDBMUHKOD | 35 | evet |  |  |
-| `MALGIDER3_2KOD` | TDBMUHKOD | 35 | evet |  |  |
-| `MALGIDER4_1KOD` | TDBMUHKOD | 35 | evet |  |  |
-| `MALGIDER4_2KOD` | TDBMUHKOD | 35 | evet |  |  |
-| `MALGIDER5_1KOD` | TDBMUHKOD | 35 | evet |  |  |
-| `MALGIDER5_2KOD` | TDBMUHKOD | 35 | evet |  |  |
-| `HAMMAD_SARF_ANAGR` | char | 1 | evet |  |  |
-| `HAMMADDEDAGITANAH` | char | 1 | evet |  |  |
-| `AMB_SARF_ANAGR` | char | 1 | evet |  |  |
-| `AMBDAGITANAH` | char | 1 | evet |  |  |
-| `ISCIDAGITANAH` | char | 1 | evet |  |  |
-| `AMORTDAGITANAH` | char | 1 | evet |  |  |
-| `ENERDAGITANAH` | char | 1 | evet |  |  |
-| `YARDSERDAGITANAH` | char | 1 | evet |  |  |
-| `YEDPARDAGITANAH` | char | 1 | evet |  |  |
-| `MALGIDER1_DAGITANAH` | char | 1 | evet |  |  |
-| `MALGIDER2_DAGITANAH` | char | 1 | evet |  |  |
-| `MALGIDER3_DAGITANAH` | char | 1 | evet |  |  |
-| `MALGIDER4_DAGITANAH` | char | 1 | evet |  |  |
-| `MALGIDER5_DAGITANAH` | char | 1 | evet |  |  |
-| `STANDART_MALIYET` | TDBFLOAT | 13 | evet |  |  |
+| `ANAKOD` | varchar | 15 | hayır | PK | Ana grup kodu |
+| `ANAISMI` | varchar | 50 | evet |  | Ana grup adı |
+| `REFKOD` | TDBREFKOD | 15 | evet |  | Belgede referans kodu sorulsun |
+| `ISCI1KOD` | TDBMUHKOD | 35 | evet |  | 1. i̇şçilik kodu † |
+| `ISCI2KOD` | TDBMUHKOD | 35 | evet |  | 2. i̇şçilik kodu † |
+| `ENERJI1KOD` | TDBMUHKOD | 35 | evet |  | 1. enerji kodu † |
+| `ENERJI2KOD` | TDBMUHKOD | 35 | evet |  | 2. enerji kodu † |
+| `AMORTISMAN1KOD` | TDBMUHKOD | 35 | evet |  | 1. amortisman kodu † |
+| `AMORTISMAN2KOD` | TDBMUHKOD | 35 | evet |  | 2. amortisman kodu † |
+| `YARDSER1KOD` | TDBMUHKOD | 35 | evet |  | 1. yardımcı servis kodu † |
+| `YARDSER2KOD` | TDBMUHKOD | 35 | evet |  | 2. yardımcı servis kodu † |
+| `YEDPARCA1KOD` | TDBMUHKOD | 35 | evet |  | 1. yedek parça kodu † |
+| `YEDPARCA2KOD` | TDBMUHKOD | 35 | evet |  | 2. yedek parça kodu † |
+| `MALGIDER1_1KOD` | TDBMUHKOD | 35 | evet |  | 1. maliyet gideri kodu † |
+| `MALGIDER1_2KOD` | TDBMUHKOD | 35 | evet |  | 2. maliyet gideri kodu † |
+| `MALGIDER2_1KOD` | TDBMUHKOD | 35 | evet |  | 1. maliyet gideri kodu † |
+| `MALGIDER2_2KOD` | TDBMUHKOD | 35 | evet |  | 2. maliyet gideri kodu † |
+| `MALGIDER3_1KOD` | TDBMUHKOD | 35 | evet |  | 1. maliyet gideri kodu † |
+| `MALGIDER3_2KOD` | TDBMUHKOD | 35 | evet |  | 2. maliyet gideri kodu † |
+| `MALGIDER4_1KOD` | TDBMUHKOD | 35 | evet |  | 1. maliyet gideri kodu † |
+| `MALGIDER4_2KOD` | TDBMUHKOD | 35 | evet |  | 2. maliyet gideri kodu † |
+| `MALGIDER5_1KOD` | TDBMUHKOD | 35 | evet |  | 1. maliyet gideri kodu † |
+| `MALGIDER5_2KOD` | TDBMUHKOD | 35 | evet |  | 2. maliyet gideri kodu † |
+| `HAMMAD_SARF_ANAGR` | char | 1 | evet |  | Hammadde sarf ana grup bazında † |
+| `HAMMADDEDAGITANAH` | char | 1 | evet |  | Hammadde dağıtım anahtarı † |
+| `AMB_SARF_ANAGR` | char | 1 | evet |  | Kullanılmıyor |
+| `AMBDAGITANAH` | char | 1 | evet |  | Ambalaj dağıtım anahtarı † |
+| `ISCIDAGITANAH` | char | 1 | evet |  | İşçilik dağıtım anahtarı † |
+| `AMORTDAGITANAH` | char | 1 | evet |  | Amortisman dağıtım anahtarı † |
+| `ENERDAGITANAH` | char | 1 | evet |  | Enerji dağıtım anahtarı † |
+| `YARDSERDAGITANAH` | char | 1 | evet |  | Yardımcı servis dağıtım anahtarı † |
+| `YEDPARDAGITANAH` | char | 1 | evet |  | Yedek parça dağıtım anahtarı † |
+| `MALGIDER1_DAGITANAH` | char | 1 | evet |  | 1. maliyet gideri dağıtım anahtarı † |
+| `MALGIDER2_DAGITANAH` | char | 1 | evet |  | 2. maliyet gideri dağıtım anahtarı † |
+| `MALGIDER3_DAGITANAH` | char | 1 | evet |  | 3. maliyet gideri dağıtım anahtarı † |
+| `MALGIDER4_DAGITANAH` | char | 1 | evet |  | 4. maliyet gideri dağıtım anahtarı † |
+| `MALGIDER5_DAGITANAH` | char | 1 | evet |  | 5. maliyet gideri dağıtım anahtarı † |
+| `STANDART_MALIYET` | TDBFLOAT | 13 | evet |  | Standart maliyet kullanılsın |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -82,10 +82,10 @@ Maliyet işlem sırası
 |---|---|---|---|---|---|
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
 | `SIRANO` | TDBSMALLINT | 2 | hayır | PK | Sıra numarası |
-| `ANAKOD` | varchar | 15 | hayır | PK/FK |  |
-| `SUBENO` | TDBSMALLINT | 2 | evet | FK |  |
-| `SAFHAADEDI` | TDBSMALLINT | 2 | evet |  |  |
-| `DEPO` | TDBSMALLINT | 2 | evet |  |  |
+| `ANAKOD` | varchar | 15 | hayır | PK/FK | Ana grup kodu |
+| `SUBENO` | TDBSMALLINT | 2 | evet | FK | Şube numarası † |
+| `SAFHAADEDI` | TDBSMALLINT | 2 | evet |  | Safha adedi † |
+| `DEPO` | TDBSMALLINT | 2 | evet |  | Depo kodu |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -105,14 +105,14 @@ Hammadde sarfları
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
-| `HAMKOD` | TDBSTOKKOD | 35 | hayır | PK |  |
-| `MAMKOD` | TDBSTOKKOD | 35 | hayır | PK |  |
+| `HAMKOD` | TDBSTOKKOD | 35 | hayır | PK | Hammadde kodu |
+| `MAMKOD` | TDBSTOKKOD | 35 | hayır | PK | Mamul kodu |
 | `TARIH` | TDBDATETIME | 8 | hayır | PK | İşlem tarihi |
-| `SARFMIK` | TDBFLOAT | 13 | evet |  |  |
-| `SARFTUT` | TDBFLOAT | 13 | evet |  |  |
-| `HAMADI` | varchar | 30 | evet |  |  |
-| `CIKIS` | char | 1 | evet |  |  |
-| `CURSARFTUT` | TDBFLOAT | 13 | evet |  |  |
+| `SARFMIK` | TDBFLOAT | 13 | evet |  | Sarf miktarı † |
+| `SARFTUT` | TDBFLOAT | 13 | evet |  | Sarf tutarı † |
+| `HAMADI` | varchar | 30 | evet |  | Hammadde adı † |
+| `CIKIS` | char | 1 | evet |  | Çıkış bilgisi † |
+| `CURSARFTUT` | TDBFLOAT | 13 | evet |  | Dövizli sarf tutarı † |
 
 Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`, `YEDEK7`, `YEDEK8`, `YEDEK9`, `YEDEK10`, `YEDEK11`, `YEDEK12`
 
@@ -127,50 +127,50 @@ Mamul grupları
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `GRUPKOD` | TDBSTOKKOD | 35 | hayır | PK |  |
+| `GRUPKOD` | TDBSTOKKOD | 35 | hayır | PK | Grup kodu † |
 | `ISIM` | varchar | 50 | evet |  | Ad |
-| `ANAKOD` | varchar | 15 | evet | FK |  |
-| `TUR` | char | 1 | evet |  |  |
-| `HANGIOLCUBIRIMI` | TDBBYTE | 1 | evet |  |  |
-| `HAMORTSATFI` | char | 1 | evet |  |  |
-| `BRHAMMADDE` | TDBFLOAT | 13 | evet |  |  |
-| `BRAMBALAJ` | TDBFLOAT | 13 | evet |  |  |
-| `BRISCSUR` | TDBFLOAT | 13 | evet |  |  |
-| `BRENERJI` | TDBFLOAT | 13 | evet |  |  |
-| `BRAMORT` | TDBFLOAT | 13 | evet |  |  |
-| `BRYARD` | TDBFLOAT | 13 | evet |  |  |
-| `BRMALGIDER_1` | TDBFLOAT | 13 | evet |  |  |
-| `BRMALGIDER_2` | TDBFLOAT | 13 | evet |  |  |
-| `BRMALGIDER_3` | TDBFLOAT | 13 | evet |  |  |
-| `BRMALGIDER_4` | TDBFLOAT | 13 | evet |  |  |
-| `BRMALGIDER_5` | TDBFLOAT | 13 | evet |  |  |
-| `YARIMAMULHESKOD` | TDBMUHKOD | 35 | evet |  |  |
-| `MAMULHESKOD` | TDBMUHKOD | 35 | evet |  |  |
-| `HAMMADSARFHES` | TDBMUHKOD | 35 | evet |  |  |
-| `AMBALAJHES` | TDBMUHKOD | 35 | evet |  |  |
-| `SATMALMALIYET` | TDBMUHKOD | 35 | evet |  |  |
-| `ILKMADMALZYANS` | TDBMUHKOD | 35 | evet |  |  |
-| `AMBALAJYANS` | TDBMUHKOD | 35 | evet |  |  |
-| `ISCIYANS1` | TDBMUHKOD | 35 | evet |  |  |
-| `ISCIYANS2` | TDBMUHKOD | 35 | evet |  |  |
-| `ENERJIYANS` | TDBMUHKOD | 35 | evet |  |  |
-| `AMORTYANS` | TDBMUHKOD | 35 | evet |  |  |
-| `YARDSERYANS` | TDBMUHKOD | 35 | evet |  |  |
-| `YEDPARCAYANS` | TDBMUHKOD | 35 | evet |  |  |
-| `MALGIDER1_YANS` | TDBMUHKOD | 35 | evet |  |  |
-| `MALGIDER2_YANS` | TDBMUHKOD | 35 | evet |  |  |
-| `MALGIDER3_YANS` | TDBMUHKOD | 35 | evet |  |  |
-| `MALGIDER4_YANS` | TDBMUHKOD | 35 | evet |  |  |
-| `MALGIDER5_YANS` | TDBMUHKOD | 35 | evet |  |  |
-| `AYBASISTOK` | TDBFLOAT | 13 | evet |  |  |
-| `AYSONUSTOK` | TDBFLOAT | 13 | evet |  |  |
+| `ANAKOD` | varchar | 15 | evet | FK | Ana grup kodu |
+| `TUR` | char | 1 | evet |  | Tür |
+| `HANGIOLCUBIRIMI` | TDBBYTE | 1 | evet |  | Hangi ölçü birimi † |
+| `HAMORTSATFI` | char | 1 | evet |  | Yan ürünün ortalama satış fiyatı kullanılsın |
+| `BRHAMMADDE` | TDBFLOAT | 13 | evet |  | Birim hammadde † |
+| `BRAMBALAJ` | TDBFLOAT | 13 | evet |  | Birim ambalaj † |
+| `BRISCSUR` | TDBFLOAT | 13 | evet |  | Birim işçilik süresi † |
+| `BRENERJI` | TDBFLOAT | 13 | evet |  | Birim enerji † |
+| `BRAMORT` | TDBFLOAT | 13 | evet |  | Birim amortisman † |
+| `BRYARD` | TDBFLOAT | 13 | evet |  | Birim yardımcı servis † |
+| `BRMALGIDER_1` | TDBFLOAT | 13 | evet |  | 1. birim maliyet gideri † |
+| `BRMALGIDER_2` | TDBFLOAT | 13 | evet |  | 2. birim maliyet gideri † |
+| `BRMALGIDER_3` | TDBFLOAT | 13 | evet |  | 3. birim maliyet gideri † |
+| `BRMALGIDER_4` | TDBFLOAT | 13 | evet |  | 4. birim maliyet gideri † |
+| `BRMALGIDER_5` | TDBFLOAT | 13 | evet |  | 5. birim maliyet gideri † |
+| `YARIMAMULHESKOD` | TDBMUHKOD | 35 | evet |  | Yarı mamul hesap kodu † |
+| `MAMULHESKOD` | TDBMUHKOD | 35 | evet |  | Mamul hesap kodu † |
+| `HAMMADSARFHES` | TDBMUHKOD | 35 | evet |  | Hammadde sarf hesabı † |
+| `AMBALAJHES` | TDBMUHKOD | 35 | evet |  | Ambalaj hesabı † |
+| `SATMALMALIYET` | TDBMUHKOD | 35 | evet |  | Satılan malın maliyeti hesabı |
+| `ILKMADMALZYANS` | TDBMUHKOD | 35 | evet |  | İlk madde malzeme yansıtma hesabı |
+| `AMBALAJYANS` | TDBMUHKOD | 35 | evet |  | Ambalaj yansıtma hesabı † |
+| `ISCIYANS1` | TDBMUHKOD | 35 | evet |  | 1. i̇şçilik yansıtma hesabı † |
+| `ISCIYANS2` | TDBMUHKOD | 35 | evet |  | 2. i̇şçilik yansıtma hesabı † |
+| `ENERJIYANS` | TDBMUHKOD | 35 | evet |  | Enerji yansıtma hesabı † |
+| `AMORTYANS` | TDBMUHKOD | 35 | evet |  | Amortisman yansıtma hesabı † |
+| `YARDSERYANS` | TDBMUHKOD | 35 | evet |  | Yardımcı servis yansıtma hesabı † |
+| `YEDPARCAYANS` | TDBMUHKOD | 35 | evet |  | Yedek parça yansıtma hesabı † |
+| `MALGIDER1_YANS` | TDBMUHKOD | 35 | evet |  | 1. maliyet gideri yansıtma hesabı † |
+| `MALGIDER2_YANS` | TDBMUHKOD | 35 | evet |  | 2. maliyet gideri yansıtma hesabı † |
+| `MALGIDER3_YANS` | TDBMUHKOD | 35 | evet |  | 3. maliyet gideri yansıtma hesabı † |
+| `MALGIDER4_YANS` | TDBMUHKOD | 35 | evet |  | 4. maliyet gideri yansıtma hesabı † |
+| `MALGIDER5_YANS` | TDBMUHKOD | 35 | evet |  | 5. maliyet gideri yansıtma hesabı † |
+| `AYBASISTOK` | TDBFLOAT | 13 | evet |  | Ay başı stoku |
+| `AYSONUSTOK` | TDBFLOAT | 13 | evet |  | Ay sonu stoku |
 | `PROJE_KODU` | TDBPROJEKOD | 15 | evet | FK | Proje kodu |
-| `MAMULTRANSHESAP` | TDBMUHKOD | 35 | evet |  |  |
+| `MAMULTRANSHESAP` | TDBMUHKOD | 35 | evet |  | Mamul transfer hesabı † |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
-| `EXPSATMALMALIYET` | TDBMUHKOD | 35 | evet |  |  |
+| `EXPSATMALMALIYET` | TDBMUHKOD | 35 | evet |  | Yurt dışı satılan malın maliyeti hesabı |
 
 Yedek alanlar: `BRYEDEK`, `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`, `YEDEK7`, `YEDEK8`, `YEDEK9`, `YEDEK10`, `YEDEK11`, `YEDEK12`
 
@@ -186,28 +186,28 @@ Maliyet muhasebesi parametreleri
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | İşletme kodu |
-| `X151YAZ` | char | 1 | evet |  |  |
-| `SNO` | TDBBYTE | 1 | evet |  |  |
-| `X151DETAY` | char | 1 | evet |  |  |
-| `X151KOD` | TDBMUHKOD | 35 | evet |  |  |
-| `X151DKOD` | char | 1 | evet |  |  |
-| `X710DETAY` | char | 1 | evet |  |  |
-| `X710KOD` | TDBMUHKOD | 35 | evet |  |  |
-| `X710DKOD` | char | 1 | evet |  |  |
-| `X711BENZER` | char | 1 | evet |  |  |
-| `X711DETAY` | char | 1 | evet |  |  |
-| `X711KOD` | TDBMUHKOD | 35 | evet |  |  |
-| `X711DKOD` | char | 1 | evet |  |  |
-| `BRIM_ORAN` | char | 1 | evet |  |  |
-| `SADECE710` | char | 1 | evet |  |  |
-| `STOKMALIYET` | char | 1 | evet |  |  |
-| `SDEPOKODU` | TDBSMALLINT | 2 | evet |  |  |
-| `STOKMUHKOD` | TDBMUHKOD | 35 | evet |  |  |
-| `MALGIDER_1` | TDBMUHKOD | 35 | evet |  |  |
-| `MALGIDER_2` | TDBMUHKOD | 35 | evet |  |  |
-| `MALGIDER_3` | TDBMUHKOD | 35 | evet |  |  |
-| `MALGIDER_4` | TDBMUHKOD | 35 | evet |  |  |
-| `MALGIDER_5` | TDBMUHKOD | 35 | evet |  |  |
+| `X151YAZ` | char | 1 | evet |  | 151. hat üretim transferi yazılsın |
+| `SNO` | TDBBYTE | 1 | evet |  | Şube numarası |
+| `X151DETAY` | char | 1 | evet |  | 151. hesap detaylı yazılsın |
+| `X151KOD` | TDBMUHKOD | 35 | evet |  | 151. hesabın muavin kodu |
+| `X151DKOD` | char | 1 | evet |  | 151. hesabın detay kodu |
+| `X710DETAY` | char | 1 | evet |  | 710. hesap detaylı yazılsın |
+| `X710KOD` | TDBMUHKOD | 35 | evet |  | 710. hesabın muavin kodu |
+| `X710DKOD` | char | 1 | evet |  | 710. hesabın detay kodu |
+| `X711BENZER` | char | 1 | evet |  | 711. hesap için benzer hesap kullanılsın |
+| `X711DETAY` | char | 1 | evet |  | 711. hesap detaylı yazılsın |
+| `X711KOD` | TDBMUHKOD | 35 | evet |  | 711. hesabın muavin kodu |
+| `X711DKOD` | char | 1 | evet |  | 711. hesabın detay kodu |
+| `BRIM_ORAN` | char | 1 | evet |  | Birim katsayılar yüzde sayılsın |
+| `SADECE710` | char | 1 | evet |  | Yalnızca 710. hat transferi |
+| `STOKMALIYET` | char | 1 | evet |  | Durma maliyeti toplam maliyete eklensin |
+| `SDEPOKODU` | TDBSMALLINT | 2 | evet |  | Durma maliyeti hesaplanacak depo |
+| `STOKMUHKOD` | TDBMUHKOD | 35 | evet |  | Stok hesap kodu maskesi |
+| `MALGIDER_1` | TDBMUHKOD | 35 | evet |  | 1. maliyet gideri † |
+| `MALGIDER_2` | TDBMUHKOD | 35 | evet |  | 2. maliyet gideri † |
+| `MALGIDER_3` | TDBMUHKOD | 35 | evet |  | 3. maliyet gideri † |
+| `MALGIDER_4` | TDBMUHKOD | 35 | evet |  | 4. maliyet gideri † |
+| `MALGIDER_5` | TDBMUHKOD | 35 | evet |  | 5. maliyet gideri † |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -228,69 +228,69 @@ Maliyet bilgi girişleri
 |---|---|---|---|---|---|
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
 | `KOD` | TDBSTOKKOD | 35 | hayır | PK/FK | Kod |
-| `HAMYUZ` | TDBFLOAT | 13 | evet |  |  |
-| `ISCYUZ` | TDBFLOAT | 13 | evet |  |  |
-| `ENERJIYUZ` | TDBFLOAT | 13 | evet |  |  |
-| `AMORYUZ` | TDBFLOAT | 13 | evet |  |  |
+| `HAMYUZ` | TDBFLOAT | 13 | evet |  | Hammadde yüzdesi † |
+| `ISCYUZ` | TDBFLOAT | 13 | evet |  | İşçilik yüzdesi † |
+| `ENERJIYUZ` | TDBFLOAT | 13 | evet |  | Enerji yüzdesi † |
+| `AMORYUZ` | TDBFLOAT | 13 | evet |  | Amortisman yüzdesi † |
 | `TARIH` | TDBDATETIME | 8 | hayır | PK | İşlem tarihi |
-| `AMBYUZ` | TDBFLOAT | 13 | evet |  |  |
-| `YARDSERYUZ` | TDBFLOAT | 13 | evet |  |  |
-| `YEDEKPYUZ` | TDBFLOAT | 13 | evet |  |  |
-| `MALGIDER1_YUZ` | TDBFLOAT | 13 | evet |  |  |
-| `MALGIDER2_YUZ` | TDBFLOAT | 13 | evet |  |  |
-| `MALGIDER3_YUZ` | TDBFLOAT | 13 | evet |  |  |
-| `HAMORAN` | TDBFLOAT | 13 | evet |  |  |
-| `MALGIDER4_YUZ` | TDBFLOAT | 13 | evet |  |  |
-| `MALGIDER5_YUZ` | TDBFLOAT | 13 | evet |  |  |
-| `URETMIK` | TDBFLOAT | 13 | evet |  |  |
-| `MASRAFYUZ` | TDBFLOAT | 13 | evet |  |  |
-| `HAMMIK` | TDBFLOAT | 13 | evet |  |  |
-| `HAMSTUT` | TDBFLOAT | 13 | evet |  |  |
-| `ISCILIK` | TDBFLOAT | 13 | evet |  |  |
-| `ENERJI` | TDBFLOAT | 13 | evet |  |  |
-| `AMORTISMAN` | TDBFLOAT | 13 | evet |  |  |
-| `AMBALAJ` | TDBFLOAT | 13 | evet |  |  |
-| `YARDSER` | TDBFLOAT | 13 | evet |  |  |
-| `YEDEKP` | TDBFLOAT | 13 | evet |  |  |
-| `MALGIDER1` | TDBFLOAT | 13 | evet |  |  |
-| `MALGIDER2` | TDBFLOAT | 13 | evet |  |  |
-| `MALGIDER3` | TDBFLOAT | 13 | evet |  |  |
-| `MALFIAT` | TDBFLOAT | 13 | evet |  |  |
-| `STOK_MIK` | TDBFLOAT | 13 | evet |  |  |
-| `SATIS_TUT` | TDBFLOAT | 13 | evet |  |  |
-| `SATIS_MIK` | TDBFLOAT | 13 | evet |  |  |
-| `ORTSFIAT` | TDBFLOAT | 13 | evet |  |  |
-| `ORTMAL` | TDBFLOAT | 13 | evet |  |  |
-| `IADETUT` | TDBFLOAT | 13 | evet |  |  |
-| `YARIMSARF` | TDBFLOAT | 13 | evet |  |  |
-| `ISCILIK2` | TDBFLOAT | 13 | evet |  |  |
-| `MALGIDER4` | TDBFLOAT | 13 | evet |  |  |
-| `MALGIDER5` | TDBFLOAT | 13 | evet |  |  |
-| `IADEMIK` | TDBFLOAT | 13 | evet |  |  |
-| `ANAKOD` | varchar | 15 | evet |  |  |
-| `CURHAMSTUT` | TDBFLOAT | 13 | evet |  |  |
-| `CURISCILIK` | TDBFLOAT | 13 | evet |  |  |
-| `CURENERJI` | TDBFLOAT | 13 | evet |  |  |
-| `CURAMORTISMAN` | TDBFLOAT | 13 | evet |  |  |
-| `CURAMBALAJ` | TDBFLOAT | 13 | evet |  |  |
-| `CURYARDSER` | TDBFLOAT | 13 | evet |  |  |
-| `CURYEDEKP` | TDBFLOAT | 13 | evet |  |  |
-| `CURMALGIDER1` | TDBFLOAT | 13 | evet |  |  |
-| `CURMALGIDER2` | TDBFLOAT | 13 | evet |  |  |
-| `CURMALGIDER3` | TDBFLOAT | 13 | evet |  |  |
-| `CURMALFIAT` | TDBFLOAT | 13 | evet |  |  |
-| `CURSATIS_TUT` | TDBFLOAT | 13 | evet |  |  |
-| `CURORTSFIAT` | TDBFLOAT | 13 | evet |  |  |
-| `CURORTMAL` | TDBFLOAT | 13 | evet |  |  |
-| `CURIADETUT` | TDBFLOAT | 13 | evet |  |  |
-| `CURYARIMSARF` | TDBFLOAT | 13 | evet |  |  |
-| `CURISCILIK2` | TDBFLOAT | 13 | evet |  |  |
-| `CURMALGIDER4` | TDBFLOAT | 13 | evet |  |  |
-| `CURMALGIDER5` | TDBFLOAT | 13 | evet |  |  |
-| `CURHAMORAN` | TDBFLOAT | 13 | evet |  |  |
-| `EXPSATISTUT` | TDBFLOAT | 13 | evet |  |  |
-| `CUREXPSATISTUT` | TDBFLOAT | 13 | evet |  |  |
-| `EXPSATISMIK` | TDBFLOAT | 13 | evet |  |  |
+| `AMBYUZ` | TDBFLOAT | 13 | evet |  | Ambalaj yüzdesi † |
+| `YARDSERYUZ` | TDBFLOAT | 13 | evet |  | Yardımcı servis yüzdesi † |
+| `YEDEKPYUZ` | TDBFLOAT | 13 | evet |  | Yedek parça yüzdesi † |
+| `MALGIDER1_YUZ` | TDBFLOAT | 13 | evet |  | 1. maliyet gideri yüzdesi † |
+| `MALGIDER2_YUZ` | TDBFLOAT | 13 | evet |  | 2. maliyet gideri yüzdesi † |
+| `MALGIDER3_YUZ` | TDBFLOAT | 13 | evet |  | 3. maliyet gideri yüzdesi † |
+| `HAMORAN` | TDBFLOAT | 13 | evet |  | Hammadde oranı † |
+| `MALGIDER4_YUZ` | TDBFLOAT | 13 | evet |  | 4. maliyet gideri yüzdesi † |
+| `MALGIDER5_YUZ` | TDBFLOAT | 13 | evet |  | 5. maliyet gideri yüzdesi † |
+| `URETMIK` | TDBFLOAT | 13 | evet |  | Üretim miktarı † |
+| `MASRAFYUZ` | TDBFLOAT | 13 | evet |  | Masraf yüzdesi † |
+| `HAMMIK` | TDBFLOAT | 13 | evet |  | Hammadde miktarı |
+| `HAMSTUT` | TDBFLOAT | 13 | evet |  | Hammadde sarf tutarı |
+| `ISCILIK` | TDBFLOAT | 13 | evet |  | İşçilik † |
+| `ENERJI` | TDBFLOAT | 13 | evet |  | Enerji † |
+| `AMORTISMAN` | TDBFLOAT | 13 | evet |  | Amortisman † |
+| `AMBALAJ` | TDBFLOAT | 13 | evet |  | Ambalaj † |
+| `YARDSER` | TDBFLOAT | 13 | evet |  | Yardımcı servis † |
+| `YEDEKP` | TDBFLOAT | 13 | evet |  | Yedek parametre † |
+| `MALGIDER1` | TDBFLOAT | 13 | evet |  | 1. maliyet gideri † |
+| `MALGIDER2` | TDBFLOAT | 13 | evet |  | 2. maliyet gideri † |
+| `MALGIDER3` | TDBFLOAT | 13 | evet |  | 3. maliyet gideri † |
+| `MALFIAT` | TDBFLOAT | 13 | evet |  | Aylık maliyet fiyatı |
+| `STOK_MIK` | TDBFLOAT | 13 | evet |  | Teslim edilmeyen siparişin stok miktarı |
+| `SATIS_TUT` | TDBFLOAT | 13 | evet |  | Satış tutarı † |
+| `SATIS_MIK` | TDBFLOAT | 13 | evet |  | Satış miktarı † |
+| `ORTSFIAT` | TDBFLOAT | 13 | evet |  | Ortalama satış fiyatı |
+| `ORTMAL` | TDBFLOAT | 13 | evet |  | Ortalama maliyet |
+| `IADETUT` | TDBFLOAT | 13 | evet |  | İade tutarı † |
+| `YARIMSARF` | TDBFLOAT | 13 | evet |  | Yarı mamul sarfı † |
+| `ISCILIK2` | TDBFLOAT | 13 | evet |  | 2. i̇şçilik † |
+| `MALGIDER4` | TDBFLOAT | 13 | evet |  | 4. maliyet gideri † |
+| `MALGIDER5` | TDBFLOAT | 13 | evet |  | 5. maliyet gideri † |
+| `IADEMIK` | TDBFLOAT | 13 | evet |  | İade miktarı † |
+| `ANAKOD` | varchar | 15 | evet |  | Ana grup kodu |
+| `CURHAMSTUT` | TDBFLOAT | 13 | evet |  | Dövizli hammadde sarf tutarı |
+| `CURISCILIK` | TDBFLOAT | 13 | evet |  | Dövizli işçilik † |
+| `CURENERJI` | TDBFLOAT | 13 | evet |  | Dövizli enerji † |
+| `CURAMORTISMAN` | TDBFLOAT | 13 | evet |  | Dövizli amortisman † |
+| `CURAMBALAJ` | TDBFLOAT | 13 | evet |  | Dövizli ambalaj † |
+| `CURYARDSER` | TDBFLOAT | 13 | evet |  | Dövizli yardımcı servis † |
+| `CURYEDEKP` | TDBFLOAT | 13 | evet |  | Dövizli yedek parça † |
+| `CURMALGIDER1` | TDBFLOAT | 13 | evet |  | 1. dövizli maliyet gideri † |
+| `CURMALGIDER2` | TDBFLOAT | 13 | evet |  | 2. dövizli maliyet gideri † |
+| `CURMALGIDER3` | TDBFLOAT | 13 | evet |  | 3. dövizli maliyet gideri † |
+| `CURMALFIAT` | TDBFLOAT | 13 | evet |  | Dövizli aylık maliyet fiyatı |
+| `CURSATIS_TUT` | TDBFLOAT | 13 | evet |  | Dövizli satış tutarı † |
+| `CURORTSFIAT` | TDBFLOAT | 13 | evet |  | Dövizli ortalama satış fiyatı |
+| `CURORTMAL` | TDBFLOAT | 13 | evet |  | Dövizli ortalama maliyet |
+| `CURIADETUT` | TDBFLOAT | 13 | evet |  | Dövizli iade tutarı † |
+| `CURYARIMSARF` | TDBFLOAT | 13 | evet |  | Dövizli yarı mamul sarfı † |
+| `CURISCILIK2` | TDBFLOAT | 13 | evet |  | 2. dövizli işçilik † |
+| `CURMALGIDER4` | TDBFLOAT | 13 | evet |  | 4. dövizli maliyet gideri † |
+| `CURMALGIDER5` | TDBFLOAT | 13 | evet |  | 5. dövizli maliyet gideri † |
+| `CURHAMORAN` | TDBFLOAT | 13 | evet |  | Dövizli hammadde oranı † |
+| `EXPSATISTUT` | TDBFLOAT | 13 | evet |  | İhracat satış tutarı † |
+| `CUREXPSATISTUT` | TDBFLOAT | 13 | evet |  | Dövizli ihracat satış tutarı † |
+| `EXPSATISMIK` | TDBFLOAT | 13 | evet |  | İhracat satış miktarı † |
 
 Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`, `YEDEK7`, `YEDEK8`, `YEDEK9`, `YEDEK10`, `YEDEK11`, `YEDEK12`
 
@@ -304,13 +304,13 @@ Maliyet hesabı geçici verileri *
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır |  | İşletme kodu |
-| `MAMKOD` | TDBSTOKKOD | 35 | hayır |  |  |
-| `MUHKOD` | TDBMUHKOD | 35 | evet |  |  |
-| `REFKOD` | TDBREFKOD | 15 | evet |  |  |
+| `MAMKOD` | TDBSTOKKOD | 35 | hayır |  | Mamul kodu |
+| `MUHKOD` | TDBMUHKOD | 35 | evet |  | Muhasebe hesap kodu |
+| `REFKOD` | TDBREFKOD | 15 | evet |  | Belgede referans kodu sorulsun |
 | `TUTAR` | TDBFLOAT | 13 | evet |  | Tutar |
 | `MIKTAR` | TDBFLOAT | 13 | evet |  | Miktar |
-| `BA` | char | 1 | hayır |  |  |
-| `CURTUTAR` | TDBFLOAT | 13 | evet |  |  |
+| `BA` | char | 1 | hayır |  | Borç/alacak |
+| `CURTUTAR` | TDBFLOAT | 13 | evet |  | Dövizli tutar † |
 
 
 ## TBLSTMGRUP
@@ -322,7 +322,7 @@ Stokların maliyet mamul grupları
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `STOKKODU` | TDBSTOKKOD | 35 | hayır |  | Stok kodu |
-| `MGRUP` | varchar | 35 | hayır |  |  |
+| `MGRUP` | varchar | 35 | hayır |  | Mamul grubu |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |

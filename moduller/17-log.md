@@ -20,19 +20,19 @@ Netsis işlem logları
 |---|---|---|---|---|---|
 | `INCKEYNO` | timestamp | 8 | hayır | PK | Otomatik artan kayıt numarası |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
-| `WORKPLACEID` | TDBINTEGER | 4 | evet |  |  |
+| `WORKPLACEID` | TDBINTEGER | 4 | evet |  | İşyeri numarası † |
 | `TARIH` | TDBDATETIME | 8 | evet |  | İşlem tarihi |
-| `MODNO` | TDBSMALLINT | 2 | evet |  |  |
-| `PRGNO` | TDBSMALLINT | 2 | evet |  |  |
-| `TABLENAME` | varchar | 30 | evet |  |  |
-| `LOGINNAME` | varchar | 30 | evet |  |  |
-| `NETSISUSERID` | TDBSMALLINT | 2 | evet |  |  |
-| `ISLEMTURU` | char | 1 | evet |  |  |
-| `MENUBASLIK` | varchar | 80 | evet |  |  |
-| `LOGBUFFERNEW` | text | 16 | evet |  |  |
-| `LOGBUFFEROLD` | text | 16 | evet |  |  |
-| `CLIENTNAME` | varchar | 64 | evet |  |  |
-| `EXTERNALPROGRAM` | varchar | 64 | evet |  |  |
+| `MODNO` | TDBSMALLINT | 2 | evet |  | Modül numarası |
+| `PRGNO` | TDBSMALLINT | 2 | evet |  | Program numarası |
+| `TABLENAME` | varchar | 30 | evet |  | Tablo adı |
+| `LOGINNAME` | varchar | 30 | evet |  | Oturum adı |
+| `NETSISUSERID` | TDBSMALLINT | 2 | evet |  | Netsis kullanıcı numarası |
+| `ISLEMTURU` | char | 1 | evet |  | İşlem türü † |
+| `MENUBASLIK` | varchar | 80 | evet |  | Menü başlığı |
+| `LOGBUFFERNEW` | text | 16 | evet |  | Yeni kayıt içeriği |
+| `LOGBUFFEROLD` | text | 16 | evet |  | Eski kayıt içeriği † |
+| `CLIENTNAME` | varchar | 64 | evet |  | Bilgisayar adı |
+| `EXTERNALPROGRAM` | varchar | 64 | evet |  | Bağlanan uygulama |
 
 
 ## TBLLOGPARAM
@@ -46,11 +46,11 @@ Log modülü parametreleri
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | Şube kodu |
-| `LOGTUTULSUN` | char | 1 | evet |  |  |
-| `RAPLOGAYAZILSIN` | char | 1 | evet |  |  |
-| `DUZELTESKITUT` | char | 1 | evet |  |  |
-| `OTOMATIKLOGSILINSIN` | char | 1 | evet |  |  |
-| `KACGUNLUK` | TDBBYTE | 1 | evet |  |  |
+| `LOGTUTULSUN` | char | 1 | evet |  | Log tutulsun † |
+| `RAPLOGAYAZILSIN` | char | 1 | evet |  | Raporlar loglansın |
+| `DUZELTESKITUT` | char | 1 | evet |  | Düzeltmede eski kayıt saklansın |
+| `OTOMATIKLOGSILINSIN` | char | 1 | evet |  | Eski loglar otomatik silinsin † |
+| `KACGUNLUK` | TDBBYTE | 1 | evet |  | Kaç günlük log tutulsun † |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -70,10 +70,10 @@ Logu tutulan tablolar
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | Şube kodu |
-| `TABLENAME` | varchar | 100 | hayır | PK |  |
-| `HASINSERT` | char | 1 | evet |  |  |
-| `HASDELETE` | char | 1 | evet |  |  |
-| `HASUPDATE` | char | 1 | evet |  |  |
+| `TABLENAME` | varchar | 100 | hayır | PK | Tablo adı |
+| `HASINSERT` | char | 1 | evet |  | Ekleme logu tutulsun |
+| `HASDELETE` | char | 1 | evet |  | Silme logu tutulsun |
+| `HASUPDATE` | char | 1 | evet |  | Düzeltme logu tutulsun |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |

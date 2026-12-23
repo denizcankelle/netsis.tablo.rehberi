@@ -46,11 +46,11 @@ Müşteri bazında mal analizi
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK | Şube kodu |
 | `CARI_KOD` | TDBCARIKOD | 15 | hayır |  | Cari kodu |
 | `STOK_KODU` | TDBSTOKKOD | 35 | hayır |  | Stok kodu |
-| `SATMIK` | TDBFLOAT | 13 | evet |  |  |
-| `BRUTSATT` | TDBFLOAT | 13 | evet |  |  |
-| `NETSATT` | TDBFLOAT | 13 | evet |  |  |
-| `IADEMIK` | TDBFLOAT | 13 | evet |  |  |
-| `IADETUT` | TDBFLOAT | 13 | evet |  |  |
+| `SATMIK` | TDBFLOAT | 13 | evet |  | Satış miktarı |
+| `BRUTSATT` | TDBFLOAT | 13 | evet |  | Brüt satış tutarı |
+| `NETSATT` | TDBFLOAT | 13 | evet |  | Net satış tutarı |
+| `IADEMIK` | TDBFLOAT | 13 | evet |  | İade miktarı † |
+| `IADETUT` | TDBFLOAT | 13 | evet |  | İade tutarı † |
 | `YAPKOD` | varchar | 15 | evet |  | Esnek yapılandırma kodu |
 
 Yedek alanlar: `S_YEDEK1`, `S_YEDEK2`, `F_YEDEK1`, `F_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `F_YEDEK5`, `F_YEDEK6`
@@ -70,11 +70,11 @@ Satıcı bazında mal analizi
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK | Şube kodu |
 | `CARI_KOD` | TDBCARIKOD | 15 | hayır |  | Cari kodu |
 | `STOK_KODU` | TDBSTOKKOD | 35 | hayır |  | Stok kodu |
-| `SATMIK` | TDBFLOAT | 13 | evet |  |  |
-| `BRUTSATT` | TDBFLOAT | 13 | evet |  |  |
-| `NETSATT` | TDBFLOAT | 13 | evet |  |  |
-| `IADEMIK` | TDBFLOAT | 13 | evet |  |  |
-| `IADETUT` | TDBFLOAT | 13 | evet |  |  |
+| `SATMIK` | TDBFLOAT | 13 | evet |  | Satış miktarı |
+| `BRUTSATT` | TDBFLOAT | 13 | evet |  | Brüt satış tutarı |
+| `NETSATT` | TDBFLOAT | 13 | evet |  | Net satış tutarı |
+| `IADEMIK` | TDBFLOAT | 13 | evet |  | İade miktarı † |
+| `IADETUT` | TDBFLOAT | 13 | evet |  | İade tutarı † |
 | `YAPKOD` | varchar | 15 | evet |  | Esnek yapılandırma kodu |
 
 Yedek alanlar: `S_YEDEK1`, `S_YEDEK2`, `F_YEDEK1`, `F_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `F_YEDEK5`, `F_YEDEK6`
@@ -94,33 +94,33 @@ Satıcı bazında 12 aylık alış analizi
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `CARI_KOD` | TDBCARIKOD | 15 | hayır |  | Cari kodu |
 | `STOK_KODU` | TDBSTOKKOD | 35 | hayır |  | Stok kodu |
-| `SATMIK_1` | TDBFLOAT | 13 | evet |  |  |
-| `SATMIK_2` | TDBFLOAT | 13 | evet |  |  |
-| `SATMIK_3` | TDBFLOAT | 13 | evet |  |  |
-| `SATMIK_4` | TDBFLOAT | 13 | evet |  |  |
-| `SATMIK_5` | TDBFLOAT | 13 | evet |  |  |
-| `SATMIK_6` | TDBFLOAT | 13 | evet |  |  |
-| `SATMIK_7` | TDBFLOAT | 13 | evet |  |  |
-| `SATMIK_8` | TDBFLOAT | 13 | evet |  |  |
-| `SATMIK_9` | TDBFLOAT | 13 | evet |  |  |
-| `SATMIK_10` | TDBFLOAT | 13 | evet |  |  |
-| `SATMIK_11` | TDBFLOAT | 13 | evet |  |  |
-| `SATMIK_12` | TDBFLOAT | 13 | evet |  |  |
-| `NETSATT_1` | TDBFLOAT | 13 | evet |  |  |
-| `NETSATT_2` | TDBFLOAT | 13 | evet |  |  |
-| `NETSATT_3` | TDBFLOAT | 13 | evet |  |  |
-| `NETSATT_4` | TDBFLOAT | 13 | evet |  |  |
-| `NETSATT_5` | TDBFLOAT | 13 | evet |  |  |
-| `NETSATT_6` | TDBFLOAT | 13 | evet |  |  |
-| `NETSATT_7` | TDBFLOAT | 13 | evet |  |  |
-| `NETSATT_8` | TDBFLOAT | 13 | evet |  |  |
-| `NETSATT_9` | TDBFLOAT | 13 | evet |  |  |
-| `NETSATT_10` | TDBFLOAT | 13 | evet |  |  |
-| `NETSATT_11` | TDBFLOAT | 13 | evet |  |  |
-| `NETSATT_12` | TDBFLOAT | 13 | evet |  |  |
-| `T_MIKTAR` | TDBFLOAT | 13 | evet |  |  |
-| `T_NET` | TDBFLOAT | 13 | evet |  |  |
-| `DUMY` | char | 1 | evet |  |  |
+| `SATMIK_1` | TDBFLOAT | 13 | evet |  | 1. ay satış miktarı |
+| `SATMIK_2` | TDBFLOAT | 13 | evet |  | 2. ay satış miktarı |
+| `SATMIK_3` | TDBFLOAT | 13 | evet |  | 3. ay satış miktarı |
+| `SATMIK_4` | TDBFLOAT | 13 | evet |  | 4. ay satış miktarı |
+| `SATMIK_5` | TDBFLOAT | 13 | evet |  | 5. ay satış miktarı |
+| `SATMIK_6` | TDBFLOAT | 13 | evet |  | 6. ay satış miktarı |
+| `SATMIK_7` | TDBFLOAT | 13 | evet |  | 7. ay satış miktarı |
+| `SATMIK_8` | TDBFLOAT | 13 | evet |  | 8. ay satış miktarı |
+| `SATMIK_9` | TDBFLOAT | 13 | evet |  | 9. ay satış miktarı |
+| `SATMIK_10` | TDBFLOAT | 13 | evet |  | 10. ay satış miktarı |
+| `SATMIK_11` | TDBFLOAT | 13 | evet |  | 11. ay satış miktarı |
+| `SATMIK_12` | TDBFLOAT | 13 | evet |  | 12. ay satış miktarı |
+| `NETSATT_1` | TDBFLOAT | 13 | evet |  | 1. ay net satış tutarı |
+| `NETSATT_2` | TDBFLOAT | 13 | evet |  | 2. ay net satış tutarı |
+| `NETSATT_3` | TDBFLOAT | 13 | evet |  | 3. ay net satış tutarı |
+| `NETSATT_4` | TDBFLOAT | 13 | evet |  | 4. ay net satış tutarı |
+| `NETSATT_5` | TDBFLOAT | 13 | evet |  | 5. ay net satış tutarı |
+| `NETSATT_6` | TDBFLOAT | 13 | evet |  | 6. ay net satış tutarı |
+| `NETSATT_7` | TDBFLOAT | 13 | evet |  | 7. ay net satış tutarı |
+| `NETSATT_8` | TDBFLOAT | 13 | evet |  | 8. ay net satış tutarı |
+| `NETSATT_9` | TDBFLOAT | 13 | evet |  | 9. ay net satış tutarı |
+| `NETSATT_10` | TDBFLOAT | 13 | evet |  | 10. ay net satış tutarı |
+| `NETSATT_11` | TDBFLOAT | 13 | evet |  | 11. ay net satış tutarı |
+| `NETSATT_12` | TDBFLOAT | 13 | evet |  | 12. ay net satış tutarı |
+| `T_MIKTAR` | TDBFLOAT | 13 | evet |  | Yıllık toplam miktar |
+| `T_NET` | TDBFLOAT | 13 | evet |  | Yıllık toplam net tutar |
+| `DUMY` | char | 1 | evet |  | Toplam tablosuyla bağlantı alanı (1) |
 | `YAPKOD` | varchar | 15 | evet |  | Esnek yapılandırma kodu |
 
 Yedek alanlar: `F_YEDEK1`, `F_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `F_YEDEK5`, `F_YEDEK6`, `S_YEDEK1`, `S_YEDEK2`
@@ -137,9 +137,9 @@ Satıcı 12 aylık analizinin genel toplamları
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | İşletme kodu |
-| `DUMY` | char | 1 | hayır | PK |  |
-| `GENELTOPMIK` | TDBFLOAT | 13 | evet |  |  |
-| `GENELTOPNET` | TDBFLOAT | 13 | evet |  |  |
+| `DUMY` | char | 1 | hayır | PK | Toplam tablosuyla bağlantı alanı (1) |
+| `GENELTOPMIK` | TDBFLOAT | 13 | evet |  | Genel toplam miktar † |
+| `GENELTOPNET` | TDBFLOAT | 13 | evet |  | Genel toplam tutar |
 
 
 ## TBLMUSCIRO
@@ -155,22 +155,22 @@ Müşteri ciro analizi
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | İşletme kodu |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | Şube kodu |
 | `CARI_KOD` | TDBCARIKOD | 15 | hayır | PK | Cari kodu |
-| `BRUT_SATIS` | TDBFLOAT | 13 | evet |  |  |
-| `NET_SATIS` | TDBFLOAT | 13 | evet |  |  |
-| `IADE` | TDBFLOAT | 13 | evet |  |  |
-| `DUMY` | char | 1 | evet |  |  |
-| `AY_1` | TDBFLOAT | 13 | evet |  |  |
-| `AY_2` | TDBFLOAT | 13 | evet |  |  |
-| `AY_3` | TDBFLOAT | 13 | evet |  |  |
-| `AY_4` | TDBFLOAT | 13 | evet |  |  |
-| `AY_5` | TDBFLOAT | 13 | evet |  |  |
-| `AY_6` | TDBFLOAT | 13 | evet |  |  |
-| `AY_7` | TDBFLOAT | 13 | evet |  |  |
-| `AY_8` | TDBFLOAT | 13 | evet |  |  |
-| `AY_9` | TDBFLOAT | 13 | evet |  |  |
-| `AY_10` | TDBFLOAT | 13 | evet |  |  |
-| `AY_11` | TDBFLOAT | 13 | evet |  |  |
-| `AY_12` | TDBFLOAT | 13 | evet |  |  |
+| `BRUT_SATIS` | TDBFLOAT | 13 | evet |  | Brüt satış † |
+| `NET_SATIS` | TDBFLOAT | 13 | evet |  | Net satış † |
+| `IADE` | TDBFLOAT | 13 | evet |  | İade tutarı |
+| `DUMY` | char | 1 | evet |  | Toplam tablosuyla bağlantı alanı (1) |
+| `AY_1` | TDBFLOAT | 13 | evet |  | 1. ay tutarı |
+| `AY_2` | TDBFLOAT | 13 | evet |  | 2. ay tutarı |
+| `AY_3` | TDBFLOAT | 13 | evet |  | 3. ay tutarı |
+| `AY_4` | TDBFLOAT | 13 | evet |  | 4. ay tutarı |
+| `AY_5` | TDBFLOAT | 13 | evet |  | 5. ay tutarı |
+| `AY_6` | TDBFLOAT | 13 | evet |  | 6. ay tutarı |
+| `AY_7` | TDBFLOAT | 13 | evet |  | 7. ay tutarı |
+| `AY_8` | TDBFLOAT | 13 | evet |  | 8. ay tutarı |
+| `AY_9` | TDBFLOAT | 13 | evet |  | 9. ay tutarı |
+| `AY_10` | TDBFLOAT | 13 | evet |  | 10. ay tutarı |
+| `AY_11` | TDBFLOAT | 13 | evet |  | 11. ay tutarı |
+| `AY_12` | TDBFLOAT | 13 | evet |  | 12. ay tutarı |
 
 Yedek alanlar: `S_YEDEK1`, `S_YEDEK2`, `F_YEDEK1`, `F_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `F_YEDEK5`, `F_YEDEK6`
 
@@ -186,10 +186,10 @@ Müşteri ciro analizinin genel toplamları
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | İşletme kodu |
-| `DUMY` | char | 1 | hayır | PK |  |
-| `TOPLAM_BRUT` | TDBFLOAT | 13 | evet |  |  |
-| `TOPLAM_NET` | TDBFLOAT | 13 | evet |  |  |
-| `TOPLAM_IADE` | TDBFLOAT | 13 | evet |  |  |
+| `DUMY` | char | 1 | hayır | PK | Toplam tablosuyla bağlantı alanı (1) |
+| `TOPLAM_BRUT` | TDBFLOAT | 13 | evet |  | Toplam brüt satış |
+| `TOPLAM_NET` | TDBFLOAT | 13 | evet |  | Toplam net satış |
+| `TOPLAM_IADE` | TDBFLOAT | 13 | evet |  | Toplam iade |
 
 Yedek alanlar: `F_YEDEK1`, `F_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `F_YEDEK5`, `F_YEDEK6`
 
@@ -207,22 +207,22 @@ Satıcı ciro analizi
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | İşletme kodu |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | Şube kodu |
 | `CARI_KOD` | TDBCARIKOD | 15 | hayır | PK | Cari kodu |
-| `BRUT_SATIS` | TDBFLOAT | 13 | evet |  |  |
-| `NET_SATIS` | TDBFLOAT | 13 | evet |  |  |
-| `IADE` | TDBFLOAT | 13 | evet |  |  |
-| `DUMY` | char | 1 | evet |  |  |
-| `AY_1` | TDBFLOAT | 13 | evet |  |  |
-| `AY_2` | TDBFLOAT | 13 | evet |  |  |
-| `AY_3` | TDBFLOAT | 13 | evet |  |  |
-| `AY_4` | TDBFLOAT | 13 | evet |  |  |
-| `AY_5` | TDBFLOAT | 13 | evet |  |  |
-| `AY_6` | TDBFLOAT | 13 | evet |  |  |
-| `AY_7` | TDBFLOAT | 13 | evet |  |  |
-| `AY_8` | TDBFLOAT | 13 | evet |  |  |
-| `AY_9` | TDBFLOAT | 13 | evet |  |  |
-| `AY_10` | TDBFLOAT | 13 | evet |  |  |
-| `AY_11` | TDBFLOAT | 13 | evet |  |  |
-| `AY_12` | TDBFLOAT | 13 | evet |  |  |
+| `BRUT_SATIS` | TDBFLOAT | 13 | evet |  | Brüt satış † |
+| `NET_SATIS` | TDBFLOAT | 13 | evet |  | Net satış † |
+| `IADE` | TDBFLOAT | 13 | evet |  | İade tutarı |
+| `DUMY` | char | 1 | evet |  | Toplam tablosuyla bağlantı alanı (1) |
+| `AY_1` | TDBFLOAT | 13 | evet |  | 1. ay tutarı |
+| `AY_2` | TDBFLOAT | 13 | evet |  | 2. ay tutarı |
+| `AY_3` | TDBFLOAT | 13 | evet |  | 3. ay tutarı |
+| `AY_4` | TDBFLOAT | 13 | evet |  | 4. ay tutarı |
+| `AY_5` | TDBFLOAT | 13 | evet |  | 5. ay tutarı |
+| `AY_6` | TDBFLOAT | 13 | evet |  | 6. ay tutarı |
+| `AY_7` | TDBFLOAT | 13 | evet |  | 7. ay tutarı |
+| `AY_8` | TDBFLOAT | 13 | evet |  | 8. ay tutarı |
+| `AY_9` | TDBFLOAT | 13 | evet |  | 9. ay tutarı |
+| `AY_10` | TDBFLOAT | 13 | evet |  | 10. ay tutarı |
+| `AY_11` | TDBFLOAT | 13 | evet |  | 11. ay tutarı |
+| `AY_12` | TDBFLOAT | 13 | evet |  | 12. ay tutarı |
 
 Yedek alanlar: `F_YEDEK1`, `F_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `F_YEDEK5`, `F_YEDEK6`
 
@@ -238,10 +238,10 @@ Satıcı ciro analizinin genel toplamları
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | İşletme kodu |
-| `DUMY` | char | 1 | hayır | PK |  |
-| `TOPLAM_BRUT` | TDBFLOAT | 13 | evet |  |  |
-| `TOPLAM_NET` | TDBFLOAT | 13 | evet |  |  |
-| `TOPLAM_IADE` | TDBFLOAT | 13 | evet |  |  |
+| `DUMY` | char | 1 | hayır | PK | Toplam tablosuyla bağlantı alanı (1) |
+| `TOPLAM_BRUT` | TDBFLOAT | 13 | evet |  | Toplam brüt satış |
+| `TOPLAM_NET` | TDBFLOAT | 13 | evet |  | Toplam net satış |
+| `TOPLAM_IADE` | TDBFLOAT | 13 | evet |  | Toplam iade |
 
 Yedek alanlar: `F_YEDEK1`, `F_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `F_YEDEK5`, `F_YEDEK6`
 
@@ -260,91 +260,91 @@ Hareket tipine göre giriş/çıkış analizi
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `DEPO_KODU` | TDBSMALLINT | 2 | hayır |  | Depo kodu |
 | `STOK_KODU` | TDBSTOKKOD | 35 | hayır |  | Stok kodu |
-| `DEVIRMIK` | TDBFLOAT | 13 | evet |  |  |
-| `GIRMIK_1` | TDBFLOAT | 13 | evet |  |  |
-| `GIRMIK_2` | TDBFLOAT | 13 | evet |  |  |
-| `GIRMIK_3` | TDBFLOAT | 13 | evet |  |  |
-| `GIRMIK_4` | TDBFLOAT | 13 | evet |  |  |
-| `GIRMIK_5` | TDBFLOAT | 13 | evet |  |  |
-| `GIRMIK_6` | TDBFLOAT | 13 | evet |  |  |
-| `GIRMIK_7` | TDBFLOAT | 13 | evet |  |  |
-| `GIRMIK_8` | TDBFLOAT | 13 | evet |  |  |
-| `GIRMIK_9` | TDBFLOAT | 13 | evet |  |  |
-| `GIRMIK_10` | TDBFLOAT | 13 | evet |  |  |
-| `GIRMIK_11` | TDBFLOAT | 13 | evet |  |  |
-| `GIRMIK_12` | TDBFLOAT | 13 | evet |  |  |
-| `GIRMIK_13` | TDBFLOAT | 13 | evet |  |  |
-| `GIRTUT_1` | TDBFLOAT | 13 | evet |  |  |
-| `GIRTUT_2` | TDBFLOAT | 13 | evet |  |  |
-| `GIRTUT_3` | TDBFLOAT | 13 | evet |  |  |
-| `GIRTUT_4` | TDBFLOAT | 13 | evet |  |  |
-| `GIRTUT_5` | TDBFLOAT | 13 | evet |  |  |
-| `GIRTUT_6` | TDBFLOAT | 13 | evet |  |  |
-| `GIRTUT_7` | TDBFLOAT | 13 | evet |  |  |
-| `GIRTUT_8` | TDBFLOAT | 13 | evet |  |  |
-| `GIRTUT_9` | TDBFLOAT | 13 | evet |  |  |
-| `GIRTUT_10` | TDBFLOAT | 13 | evet |  |  |
-| `GIRTUT_11` | TDBFLOAT | 13 | evet |  |  |
-| `GIRTUT_12` | TDBFLOAT | 13 | evet |  |  |
-| `GIRTUT_13` | TDBFLOAT | 13 | evet |  |  |
-| `CIKMIK_1` | TDBFLOAT | 13 | evet |  |  |
-| `CIKMIK_2` | TDBFLOAT | 13 | evet |  |  |
-| `CIKMIK_3` | TDBFLOAT | 13 | evet |  |  |
-| `CIKMIK_4` | TDBFLOAT | 13 | evet |  |  |
-| `CIKMIK_5` | TDBFLOAT | 13 | evet |  |  |
-| `CIKMIK_6` | TDBFLOAT | 13 | evet |  |  |
-| `CIKMIK_7` | TDBFLOAT | 13 | evet |  |  |
-| `CIKMIK_8` | TDBFLOAT | 13 | evet |  |  |
-| `CIKMIK_9` | TDBFLOAT | 13 | evet |  |  |
-| `CIKMIK_10` | TDBFLOAT | 13 | evet |  |  |
-| `CIKMIK_11` | TDBFLOAT | 13 | evet |  |  |
-| `CIKMIK_12` | TDBFLOAT | 13 | evet |  |  |
-| `CIKMIK_13` | TDBFLOAT | 13 | evet |  |  |
-| `CIKTUT_1` | TDBFLOAT | 13 | evet |  |  |
-| `CIKTUT_2` | TDBFLOAT | 13 | evet |  |  |
-| `CIKTUT_3` | TDBFLOAT | 13 | evet |  |  |
-| `CIKTUT_4` | TDBFLOAT | 13 | evet |  |  |
-| `CIKTUT_5` | TDBFLOAT | 13 | evet |  |  |
-| `CIKTUT_6` | TDBFLOAT | 13 | evet |  |  |
-| `CIKTUT_7` | TDBFLOAT | 13 | evet |  |  |
-| `CIKTUT_8` | TDBFLOAT | 13 | evet |  |  |
-| `CIKTUT_9` | TDBFLOAT | 13 | evet |  |  |
-| `CIKTUT_10` | TDBFLOAT | 13 | evet |  |  |
-| `CIKTUT_11` | TDBFLOAT | 13 | evet |  |  |
-| `CIKTUT_12` | TDBFLOAT | 13 | evet |  |  |
-| `CIKTUT_13` | TDBFLOAT | 13 | evet |  |  |
-| `TGIRMIK` | TDBFLOAT | 13 | evet |  |  |
-| `TGIRTUT` | TDBFLOAT | 13 | evet |  |  |
-| `TCIKMIK` | TDBFLOAT | 13 | evet |  |  |
-| `TCIKTUT` | TDBFLOAT | 13 | evet |  |  |
-| `GIRMIK2_1` | TDBFLOAT | 13 | evet |  |  |
-| `GIRMIK2_2` | TDBFLOAT | 13 | evet |  |  |
-| `GIRMIK2_3` | TDBFLOAT | 13 | evet |  |  |
-| `GIRMIK2_4` | TDBFLOAT | 13 | evet |  |  |
-| `GIRMIK2_5` | TDBFLOAT | 13 | evet |  |  |
-| `GIRMIK2_6` | TDBFLOAT | 13 | evet |  |  |
-| `GIRMIK2_7` | TDBFLOAT | 13 | evet |  |  |
-| `GIRMIK2_8` | TDBFLOAT | 13 | evet |  |  |
-| `GIRMIK2_9` | TDBFLOAT | 13 | evet |  |  |
-| `GIRMIK2_10` | TDBFLOAT | 13 | evet |  |  |
-| `GIRMIK2_11` | TDBFLOAT | 13 | evet |  |  |
-| `GIRMIK2_12` | TDBFLOAT | 13 | evet |  |  |
-| `GIRMIK2_13` | TDBFLOAT | 13 | evet |  |  |
-| `CIKMIK2_1` | TDBFLOAT | 13 | evet |  |  |
-| `CIKMIK2_2` | TDBFLOAT | 13 | evet |  |  |
-| `CIKMIK2_3` | TDBFLOAT | 13 | evet |  |  |
-| `CIKMIK2_4` | TDBFLOAT | 13 | evet |  |  |
-| `CIKMIK2_5` | TDBFLOAT | 13 | evet |  |  |
-| `CIKMIK2_6` | TDBFLOAT | 13 | evet |  |  |
-| `CIKMIK2_7` | TDBFLOAT | 13 | evet |  |  |
-| `CIKMIK2_8` | TDBFLOAT | 13 | evet |  |  |
-| `CIKMIK2_9` | TDBFLOAT | 13 | evet |  |  |
-| `CIKMIK2_10` | TDBFLOAT | 13 | evet |  |  |
-| `CIKMIK2_11` | TDBFLOAT | 13 | evet |  |  |
-| `CIKMIK2_12` | TDBFLOAT | 13 | evet |  |  |
-| `CIKMIK2_13` | TDBFLOAT | 13 | evet |  |  |
-| `TGIRMIK2` | TDBFLOAT | 13 | evet |  |  |
-| `TCIKMIK2` | TDBFLOAT | 13 | evet |  |  |
+| `DEVIRMIK` | TDBFLOAT | 13 | evet |  | Devir miktarı † |
+| `GIRMIK_1` | TDBFLOAT | 13 | evet |  | 1. hareket türü giriş miktarı |
+| `GIRMIK_2` | TDBFLOAT | 13 | evet |  | 2. hareket türü giriş miktarı |
+| `GIRMIK_3` | TDBFLOAT | 13 | evet |  | 3. hareket türü giriş miktarı |
+| `GIRMIK_4` | TDBFLOAT | 13 | evet |  | 4. hareket türü giriş miktarı |
+| `GIRMIK_5` | TDBFLOAT | 13 | evet |  | 5. hareket türü giriş miktarı |
+| `GIRMIK_6` | TDBFLOAT | 13 | evet |  | 6. hareket türü giriş miktarı |
+| `GIRMIK_7` | TDBFLOAT | 13 | evet |  | 7. hareket türü giriş miktarı |
+| `GIRMIK_8` | TDBFLOAT | 13 | evet |  | 8. hareket türü giriş miktarı |
+| `GIRMIK_9` | TDBFLOAT | 13 | evet |  | 9. hareket türü giriş miktarı |
+| `GIRMIK_10` | TDBFLOAT | 13 | evet |  | 10. hareket türü giriş miktarı |
+| `GIRMIK_11` | TDBFLOAT | 13 | evet |  | 11. hareket türü giriş miktarı |
+| `GIRMIK_12` | TDBFLOAT | 13 | evet |  | 12. hareket türü giriş miktarı |
+| `GIRMIK_13` | TDBFLOAT | 13 | evet |  | 13. hareket türü giriş miktarı |
+| `GIRTUT_1` | TDBFLOAT | 13 | evet |  | 1. hareket türü giriş tutarı |
+| `GIRTUT_2` | TDBFLOAT | 13 | evet |  | 2. hareket türü giriş tutarı |
+| `GIRTUT_3` | TDBFLOAT | 13 | evet |  | 3. hareket türü giriş tutarı |
+| `GIRTUT_4` | TDBFLOAT | 13 | evet |  | 4. hareket türü giriş tutarı |
+| `GIRTUT_5` | TDBFLOAT | 13 | evet |  | 5. hareket türü giriş tutarı |
+| `GIRTUT_6` | TDBFLOAT | 13 | evet |  | 6. hareket türü giriş tutarı |
+| `GIRTUT_7` | TDBFLOAT | 13 | evet |  | 7. hareket türü giriş tutarı |
+| `GIRTUT_8` | TDBFLOAT | 13 | evet |  | 8. hareket türü giriş tutarı |
+| `GIRTUT_9` | TDBFLOAT | 13 | evet |  | 9. hareket türü giriş tutarı |
+| `GIRTUT_10` | TDBFLOAT | 13 | evet |  | 10. hareket türü giriş tutarı |
+| `GIRTUT_11` | TDBFLOAT | 13 | evet |  | 11. hareket türü giriş tutarı |
+| `GIRTUT_12` | TDBFLOAT | 13 | evet |  | 12. hareket türü giriş tutarı |
+| `GIRTUT_13` | TDBFLOAT | 13 | evet |  | 13. hareket türü giriş tutarı |
+| `CIKMIK_1` | TDBFLOAT | 13 | evet |  | 1. hareket türü çıkış miktarı |
+| `CIKMIK_2` | TDBFLOAT | 13 | evet |  | 2. hareket türü çıkış miktarı |
+| `CIKMIK_3` | TDBFLOAT | 13 | evet |  | 3. hareket türü çıkış miktarı |
+| `CIKMIK_4` | TDBFLOAT | 13 | evet |  | 4. hareket türü çıkış miktarı |
+| `CIKMIK_5` | TDBFLOAT | 13 | evet |  | 5. hareket türü çıkış miktarı |
+| `CIKMIK_6` | TDBFLOAT | 13 | evet |  | 6. hareket türü çıkış miktarı |
+| `CIKMIK_7` | TDBFLOAT | 13 | evet |  | 7. hareket türü çıkış miktarı |
+| `CIKMIK_8` | TDBFLOAT | 13 | evet |  | 8. hareket türü çıkış miktarı |
+| `CIKMIK_9` | TDBFLOAT | 13 | evet |  | 9. hareket türü çıkış miktarı |
+| `CIKMIK_10` | TDBFLOAT | 13 | evet |  | 10. hareket türü çıkış miktarı |
+| `CIKMIK_11` | TDBFLOAT | 13 | evet |  | 11. hareket türü çıkış miktarı |
+| `CIKMIK_12` | TDBFLOAT | 13 | evet |  | 12. hareket türü çıkış miktarı |
+| `CIKMIK_13` | TDBFLOAT | 13 | evet |  | 13. hareket türü çıkış miktarı |
+| `CIKTUT_1` | TDBFLOAT | 13 | evet |  | 1. hareket türü çıkış tutarı |
+| `CIKTUT_2` | TDBFLOAT | 13 | evet |  | 2. hareket türü çıkış tutarı |
+| `CIKTUT_3` | TDBFLOAT | 13 | evet |  | 3. hareket türü çıkış tutarı |
+| `CIKTUT_4` | TDBFLOAT | 13 | evet |  | 4. hareket türü çıkış tutarı |
+| `CIKTUT_5` | TDBFLOAT | 13 | evet |  | 5. hareket türü çıkış tutarı |
+| `CIKTUT_6` | TDBFLOAT | 13 | evet |  | 6. hareket türü çıkış tutarı |
+| `CIKTUT_7` | TDBFLOAT | 13 | evet |  | 7. hareket türü çıkış tutarı |
+| `CIKTUT_8` | TDBFLOAT | 13 | evet |  | 8. hareket türü çıkış tutarı |
+| `CIKTUT_9` | TDBFLOAT | 13 | evet |  | 9. hareket türü çıkış tutarı |
+| `CIKTUT_10` | TDBFLOAT | 13 | evet |  | 10. hareket türü çıkış tutarı |
+| `CIKTUT_11` | TDBFLOAT | 13 | evet |  | 11. hareket türü çıkış tutarı |
+| `CIKTUT_12` | TDBFLOAT | 13 | evet |  | 12. hareket türü çıkış tutarı |
+| `CIKTUT_13` | TDBFLOAT | 13 | evet |  | 13. hareket türü çıkış tutarı |
+| `TGIRMIK` | TDBFLOAT | 13 | evet |  | Toplam giriş miktarı |
+| `TGIRTUT` | TDBFLOAT | 13 | evet |  | Toplam giriş tutarı |
+| `TCIKMIK` | TDBFLOAT | 13 | evet |  | Toplam çıkış miktarı |
+| `TCIKTUT` | TDBFLOAT | 13 | evet |  | Toplam çıkış tutarı |
+| `GIRMIK2_1` | TDBFLOAT | 13 | evet |  | 2. birimde hareket türü giriş miktarı |
+| `GIRMIK2_2` | TDBFLOAT | 13 | evet |  | 2. birimde hareket türü giriş miktarı |
+| `GIRMIK2_3` | TDBFLOAT | 13 | evet |  | 2. birimde hareket türü giriş miktarı |
+| `GIRMIK2_4` | TDBFLOAT | 13 | evet |  | 2. birimde hareket türü giriş miktarı |
+| `GIRMIK2_5` | TDBFLOAT | 13 | evet |  | 2. birimde hareket türü giriş miktarı |
+| `GIRMIK2_6` | TDBFLOAT | 13 | evet |  | 2. birimde hareket türü giriş miktarı |
+| `GIRMIK2_7` | TDBFLOAT | 13 | evet |  | 2. birimde hareket türü giriş miktarı |
+| `GIRMIK2_8` | TDBFLOAT | 13 | evet |  | 2. birimde hareket türü giriş miktarı |
+| `GIRMIK2_9` | TDBFLOAT | 13 | evet |  | 2. birimde hareket türü giriş miktarı |
+| `GIRMIK2_10` | TDBFLOAT | 13 | evet |  | 2. birimde hareket türü giriş miktarı |
+| `GIRMIK2_11` | TDBFLOAT | 13 | evet |  | 2. birimde hareket türü giriş miktarı |
+| `GIRMIK2_12` | TDBFLOAT | 13 | evet |  | 2. birimde hareket türü giriş miktarı |
+| `GIRMIK2_13` | TDBFLOAT | 13 | evet |  | 2. birimde hareket türü giriş miktarı |
+| `CIKMIK2_1` | TDBFLOAT | 13 | evet |  | 2. birimde hareket türü çıkış miktarı |
+| `CIKMIK2_2` | TDBFLOAT | 13 | evet |  | 2. birimde hareket türü çıkış miktarı |
+| `CIKMIK2_3` | TDBFLOAT | 13 | evet |  | 2. birimde hareket türü çıkış miktarı |
+| `CIKMIK2_4` | TDBFLOAT | 13 | evet |  | 2. birimde hareket türü çıkış miktarı |
+| `CIKMIK2_5` | TDBFLOAT | 13 | evet |  | 2. birimde hareket türü çıkış miktarı |
+| `CIKMIK2_6` | TDBFLOAT | 13 | evet |  | 2. birimde hareket türü çıkış miktarı |
+| `CIKMIK2_7` | TDBFLOAT | 13 | evet |  | 2. birimde hareket türü çıkış miktarı |
+| `CIKMIK2_8` | TDBFLOAT | 13 | evet |  | 2. birimde hareket türü çıkış miktarı |
+| `CIKMIK2_9` | TDBFLOAT | 13 | evet |  | 2. birimde hareket türü çıkış miktarı |
+| `CIKMIK2_10` | TDBFLOAT | 13 | evet |  | 2. birimde hareket türü çıkış miktarı |
+| `CIKMIK2_11` | TDBFLOAT | 13 | evet |  | 2. birimde hareket türü çıkış miktarı |
+| `CIKMIK2_12` | TDBFLOAT | 13 | evet |  | 2. birimde hareket türü çıkış miktarı |
+| `CIKMIK2_13` | TDBFLOAT | 13 | evet |  | 2. birimde hareket türü çıkış miktarı |
+| `TGIRMIK2` | TDBFLOAT | 13 | evet |  | 2. birimde toplam giriş miktarı |
+| `TCIKMIK2` | TDBFLOAT | 13 | evet |  | 2. birimde toplam çıkış miktarı |
 | `YAPKOD` | varchar | 15 | evet |  | Esnek yapılandırma kodu |
 
 
@@ -360,23 +360,23 @@ Detaylı sipariş analizi
 | `STOK_KODU` | TDBSTOKKOD | 35 | evet |  | Stok kodu |
 | `CARI_KOD` | TDBCARIKOD | 15 | evet |  | Cari kodu |
 | `SIPNO` | TDBBELGENO | 15 | evet |  | Sipariş numarası |
-| `SIPTAR` | TDBDATETIME | 8 | evet |  |  |
-| `TESTAR` | TDBDATETIME | 8 | evet |  |  |
-| `SIPMIK` | TDBFLOAT | 13 | evet |  |  |
-| `FIAT` | TDBFLOAT | 13 | evet |  |  |
-| `TESMIK` | TDBFLOAT | 13 | evet |  |  |
-| `SIPTIPI` | char | 1 | evet |  |  |
-| `BAGTIPI` | char | 1 | evet |  |  |
-| `IKINCIMIK` | TDBFLOAT | 13 | evet |  |  |
-| `SIPACIK` | varchar | 20 | evet |  |  |
-| `TESISIM` | varchar | 21 | evet |  |  |
-| `TESKOD` | TDBCARIKOD | 15 | evet |  |  |
-| `NFIAT` | TDBFLOAT | 13 | evet |  |  |
-| `KOD1` | char | 1 | evet |  |  |
-| `KOD2` | char | 1 | evet |  |  |
+| `SIPTAR` | TDBDATETIME | 8 | evet |  | Sipariş tarihi † |
+| `TESTAR` | TDBDATETIME | 8 | evet |  | Teslim tarihi |
+| `SIPMIK` | TDBFLOAT | 13 | evet |  | Sipariş miktarı † |
+| `FIAT` | TDBFLOAT | 13 | evet |  | Fiyat † |
+| `TESMIK` | TDBFLOAT | 13 | evet |  | Teslim miktarı |
+| `SIPTIPI` | char | 1 | evet |  | Sipariş tipi † |
+| `BAGTIPI` | char | 1 | evet |  | Bağlantı tipi † |
+| `IKINCIMIK` | TDBFLOAT | 13 | evet |  | İkinci miktar |
+| `SIPACIK` | varchar | 20 | evet |  | Sipariş açıklaması † |
+| `TESISIM` | varchar | 21 | evet |  | Teslim cari adı |
+| `TESKOD` | TDBCARIKOD | 15 | evet |  | Teslim cari kodu |
+| `NFIAT` | TDBFLOAT | 13 | evet |  | Net fiyat |
+| `KOD1` | char | 1 | evet |  | Kod 1 |
+| `KOD2` | char | 1 | evet |  | Kod 2 |
 | `DOVTIP` | TDBBYTE | 1 | evet |  | Döviz tipi |
-| `DOVFIAT` | TDBFLOAT | 13 | evet |  |  |
-| `DEPOKODU` | TDBSMALLINT | 2 | evet |  |  |
+| `DOVFIAT` | TDBFLOAT | 13 | evet |  | Döviz fiyatı † |
+| `DEPOKODU` | TDBSMALLINT | 2 | evet |  | Depo kodu † |
 | `YAPKOD` | varchar | 15 | evet |  | Esnek yapılandırma kodu |
 
 Yedek alanlar: `S_YEDEK1`, `S_YEDEK2`, `F_YEDEK1`, `F_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `F_YEDEK5`, `F_YEDEK6`, `D_YEDEK10`
@@ -394,8 +394,8 @@ Serili üretim analizi verileri
 |---|---|---|---|---|---|
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
-| `MAMUL_INCKEY` | TDBINTEGER | 4 | evet |  |  |
-| `HAM_INCKEY` | TDBINTEGER | 4 | evet |  |  |
+| `MAMUL_INCKEY` | TDBINTEGER | 4 | evet |  | Mamul kayıt numarası † |
+| `HAM_INCKEY` | TDBINTEGER | 4 | evet |  | Hammadde kayıt numarası † |
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
 
 
@@ -414,20 +414,20 @@ Sevkiyat planlama analizi (detay)
 | `STOK_KODU` | TDBSTOKKOD | 35 | evet | PK | Stok kodu |
 | `SIPNO` | TDBBELGENO | 15 | evet |  | Sipariş numarası |
 | `CARI_KODU` | TDBCARIKOD | 15 | evet |  | Cari kodu |
-| `SIPTAR` | TDBDATETIME | 8 | evet |  |  |
-| `TESTAR` | TDBDATETIME | 8 | evet |  |  |
-| `MUSTERI_SIP_BAK` | TDBFLOAT | 13 | evet |  |  |
-| `TESLIM_ET` | TDBFLOAT | 13 | evet |  |  |
-| `SONRA_BAK` | TDBFLOAT | 13 | evet |  |  |
-| `SONRA_TESLIM_ET` | TDBFLOAT | 13 | evet |  |  |
-| `KALAN_MUSSIP_BAK` | TDBFLOAT | 13 | evet |  |  |
-| `KALAN_STOK_BAK` | TDBFLOAT | 13 | evet |  |  |
-| `URET_SATIN_AL` | TDBFLOAT | 13 | evet |  |  |
+| `SIPTAR` | TDBDATETIME | 8 | evet |  | Sipariş tarihi † |
+| `TESTAR` | TDBDATETIME | 8 | evet |  | Teslim tarihi |
+| `MUSTERI_SIP_BAK` | TDBFLOAT | 13 | evet |  | Müşteri sipariş bakiyesi † |
+| `TESLIM_ET` | TDBFLOAT | 13 | evet |  | Teslim edilen miktar |
+| `SONRA_BAK` | TDBFLOAT | 13 | evet |  | Teslimden sonraki bakiye |
+| `SONRA_TESLIM_ET` | TDBFLOAT | 13 | evet |  | Sonra teslim edilecek miktar |
+| `KALAN_MUSSIP_BAK` | TDBFLOAT | 13 | evet |  | Kalan müşteri sipariş bakiyesi † |
+| `KALAN_STOK_BAK` | TDBFLOAT | 13 | evet |  | Kalan stok bakiyesi † |
+| `URET_SATIN_AL` | TDBFLOAT | 13 | evet |  | Üretilmesi/satın alınması gereken miktar |
 | `INCKEYNO` | TDBINTEGER | 4 | evet |  | Otomatik artan kayıt numarası |
-| `MUS_SIP_MIK` | TDBFLOAT | 13 | evet |  |  |
-| `MUS_TES_MIK` | TDBFLOAT | 13 | evet |  |  |
-| `SEVK_MIK` | TDBFLOAT | 13 | evet |  |  |
-| `YUKLE_MIK` | TDBFLOAT | 13 | evet |  |  |
+| `MUS_SIP_MIK` | TDBFLOAT | 13 | evet |  | Müşteri sipariş miktarı † |
+| `MUS_TES_MIK` | TDBFLOAT | 13 | evet |  | Müşteriye teslim edilen miktar |
+| `SEVK_MIK` | TDBFLOAT | 13 | evet |  | Sevk miktarı † |
+| `YUKLE_MIK` | TDBFLOAT | 13 | evet |  | Yükleme miktarı |
 | `YAPKOD` | varchar | 15 | evet |  | Esnek yapılandırma kodu |
 
 
@@ -444,24 +444,24 @@ Sevkiyat planlama analizi (icmal)
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `STOK_KODU` | TDBSTOKKOD | 35 | evet | PK | Stok kodu |
-| `MUSTERI_SIP_BAK` | TDBFLOAT | 13 | evet |  |  |
-| `STOK_BAK` | TDBFLOAT | 13 | evet |  |  |
-| `SATICI_SIP_BAK` | TDBFLOAT | 13 | evet |  |  |
-| `ISEMRI_BAK` | TDBFLOAT | 13 | evet |  |  |
-| `SONRA_GIRIS` | TDBFLOAT | 13 | evet |  |  |
-| `TESLIM_ET` | TDBFLOAT | 13 | evet |  |  |
-| `SONRA_BAK` | TDBFLOAT | 13 | evet |  |  |
-| `SONRA_TESLIM_ET` | TDBFLOAT | 13 | evet |  |  |
-| `KALAN_MUSSIP_BAK` | TDBFLOAT | 13 | evet |  |  |
-| `KALAN_STOK_BAK` | TDBFLOAT | 13 | evet |  |  |
-| `URET_SATIN_AL` | TDBFLOAT | 13 | evet |  |  |
-| `SIPARIS_AL` | TDBFLOAT | 13 | evet |  |  |
-| `MUS_SIP_MIK` | TDBFLOAT | 13 | evet |  |  |
-| `MUS_TES_MIK` | TDBFLOAT | 13 | evet |  |  |
-| `SEVK_MIK` | TDBFLOAT | 13 | evet |  |  |
-| `YUKLE_MIK` | TDBFLOAT | 13 | evet |  |  |
-| `SEVKSON_MUSTERI_SIP_BAK` | TDBFLOAT | 13 | evet |  |  |
-| `SEVKSON_STOK_BAK` | TDBFLOAT | 13 | evet |  |  |
+| `MUSTERI_SIP_BAK` | TDBFLOAT | 13 | evet |  | Müşteri sipariş bakiyesi † |
+| `STOK_BAK` | TDBFLOAT | 13 | evet |  | Stok bakiyesi † |
+| `SATICI_SIP_BAK` | TDBFLOAT | 13 | evet |  | Satıcı sipariş bakiyesi † |
+| `ISEMRI_BAK` | TDBFLOAT | 13 | evet |  | İş emri bakiyesi † |
+| `SONRA_GIRIS` | TDBFLOAT | 13 | evet |  | Sonraki satıcı siparişi girişi |
+| `TESLIM_ET` | TDBFLOAT | 13 | evet |  | Teslim edilen miktar |
+| `SONRA_BAK` | TDBFLOAT | 13 | evet |  | Teslimden sonraki bakiye |
+| `SONRA_TESLIM_ET` | TDBFLOAT | 13 | evet |  | Sonra teslim edilecek miktar |
+| `KALAN_MUSSIP_BAK` | TDBFLOAT | 13 | evet |  | Kalan müşteri sipariş bakiyesi † |
+| `KALAN_STOK_BAK` | TDBFLOAT | 13 | evet |  | Kalan stok bakiyesi † |
+| `URET_SATIN_AL` | TDBFLOAT | 13 | evet |  | Üretilmesi/satın alınması gereken miktar |
+| `SIPARIS_AL` | TDBFLOAT | 13 | evet |  | Alınması gereken sipariş miktarı |
+| `MUS_SIP_MIK` | TDBFLOAT | 13 | evet |  | Müşteri sipariş miktarı † |
+| `MUS_TES_MIK` | TDBFLOAT | 13 | evet |  | Müşteriye teslim edilen miktar |
+| `SEVK_MIK` | TDBFLOAT | 13 | evet |  | Sevk miktarı † |
+| `YUKLE_MIK` | TDBFLOAT | 13 | evet |  | Yükleme miktarı |
+| `SEVKSON_MUSTERI_SIP_BAK` | TDBFLOAT | 13 | evet |  | Sevk sonrası müşteri sipariş bakiyesi |
+| `SEVKSON_STOK_BAK` | TDBFLOAT | 13 | evet |  | Sevk sonrası stok bakiyesi |
 | `YAPKOD` | varchar | 15 | evet |  | Esnek yapılandırma kodu |
 
 
@@ -479,19 +479,19 @@ Müşteri ve mal bazında sipariş analizi
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `STOK_KODU` | TDBSTOKKOD | 35 | evet |  | Stok kodu |
 | `CARI_KOD` | TDBCARIKOD | 15 | evet |  | Cari kodu |
-| `BAGSIPMIK` | TDBFLOAT | 13 | evet |  |  |
-| `STAYSIPMIK` | TDBFLOAT | 13 | evet |  |  |
-| `TOPSIPMIK` | TDBFLOAT | 13 | evet |  |  |
-| `TOPSIPTUT` | TDBFLOAT | 13 | evet |  |  |
-| `BAGTESMIK` | TDBFLOAT | 13 | evet |  |  |
-| `STAYTESMIK` | TDBFLOAT | 13 | evet |  |  |
-| `TOPTESMIK` | TDBFLOAT | 13 | evet |  |  |
-| `TOPTESTUT` | TDBFLOAT | 13 | evet |  |  |
-| `BAGFARKMIK` | TDBFLOAT | 13 | evet |  |  |
-| `STAYFARKMIK` | TDBFLOAT | 13 | evet |  |  |
-| `FARKMIK` | TDBFLOAT | 13 | evet |  |  |
-| `FARKTUT` | TDBFLOAT | 13 | evet |  |  |
-| `STOK_MIK` | TDBFLOAT | 13 | evet |  |  |
+| `BAGSIPMIK` | TDBFLOAT | 13 | evet |  | Bağlı sipariş miktarı |
+| `STAYSIPMIK` | TDBFLOAT | 13 | evet |  | Stoktan ayrılan sipariş miktarı |
+| `TOPSIPMIK` | TDBFLOAT | 13 | evet |  | Toplam sipariş miktarı † |
+| `TOPSIPTUT` | TDBFLOAT | 13 | evet |  | Toplam sipariş tutarı † |
+| `BAGTESMIK` | TDBFLOAT | 13 | evet |  | Teslim edilen sipariş miktarı |
+| `STAYTESMIK` | TDBFLOAT | 13 | evet |  | Stoktan ayrılıp teslim edilen miktar |
+| `TOPTESMIK` | TDBFLOAT | 13 | evet |  | Toplam teslim miktarı |
+| `TOPTESTUT` | TDBFLOAT | 13 | evet |  | Toplam teslim tutarı |
+| `BAGFARKMIK` | TDBFLOAT | 13 | evet |  | Kalan sipariş miktarı |
+| `STAYFARKMIK` | TDBFLOAT | 13 | evet |  | Stoktan ayrılıp teslim edilmeyen miktar |
+| `FARKMIK` | TDBFLOAT | 13 | evet |  | Kalan miktar |
+| `FARKTUT` | TDBFLOAT | 13 | evet |  | Kalan tutar |
+| `STOK_MIK` | TDBFLOAT | 13 | evet |  | Teslim edilmeyen siparişin stok miktarı |
 | `YAPKOD` | varchar | 15 | evet |  | Esnek yapılandırma kodu |
 
 Yedek alanlar: `S_YEDEK1`, `S_YEDEK2`, `F_YEDEK1`, `F_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `F_YEDEK5`, `F_YEDEK6`
@@ -506,19 +506,19 @@ Açık reçete analizinin sonuçları
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
-| `ANAMAMUL_KODU` | TDBSTOKKOD | 35 | hayır |  |  |
-| `SEVIYE` | TDBSMALLINT | 2 | evet |  |  |
+| `ANAMAMUL_KODU` | TDBSTOKKOD | 35 | hayır |  | Ana mamul kodu † |
+| `SEVIYE` | TDBSMALLINT | 2 | evet |  | Seviye † |
 | `SIRA` | TDBSMALLINT | 2 | hayır |  | Sıra numarası |
-| `RECETEMIKTAR` | TDBFLOAT | 13 | evet |  |  |
+| `RECETEMIKTAR` | TDBFLOAT | 13 | evet |  | Reçete miktarı † |
 | `MAMUL_KODU` | TDBSTOKKOD | 35 | hayır |  | Mamul stok kodu |
 | `HAM_KODU` | TDBSTOKKOD | 35 | hayır |  | Hammadde stok kodu |
-| `KAYIT_TARIHI` | TDBDATETIME | 8 | evet |  |  |
-| `GEC_FLAG` | TDBBYTE | 1 | evet |  |  |
-| `SETNO` | varchar | 25 | evet |  |  |
+| `KAYIT_TARIHI` | TDBDATETIME | 8 | evet |  | Kayıt tarihi |
+| `GEC_FLAG` | TDBBYTE | 1 | evet |  | Geçerlilik işareti |
+| `SETNO` | varchar | 25 | evet |  | Revizyon numarası |
 | `OPNO` | varchar | 8 | hayır |  | Operasyon numarası |
-| `ANAMAMULYAPKOD` | varchar | 15 | evet |  |  |
-| `MAMULYAPKOD` | varchar | 15 | evet |  |  |
-| `HAMYAPKOD` | varchar | 15 | evet |  |  |
+| `ANAMAMULYAPKOD` | varchar | 15 | evet |  | Ana mamul yapılandırma kodu † |
+| `MAMULYAPKOD` | varchar | 15 | evet |  | Mamul yapılandırma kodu † |
+| `HAMYAPKOD` | varchar | 15 | evet |  | Hammaddenin yapılandırma kodu |
 
 
 ## TBLAL12
@@ -533,33 +533,33 @@ Açık reçete analizinin sonuçları
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `CARI_KOD` | TDBCARIKOD | 15 | hayır |  | Cari kodu |
 | `STOK_KODU` | TDBSTOKKOD | 35 | hayır |  | Stok kodu |
-| `SATMIK_1` | TDBFLOAT | 13 | evet |  |  |
-| `SATMIK_2` | TDBFLOAT | 13 | evet |  |  |
-| `SATMIK_3` | TDBFLOAT | 13 | evet |  |  |
-| `SATMIK_4` | TDBFLOAT | 13 | evet |  |  |
-| `SATMIK_5` | TDBFLOAT | 13 | evet |  |  |
-| `SATMIK_6` | TDBFLOAT | 13 | evet |  |  |
-| `SATMIK_7` | TDBFLOAT | 13 | evet |  |  |
-| `SATMIK_8` | TDBFLOAT | 13 | evet |  |  |
-| `SATMIK_9` | TDBFLOAT | 13 | evet |  |  |
-| `SATMIK_10` | TDBFLOAT | 13 | evet |  |  |
-| `SATMIK_11` | TDBFLOAT | 13 | evet |  |  |
-| `SATMIK_12` | TDBFLOAT | 13 | evet |  |  |
-| `NETSATT_1` | TDBFLOAT | 13 | evet |  |  |
-| `NETSATT_2` | TDBFLOAT | 13 | evet |  |  |
-| `NETSATT_3` | TDBFLOAT | 13 | evet |  |  |
-| `NETSATT_4` | TDBFLOAT | 13 | evet |  |  |
-| `NETSATT_5` | TDBFLOAT | 13 | evet |  |  |
-| `NETSATT_6` | TDBFLOAT | 13 | evet |  |  |
-| `NETSATT_7` | TDBFLOAT | 13 | evet |  |  |
-| `NETSATT_8` | TDBFLOAT | 13 | evet |  |  |
-| `NETSATT_9` | TDBFLOAT | 13 | evet |  |  |
-| `NETSATT_10` | TDBFLOAT | 13 | evet |  |  |
-| `NETSATT_11` | TDBFLOAT | 13 | evet |  |  |
-| `NETSATT_12` | TDBFLOAT | 13 | evet |  |  |
-| `T_MIKTAR` | TDBFLOAT | 13 | evet |  |  |
-| `T_NET` | TDBFLOAT | 13 | evet |  |  |
-| `DUMY` | char | 1 | evet |  |  |
+| `SATMIK_1` | TDBFLOAT | 13 | evet |  | 1. ay satış miktarı |
+| `SATMIK_2` | TDBFLOAT | 13 | evet |  | 2. ay satış miktarı |
+| `SATMIK_3` | TDBFLOAT | 13 | evet |  | 3. ay satış miktarı |
+| `SATMIK_4` | TDBFLOAT | 13 | evet |  | 4. ay satış miktarı |
+| `SATMIK_5` | TDBFLOAT | 13 | evet |  | 5. ay satış miktarı |
+| `SATMIK_6` | TDBFLOAT | 13 | evet |  | 6. ay satış miktarı |
+| `SATMIK_7` | TDBFLOAT | 13 | evet |  | 7. ay satış miktarı |
+| `SATMIK_8` | TDBFLOAT | 13 | evet |  | 8. ay satış miktarı |
+| `SATMIK_9` | TDBFLOAT | 13 | evet |  | 9. ay satış miktarı |
+| `SATMIK_10` | TDBFLOAT | 13 | evet |  | 10. ay satış miktarı |
+| `SATMIK_11` | TDBFLOAT | 13 | evet |  | 11. ay satış miktarı |
+| `SATMIK_12` | TDBFLOAT | 13 | evet |  | 12. ay satış miktarı |
+| `NETSATT_1` | TDBFLOAT | 13 | evet |  | 1. ay net satış tutarı |
+| `NETSATT_2` | TDBFLOAT | 13 | evet |  | 2. ay net satış tutarı |
+| `NETSATT_3` | TDBFLOAT | 13 | evet |  | 3. ay net satış tutarı |
+| `NETSATT_4` | TDBFLOAT | 13 | evet |  | 4. ay net satış tutarı |
+| `NETSATT_5` | TDBFLOAT | 13 | evet |  | 5. ay net satış tutarı |
+| `NETSATT_6` | TDBFLOAT | 13 | evet |  | 6. ay net satış tutarı |
+| `NETSATT_7` | TDBFLOAT | 13 | evet |  | 7. ay net satış tutarı |
+| `NETSATT_8` | TDBFLOAT | 13 | evet |  | 8. ay net satış tutarı |
+| `NETSATT_9` | TDBFLOAT | 13 | evet |  | 9. ay net satış tutarı |
+| `NETSATT_10` | TDBFLOAT | 13 | evet |  | 10. ay net satış tutarı |
+| `NETSATT_11` | TDBFLOAT | 13 | evet |  | 11. ay net satış tutarı |
+| `NETSATT_12` | TDBFLOAT | 13 | evet |  | 12. ay net satış tutarı |
+| `T_MIKTAR` | TDBFLOAT | 13 | evet |  | Yıllık toplam miktar |
+| `T_NET` | TDBFLOAT | 13 | evet |  | Yıllık toplam net tutar |
+| `DUMY` | char | 1 | evet |  | Toplam tablosuyla bağlantı alanı (1) |
 | `YAPKOD` | varchar | 15 | evet |  | Esnek yapılandırma kodu |
 
 Yedek alanlar: `F_YEDEK1`, `F_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `F_YEDEK5`, `F_YEDEK6`, `S_YEDEK1`, `S_YEDEK2`
@@ -576,9 +576,9 @@ Yedek alanlar: `F_YEDEK1`, `F_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `F_YEDEK5`, `F_YE
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | İşletme kodu |
-| `DUMY` | char | 1 | hayır | FK |  |
-| `GENELTOPMIK` | TDBFLOAT | 13 | evet |  |  |
-| `GENELTOPNET` | TDBFLOAT | 13 | evet |  |  |
+| `DUMY` | char | 1 | hayır | FK | Toplam tablosuyla bağlantı alanı (1) |
+| `GENELTOPMIK` | TDBFLOAT | 13 | evet |  | Genel toplam miktar † |
+| `GENELTOPNET` | TDBFLOAT | 13 | evet |  | Genel toplam tutar |
 
 
 ## TBLDETANAL
@@ -592,25 +592,25 @@ Mal/müşteri iskonto analizi
 | `STOK_KODU` | TDBSTOKKOD | 35 | evet |  | Stok kodu |
 | `CARI_KOD` | TDBCARIKOD | 15 | evet |  | Cari kodu |
 | `GRUP_KODU` | varchar | 35 | evet |  | Grup kodu |
-| `SATMIK` | TDBFLOAT | 13 | evet |  |  |
-| `BSATTUT` | TDBFLOAT | 13 | evet |  |  |
-| `NSATTUT` | TDBFLOAT | 13 | evet |  |  |
-| `SMALFTUT` | TDBFLOAT | 13 | evet |  |  |
-| `SSATTUT` | TDBFLOAT | 13 | evet |  |  |
-| `SFATALT1` | TDBFLOAT | 13 | evet |  |  |
-| `SFATALT2` | TDBFLOAT | 13 | evet |  |  |
-| `SFATALT3` | TDBFLOAT | 13 | evet |  |  |
-| `ALMIK` | TDBFLOAT | 13 | evet |  |  |
-| `BALTUT` | TDBFLOAT | 13 | evet |  |  |
-| `NALTUT` | TDBFLOAT | 13 | evet |  |  |
-| `AMALFTUT` | TDBFLOAT | 13 | evet |  |  |
-| `ASATTUT` | TDBFLOAT | 13 | evet |  |  |
-| `AFATALT1` | TDBFLOAT | 13 | evet |  |  |
-| `AFATALT2` | TDBFLOAT | 13 | evet |  |  |
-| `AFATALT3` | TDBFLOAT | 13 | evet |  |  |
+| `SATMIK` | TDBFLOAT | 13 | evet |  | Satış miktarı |
+| `BSATTUT` | TDBFLOAT | 13 | evet |  | Brüt satış tutarı |
+| `NSATTUT` | TDBFLOAT | 13 | evet |  | Net satış tutarı |
+| `SMALFTUT` | TDBFLOAT | 13 | evet |  | Satış mal fazlası tutarı |
+| `SSATTUT` | TDBFLOAT | 13 | evet |  | Satış iskonto tutarı |
+| `SFATALT1` | TDBFLOAT | 13 | evet |  | Satış fatura altı iskonto 1 |
+| `SFATALT2` | TDBFLOAT | 13 | evet |  | Satış fatura altı iskonto 2 |
+| `SFATALT3` | TDBFLOAT | 13 | evet |  | Satış fatura altı iskonto 3 |
+| `ALMIK` | TDBFLOAT | 13 | evet |  | Alış miktarı |
+| `BALTUT` | TDBFLOAT | 13 | evet |  | Brüt alış tutarı |
+| `NALTUT` | TDBFLOAT | 13 | evet |  | Net alış tutarı |
+| `AMALFTUT` | TDBFLOAT | 13 | evet |  | Alış mal fazlası tutarı |
+| `ASATTUT` | TDBFLOAT | 13 | evet |  | Alış iskonto tutarı |
+| `AFATALT1` | TDBFLOAT | 13 | evet |  | Alış fatura altı iskonto 1 |
+| `AFATALT2` | TDBFLOAT | 13 | evet |  | Alış fatura altı iskonto 2 |
+| `AFATALT3` | TDBFLOAT | 13 | evet |  | Alış fatura altı iskonto 3 |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
-| `STGRUP` | TDBGRUPKOD | 8 | evet |  |  |
-| `IL` | varchar | 15 | evet |  |  |
+| `STGRUP` | TDBGRUPKOD | 8 | evet |  | Stok grubu |
+| `IL` | varchar | 15 | evet |  | İl |
 | `YAPKOD` | varchar | 15 | evet |  | Esnek yapılandırma kodu |
 
 Yedek alanlar: `S_YEDEK1`, `S_YEDEK2`, `F_YEDEK1`, `F_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `F_YEDEK5`, `F_YEDEK6`
@@ -629,110 +629,110 @@ Detaylı maliyet analizi
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
 | `KOD` | TDBSTOKKOD | 35 | hayır | PK/FK | Kod |
 | `TARIH` | TDBDATETIME | 8 | hayır | PK | İşlem tarihi |
-| `ISCORT` | TDBFLOAT | 13 | evet |  |  |
-| `HAMORT` | TDBFLOAT | 13 | evet |  |  |
-| `ENERJIORT` | TDBFLOAT | 13 | evet |  |  |
-| `AMORTORT` | TDBFLOAT | 13 | evet |  |  |
-| `YARDSERORT` | TDBFLOAT | 13 | evet |  |  |
-| `YEDEKPORT` | TDBFLOAT | 13 | evet |  |  |
-| `YARORT` | TDBFLOAT | 13 | evet |  |  |
-| `AMBORT` | TDBFLOAT | 13 | evet |  |  |
-| `DIGER1ORT` | TDBFLOAT | 13 | evet |  |  |
-| `DIGER2ORT` | TDBFLOAT | 13 | evet |  |  |
-| `DIGER3ORT` | TDBFLOAT | 13 | evet |  |  |
-| `DIGER4ORT` | TDBFLOAT | 13 | evet |  |  |
-| `DIGER5ORT` | TDBFLOAT | 13 | evet |  |  |
-| `CURISCORT` | TDBFLOAT | 13 | evet |  |  |
-| `CURHAMORT` | TDBFLOAT | 13 | evet |  |  |
-| `CURENERJIORT` | TDBFLOAT | 13 | evet |  |  |
-| `CURAMORTORT` | TDBFLOAT | 13 | evet |  |  |
-| `CURYARDSERORT` | TDBFLOAT | 13 | evet |  |  |
-| `CURYEDEKPORT` | TDBFLOAT | 13 | evet |  |  |
-| `CURYARORT` | TDBFLOAT | 13 | evet |  |  |
-| `CURAMBORT` | TDBFLOAT | 13 | evet |  |  |
-| `CURDIGER1ORT` | TDBFLOAT | 13 | evet |  |  |
-| `CURDIGER2ORT` | TDBFLOAT | 13 | evet |  |  |
-| `CURDIGER3ORT` | TDBFLOAT | 13 | evet |  |  |
-| `CURDIGER4ORT` | TDBFLOAT | 13 | evet |  |  |
-| `CURDIGER5ORT` | TDBFLOAT | 13 | evet |  |  |
-| `NAKISCTUT` | TDBFLOAT | 13 | evet |  |  |
-| `NAKHAMTUT` | TDBFLOAT | 13 | evet |  |  |
-| `NAKENERTUT` | TDBFLOAT | 13 | evet |  |  |
-| `NAKAMORTUT` | TDBFLOAT | 13 | evet |  |  |
-| `NAKYARDSTUT` | TDBFLOAT | 13 | evet |  |  |
-| `NAKYEDEKPTUT` | TDBFLOAT | 13 | evet |  |  |
-| `NAKAMBTUT` | TDBFLOAT | 13 | evet |  |  |
-| `NAKDIG1TUT` | TDBFLOAT | 13 | evet |  |  |
-| `NAKDIG2TUT` | TDBFLOAT | 13 | evet |  |  |
-| `NAKDIG3TUT` | TDBFLOAT | 13 | evet |  |  |
-| `NAKDIG4TUT` | TDBFLOAT | 13 | evet |  |  |
-| `NAKDIG5TUT` | TDBFLOAT | 13 | evet |  |  |
-| `CURNAKISCTUT` | TDBFLOAT | 13 | evet |  |  |
-| `CURNAKHAMTUT` | TDBFLOAT | 13 | evet |  |  |
-| `CURNAKENERTUT` | TDBFLOAT | 13 | evet |  |  |
-| `CURNAKAMORTUT` | TDBFLOAT | 13 | evet |  |  |
-| `CURNAKYARDSTUT` | TDBFLOAT | 13 | evet |  |  |
-| `CURNAKYEDEKPTUT` | TDBFLOAT | 13 | evet |  |  |
-| `CURNAKAMBTUT` | TDBFLOAT | 13 | evet |  |  |
-| `CURNAKDIG1TUT` | TDBFLOAT | 13 | evet |  |  |
-| `CURNAKDIG2TUT` | TDBFLOAT | 13 | evet |  |  |
-| `CURNAKDIG3TUT` | TDBFLOAT | 13 | evet |  |  |
-| `CURNAKDIG4TUT` | TDBFLOAT | 13 | evet |  |  |
-| `CURNAKDIG5TUT` | TDBFLOAT | 13 | evet |  |  |
-| `DEVIRDUZ` | TDBFLOAT | 13 | evet |  |  |
-| `CURDEVIRDUZ` | TDBFLOAT | 13 | evet |  |  |
-| `NAKISCORT` | TDBFLOAT | 13 | evet |  |  |
-| `NAKHAMORT` | TDBFLOAT | 13 | evet |  |  |
-| `NAKENERJIORT` | TDBFLOAT | 13 | evet |  |  |
-| `NAKAMORTORT` | TDBFLOAT | 13 | evet |  |  |
-| `NAKYARDSERORT` | TDBFLOAT | 13 | evet |  |  |
-| `NAKYEDEKPORT` | TDBFLOAT | 13 | evet |  |  |
-| `NAKAMBALAJORT` | TDBFLOAT | 13 | evet |  |  |
-| `NAKDIG1ORT` | TDBFLOAT | 13 | evet |  |  |
-| `NAKDIG2ORT` | TDBFLOAT | 13 | evet |  |  |
-| `NAKDIG3ORT` | TDBFLOAT | 13 | evet |  |  |
-| `NAKDIG4ORT` | TDBFLOAT | 13 | evet |  |  |
-| `NAKDIG5ORT` | TDBFLOAT | 13 | evet |  |  |
-| `CURNAKISCORT` | TDBFLOAT | 13 | evet |  |  |
-| `CURNAKHAMORT` | TDBFLOAT | 13 | evet |  |  |
-| `CURNAKENERJIORT` | TDBFLOAT | 13 | evet |  |  |
-| `CURNAKAMORTORT` | TDBFLOAT | 13 | evet |  |  |
-| `CURNAKYARDSERORT` | TDBFLOAT | 13 | evet |  |  |
-| `CURNAKYEDEKPORT` | TDBFLOAT | 13 | evet |  |  |
-| `CURNAKAMBALAJORT` | TDBFLOAT | 13 | evet |  |  |
-| `CURNAKDIG1ORT` | TDBFLOAT | 13 | evet |  |  |
-| `CURNAKDIG2ORT` | TDBFLOAT | 13 | evet |  |  |
-| `CURNAKDIG3ORT` | TDBFLOAT | 13 | evet |  |  |
-| `CURNAKDIG4ORT` | TDBFLOAT | 13 | evet |  |  |
-| `CURNAKDIG5ORT` | TDBFLOAT | 13 | evet |  |  |
-| `DEVDUZORT` | TDBFLOAT | 13 | evet |  |  |
-| `CURDEVDUZORT` | TDBFLOAT | 13 | evet |  |  |
-| `DEVIRBAK` | TDBFLOAT | 13 | evet |  |  |
-| `URETMIK` | TDBFLOAT | 13 | evet |  |  |
-| `OAYNAKISCORT` | TDBFLOAT | 13 | evet |  |  |
-| `OAYNAKHAMORT` | TDBFLOAT | 13 | evet |  |  |
-| `OAYNAKENERJIORT` | TDBFLOAT | 13 | evet |  |  |
-| `OAYNAKAMORTORT` | TDBFLOAT | 13 | evet |  |  |
-| `OAYNAKYARDSERORT` | TDBFLOAT | 13 | evet |  |  |
-| `OAYNAKYEDEKPORT` | TDBFLOAT | 13 | evet |  |  |
-| `OAYNAKAMBALAJORT` | TDBFLOAT | 13 | evet |  |  |
-| `OAYNAKDIG1ORT` | TDBFLOAT | 13 | evet |  |  |
-| `OAYNAKDIG2ORT` | TDBFLOAT | 13 | evet |  |  |
-| `OAYNAKDIG3ORT` | TDBFLOAT | 13 | evet |  |  |
-| `OAYNAKDIG4ORT` | TDBFLOAT | 13 | evet |  |  |
-| `OAYNAKDIG5ORT` | TDBFLOAT | 13 | evet |  |  |
-| `CUROAYNAKISCORT` | TDBFLOAT | 13 | evet |  |  |
-| `CUROAYNAKHAMORT` | TDBFLOAT | 13 | evet |  |  |
-| `CUROAYNAKENERJIORT` | TDBFLOAT | 13 | evet |  |  |
-| `CUROAYNAKAMORTORT` | TDBFLOAT | 13 | evet |  |  |
-| `CUROAYNAKYARDSERORT` | TDBFLOAT | 13 | evet |  |  |
-| `CUROAYNAKYEDEKPORT` | TDBFLOAT | 13 | evet |  |  |
-| `CUROAYNAKAMBALAJORT` | TDBFLOAT | 13 | evet |  |  |
-| `CUROAYNAKDIG1ORT` | TDBFLOAT | 13 | evet |  |  |
-| `CUROAYNAKDIG2ORT` | TDBFLOAT | 13 | evet |  |  |
-| `CUROAYNAKDIG3ORT` | TDBFLOAT | 13 | evet |  |  |
-| `CUROAYNAKDIG4ORT` | TDBFLOAT | 13 | evet |  |  |
-| `CUROAYNAKDIG5ORT` | TDBFLOAT | 13 | evet |  |  |
+| `ISCORT` | TDBFLOAT | 13 | evet |  | İşçilik ortalaması |
+| `HAMORT` | TDBFLOAT | 13 | evet |  | Hammadde ortalaması |
+| `ENERJIORT` | TDBFLOAT | 13 | evet |  | Enerji ortalaması |
+| `AMORTORT` | TDBFLOAT | 13 | evet |  | Amortisman ortalaması |
+| `YARDSERORT` | TDBFLOAT | 13 | evet |  | Yardımcı servis ortalaması |
+| `YEDEKPORT` | TDBFLOAT | 13 | evet |  | Yedek parça ortalaması |
+| `YARORT` | TDBFLOAT | 13 | evet |  | Yarı mamul ortalaması |
+| `AMBORT` | TDBFLOAT | 13 | evet |  | Ambalaj ortalaması |
+| `DIGER1ORT` | TDBFLOAT | 13 | evet |  | 1. diğer gider ortalaması |
+| `DIGER2ORT` | TDBFLOAT | 13 | evet |  | 2. diğer gider ortalaması |
+| `DIGER3ORT` | TDBFLOAT | 13 | evet |  | 3. diğer gider ortalaması |
+| `DIGER4ORT` | TDBFLOAT | 13 | evet |  | 4. diğer gider ortalaması |
+| `DIGER5ORT` | TDBFLOAT | 13 | evet |  | 5. diğer gider ortalaması |
+| `CURISCORT` | TDBFLOAT | 13 | evet |  | Dövizli işçilik ortalaması |
+| `CURHAMORT` | TDBFLOAT | 13 | evet |  | Dövizli hammadde ortalaması |
+| `CURENERJIORT` | TDBFLOAT | 13 | evet |  | Dövizli enerji ortalaması |
+| `CURAMORTORT` | TDBFLOAT | 13 | evet |  | Dövizli amortisman ortalaması |
+| `CURYARDSERORT` | TDBFLOAT | 13 | evet |  | Dövizli yardımcı servis ortalaması |
+| `CURYEDEKPORT` | TDBFLOAT | 13 | evet |  | Dövizli yedek parça ortalaması |
+| `CURYARORT` | TDBFLOAT | 13 | evet |  | Dövizli yarı mamul ortalaması |
+| `CURAMBORT` | TDBFLOAT | 13 | evet |  | Dövizli ambalaj ortalaması |
+| `CURDIGER1ORT` | TDBFLOAT | 13 | evet |  | Dövizli 1. diğer gider ortalaması |
+| `CURDIGER2ORT` | TDBFLOAT | 13 | evet |  | Dövizli 2. diğer gider ortalaması |
+| `CURDIGER3ORT` | TDBFLOAT | 13 | evet |  | Dövizli 3. diğer gider ortalaması |
+| `CURDIGER4ORT` | TDBFLOAT | 13 | evet |  | Dövizli 4. diğer gider ortalaması |
+| `CURDIGER5ORT` | TDBFLOAT | 13 | evet |  | Dövizli 5. diğer gider ortalaması |
+| `NAKISCTUT` | TDBFLOAT | 13 | evet |  | Nakil işçilik tutarı |
+| `NAKHAMTUT` | TDBFLOAT | 13 | evet |  | Nakil hammadde tutarı |
+| `NAKENERTUT` | TDBFLOAT | 13 | evet |  | Nakil enerji tutarı |
+| `NAKAMORTUT` | TDBFLOAT | 13 | evet |  | Nakil amortisman tutarı |
+| `NAKYARDSTUT` | TDBFLOAT | 13 | evet |  | Nakil yardımcı servis tutarı |
+| `NAKYEDEKPTUT` | TDBFLOAT | 13 | evet |  | Nakil yedek parça tutarı |
+| `NAKAMBTUT` | TDBFLOAT | 13 | evet |  | Nakil ambalaj tutarı |
+| `NAKDIG1TUT` | TDBFLOAT | 13 | evet |  | Nakil 1. diğer gider tutarı |
+| `NAKDIG2TUT` | TDBFLOAT | 13 | evet |  | Nakil 2. diğer gider tutarı |
+| `NAKDIG3TUT` | TDBFLOAT | 13 | evet |  | Nakil 3. diğer gider tutarı |
+| `NAKDIG4TUT` | TDBFLOAT | 13 | evet |  | Nakil 4. diğer gider tutarı |
+| `NAKDIG5TUT` | TDBFLOAT | 13 | evet |  | Nakil 5. diğer gider tutarı |
+| `CURNAKISCTUT` | TDBFLOAT | 13 | evet |  | Dövizli nakil işçilik tutarı |
+| `CURNAKHAMTUT` | TDBFLOAT | 13 | evet |  | Dövizli nakil hammadde tutarı |
+| `CURNAKENERTUT` | TDBFLOAT | 13 | evet |  | Dövizli nakil enerji tutarı |
+| `CURNAKAMORTUT` | TDBFLOAT | 13 | evet |  | Dövizli nakil amortisman tutarı |
+| `CURNAKYARDSTUT` | TDBFLOAT | 13 | evet |  | Dövizli nakil yardımcı servis tutarı |
+| `CURNAKYEDEKPTUT` | TDBFLOAT | 13 | evet |  | Dövizli nakil yedek parça tutarı |
+| `CURNAKAMBTUT` | TDBFLOAT | 13 | evet |  | Dövizli nakil ambalaj tutarı |
+| `CURNAKDIG1TUT` | TDBFLOAT | 13 | evet |  | Dövizli nakil 1. diğer gider tutarı |
+| `CURNAKDIG2TUT` | TDBFLOAT | 13 | evet |  | Dövizli nakil 2. diğer gider tutarı |
+| `CURNAKDIG3TUT` | TDBFLOAT | 13 | evet |  | Dövizli nakil 3. diğer gider tutarı |
+| `CURNAKDIG4TUT` | TDBFLOAT | 13 | evet |  | Dövizli nakil 4. diğer gider tutarı |
+| `CURNAKDIG5TUT` | TDBFLOAT | 13 | evet |  | Dövizli nakil 5. diğer gider tutarı |
+| `DEVIRDUZ` | TDBFLOAT | 13 | evet |  | Devir düzeltme tutarı |
+| `CURDEVIRDUZ` | TDBFLOAT | 13 | evet |  | Dövizli devir düzeltme tutarı |
+| `NAKISCORT` | TDBFLOAT | 13 | evet |  | Nakil işçilik ortalaması |
+| `NAKHAMORT` | TDBFLOAT | 13 | evet |  | Nakil hammadde ortalaması |
+| `NAKENERJIORT` | TDBFLOAT | 13 | evet |  | Nakil enerji ortalaması |
+| `NAKAMORTORT` | TDBFLOAT | 13 | evet |  | Nakil amortisman ortalaması |
+| `NAKYARDSERORT` | TDBFLOAT | 13 | evet |  | Nakil yardımcı servis ortalaması |
+| `NAKYEDEKPORT` | TDBFLOAT | 13 | evet |  | Nakil yedek parça ortalaması |
+| `NAKAMBALAJORT` | TDBFLOAT | 13 | evet |  | Nakil ambalaj ortalaması |
+| `NAKDIG1ORT` | TDBFLOAT | 13 | evet |  | Nakil 1. diğer gider ortalaması |
+| `NAKDIG2ORT` | TDBFLOAT | 13 | evet |  | Nakil 2. diğer gider ortalaması |
+| `NAKDIG3ORT` | TDBFLOAT | 13 | evet |  | Nakil 3. diğer gider ortalaması |
+| `NAKDIG4ORT` | TDBFLOAT | 13 | evet |  | Nakil 4. diğer gider ortalaması |
+| `NAKDIG5ORT` | TDBFLOAT | 13 | evet |  | Nakil 5. diğer gider ortalaması |
+| `CURNAKISCORT` | TDBFLOAT | 13 | evet |  | Dövizli nakil işçilik ortalaması |
+| `CURNAKHAMORT` | TDBFLOAT | 13 | evet |  | Dövizli nakil hammadde ortalaması |
+| `CURNAKENERJIORT` | TDBFLOAT | 13 | evet |  | Dövizli nakil enerji ortalaması |
+| `CURNAKAMORTORT` | TDBFLOAT | 13 | evet |  | Dövizli nakil amortisman ortalaması |
+| `CURNAKYARDSERORT` | TDBFLOAT | 13 | evet |  | Dövizli nakil yardımcı servis ortalaması |
+| `CURNAKYEDEKPORT` | TDBFLOAT | 13 | evet |  | Dövizli nakil yedek parça ortalaması |
+| `CURNAKAMBALAJORT` | TDBFLOAT | 13 | evet |  | Dövizli nakil ambalaj ortalaması |
+| `CURNAKDIG1ORT` | TDBFLOAT | 13 | evet |  | Dövizli nakil 1. diğer gider ortalaması |
+| `CURNAKDIG2ORT` | TDBFLOAT | 13 | evet |  | Dövizli nakil 2. diğer gider ortalaması |
+| `CURNAKDIG3ORT` | TDBFLOAT | 13 | evet |  | Dövizli nakil 3. diğer gider ortalaması |
+| `CURNAKDIG4ORT` | TDBFLOAT | 13 | evet |  | Dövizli nakil 4. diğer gider ortalaması |
+| `CURNAKDIG5ORT` | TDBFLOAT | 13 | evet |  | Dövizli nakil 5. diğer gider ortalaması |
+| `DEVDUZORT` | TDBFLOAT | 13 | evet |  | Devir düzeltme ortalaması |
+| `CURDEVDUZORT` | TDBFLOAT | 13 | evet |  | Dövizli devir düzeltme ortalaması |
+| `DEVIRBAK` | TDBFLOAT | 13 | evet |  | Devir bakiyesi † |
+| `URETMIK` | TDBFLOAT | 13 | evet |  | Üretim miktarı † |
+| `OAYNAKISCORT` | TDBFLOAT | 13 | evet |  | Ayın nakil işçilik ortalaması |
+| `OAYNAKHAMORT` | TDBFLOAT | 13 | evet |  | Ayın nakil hammadde ortalaması |
+| `OAYNAKENERJIORT` | TDBFLOAT | 13 | evet |  | Ayın nakil enerji ortalaması |
+| `OAYNAKAMORTORT` | TDBFLOAT | 13 | evet |  | Ayın nakil amortisman ortalaması |
+| `OAYNAKYARDSERORT` | TDBFLOAT | 13 | evet |  | Ayın nakil yardımcı servis ortalaması |
+| `OAYNAKYEDEKPORT` | TDBFLOAT | 13 | evet |  | Ayın nakil yedek parça ortalaması |
+| `OAYNAKAMBALAJORT` | TDBFLOAT | 13 | evet |  | Ayın nakil ambalaj ortalaması |
+| `OAYNAKDIG1ORT` | TDBFLOAT | 13 | evet |  | Ayın nakil 1. diğer gider ortalaması |
+| `OAYNAKDIG2ORT` | TDBFLOAT | 13 | evet |  | Ayın nakil 2. diğer gider ortalaması |
+| `OAYNAKDIG3ORT` | TDBFLOAT | 13 | evet |  | Ayın nakil 3. diğer gider ortalaması |
+| `OAYNAKDIG4ORT` | TDBFLOAT | 13 | evet |  | Ayın nakil 4. diğer gider ortalaması |
+| `OAYNAKDIG5ORT` | TDBFLOAT | 13 | evet |  | Ayın nakil 5. diğer gider ortalaması |
+| `CUROAYNAKISCORT` | TDBFLOAT | 13 | evet |  | Dövizli ayın nakil işçilik ortalaması |
+| `CUROAYNAKHAMORT` | TDBFLOAT | 13 | evet |  | Dövizli ayın nakil hammadde ortalaması |
+| `CUROAYNAKENERJIORT` | TDBFLOAT | 13 | evet |  | Dövizli ayın nakil enerji ortalaması |
+| `CUROAYNAKAMORTORT` | TDBFLOAT | 13 | evet |  | Dövizli ayın nakil amortisman ortalaması |
+| `CUROAYNAKYARDSERORT` | TDBFLOAT | 13 | evet |  | Dövizli ayın nakil yardımcı servis ortalaması |
+| `CUROAYNAKYEDEKPORT` | TDBFLOAT | 13 | evet |  | Dövizli ayın nakil yedek parça ortalaması |
+| `CUROAYNAKAMBALAJORT` | TDBFLOAT | 13 | evet |  | Dövizli ayın nakil ambalaj ortalaması |
+| `CUROAYNAKDIG1ORT` | TDBFLOAT | 13 | evet |  | Dövizli ayın nakil 1. diğer gider ortalaması |
+| `CUROAYNAKDIG2ORT` | TDBFLOAT | 13 | evet |  | Dövizli ayın nakil 2. diğer gider ortalaması |
+| `CUROAYNAKDIG3ORT` | TDBFLOAT | 13 | evet |  | Dövizli ayın nakil 3. diğer gider ortalaması |
+| `CUROAYNAKDIG4ORT` | TDBFLOAT | 13 | evet |  | Dövizli ayın nakil 4. diğer gider ortalaması |
+| `CUROAYNAKDIG5ORT` | TDBFLOAT | 13 | evet |  | Dövizli ayın nakil 5. diğer gider ortalaması |
 
 
 ## TBLFINANSTEMP
@@ -747,13 +747,13 @@ Finansman raporu verileri
 |---|---|---|---|---|---|
 | `TARIH` | TDBDATETIME | 8 | hayır | PK | İşlem tarihi |
 | `TIP` | TDBBYTE | 1 | hayır | PK | Tip |
-| `SUBTIP` | TDBBYTE | 1 | hayır | PK |  |
+| `SUBTIP` | TDBBYTE | 1 | hayır | PK | Alt tip |
 | `ACIKLAMA` | varchar | 100 | evet |  | Açıklama |
-| `POZITIF_TUTAR` | TDBFLOAT | 13 | evet |  |  |
-| `NEGATIF_TUTAR` | TDBFLOAT | 13 | evet |  |  |
+| `POZITIF_TUTAR` | TDBFLOAT | 13 | evet |  | Tahsilat tutarı |
+| `NEGATIF_TUTAR` | TDBFLOAT | 13 | evet |  | Ödeme tutarı |
 | `DOVIZ_TIPI` | TDBBYTE | 1 | evet |  | Döviz tipi |
 | `DOVIZ_TUTAR` | TDBFLOAT | 13 | evet |  | Döviz tutarı |
-| `DEGIS_TUTAR` | TDBFLOAT | 13 | evet |  |  |
+| `DEGIS_TUTAR` | TDBFLOAT | 13 | evet |  | Değişken tutar |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | Şube kodu |
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
 
@@ -769,59 +769,59 @@ Finansman raporu verileri
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `STOK_KODU` | TDBSTOKKOD | 35 | evet |  | Stok kodu |
-| `T_GIRIS_MIKTAR` | TDBFLOAT | 13 | evet |  |  |
-| `T_GIRIS_NET` | TDBFLOAT | 13 | evet |  |  |
-| `T_CIKIS_MIKTAR` | TDBFLOAT | 13 | evet |  |  |
-| `T_CIKIS_NET` | TDBFLOAT | 13 | evet |  |  |
-| `GIRMIK_1` | TDBFLOAT | 13 | evet |  |  |
-| `GIRMIK_2` | TDBFLOAT | 13 | evet |  |  |
-| `GIRMIK_3` | TDBFLOAT | 13 | evet |  |  |
-| `GIRMIK_4` | TDBFLOAT | 13 | evet |  |  |
-| `GIRMIK_5` | TDBFLOAT | 13 | evet |  |  |
-| `GIRMIK_6` | TDBFLOAT | 13 | evet |  |  |
-| `GIRMIK_7` | TDBFLOAT | 13 | evet |  |  |
-| `GIRMIK_8` | TDBFLOAT | 13 | evet |  |  |
-| `GIRMIK_9` | TDBFLOAT | 13 | evet |  |  |
-| `GIRMIK_10` | TDBFLOAT | 13 | evet |  |  |
-| `GIRMIK_11` | TDBFLOAT | 13 | evet |  |  |
-| `GIRMIK_12` | TDBFLOAT | 13 | evet |  |  |
-| `GIRNET_1` | TDBFLOAT | 13 | evet |  |  |
-| `GIRNET_2` | TDBFLOAT | 13 | evet |  |  |
-| `GIRNET_3` | TDBFLOAT | 13 | evet |  |  |
-| `GIRNET_4` | TDBFLOAT | 13 | evet |  |  |
-| `GIRNET_5` | TDBFLOAT | 13 | evet |  |  |
-| `GIRNET_6` | TDBFLOAT | 13 | evet |  |  |
-| `GIRNET_7` | TDBFLOAT | 13 | evet |  |  |
-| `GIRNET_8` | TDBFLOAT | 13 | evet |  |  |
-| `GIRNET_9` | TDBFLOAT | 13 | evet |  |  |
-| `GIRNET_10` | TDBFLOAT | 13 | evet |  |  |
-| `GIRNET_11` | TDBFLOAT | 13 | evet |  |  |
-| `GIRNET_12` | TDBFLOAT | 13 | evet |  |  |
-| `CIKMIK_1` | TDBFLOAT | 13 | evet |  |  |
-| `CIKMIK_2` | TDBFLOAT | 13 | evet |  |  |
-| `CIKMIK_3` | TDBFLOAT | 13 | evet |  |  |
-| `CIKMIK_4` | TDBFLOAT | 13 | evet |  |  |
-| `CIKMIK_5` | TDBFLOAT | 13 | evet |  |  |
-| `CIKMIK_6` | TDBFLOAT | 13 | evet |  |  |
-| `CIKMIK_7` | TDBFLOAT | 13 | evet |  |  |
-| `CIKMIK_8` | TDBFLOAT | 13 | evet |  |  |
-| `CIKMIK_9` | TDBFLOAT | 13 | evet |  |  |
-| `CIKMIK_10` | TDBFLOAT | 13 | evet |  |  |
-| `CIKMIK_11` | TDBFLOAT | 13 | evet |  |  |
-| `CIKMIK_12` | TDBFLOAT | 13 | evet |  |  |
-| `CIKNET_1` | TDBFLOAT | 13 | evet |  |  |
-| `CIKNET_2` | TDBFLOAT | 13 | evet |  |  |
-| `CIKNET_3` | TDBFLOAT | 13 | evet |  |  |
-| `CIKNET_4` | TDBFLOAT | 13 | evet |  |  |
-| `CIKNET_5` | TDBFLOAT | 13 | evet |  |  |
-| `CIKNET_6` | TDBFLOAT | 13 | evet |  |  |
-| `CIKNET_7` | TDBFLOAT | 13 | evet |  |  |
-| `CIKNET_8` | TDBFLOAT | 13 | evet |  |  |
-| `CIKNET_9` | TDBFLOAT | 13 | evet |  |  |
-| `CIKNET_10` | TDBFLOAT | 13 | evet |  |  |
-| `CIKNET_11` | TDBFLOAT | 13 | evet |  |  |
-| `CIKNET_12` | TDBFLOAT | 13 | evet |  |  |
-| `DUMY` | char | 1 | evet |  |  |
+| `T_GIRIS_MIKTAR` | TDBFLOAT | 13 | evet |  | Toplam giriş miktarı |
+| `T_GIRIS_NET` | TDBFLOAT | 13 | evet |  | Toplam net giriş tutarı |
+| `T_CIKIS_MIKTAR` | TDBFLOAT | 13 | evet |  | Toplam çıkış miktarı |
+| `T_CIKIS_NET` | TDBFLOAT | 13 | evet |  | Toplam net çıkış tutarı |
+| `GIRMIK_1` | TDBFLOAT | 13 | evet |  | 1. hareket türü giriş miktarı |
+| `GIRMIK_2` | TDBFLOAT | 13 | evet |  | 2. hareket türü giriş miktarı |
+| `GIRMIK_3` | TDBFLOAT | 13 | evet |  | 3. hareket türü giriş miktarı |
+| `GIRMIK_4` | TDBFLOAT | 13 | evet |  | 4. hareket türü giriş miktarı |
+| `GIRMIK_5` | TDBFLOAT | 13 | evet |  | 5. hareket türü giriş miktarı |
+| `GIRMIK_6` | TDBFLOAT | 13 | evet |  | 6. hareket türü giriş miktarı |
+| `GIRMIK_7` | TDBFLOAT | 13 | evet |  | 7. hareket türü giriş miktarı |
+| `GIRMIK_8` | TDBFLOAT | 13 | evet |  | 8. hareket türü giriş miktarı |
+| `GIRMIK_9` | TDBFLOAT | 13 | evet |  | 9. hareket türü giriş miktarı |
+| `GIRMIK_10` | TDBFLOAT | 13 | evet |  | 10. hareket türü giriş miktarı |
+| `GIRMIK_11` | TDBFLOAT | 13 | evet |  | 11. hareket türü giriş miktarı |
+| `GIRMIK_12` | TDBFLOAT | 13 | evet |  | 12. hareket türü giriş miktarı |
+| `GIRNET_1` | TDBFLOAT | 13 | evet |  | 1. ay net giriş tutarı |
+| `GIRNET_2` | TDBFLOAT | 13 | evet |  | 2. ay net giriş tutarı |
+| `GIRNET_3` | TDBFLOAT | 13 | evet |  | 3. ay net giriş tutarı |
+| `GIRNET_4` | TDBFLOAT | 13 | evet |  | 4. ay net giriş tutarı |
+| `GIRNET_5` | TDBFLOAT | 13 | evet |  | 5. ay net giriş tutarı |
+| `GIRNET_6` | TDBFLOAT | 13 | evet |  | 6. ay net giriş tutarı |
+| `GIRNET_7` | TDBFLOAT | 13 | evet |  | 7. ay net giriş tutarı |
+| `GIRNET_8` | TDBFLOAT | 13 | evet |  | 8. ay net giriş tutarı |
+| `GIRNET_9` | TDBFLOAT | 13 | evet |  | 9. ay net giriş tutarı |
+| `GIRNET_10` | TDBFLOAT | 13 | evet |  | 10. ay net giriş tutarı |
+| `GIRNET_11` | TDBFLOAT | 13 | evet |  | 11. ay net giriş tutarı |
+| `GIRNET_12` | TDBFLOAT | 13 | evet |  | 12. ay net giriş tutarı |
+| `CIKMIK_1` | TDBFLOAT | 13 | evet |  | 1. hareket türü çıkış miktarı |
+| `CIKMIK_2` | TDBFLOAT | 13 | evet |  | 2. hareket türü çıkış miktarı |
+| `CIKMIK_3` | TDBFLOAT | 13 | evet |  | 3. hareket türü çıkış miktarı |
+| `CIKMIK_4` | TDBFLOAT | 13 | evet |  | 4. hareket türü çıkış miktarı |
+| `CIKMIK_5` | TDBFLOAT | 13 | evet |  | 5. hareket türü çıkış miktarı |
+| `CIKMIK_6` | TDBFLOAT | 13 | evet |  | 6. hareket türü çıkış miktarı |
+| `CIKMIK_7` | TDBFLOAT | 13 | evet |  | 7. hareket türü çıkış miktarı |
+| `CIKMIK_8` | TDBFLOAT | 13 | evet |  | 8. hareket türü çıkış miktarı |
+| `CIKMIK_9` | TDBFLOAT | 13 | evet |  | 9. hareket türü çıkış miktarı |
+| `CIKMIK_10` | TDBFLOAT | 13 | evet |  | 10. hareket türü çıkış miktarı |
+| `CIKMIK_11` | TDBFLOAT | 13 | evet |  | 11. hareket türü çıkış miktarı |
+| `CIKMIK_12` | TDBFLOAT | 13 | evet |  | 12. hareket türü çıkış miktarı |
+| `CIKNET_1` | TDBFLOAT | 13 | evet |  | 1. ay net çıkış tutarı |
+| `CIKNET_2` | TDBFLOAT | 13 | evet |  | 2. ay net çıkış tutarı |
+| `CIKNET_3` | TDBFLOAT | 13 | evet |  | 3. ay net çıkış tutarı |
+| `CIKNET_4` | TDBFLOAT | 13 | evet |  | 4. ay net çıkış tutarı |
+| `CIKNET_5` | TDBFLOAT | 13 | evet |  | 5. ay net çıkış tutarı |
+| `CIKNET_6` | TDBFLOAT | 13 | evet |  | 6. ay net çıkış tutarı |
+| `CIKNET_7` | TDBFLOAT | 13 | evet |  | 7. ay net çıkış tutarı |
+| `CIKNET_8` | TDBFLOAT | 13 | evet |  | 8. ay net çıkış tutarı |
+| `CIKNET_9` | TDBFLOAT | 13 | evet |  | 9. ay net çıkış tutarı |
+| `CIKNET_10` | TDBFLOAT | 13 | evet |  | 10. ay net çıkış tutarı |
+| `CIKNET_11` | TDBFLOAT | 13 | evet |  | 11. ay net çıkış tutarı |
+| `CIKNET_12` | TDBFLOAT | 13 | evet |  | 12. ay net çıkış tutarı |
+| `DUMY` | char | 1 | evet |  | Toplam tablosuyla bağlantı alanı (1) |
 | `YAPKOD` | varchar | 15 | evet |  | Esnek yapılandırma kodu |
 
 Yedek alanlar: `F_YEDEK1`, `F_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `F_YEDEK5`, `F_YEDEK6`, `S_YEDEK1`, `S_YEDEK2`
@@ -838,11 +838,11 @@ Yedek alanlar: `F_YEDEK1`, `F_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `F_YEDEK5`, `F_YE
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | İşletme kodu |
-| `DUMY` | char | 1 | hayır | PK |  |
-| `TOPGIRMIK` | TDBFLOAT | 13 | evet |  |  |
-| `TOPGIRNET` | TDBFLOAT | 13 | evet |  |  |
-| `TOPCIKMIK` | TDBFLOAT | 13 | evet |  |  |
-| `TOPCIKNET` | TDBFLOAT | 13 | evet |  |  |
+| `DUMY` | char | 1 | hayır | PK | Toplam tablosuyla bağlantı alanı (1) |
+| `TOPGIRMIK` | TDBFLOAT | 13 | evet |  | Toplam giriş miktarı † |
+| `TOPGIRNET` | TDBFLOAT | 13 | evet |  | Toplam net giriş tutarı |
+| `TOPCIKMIK` | TDBFLOAT | 13 | evet |  | Toplam çıkış miktarı † |
+| `TOPCIKNET` | TDBFLOAT | 13 | evet |  | Toplam net çıkış tutarı |
 
 Yedek alanlar: `F_YEDEK1`, `F_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `F_YEDEK5`, `F_YEDEK6`, `S_YEDEK1`, `S_YEDEK2`
 
@@ -858,17 +858,17 @@ Mal bazında ciro ve satış analizi
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `STOK_KODU` | TDBSTOKKOD | 35 | hayır |  | Stok kodu |
-| `ALMIK` | TDBFLOAT | 13 | evet |  |  |
-| `BRUTALT` | TDBFLOAT | 13 | evet |  |  |
-| `NETALT` | TDBFLOAT | 13 | evet |  |  |
-| `IADEALMIK` | TDBFLOAT | 13 | evet |  |  |
-| `IADEALT` | TDBFLOAT | 13 | evet |  |  |
-| `SATMIK` | TDBFLOAT | 13 | evet |  |  |
-| `BRUTSATT` | TDBFLOAT | 13 | evet |  |  |
-| `NETSATT` | TDBFLOAT | 13 | evet |  |  |
-| `IADESATMIK` | TDBFLOAT | 13 | evet |  |  |
-| `IADESATT` | TDBFLOAT | 13 | evet |  |  |
-| `DUMY` | char | 1 | evet |  |  |
+| `ALMIK` | TDBFLOAT | 13 | evet |  | Alış miktarı |
+| `BRUTALT` | TDBFLOAT | 13 | evet |  | Brüt alış tutarı |
+| `NETALT` | TDBFLOAT | 13 | evet |  | Net alış tutarı |
+| `IADEALMIK` | TDBFLOAT | 13 | evet |  | Alış iade miktarı |
+| `IADEALT` | TDBFLOAT | 13 | evet |  | Alış iade tutarı |
+| `SATMIK` | TDBFLOAT | 13 | evet |  | Satış miktarı |
+| `BRUTSATT` | TDBFLOAT | 13 | evet |  | Brüt satış tutarı |
+| `NETSATT` | TDBFLOAT | 13 | evet |  | Net satış tutarı |
+| `IADESATMIK` | TDBFLOAT | 13 | evet |  | Satış iade miktarı |
+| `IADESATT` | TDBFLOAT | 13 | evet |  | Satış iade tutarı |
+| `DUMY` | char | 1 | evet |  | Toplam tablosuyla bağlantı alanı (1) |
 | `YAPKOD` | varchar | 15 | evet |  | Esnek yapılandırma kodu |
 
 
@@ -883,13 +883,13 @@ Mal ciro analizinin genel toplamları
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | İşletme kodu |
-| `DUMY` | char | 1 | hayır | PK |  |
-| `BRUTAL_TOP` | TDBFLOAT | 13 | evet |  |  |
-| `NETAL_TOP` | TDBFLOAT | 13 | evet |  |  |
-| `IADEAL_TOP` | TDBFLOAT | 13 | evet |  |  |
-| `BRUTSAT_TOP` | TDBFLOAT | 13 | evet |  |  |
-| `NETSAT_TOP` | TDBFLOAT | 13 | evet |  |  |
-| `IADESAT_TOP` | TDBFLOAT | 13 | evet |  |  |
+| `DUMY` | char | 1 | hayır | PK | Toplam tablosuyla bağlantı alanı (1) |
+| `BRUTAL_TOP` | TDBFLOAT | 13 | evet |  | Brüt alış toplamı |
+| `NETAL_TOP` | TDBFLOAT | 13 | evet |  | Net alış toplamı |
+| `IADEAL_TOP` | TDBFLOAT | 13 | evet |  | Alış iade toplamı |
+| `BRUTSAT_TOP` | TDBFLOAT | 13 | evet |  | Brüt satış toplamı |
+| `NETSAT_TOP` | TDBFLOAT | 13 | evet |  | Net satış toplamı |
+| `IADESAT_TOP` | TDBFLOAT | 13 | evet |  | Satış iade toplamı |
 
 
 ## TBLIMALAT
@@ -901,15 +901,15 @@ Hammadde imalat defteri verileri
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
-| `FLAG` | char | 1 | evet |  |  |
+| `FLAG` | char | 1 | evet |  | Tür (1 alış, 2 satış, 3 sarf, 4 üretim) |
 | `STOK_KODU` | TDBSTOKKOD | 35 | evet |  | Stok kodu |
-| `FATURA_NO` | TDBBELGENO | 15 | evet |  |  |
-| `FATURA_TARIHI` | TDBDATETIME | 8 | evet |  |  |
+| `FATURA_NO` | TDBBELGENO | 15 | evet |  | Fatura numarası † |
+| `FATURA_TARIHI` | TDBDATETIME | 8 | evet |  | Fatura tarihi † |
 | `CARI_KODU` | TDBCARIKOD | 15 | evet |  | Cari kodu |
 | `MIKTAR` | TDBFLOAT | 13 | evet |  | Miktar |
-| `CIKIS_MAMUL_KODU` | TDBSTOKKOD | 35 | evet |  |  |
-| `URETIM_TARIHI` | TDBDATETIME | 8 | evet |  |  |
-| `CIKIS_MAMUL_ISMI` | varchar | 50 | evet |  |  |
+| `CIKIS_MAMUL_KODU` | TDBSTOKKOD | 35 | evet |  | Çıkış mamul kodu † |
+| `URETIM_TARIHI` | TDBDATETIME | 8 | evet |  | Üretim tarihi † |
+| `CIKIS_MAMUL_ISMI` | varchar | 50 | evet |  | Çıkış mamul adı † |
 | `ACIKLAMA` | varchar | 40 | evet |  | Açıklama |
 
 Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`, `YEDEK7`, `YEDEK8`, `YEDEK9`, `YEDEK10`, `YEDEK11`, `YEDEK12`
@@ -925,18 +925,18 @@ Bütçe planlama toplamları *
 |---|---|---|---|---|---|
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `STOK_KODU` | TDBSTOKKOD | 35 | evet | FK | Stok kodu |
-| `MIKTAR_1` | TDBFLOAT | 13 | evet |  |  |
-| `MIKTAR_2` | TDBFLOAT | 13 | evet |  |  |
-| `MIKTAR_3` | TDBFLOAT | 13 | evet |  |  |
-| `MIKTAR_4` | TDBFLOAT | 13 | evet |  |  |
-| `MIKTAR_5` | TDBFLOAT | 13 | evet |  |  |
-| `MIKTAR_6` | TDBFLOAT | 13 | evet |  |  |
-| `MIKTAR_7` | TDBFLOAT | 13 | evet |  |  |
-| `MIKTAR_8` | TDBFLOAT | 13 | evet |  |  |
-| `MIKTAR_9` | TDBFLOAT | 13 | evet |  |  |
-| `MIKTAR_10` | TDBFLOAT | 13 | evet |  |  |
-| `MIKTAR_11` | TDBFLOAT | 13 | evet |  |  |
-| `MIKTAR_12` | TDBFLOAT | 13 | evet |  |  |
+| `MIKTAR_1` | TDBFLOAT | 13 | evet |  | 1. ay miktarı |
+| `MIKTAR_2` | TDBFLOAT | 13 | evet |  | 2. ay miktarı |
+| `MIKTAR_3` | TDBFLOAT | 13 | evet |  | 3. ay miktarı |
+| `MIKTAR_4` | TDBFLOAT | 13 | evet |  | 4. ay miktarı |
+| `MIKTAR_5` | TDBFLOAT | 13 | evet |  | 5. ay miktarı |
+| `MIKTAR_6` | TDBFLOAT | 13 | evet |  | 6. ay miktarı |
+| `MIKTAR_7` | TDBFLOAT | 13 | evet |  | 7. ay miktarı |
+| `MIKTAR_8` | TDBFLOAT | 13 | evet |  | 8. ay miktarı |
+| `MIKTAR_9` | TDBFLOAT | 13 | evet |  | 9. ay miktarı |
+| `MIKTAR_10` | TDBFLOAT | 13 | evet |  | 10. ay miktarı |
+| `MIKTAR_11` | TDBFLOAT | 13 | evet |  | 11. ay miktarı |
+| `MIKTAR_12` | TDBFLOAT | 13 | evet |  | 12. ay miktarı |
 | `YAPKOD` | varchar | 15 | evet |  | Esnek yapılandırma kodu |
 
 
@@ -954,7 +954,7 @@ Anlık üretim planlama toplamları *
 | `MIKTAR` | TDBFLOAT | 13 | evet |  | Miktar |
 | `BAKIYE` | TDBFLOAT | 13 | evet |  | Bakiye |
 | `TIPI` | char | 1 | evet |  | Tip |
-| `URM` | TDBFLOAT | 13 | evet |  |  |
+| `URM` | TDBFLOAT | 13 | evet |  | Üretim miktarı |
 | `YAPKOD` | varchar | 15 | evet | FK | Esnek yapılandırma kodu |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |

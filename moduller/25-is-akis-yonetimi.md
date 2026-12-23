@@ -19,18 +19,18 @@
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `PATHKODU` | varchar | 8 | hayır | PK |  |
+| `PATHKODU` | varchar | 8 | hayır | PK | İş akışı kodu |
 | `ACIKLAMA` | varchar | 50 | evet |  | Açıklama |
-| `MODULNO` | TDBINTEGER | 4 | evet |  |  |
-| `PROGRAMNO` | TDBSMALLINT | 2 | evet |  |  |
+| `MODULNO` | TDBINTEGER | 4 | evet |  | Modül numarası |
+| `PROGRAMNO` | TDBSMALLINT | 2 | evet |  | Program numarası † |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | Şube kodu |
-| `PATHTIPI` | char | 1 | evet |  |  |
+| `PATHTIPI` | char | 1 | evet |  | İş akışı tipi |
 | `KAYITYAPANKUL` | varchar | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | varchar | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
-| `VBSCRIPT` | varchar | 4000 | evet |  |  |
-| `PASIF` | char | 1 | evet |  |  |
+| `VBSCRIPT` | varchar | 4000 | evet |  | Koşul betiği |
+| `PASIF` | char | 1 | evet |  | Pasif mi |
 
 Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `L_YEDEK1`, `L_YEDEK2`, `F_YEDEK1`, `F_YEDEK2`, `D_YEDEK1`, `D_YEDEK2`, `S_YEDEK1`, `S_YEDEK2`
 
@@ -45,13 +45,13 @@ Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `L_YEDEK1`, `L_YEDEK2`, `F_YEDEK1`, `F_YE
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `PATHKODU` | varchar | 8 | hayır | PK/FK |  |
-| `KULLANICINO` | TDBSMALLINT | 2 | hayır | PK |  |
+| `PATHKODU` | varchar | 8 | hayır | PK/FK | İş akışı kodu |
+| `KULLANICINO` | TDBSMALLINT | 2 | hayır | PK | Kullanıcı numarası † |
 | `SIRA` | TDBBYTE | 1 | evet |  | Sıra numarası |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | Şube kodu |
-| `SURE` | TDBFLOAT | 13 | evet |  |  |
-| `TAKVIMEBAKILSIN` | char | 1 | evet |  |  |
-| `OVERDUETIPI` | char | 1 | evet |  |  |
+| `SURE` | TDBFLOAT | 13 | evet |  | Süre † |
+| `TAKVIMEBAKILSIN` | char | 1 | evet |  | Takvime bakılsın |
+| `OVERDUETIPI` | char | 1 | evet |  | Gecikme durumunda yapılacak işlem |
 | `KAYITYAPANKUL` | varchar | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | varchar | 12 | evet |  | Son düzelten kullanıcı |
@@ -71,21 +71,21 @@ Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `L_YEDEK1`, `L_YEDEK2`, `L_YEDEK3`, `L_YE
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
-| `PATHKODU` | varchar | 8 | hayır | FK |  |
-| `ONAYNUMARASI` | TDBINTEGER | 4 | evet |  |  |
-| `MODULNO` | TDBINTEGER | 4 | evet |  |  |
-| `PROGRAMNO` | TDBSMALLINT | 2 | evet |  |  |
+| `PATHKODU` | varchar | 8 | hayır | FK | İş akışı kodu |
+| `ONAYNUMARASI` | TDBINTEGER | 4 | evet |  | Onay numarası † |
+| `MODULNO` | TDBINTEGER | 4 | evet |  | Modül numarası |
+| `PROGRAMNO` | TDBSMALLINT | 2 | evet |  | Program numarası † |
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
 | `DURUMU` | char | 1 | evet |  | Durum |
-| `GIRISZAMANI` | TDBDATETIME | 8 | evet |  |  |
-| `CIKISZAMANI` | TDBDATETIME | 8 | evet |  |  |
+| `GIRISZAMANI` | TDBDATETIME | 8 | evet |  | Giriş zamanı † |
+| `CIKISZAMANI` | TDBDATETIME | 8 | evet |  | Çıkış zamanı † |
 | `ACIKLAMA` | varchar | 100 | evet |  | Açıklama |
-| `KULLANICINO` | TDBSMALLINT | 2 | hayır | FK |  |
-| `KAPKULLANICINO` | TDBSMALLINT | 2 | evet |  |  |
-| `DBOPTYPE` | char | 1 | evet |  |  |
-| `ILKACIKLAMA` | varchar | 50 | evet |  |  |
-| `ONCEKIINCKEYNO` | TDBINTEGER | 4 | evet |  |  |
-| `WFONTABLES` | varchar | 255 | evet |  |  |
+| `KULLANICINO` | TDBSMALLINT | 2 | hayır | FK | Kullanıcı numarası † |
+| `KAPKULLANICINO` | TDBSMALLINT | 2 | evet |  | İşi kapatan kullanıcı |
+| `DBOPTYPE` | char | 1 | evet |  | Veritabanı işlem tipi † |
+| `ILKACIKLAMA` | varchar | 50 | evet |  | İlk açıklama † |
+| `ONCEKIINCKEYNO` | TDBINTEGER | 4 | evet |  | Önceki kayıt numarası † |
+| `WFONTABLES` | varchar | 255 | evet |  | İş akışına bağlı tablolar |
 | `KAYITYAPANKUL` | varchar | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | varchar | 12 | evet |  | Son düzelten kullanıcı |
@@ -105,16 +105,16 @@ Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `L_YEDEK1`, `L_YEDEK2`, `L_YEDEK3`, `L_YE
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK | Şube kodu |
-| `MASPATHCODE` | varchar | 8 | hayır | PK |  |
-| `MASUSERCODE` | TDBSMALLINT | 2 | hayır | PK |  |
-| `STATUS` | char | 1 | hayır | PK |  |
-| `DELEGATIONTYPE` | TDBSMALLINT | 2 | evet |  |  |
-| `DELEGATEDUSER` | TDBSMALLINT | 2 | evet |  |  |
+| `MASPATHCODE` | varchar | 8 | hayır | PK | İş akışı kodu |
+| `MASUSERCODE` | TDBSMALLINT | 2 | hayır | PK | Kullanıcı kodu |
+| `STATUS` | char | 1 | hayır | PK | Durum (A açık, K kapalı, I kilitli) |
+| `DELEGATIONTYPE` | TDBSMALLINT | 2 | evet |  | Vekâlet tipi † |
+| `DELEGATEDUSER` | TDBSMALLINT | 2 | evet |  | Vekil kullanıcı † |
 | `EMAIL` | char | 1 | evet |  | E-posta adresi |
-| `EMAILTYPE` | TDBSMALLINT | 2 | evet |  |  |
-| `EMAILRECEIVER` | TDBSMALLINT | 2 | evet |  |  |
-| `EMAILDESIGN` | char | 1 | evet |  |  |
-| `EMAILDESIGNID` | TDBINTEGER | 4 | evet |  |  |
+| `EMAILTYPE` | TDBSMALLINT | 2 | evet |  | E-posta tipi |
+| `EMAILRECEIVER` | TDBSMALLINT | 2 | evet |  | E-posta alıcısı |
+| `EMAILDESIGN` | char | 1 | evet |  | E-posta dizaynı † |
+| `EMAILDESIGNID` | TDBINTEGER | 4 | evet |  | E-posta dizayn numarası † |
 | `KAYITYAPANKUL` | varchar | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | varchar | 12 | evet |  | Son düzelten kullanıcı |

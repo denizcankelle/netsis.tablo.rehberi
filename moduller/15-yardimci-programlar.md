@@ -36,17 +36,17 @@ Ondalık hane ayarları
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | Şube kodu |
-| `KULLANICINO` | TDBSMALLINT | 2 | hayır | PK |  |
-| `MODNO` | TDBINTEGER | 4 | hayır | PK |  |
-| `PRGNO` | TDBINTEGER | 4 | hayır | PK |  |
-| `MIKTARDEC` | TDBSMALLINT | 2 | evet |  |  |
-| `TUTARDEC` | TDBSMALLINT | 2 | evet |  |  |
-| `DOVTUTDEC` | TDBSMALLINT | 2 | evet |  |  |
-| `FIRDOVTUTDEC` | TDBSMALLINT | 2 | evet |  |  |
-| `ORANDEC` | TDBSMALLINT | 2 | evet |  |  |
-| `FIYATDEC` | TDBSMALLINT | 2 | evet |  |  |
-| `KURDEC` | TDBSMALLINT | 2 | evet |  |  |
-| `DOVFIYDEC` | TDBSMALLINT | 2 | evet |  |  |
+| `KULLANICINO` | TDBSMALLINT | 2 | hayır | PK | Kullanıcı numarası † |
+| `MODNO` | TDBINTEGER | 4 | hayır | PK | Modül numarası |
+| `PRGNO` | TDBINTEGER | 4 | hayır | PK | Program numarası |
+| `MIKTARDEC` | TDBSMALLINT | 2 | evet |  | Miktar ondalık hanesi |
+| `TUTARDEC` | TDBSMALLINT | 2 | evet |  | Tutar ondalık hanesi |
+| `DOVTUTDEC` | TDBSMALLINT | 2 | evet |  | Döviz tutarı ondalık hanesi |
+| `FIRDOVTUTDEC` | TDBSMALLINT | 2 | evet |  | Firma döviz tutarı ondalık hanesi |
+| `ORANDEC` | TDBSMALLINT | 2 | evet |  | Oran ondalık hanesi |
+| `FIYATDEC` | TDBSMALLINT | 2 | evet |  | Fiyat ondalık hanesi |
+| `KURDEC` | TDBSMALLINT | 2 | evet |  | Kur ondalık hanesi |
+| `DOVFIYDEC` | TDBSMALLINT | 2 | evet |  | Döviz fiyatı ondalık hanesi |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -67,15 +67,15 @@ Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `L_YEDEK1`, `L_YEDEK2`, `L_YEDEK3`, `L_YE
 |---|---|---|---|---|---|
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK | Şube kodu |
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
-| `UNVAN` | varchar | 150 | evet |  |  |
-| `ADRES` | varchar | 100 | evet |  |  |
-| `ILCE` | varchar | 15 | evet |  |  |
-| `ULKEKODU` | varchar | 4 | evet |  |  |
-| `SEHIRKODU` | varchar | 5 | evet |  |  |
-| `VDAIRE` | varchar | 30 | evet |  |  |
-| `VNO` | varchar | 30 | evet |  |  |
-| `WEBADRESI` | varchar | 100 | evet |  |  |
-| `MERKEZMI` | char | 1 | evet |  |  |
+| `UNVAN` | varchar | 150 | evet |  | Unvan |
+| `ADRES` | varchar | 100 | evet |  | Adres |
+| `ILCE` | varchar | 15 | evet |  | İlçe |
+| `ULKEKODU` | varchar | 4 | evet |  | Ülke kodu † |
+| `SEHIRKODU` | varchar | 5 | evet |  | Şehir kodu † |
+| `VDAIRE` | varchar | 30 | evet |  | Vergi dairesi |
+| `VNO` | varchar | 30 | evet |  | Vergi numarası |
+| `WEBADRESI` | varchar | 100 | evet |  | Web adresi † |
+| `MERKEZMI` | char | 1 | evet |  | Merkez mi † |
 | `AKTIF` | char | 1 | hayır |  | Aktiflik bilgisi |
 
 Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `C_YEDEK3`, `I_YEDEK1`, `I_YEDEK2`, `T_YEDEK1`, `F_YEDEK1`, `F_YEDEK2`, `S_YEDEK1`, `S_YEDEK2`
@@ -92,15 +92,15 @@ Diğer paketlerle veritabanı bağlantıları
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | İşletme kodu |
-| `PERDBNAME` | varchar | 30 | evet |  |  |
-| `PERDBUSER` | varchar | 30 | evet |  |  |
-| `PERDBPASSW` | varchar | 30 | evet |  |  |
-| `DEMDBNAME` | varchar | 30 | evet |  |  |
-| `DEMDBUSER` | varchar | 30 | evet |  |  |
-| `DEMDBPASSW` | varchar | 30 | evet |  |  |
-| `ISLDBNAME` | varchar | 30 | evet |  |  |
-| `ISLDBUSER` | varchar | 30 | evet |  |  |
-| `ISLDBPASSW` | varchar | 30 | evet |  |  |
+| `PERDBNAME` | varchar | 30 | evet |  | Personel paketi veritabanı |
+| `PERDBUSER` | varchar | 30 | evet |  | Personel paketi kullanıcısı |
+| `PERDBPASSW` | varchar | 30 | evet |  | Personel paketi şifresi |
+| `DEMDBNAME` | varchar | 30 | evet |  | Demirbaş paketi veritabanı |
+| `DEMDBUSER` | varchar | 30 | evet |  | Demirbaş paketi kullanıcısı |
+| `DEMDBPASSW` | varchar | 30 | evet |  | Demirbaş paketi şifresi |
+| `ISLDBNAME` | varchar | 30 | evet |  | İşletme paketi veritabanı |
+| `ISLDBUSER` | varchar | 30 | evet |  | İşletme paketi kullanıcısı |
+| `ISLDBPASSW` | varchar | 30 | evet |  | İşletme paketi şifresi |
 | `KAYITYAPANKUL` | varchar | 20 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | varchar | 20 | evet |  | Son düzelten kullanıcı |
@@ -120,8 +120,8 @@ SMS servisi parametreleri
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | Şube kodu |
-| `PRGID` | int | 4 | hayır | PK |  |
-| `ANAHTAR` | varchar | 50 | hayır | PK |  |
+| `PRGID` | int | 4 | hayır | PK | Program numarası |
+| `ANAHTAR` | varchar | 50 | hayır | PK | Belge ve sıra numarası anahtarı |
 | `DEGER` | TDBMEMO | 16 | evet |  | Değer |
 | `KAYITYAPANKUL` | varchar | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | datetime | 8 | evet |  | Kaydın oluşturulma tarihi |
@@ -142,7 +142,7 @@ e-Netsis parametreleri
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK | Şube kodu |
-| `ANAHTAR` | varchar | 50 | hayır | PK |  |
+| `ANAHTAR` | varchar | 50 | hayır | PK | Belge ve sıra numarası anahtarı |
 | `DEGER` | TDBMEMO | 16 | evet |  | Değer |
 | `KAYITYAPANKUL` | varchar | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | datetime | 8 | evet |  | Kaydın oluşturulma tarihi |
@@ -164,10 +164,10 @@ NDI bağlantı tanımları
 |---|---|---|---|---|---|
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | İşletme kodu |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | Şube kodu |
-| `NDISIRKETADI` | varchar | 30 | hayır |  |  |
-| `ORTAKBAG` | TDBBYTE | 1 | evet |  |  |
-| `NDIKULADI` | varchar | 50 | evet |  |  |
-| `NDIKULSIFRE` | varchar | 50 | evet |  |  |
+| `NDISIRKETADI` | varchar | 30 | hayır |  | NDI şirket adı |
+| `ORTAKBAG` | TDBBYTE | 1 | evet |  | Ortak bağlantı kullanılsın |
+| `NDIKULADI` | varchar | 50 | evet |  | NDI kullanıcı adı |
+| `NDIKULSIFRE` | varchar | 50 | evet |  | NDI şifresi |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -187,22 +187,22 @@ Veri transfer şablonları
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
-| `SABLON_ADI` | varchar | 15 | evet |  |  |
+| `SABLON_ADI` | varchar | 15 | evet |  | Şablon adı † |
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
-| `HAREKET_TURU` | char | 1 | evet |  |  |
-| `ISLEMKES` | char | 1 | evet |  |  |
-| `SIPIRSCREATE` | char | 1 | evet |  |  |
-| `CIKISSIPKONT` | char | 1 | evet |  |  |
-| `DOSWIN` | char | 1 | evet |  |  |
-| `LOGNAME` | varchar | 70 | evet |  |  |
-| `STARTROW` | TDBBYTE | 1 | evet |  |  |
-| `TFILENAME` | varchar | 70 | evet |  |  |
-| `LOGGOSTER` | char | 1 | evet |  |  |
-| `FULLTRAN` | char | 1 | evet |  |  |
-| `SIFRE` | varchar | 15 | evet |  |  |
-| `IMPORT` | char | 1 | evet |  |  |
-| `IMEXPORTTYPE` | TDBBYTE | 1 | evet |  |  |
-| `EXPORTWHERE` | TDBMEMO | 16 | evet |  |  |
+| `HAREKET_TURU` | char | 1 | evet |  | Hareket türü kodu |
+| `ISLEMKES` | char | 1 | evet |  | Hatada işlem kesilsin |
+| `SIPIRSCREATE` | char | 1 | evet |  | Siparişten irsaliye oluşturulsun |
+| `CIKISSIPKONT` | char | 1 | evet |  | Kullanılmıyor |
+| `DOSWIN` | char | 1 | evet |  | Metin karakter kodlaması |
+| `LOGNAME` | varchar | 70 | evet |  | Log dosyası |
+| `STARTROW` | TDBBYTE | 1 | evet |  | Başlangıç satırı |
+| `TFILENAME` | varchar | 70 | evet |  | Metin dosyası adı |
+| `LOGGOSTER` | char | 1 | evet |  | Log gösterilsin † |
+| `FULLTRAN` | char | 1 | evet |  | Tek transaction ile aktarılsın |
+| `SIFRE` | varchar | 15 | evet |  | Kullanılmıyor |
+| `IMPORT` | char | 1 | evet |  | Yön (yükle/sakla) |
+| `IMEXPORTTYPE` | TDBBYTE | 1 | evet |  | Dosya tipi |
+| `EXPORTWHERE` | TDBMEMO | 16 | evet |  | Kullanılmıyor |
 
 Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`, `YEDEK7`, `YEDEK8`, `YEDEK9`, `YEDEK10`
 
@@ -218,17 +218,17 @@ Veri transfer şablonu satırları
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
-| `TABLE_NAME` | varchar | 30 | hayır |  |  |
-| `FIELDNAME` | varchar | 50 | hayır | PK |  |
-| `FIELDTYPE` | char | 1 | hayır | PK |  |
-| `LROW` | TDBSMALLINT | 2 | evet |  |  |
-| `COL` | TDBSMALLINT | 2 | evet |  |  |
-| `LEN` | TDBSMALLINT | 2 | evet |  |  |
-| `TRIM` | char | 1 | evet |  |  |
-| `DECIMALSEP` | char | 1 | evet |  |  |
-| `THOUSANDSEP` | char | 1 | evet |  |  |
-| `DEFVALUE` | varchar | 30 | evet |  |  |
-| `DECCOUNT` | TDBSMALLINT | 2 | evet |  |  |
+| `TABLE_NAME` | varchar | 30 | hayır |  | Tablo adı |
+| `FIELDNAME` | varchar | 50 | hayır | PK | Alan adı |
+| `FIELDTYPE` | char | 1 | hayır | PK | Alan tipi |
+| `LROW` | TDBSMALLINT | 2 | evet |  | Satır |
+| `COL` | TDBSMALLINT | 2 | evet |  | Sütun |
+| `LEN` | TDBSMALLINT | 2 | evet |  | Uzunluk |
+| `TRIM` | char | 1 | evet |  | Boşluklar silinsin |
+| `DECIMALSEP` | char | 1 | evet |  | Ondalık ayracı |
+| `THOUSANDSEP` | char | 1 | evet |  | Binlik ayracı |
+| `DEFVALUE` | varchar | 30 | evet |  | Varsayılan değer |
+| `DECCOUNT` | TDBSMALLINT | 2 | evet |  | Ondalık hane sayısı |
 
 
 ## TBLSMSMAS
@@ -243,13 +243,13 @@ Gönderilen SMS başlıkları
 |---|---|---|---|---|---|
 | `INCKEYNO` | int | 4 | hayır | PK | Otomatik artan kayıt numarası |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
-| `NETSESSIONID` | varchar | 35 | evet |  |  |
-| `GONDEREN` | varchar | 20 | evet |  |  |
-| `GONDERILECEKTARIH` | datetime | 8 | evet |  |  |
-| `SONTARIH` | datetime | 8 | evet |  |  |
+| `NETSESSIONID` | varchar | 35 | evet |  | Oturum kimliği |
+| `GONDEREN` | varchar | 20 | evet |  | Gönderen † |
+| `GONDERILECEKTARIH` | datetime | 8 | evet |  | Gönderilecek tarih † |
+| `SONTARIH` | datetime | 8 | evet |  | Son tarih † |
 | `DURUM` | tinyint | 1 | hayır |  | Durum |
-| `GONDERILDIGITARIH` | datetime | 8 | hayır |  |  |
-| `REFERANS` | varchar | 200 | evet |  |  |
+| `GONDERILDIGITARIH` | datetime | 8 | hayır |  | Gönderildiği tarih † |
+| `REFERANS` | varchar | 200 | evet |  | Referans |
 | `KAYITYAPANKUL` | varchar | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | datetime | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | varchar | 12 | evet |  | Son düzelten kullanıcı |
@@ -273,12 +273,12 @@ SMS gönderim satırları
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `SIRANO` | int | 4 | hayır |  | Sıra numarası |
 | `KOD` | varchar | 50 | evet |  | Kod |
-| `TELNO` | varchar | 50 | evet |  |  |
+| `TELNO` | varchar | 50 | evet |  | Telefon † |
 | `ISIM` | varchar | 100 | evet |  | Ad |
-| `MESAJ` | varchar | 200 | evet |  |  |
+| `MESAJ` | varchar | 200 | evet |  | Mesaj † |
 | `DURUM` | int | 4 | evet |  | Durum |
-| `ILETILMETARIHI` | datetime | 8 | evet |  |  |
-| `HATAKODU` | varchar | 100 | evet |  |  |
+| `ILETILMETARIHI` | datetime | 8 | evet |  | İletilme tarihi † |
+| `HATAKODU` | varchar | 100 | evet |  | Hata kodu † |
 
 Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `L_YEDEK1`, `L_YEDEK2`, `L_YEDEK3`, `L_YEDEK4`, `F_YEDEK1`, `F_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `D_YEDEK1`, `D_YEDEK2`, `D_YEDEK3`, `D_YEDEK4`
 
@@ -294,7 +294,7 @@ Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `L_YEDEK1`, `L_YEDEK2`, `L_YEDEK3`, `L_YE
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | PK | İşletme kodu |
-| `ADI` | varchar | 100 | evet |  |  |
+| `ADI` | varchar | 100 | evet |  | Adı † |
 | `AKTIF` | char | 1 | hayır |  | Aktiflik bilgisi |
 
 Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `F_YEDEK1`, `F_YEDEK2`, `S_YEDEK1`
@@ -312,16 +312,16 @@ Gönderilmeyi bekleyen e-postalar
 |---|---|---|---|---|---|
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
 | `SIRANO` | TDBINTEGER | 4 | hayır | PK | Sıra numarası |
-| `NETSISKUL` | TDBINTEGER | 4 | hayır |  |  |
-| `HATA` | varchar | 255 | evet |  |  |
-| `HTMLDESTEK` | char | 1 | hayır |  |  |
-| `KIMDEN` | varchar | 100 | hayır |  |  |
-| `KIMDENADRES` | varchar | 100 | hayır |  |  |
-| `KIME` | varchar | 255 | hayır |  |  |
-| `KOPYA` | varchar | 255 | hayır |  |  |
-| `KONU` | varchar | 100 | hayır |  |  |
-| `DOSYALAR` | varchar | 255 | evet |  |  |
-| `MESAJ` | TDBMEMO | 16 | hayır |  |  |
+| `NETSISKUL` | TDBINTEGER | 4 | hayır |  | Netsis kullanıcısı |
+| `HATA` | varchar | 255 | evet |  | Hata † |
+| `HTMLDESTEK` | char | 1 | hayır |  | HTML destek † |
+| `KIMDEN` | varchar | 100 | hayır |  | Gönderen |
+| `KIMDENADRES` | varchar | 100 | hayır |  | Gönderen e-posta adresi |
+| `KIME` | varchar | 255 | hayır |  | Alıcı |
+| `KOPYA` | varchar | 255 | hayır |  | Kopya † |
+| `KONU` | varchar | 100 | hayır |  | Konu † |
+| `DOSYALAR` | varchar | 255 | evet |  | Dosyalar † |
+| `MESAJ` | TDBMEMO | 16 | hayır |  | Mesaj † |
 
 
 ## TBLENETKULRAP
@@ -336,8 +336,8 @@ e-Netsis raporlarının kullanıcı yetkileri
 |---|---|---|---|---|---|
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK | Şube kodu |
 | `KULLANICI_NO` | TDBSMALLINT | 2 | hayır | PK | Kullanıcı numarası |
-| `DOSYAADI` | varchar | 255 | hayır | PK |  |
-| `ERISIM` | char | 1 | hayır |  |  |
+| `DOSYAADI` | varchar | 255 | hayır | PK | Dosya adı |
+| `ERISIM` | char | 1 | hayır |  | Erişim yetkisi |
 | `KAYITYAPANKUL` | varchar | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | datetime | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | varchar | 12 | evet |  | Son düzelten kullanıcı |
@@ -357,8 +357,8 @@ e-Netsis özel durum tanımları
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `TIP` | TDBBYTE | 1 | evet |  | Tip |
 | `SIRA` | TDBINTEGER | 4 | hayır | PK | Sıra numarası |
-| `ADI` | varchar | 50 | evet |  |  |
-| `KOSUL` | image | 16 | evet |  |  |
+| `ADI` | varchar | 50 | evet |  | Adı † |
+| `KOSUL` | image | 16 | evet |  | Koşul |
 | `DURUM` | image | 16 | evet |  | Durum |
 | `KAYITYAPANKUL` | varchar | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | datetime | 8 | evet |  | Kaydın oluşturulma tarihi |
@@ -379,13 +379,13 @@ e-Netsis portal tanımları
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
-| `PORTLETKODU` | varchar | 8 | hayır | PK |  |
-| `DOSYA_ADI` | varchar | 250 | evet |  |  |
+| `PORTLETKODU` | varchar | 8 | hayır | PK | Portlet kodu |
+| `DOSYA_ADI` | varchar | 250 | evet |  | Dosya adı † |
 | `KAYITYAPANKUL` | varchar | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | datetime | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | varchar | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | datetime | 8 | evet |  | Son düzeltme tarihi |
-| `PORTLET_TIPI` | char | 1 | evet |  |  |
+| `PORTLET_TIPI` | char | 1 | evet |  | Portlet tipi |
 
 Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`, `YEDEK7`, `YEDEK8`, `YEDEK9`, `YEDEK10`
 
@@ -402,9 +402,9 @@ SMS telefon listeleri *
 |---|---|---|---|---|---|
 | `INCKEYNO` | int | 4 | hayır | PK | Otomatik artan kayıt numarası |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
-| `TITLE` | varchar | 50 | hayır |  |  |
-| `EXPLANATION` | varchar | 250 | evet |  |  |
-| `DATA` | xml | -1 | hayır |  |  |
+| `TITLE` | varchar | 50 | hayır |  | Başlık |
+| `EXPLANATION` | varchar | 250 | evet |  | Açıklama |
+| `DATA` | xml | -1 | hayır |  | Veri † |
 | `KAYITYAPANKUL` | varchar | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | datetime | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | varchar | 12 | evet |  | Son düzelten kullanıcı |
@@ -421,12 +421,12 @@ Paket (ambalaj) tanımları
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `PAKET_KODU` | varchar | 10 | hayır | PK |  |
+| `PAKET_KODU` | varchar | 10 | hayır | PK | Paket kodu † |
 | `ACIKLAMA` | varchar | 50 | evet |  | Açıklama |
-| `BOS_AGIRLIK` | TDBFLOAT | 13 | evet |  |  |
+| `BOS_AGIRLIK` | TDBFLOAT | 13 | evet |  | Boş ağırlık † |
 | `GRUP` | varchar | 10 | evet |  | Grup |
-| `MAX_AD` | TDBFLOAT | 13 | evet |  |  |
-| `MAX_KG` | TDBFLOAT | 13 | evet |  |  |
+| `MAX_AD` | TDBFLOAT | 13 | evet |  | En çok adet † |
+| `MAX_KG` | TDBFLOAT | 13 | evet |  | En çok kg † |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
@@ -446,25 +446,25 @@ e-Netsis portal detayları *
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `PORTLETKODU` | varchar | 8 | evet | FK |  |
-| `PORTLETGUID` | varchar | 100 | evet |  |  |
+| `PORTLETKODU` | varchar | 8 | evet | FK | Portlet kodu |
+| `PORTLETGUID` | varchar | 100 | evet |  | Portlet kimliği † |
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
-| `KULLANIMDAMI` | char | 1 | evet |  |  |
-| `P_WIDTH` | varchar | 10 | evet |  |  |
-| `P_HEIGHT` | varchar | 10 | evet |  |  |
-| `P_LEFT` | varchar | 10 | evet |  |  |
-| `P_TOP` | varchar | 10 | evet |  |  |
-| `HAK_SQL` | varchar | 500 | evet |  |  |
-| `HAK_TIPI` | tinyint | 1 | evet |  |  |
-| `REFRESH_TIME` | TDBINTEGER | 4 | evet |  |  |
+| `KULLANIMDAMI` | char | 1 | evet |  | Kullanımda mı † |
+| `P_WIDTH` | varchar | 10 | evet |  | Genişlik † |
+| `P_HEIGHT` | varchar | 10 | evet |  | Yükseklik † |
+| `P_LEFT` | varchar | 10 | evet |  | Sol konum † |
+| `P_TOP` | varchar | 10 | evet |  | Üst konum † |
+| `HAK_SQL` | varchar | 500 | evet |  | Yetki sorgusu † |
+| `HAK_TIPI` | tinyint | 1 | evet |  | Yetki tipi † |
+| `REFRESH_TIME` | TDBINTEGER | 4 | evet |  | Yenileme süresi † |
 | `KAYITYAPANKUL` | varchar | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | datetime | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | varchar | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | datetime | 8 | evet |  | Son düzeltme tarihi |
-| `PORTLETCAPTION` | varchar | 100 | evet |  |  |
-| `PORTLETGRAFIK` | text | 16 | evet |  |  |
-| `DATA_TIPI` | tinyint | 1 | evet |  |  |
-| `DATA_SQL_VBS` | text | 16 | evet |  |  |
+| `PORTLETCAPTION` | varchar | 100 | evet |  | Portlet başlığı † |
+| `PORTLETGRAFIK` | text | 16 | evet |  | Portlet grafiği † |
+| `DATA_TIPI` | tinyint | 1 | evet |  | Veri tipi |
+| `DATA_SQL_VBS` | text | 16 | evet |  | Veri sorgusu veya betiği † |
 
 Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`, `YEDEK7`, `YEDEK8`, `YEDEK9`, `YEDEK10`
 
@@ -481,8 +481,8 @@ e-Netsis sipariş şablonları *
 |---|---|---|---|---|---|
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `SIRA` | TDBINTEGER | 4 | hayır | PK | Sıra numarası |
-| `ADI` | varchar | 50 | evet |  |  |
-| `SABLON` | image | 16 | evet |  |  |
+| `ADI` | varchar | 50 | evet |  | Adı † |
+| `SABLON` | image | 16 | evet |  | Şablon † |
 | `KAYITYAPANKUL` | varchar | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | datetime | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | varchar | 12 | evet |  | Son düzelten kullanıcı |
@@ -500,11 +500,11 @@ Cari/muhasebe alan açıklamaları
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `INCKEYNO` | TDBINTEGER | 4 | hayır |  | Otomatik artan kayıt numarası |
-| `CULTUREID` | smallint | 2 | hayır |  |  |
-| `MODULNO` | smallint | 2 | hayır |  |  |
-| `PROGNO` | smallint | 2 | hayır |  |  |
-| `SUBINDEX` | smallint | 2 | hayır |  |  |
-| `VBSCRIPT` | varchar | 4000 | evet |  |  |
+| `CULTUREID` | smallint | 2 | hayır |  | Dil numarası † |
+| `MODULNO` | smallint | 2 | hayır |  | Modül numarası |
+| `PROGNO` | smallint | 2 | hayır |  | Program numarası |
+| `SUBINDEX` | smallint | 2 | hayır |  | Alt kayıt kodu |
+| `VBSCRIPT` | varchar | 4000 | evet |  | Koşul betiği |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır |  | İşletme kodu |
 

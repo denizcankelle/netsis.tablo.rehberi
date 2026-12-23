@@ -41,13 +41,13 @@ Bakım şablonları
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
-| `BKMKODU` | varchar | 35 | hayır |  |  |
-| `BKMADI` | varchar | 50 | evet |  |  |
+| `BKMKODU` | varchar | 35 | hayır |  | Bakım kodu † |
+| `BKMADI` | varchar | 50 | evet |  | Bakım adı † |
 | `GRUPKODU` | TDBGRUPKOD | 8 | evet |  | Grup kodu |
-| `BKMTIPI` | TDBSMALLINT | 2 | hayır |  |  |
-| `PLANLANACAK` | char | 1 | hayır |  |  |
-| `ARIZAKODU` | varchar | 8 | evet | FK |  |
-| `HIZMETMI` | char | 1 | hayır |  |  |
+| `BKMTIPI` | TDBSMALLINT | 2 | hayır |  | Bakım tipi † |
+| `PLANLANACAK` | char | 1 | hayır |  | MRP'de planlansın mı |
+| `ARIZAKODU` | varchar | 8 | evet | FK | Arıza kodu † |
+| `HIZMETMI` | char | 1 | hayır |  | Dışarıdan hizmet mi |
 | `AKTIF` | char | 1 | hayır |  | Aktiflik bilgisi |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
@@ -70,9 +70,9 @@ Bakım durum kodları
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
-| `DRMKODU` | TDBGRUPKOD | 8 | hayır |  |  |
+| `DRMKODU` | TDBGRUPKOD | 8 | hayır |  | Durum kodu |
 | `ACIKLAMA` | varchar | 30 | evet |  | Açıklama |
-| `ISDEFAULT` | char | 1 | hayır |  |  |
+| `ISDEFAULT` | char | 1 | hayır |  | Varsayılan mı (E/H) |
 | `AKTIF` | char | 1 | hayır |  | Aktiflik bilgisi |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
@@ -95,8 +95,8 @@ Bakım tipleri
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
-| `BKMTIPKODU` | TDBGRUPKOD | 8 | hayır |  |  |
-| `BKMTIPADI` | varchar | 30 | evet |  |  |
+| `BKMTIPKODU` | TDBGRUPKOD | 8 | hayır |  | Bakım tip kodu † |
+| `BKMTIPADI` | varchar | 30 | evet |  | Bakım tip adı † |
 | `AKTIF` | char | 1 | hayır |  | Aktiflik bilgisi |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
@@ -119,9 +119,9 @@ Bakım sözleşmesi tipleri
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
-| `BKMSZKODU` | TDBGRUPKOD | 8 | hayır |  |  |
+| `BKMSZKODU` | TDBGRUPKOD | 8 | hayır |  | Bakım sözleşme kodu |
 | `ACIKLAMA` | varchar | 30 | evet |  | Açıklama |
-| `GARANTIMI` | char | 1 | hayır |  |  |
+| `GARANTIMI` | char | 1 | hayır |  | Garanti mi † |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -141,13 +141,13 @@ Bakımda kullanılan malzemeler
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
-| `REFTIP` | TDBSMALLINT | 2 | hayır |  |  |
-| `REFINCKEYNO` | TDBINTEGER | 4 | hayır |  |  |
+| `REFTIP` | TDBSMALLINT | 2 | hayır |  | Referans tipi † |
+| `REFINCKEYNO` | TDBINTEGER | 4 | hayır |  | Bağlı kayıt numarası |
 | `SIRANO` | varchar | 8 | hayır |  | Sıra numarası |
 | `STOKKODU` | TDBSTOKKOD | 35 | hayır | FK | Stok kodu |
 | `MIKTAR` | TDBFLOAT | 13 | hayır |  | Miktar |
-| `BIRIMFIYAT` | TDBFLOAT | 13 | hayır |  |  |
-| `HAREKETTIPI` | TDBSMALLINT | 2 | hayır |  |  |
+| `BIRIMFIYAT` | TDBFLOAT | 13 | hayır |  | Birim fiyat † |
+| `HAREKETTIPI` | TDBSMALLINT | 2 | hayır |  | Hareket tipi † |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -167,14 +167,14 @@ Bakımı yapan personel
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
-| `REFTIP` | TDBSMALLINT | 2 | hayır |  |  |
-| `REFINCKEYNO` | TDBINTEGER | 4 | hayır |  |  |
+| `REFTIP` | TDBSMALLINT | 2 | hayır |  | Referans tipi † |
+| `REFINCKEYNO` | TDBINTEGER | 4 | hayır |  | Bağlı kayıt numarası |
 | `SIRANO` | varchar | 8 | hayır |  | Sıra numarası |
-| `PERINCKEYNO` | TDBINTEGER | 4 | evet |  |  |
-| `ALTERNATIF` | TDBSMALLINT | 2 | hayır |  |  |
-| `SURETIPI` | char | 1 | hayır |  |  |
-| `SURESI` | TDBFLOAT | 13 | hayır |  |  |
-| `BIRIMUCRET` | TDBFLOAT | 13 | hayır |  |  |
+| `PERINCKEYNO` | TDBINTEGER | 4 | evet |  | Personel kayıt numarası † |
+| `ALTERNATIF` | TDBSMALLINT | 2 | hayır |  | Alternatif † |
+| `SURETIPI` | char | 1 | hayır |  | Süre tipi (0 vadeli, 1 vadesiz) |
+| `SURESI` | TDBFLOAT | 13 | hayır |  | Süre |
+| `BIRIMUCRET` | TDBFLOAT | 13 | hayır |  | Birim ücret † |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -194,30 +194,30 @@ Bakım modülü parametreleri
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | Şube kodu |
-| `TALEPSERINO` | char | 1 | evet |  |  |
-| `AMBARFISISERINO` | char | 1 | evet |  |  |
-| `TALEPTARIHISORULSUN` | char | 1 | hayır |  |  |
-| `AMBARFISITARIHISORULSUN` | char | 1 | hayır |  |  |
-| `PLASIYERKODU` | TDBPLASIYER | 8 | evet |  |  |
+| `TALEPSERINO` | char | 1 | evet |  | Talep seri numarası † |
+| `AMBARFISISERINO` | char | 1 | evet |  | Ambar fişi seri numarası † |
+| `TALEPTARIHISORULSUN` | char | 1 | hayır |  | Talep tarihi sorulsun † |
+| `AMBARFISITARIHISORULSUN` | char | 1 | hayır |  | Ambar fişi tarihi sorulsun † |
+| `PLASIYERKODU` | TDBPLASIYER | 8 | evet |  | Plasiyer kodu † |
 | `PROJE_KODU` | TDBPROJEKOD | 15 | evet |  | Proje kodu |
-| `TALEPACIKLAMA` | varchar | 20 | evet |  |  |
-| `AMBARFISIACIKLAMA` | varchar | 20 | evet |  |  |
-| `TALEPKOD1` | char | 1 | evet |  |  |
-| `AMBARFISIKOD1` | char | 1 | evet |  |  |
-| `TALEPKOD2` | char | 1 | evet |  |  |
-| `AMBARFISIKOD2` | char | 1 | evet |  |  |
+| `TALEPACIKLAMA` | varchar | 20 | evet |  | Talep açıklaması † |
+| `AMBARFISIACIKLAMA` | varchar | 20 | evet |  | Ambar fişi açıklaması † |
+| `TALEPKOD1` | char | 1 | evet |  | 1. talep kodu † |
+| `AMBARFISIKOD1` | char | 1 | evet |  | 1. ambar fişi kodu † |
+| `TALEPKOD2` | char | 1 | evet |  | 2. talep kodu † |
+| `AMBARFISIKOD2` | char | 1 | evet |  | 2. ambar fişi kodu † |
 | `DEPO_KODU` | TDBSMALLINT | 2 | hayır |  | Depo kodu |
-| `BKMTIP1_RENK` | TDBINTEGER | 4 | evet |  |  |
-| `BKMTIP2_RENK` | TDBINTEGER | 4 | evet |  |  |
-| `BKMTIP3_RENK` | TDBINTEGER | 4 | evet |  |  |
-| `BKMTIP4_RENK` | TDBINTEGER | 4 | evet |  |  |
-| `BKMDRM0_RENK` | TDBINTEGER | 4 | evet |  |  |
-| `BKMDRM_RENK` | TDBINTEGER | 4 | evet |  |  |
-| `UAKTALEPAC` | char | 1 | evet |  |  |
-| `TATILGUNUKONTROL` | char | 1 | evet |  |  |
-| `TATILGUNLERI` | int | 4 | evet |  |  |
-| `EKSIBAKIYEKONTROL` | char | 1 | evet |  |  |
-| `EKSIBAKIYEDEVAM` | char | 1 | evet |  |  |
+| `BKMTIP1_RENK` | TDBINTEGER | 4 | evet |  | 1. bakım tipinin rengi |
+| `BKMTIP2_RENK` | TDBINTEGER | 4 | evet |  | 2. bakım tipinin rengi |
+| `BKMTIP3_RENK` | TDBINTEGER | 4 | evet |  | 3. bakım tipinin rengi |
+| `BKMTIP4_RENK` | TDBINTEGER | 4 | evet |  | 4. bakım tipinin rengi |
+| `BKMDRM0_RENK` | TDBINTEGER | 4 | evet |  | 0. bakım durumunun rengi |
+| `BKMDRM_RENK` | TDBINTEGER | 4 | evet |  | Bakım durumunun rengi |
+| `UAKTALEPAC` | char | 1 | evet |  | Üretim akışındaki arızadan bakım talebi açılsın |
+| `TATILGUNUKONTROL` | char | 1 | evet |  | Tatil günü kontrolü yapılsın |
+| `TATILGUNLERI` | int | 4 | evet |  | Tatil günleri |
+| `EKSIBAKIYEKONTROL` | char | 1 | evet |  | Eksi bakiye kontrolü yapılsın |
+| `EKSIBAKIYEDEVAM` | char | 1 | evet |  | Eksi bakiyede işleme devam edilsin |
 
 Yedek alanlar: `CYEDEK1`, `CYEDEK2`, `CYEDEK3`, `CYEDEK4`, `IYEDEK1`, `IYEDEK2`, `FYEDEK1`, `FYEDEK2`, `DYEDEK1`, `DYEDEK2`, `STRYEDEK1`, `STRYEDEK2`
 
@@ -233,11 +233,11 @@ Bakım iş (prosedür) tanımları
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
-| `REFTIP` | TDBSMALLINT | 2 | hayır |  |  |
-| `REFINCKEYNO` | TDBINTEGER | 4 | hayır |  |  |
+| `REFTIP` | TDBSMALLINT | 2 | hayır |  | Referans tipi † |
+| `REFINCKEYNO` | TDBINTEGER | 4 | hayır |  | Bağlı kayıt numarası |
 | `SIRANO` | varchar | 8 | hayır |  | Sıra numarası |
 | `ACIKLAMA` | TDBMEMO | 16 | evet |  | Açıklama |
-| `BKMTIPINCKEYNO` | TDBINTEGER | 4 | hayır | FK |  |
+| `BKMTIPINCKEYNO` | TDBINTEGER | 4 | hayır | FK | Bakım tip kayıt numarası † |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -258,8 +258,8 @@ Bakım sözleşmeleri
 |---|---|---|---|---|---|
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
-| `SOZLESMENO` | TDBBELGENO | 15 | hayır |  |  |
-| `SOZTIPINCKEYNO` | TDBINTEGER | 4 | evet | FK |  |
+| `SOZLESMENO` | TDBBELGENO | 15 | hayır |  | Sözleşme numarası |
+| `SOZTIPINCKEYNO` | TDBINTEGER | 4 | evet | FK | Sözleşme tip kayıt numarası † |
 | `BASTAR` | TDBDATETIME | 8 | hayır |  | Başlangıç tarihi |
 | `BITTAR` | TDBDATETIME | 8 | hayır |  | Bitiş tarihi |
 | `ACIKLAMA` | TDBMEMO | 16 | evet |  | Açıklama |
@@ -286,18 +286,18 @@ Bakım talep ve emirleri
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `BELGENO` | TDBBELGENO | 15 | hayır |  | Belge numarası |
-| `REFTIP` | TDBSMALLINT | 2 | hayır |  |  |
-| `REFINCKEYNO` | TDBINTEGER | 4 | evet |  |  |
-| `PERINCKEYNO` | TDBINTEGER | 4 | evet | FK |  |
-| `MAKINCKEYNO` | TDBINTEGER | 4 | hayır | FK |  |
-| `TLPBASTAR` | TDBDATETIME | 8 | hayır |  |  |
-| `BKMBASTAR` | TDBDATETIME | 8 | evet |  |  |
+| `REFTIP` | TDBSMALLINT | 2 | hayır |  | Referans tipi † |
+| `REFINCKEYNO` | TDBINTEGER | 4 | evet |  | Bağlı kayıt numarası |
+| `PERINCKEYNO` | TDBINTEGER | 4 | evet | FK | Personel kayıt numarası † |
+| `MAKINCKEYNO` | TDBINTEGER | 4 | hayır | FK | Makine kayıt numarası † |
+| `TLPBASTAR` | TDBDATETIME | 8 | hayır |  | Talep/emir tarihi |
+| `BKMBASTAR` | TDBDATETIME | 8 | evet |  | Bakım başlangıç tarihi |
 | `BITTAR` | TDBDATETIME | 8 | evet |  | Bitiş tarihi |
 | `DURUMU` | TDBSMALLINT | 2 | hayır |  | Durum |
-| `DRMINCKEYNO` | TDBINTEGER | 4 | hayır | FK |  |
-| `ARIZAKODU` | varchar | 8 | evet | FK |  |
-| `TLPACIKLAMA` | TDBMEMO | 16 | evet |  |  |
-| `BKMACIKLAMA` | TDBMEMO | 16 | evet |  |  |
+| `DRMINCKEYNO` | TDBINTEGER | 4 | hayır | FK | Durum kayıt numarası |
+| `ARIZAKODU` | varchar | 8 | evet | FK | Arıza kodu † |
+| `TLPACIKLAMA` | TDBMEMO | 16 | evet |  | Talep açıklaması |
+| `BKMACIKLAMA` | TDBMEMO | 16 | evet |  | Bakım açıklaması † |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -319,8 +319,8 @@ Gerçekleşen bakım kayıtları
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `BELGENO` | TDBBELGENO | 15 | hayır |  | Belge numarası |
-| `TLPINCKEYNO` | TDBINTEGER | 4 | hayır | FK |  |
-| `BKMSBINCKEYNO` | TDBINTEGER | 4 | hayır | FK |  |
+| `TLPINCKEYNO` | TDBINTEGER | 4 | hayır | FK | Bakım talebi kayıt numarası |
+| `BKMSBINCKEYNO` | TDBINTEGER | 4 | hayır | FK | Bakım şablon kayıt numarası † |
 | `BASTAR` | TDBDATETIME | 8 | hayır |  | Başlangıç tarihi |
 | `BITTAR` | TDBDATETIME | 8 | hayır |  | Bitiş tarihi |
 | `ACIKLAMA` | TDBMEMO | 16 | evet |  | Açıklama |
@@ -345,7 +345,7 @@ Oluşturulan bakım planları
 |---|---|---|---|---|---|
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
-| `MAKBKMINCKEYNO` | TDBINTEGER | 4 | hayır | FK |  |
+| `MAKBKMINCKEYNO` | TDBINTEGER | 4 | hayır | FK | Makine bakım kayıt numarası † |
 | `BASTAR` | TDBDATETIME | 8 | hayır |  | Başlangıç tarihi |
 | `BITTAR` | TDBDATETIME | 8 | hayır |  | Bitiş tarihi |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
@@ -368,14 +368,14 @@ Makine ile bakım prosedürü eşleşmeleri
 |---|---|---|---|---|---|
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
-| `MAKINCKEYNO` | TDBINTEGER | 4 | hayır | FK |  |
-| `BKMSBINCKEYNO` | TDBINTEGER | 4 | hayır | FK |  |
-| `SOZINCKEYNO` | TDBINTEGER | 4 | evet | FK |  |
-| `BKMSURETIPI` | char | 1 | hayır |  |  |
-| `BKMSURESI` | TDBFLOAT | 13 | hayır |  |  |
-| `SIKLIKSURETIPI` | char | 1 | hayır |  |  |
-| `SIKLIKSURESI` | TDBFLOAT | 13 | hayır |  |  |
-| `BKMBASTAR` | TDBDATETIME | 8 | hayır |  |  |
+| `MAKINCKEYNO` | TDBINTEGER | 4 | hayır | FK | Makine kayıt numarası † |
+| `BKMSBINCKEYNO` | TDBINTEGER | 4 | hayır | FK | Bakım şablon kayıt numarası † |
+| `SOZINCKEYNO` | TDBINTEGER | 4 | evet | FK | Sözleşme kayıt numarası † |
+| `BKMSURETIPI` | char | 1 | hayır |  | Bakım süre tipi † |
+| `BKMSURESI` | TDBFLOAT | 13 | hayır |  | Bakım süresi † |
+| `SIKLIKSURETIPI` | char | 1 | hayır |  | Bakım sıklığı birimi |
+| `SIKLIKSURESI` | TDBFLOAT | 13 | hayır |  | Bakım sıklığı süresi |
+| `BKMBASTAR` | TDBDATETIME | 8 | hayır |  | Bakım başlangıç tarihi |
 | `AKTIF` | char | 1 | hayır |  | Aktiflik bilgisi |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
@@ -398,8 +398,8 @@ Makine masraf kodları
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
-| `MASRAFKODU` | TDBGRUPKOD | 8 | hayır |  |  |
-| `MASRAFADI` | varchar | 30 | evet |  |  |
+| `MASRAFKODU` | TDBGRUPKOD | 8 | hayır |  | Masraf kodu † |
+| `MASRAFADI` | varchar | 30 | evet |  | Masraf adı † |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -420,7 +420,7 @@ Makine sarfları
 |---|---|---|---|---|---|
 | `TARIH` | TDBDATETIME | 8 | hayır | PK | İşlem tarihi |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | Şube kodu |
-| `MAKINCKEYNO` | TDBINTEGER | 4 | hayır | PK/FK |  |
+| `MAKINCKEYNO` | TDBINTEGER | 4 | hayır | PK/FK | Makine kayıt numarası † |
 | `STOKKODU` | TDBSTOKKOD | 35 | hayır | PK/FK | Stok kodu |
 | `MIKTAR` | TDBFLOAT | 13 | hayır |  | Miktar |
 | `TUTAR` | TDBFLOAT | 13 | hayır |  | Tutar |
@@ -444,11 +444,11 @@ Makine masraf katsayıları
 |---|---|---|---|---|---|
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
-| `MAKINCKEYNO` | TDBINTEGER | 4 | hayır | FK |  |
-| `MSRINCKEYNO` | TDBINTEGER | 4 | hayır | FK |  |
-| `MUHFISSQL` | TDBMEMO | 16 | hayır |  |  |
-| `YUZDE` | TDBFLOAT | 13 | hayır |  |  |
-| `YUZDESQL` | TDBMEMO | 16 | evet |  |  |
+| `MAKINCKEYNO` | TDBINTEGER | 4 | hayır | FK | Makine kayıt numarası † |
+| `MSRINCKEYNO` | TDBINTEGER | 4 | hayır | FK | Masraf kayıt numarası † |
+| `MUHFISSQL` | TDBMEMO | 16 | hayır |  | Masraf kısıtı sorgusu |
+| `YUZDE` | TDBFLOAT | 13 | hayır |  | Yüzde |
+| `YUZDESQL` | TDBMEMO | 16 | evet |  | Katsayı sorgusu |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -467,9 +467,9 @@ Makine bakım takvimi
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `DEMIR_KODU` | varchar | 30 | hayır | PK |  |
-| `BAKIMBASTAR` | TDBDATETIME | 8 | hayır | PK |  |
-| `BAKIMBITTAR` | TDBDATETIME | 8 | evet |  |  |
+| `DEMIR_KODU` | varchar | 30 | hayır | PK | Demirbaş kodu |
+| `BAKIMBASTAR` | TDBDATETIME | 8 | hayır | PK | Bakım başlangıç tarihi † |
+| `BAKIMBITTAR` | TDBDATETIME | 8 | evet |  | Bakım bitiş tarihi † |
 | `ACIKLAMA` | TDBMEMO | 16 | evet |  | Açıklama |
 
 
@@ -484,7 +484,7 @@ Bakım belgelerinin numaraları
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `SERI` | char | 1 | evet |  | Seri |
 | `TIP` | char | 1 | hayır |  | Tip |
-| `NUMARA` | TDBBELGENO | 15 | evet |  |  |
+| `NUMARA` | TDBBELGENO | 15 | evet |  | Belge numarası |
 
 Yedek alanlar: `CYEDEK1`, `CYEDEK2`, `CYEDEK3`, `CYEDEK4`, `IYEDEK1`, `IYEDEK2`, `FYEDEK1`, `FYEDEK2`, `DYEDEK1`, `DYEDEK2`, `STRYEDEK1`, `STRYEDEK2`
 
@@ -501,8 +501,8 @@ Makine maliyetleri
 |---|---|---|---|---|---|
 | `TARIH` | TDBDATETIME | 8 | hayır | PK | İşlem tarihi |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | Şube kodu |
-| `MAKINCKEYNO` | TDBINTEGER | 4 | hayır | PK/FK |  |
-| `MSRINCKEYNO` | TDBINTEGER | 4 | hayır | PK/FK |  |
+| `MAKINCKEYNO` | TDBINTEGER | 4 | hayır | PK/FK | Makine kayıt numarası † |
+| `MSRINCKEYNO` | TDBINTEGER | 4 | hayır | PK/FK | Masraf kayıt numarası † |
 | `TUTAR` | TDBFLOAT | 13 | hayır |  | Tutar |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
@@ -524,9 +524,9 @@ Bakım işlerinin detayları *
 |---|---|---|---|---|---|
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
 | `DURUMU` | TDBBYTE | 1 | hayır |  | Durum |
-| `BASTARIHSAAT` | TDBDATETIME | 8 | evet |  |  |
-| `BITTARIHSAAT` | TDBDATETIME | 8 | evet |  |  |
-| `REF_ISLEM_ID` | TDBINTEGER | 4 | hayır | FK |  |
+| `BASTARIHSAAT` | TDBDATETIME | 8 | evet |  | Başlangıç tarih saati † |
+| `BITTARIHSAAT` | TDBDATETIME | 8 | evet |  | Bitiş tarih saati † |
+| `REF_ISLEM_ID` | TDBINTEGER | 4 | hayır | FK | Referans işlem numarası † |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -547,12 +547,12 @@ Bakım işlerinin personel satırları *
 |---|---|---|---|---|---|
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
 | `SIRANO` | varchar | 8 | hayır |  | Sıra numarası |
-| `PERINCKEYNO` | TDBINTEGER | 4 | evet |  |  |
-| `ALTERNATIF` | TDBSMALLINT | 2 | hayır |  |  |
-| `SURETIPI` | char | 1 | hayır |  |  |
-| `SURESI` | TDBFLOAT | 13 | hayır |  |  |
-| `BIRIMUCRET` | TDBFLOAT | 13 | hayır |  |  |
-| `REF_ISLEM_ID` | TDBINTEGER | 4 | evet | FK |  |
+| `PERINCKEYNO` | TDBINTEGER | 4 | evet |  | Personel kayıt numarası † |
+| `ALTERNATIF` | TDBSMALLINT | 2 | hayır |  | Alternatif † |
+| `SURETIPI` | char | 1 | hayır |  | Süre tipi (0 vadeli, 1 vadesiz) |
+| `SURESI` | TDBFLOAT | 13 | hayır |  | Süre |
+| `BIRIMUCRET` | TDBFLOAT | 13 | hayır |  | Birim ücret † |
+| `REF_ISLEM_ID` | TDBINTEGER | 4 | evet | FK | Referans işlem numarası † |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -561,12 +561,12 @@ Bakım işlerinin personel satırları *
 | `SIRANO` | varchar | 8 | hayır |  | Sıra numarası |
 | `STOKKODU` | TDBSTOKKOD | 35 | hayır | FK | Stok kodu |
 | `MIKTAR` | TDBFLOAT | 13 | hayır |  | Miktar |
-| `BIRIMFIYAT` | TDBFLOAT | 13 | hayır |  |  |
-| `HAREKETTIPI` | TDBSMALLINT | 2 | hayır |  |  |
+| `BIRIMFIYAT` | TDBFLOAT | 13 | hayır |  | Birim fiyat † |
+| `HAREKETTIPI` | TDBSMALLINT | 2 | hayır |  | Hareket tipi † |
 | `DURUMU` | TDBBYTE | 1 | hayır |  | Durum |
 | `BELGENO` | TDBBELGENO | 15 | evet |  | Belge numarası |
-| `HAREKET_ID` | TDBINTEGER | 4 | evet |  |  |
-| `REF_ISLEM_ID` | TDBINTEGER | 4 | evet | FK |  |
+| `HAREKET_ID` | TDBINTEGER | 4 | evet |  | Hareket numarası † |
+| `REF_ISLEM_ID` | TDBINTEGER | 4 | evet | FK | Referans işlem numarası † |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -588,11 +588,11 @@ Bakım taleplerinin kontrol kayıtları *
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
-| `TALEP_ID` | TDBINTEGER | 4 | hayır | FK |  |
-| `KONTROL_TARIHI` | TDBDATETIME | 8 | evet |  |  |
-| `KONTROL_EDEN` | TDBSMALLINT | 2 | hayır | FK |  |
-| `ONAY_DURUM` | TDBINTEGER | 4 | evet |  |  |
-| `KONTROL_ACIKLAMA` | text | 16 | evet |  |  |
+| `TALEP_ID` | TDBINTEGER | 4 | hayır | FK | Talep numarası † |
+| `KONTROL_TARIHI` | TDBDATETIME | 8 | evet |  | Kontrol tarihi † |
+| `KONTROL_EDEN` | TDBSMALLINT | 2 | hayır | FK | Kontrol eden |
+| `ONAY_DURUM` | TDBINTEGER | 4 | evet |  | Onay durumu † |
+| `KONTROL_ACIKLAMA` | text | 16 | evet |  | Kontrol açıklaması † |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -612,8 +612,8 @@ Bakım sözleşmesi detayları *
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
-| `SOZMASINCKEYNO` | TDBINTEGER | 4 | hayır | FK |  |
-| `MAKBKMINCKEYNO` | TDBINTEGER | 4 | hayır | FK |  |
+| `SOZMASINCKEYNO` | TDBINTEGER | 4 | hayır | FK | Sözleşme kayıt numarası |
+| `MAKBKMINCKEYNO` | TDBINTEGER | 4 | hayır | FK | Makine bakım kayıt numarası † |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |

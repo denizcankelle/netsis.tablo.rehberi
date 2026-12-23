@@ -22,113 +22,113 @@ POS parametreleri
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `POS_TIPI` | TDBBYTE | 1 | hayır | PK |  |
-| `ST_FILE_NAME` | varchar | 12 | evet |  |  |
-| `POS_PATH_GID` | varchar | 60 | evet |  |  |
-| `POS_PATH_GEL` | varchar | 60 | evet |  |  |
+| `POS_TIPI` | TDBBYTE | 1 | hayır | PK | POS tipi † |
+| `ST_FILE_NAME` | varchar | 12 | evet |  | POS'a gidecek stok dosyası |
+| `POS_PATH_GID` | varchar | 60 | evet |  | Giden dosya dizini |
+| `POS_PATH_GEL` | varchar | 60 | evet |  | Gelen dosya dizini |
 | `UPDATE_KODU` | char | 1 | evet |  | Güncelleme kodu |
-| `STKODUZ` | TDBBYTE | 1 | evet |  |  |
-| `SAT_FIY_TUR` | char | 1 | evet |  |  |
-| `DOV_FIY_GON` | char | 1 | evet |  |  |
-| `STKOD_BARKOD` | char | 1 | evet |  |  |
-| `DEPARTMAN` | char | 1 | evet |  |  |
-| `KDV1` | TDBKDVORAN | 5 | evet |  |  |
-| `KDV2` | TDBKDVORAN | 5 | evet |  |  |
-| `KDV3` | TDBKDVORAN | 5 | evet |  |  |
-| `KDV4` | TDBKDVORAN | 5 | evet |  |  |
-| `KDV5` | TDBKDVORAN | 5 | evet |  |  |
-| `KDV6` | TDBKDVORAN | 5 | evet |  |  |
-| `KDV7` | TDBKDVORAN | 5 | evet |  |  |
-| `KDV8` | TDBKDVORAN | 5 | evet |  |  |
-| `KDV9` | TDBKDVORAN | 5 | evet |  |  |
-| `KDV10` | TDBKDVORAN | 5 | evet |  |  |
-| `ENTEGRASYON` | char | 1 | evet |  |  |
-| `KUMULASYON` | char | 1 | evet |  |  |
-| `CARI_AKTARIM` | char | 1 | evet |  |  |
-| `CR_PATH_GIDEN` | varchar | 25 | evet |  |  |
-| `CR_PATH_GELEN` | varchar | 25 | evet |  |  |
-| `ODEME_TIP1` | varchar | 2 | evet |  |  |
-| `ODEME_CRKS1` | char | 1 | evet |  |  |
-| `ODEME_KOD1` | TDBMUHKOD | 35 | evet |  |  |
-| `ODEME_TIP2` | varchar | 2 | evet |  |  |
-| `ODEME_CRKS2` | char | 1 | evet |  |  |
-| `ODEME_KOD2` | TDBMUHKOD | 35 | evet |  |  |
-| `ODEME_TIP3` | varchar | 2 | evet |  |  |
-| `ODEME_CRKS3` | char | 1 | evet |  |  |
-| `ODEME_KOD3` | TDBMUHKOD | 35 | evet |  |  |
-| `ODEME_TIP4` | varchar | 2 | evet |  |  |
-| `ODEME_CRKS4` | char | 1 | evet |  |  |
-| `ODEME_KOD4` | TDBMUHKOD | 35 | evet |  |  |
-| `ODEME_TIP5` | varchar | 2 | evet |  |  |
-| `ODEME_CRKS5` | char | 1 | evet |  |  |
-| `ODEME_KOD5` | TDBMUHKOD | 35 | evet |  |  |
-| `ODEME_TIP6` | varchar | 2 | evet |  |  |
-| `ODEME_CRKS6` | char | 1 | evet |  |  |
-| `ODEME_KOD6` | TDBMUHKOD | 35 | evet |  |  |
-| `ODEME_TIP7` | varchar | 2 | evet |  |  |
-| `ODEME_CRKS7` | char | 1 | evet |  |  |
-| `ODEME_KOD7` | TDBMUHKOD | 35 | evet |  |  |
-| `ODEME_TIP8` | varchar | 2 | evet |  |  |
-| `ODEME_CRKS8` | char | 1 | evet |  |  |
-| `ODEME_KOD8` | TDBMUHKOD | 35 | evet |  |  |
-| `ODEME_TIP9` | varchar | 2 | evet |  |  |
-| `ODEME_CRKS9` | char | 1 | evet |  |  |
-| `ODEME_KOD9` | TDBMUHKOD | 35 | evet |  |  |
-| `ODEME_TIP10` | varchar | 2 | evet |  |  |
-| `ODEME_CRKS10` | char | 1 | evet |  |  |
-| `ODEME_KOD10` | TDBMUHKOD | 35 | evet |  |  |
-| `ODEME_TIP11` | varchar | 2 | evet |  |  |
-| `ODEME_CRKS11` | char | 1 | evet |  |  |
-| `ODEME_KOD11` | TDBMUHKOD | 35 | evet |  |  |
-| `ODEME_TIP12` | varchar | 2 | evet |  |  |
-| `ODEME_CRKS12` | char | 1 | evet |  |  |
-| `ODEME_KOD12` | TDBMUHKOD | 35 | evet |  |  |
-| `ODEME_TIP13` | varchar | 2 | evet |  |  |
-| `ODEME_CRKS13` | char | 1 | evet |  |  |
-| `ODEME_KOD13` | TDBMUHKOD | 35 | evet |  |  |
-| `ODEME_TIP14` | varchar | 2 | evet |  |  |
-| `ODEME_CRKS14` | char | 1 | evet |  |  |
-| `ODEME_KOD14` | TDBMUHKOD | 35 | evet |  |  |
-| `ODEME_TIP15` | varchar | 2 | evet |  |  |
-| `ODEME_CRKS15` | char | 1 | evet |  |  |
-| `ODEME_KOD15` | TDBMUHKOD | 35 | evet |  |  |
-| `ODEME_TIP16` | varchar | 2 | evet |  |  |
-| `ODEME_CRKS16` | char | 1 | evet |  |  |
-| `ODEME_KOD16` | TDBMUHKOD | 35 | evet |  |  |
-| `ODEME_TIP17` | varchar | 2 | evet |  |  |
-| `ODEME_CRKS17` | char | 1 | evet |  |  |
-| `ODEME_KOD17` | TDBMUHKOD | 35 | evet |  |  |
-| `ODEME_TIP18` | varchar | 2 | evet |  |  |
-| `ODEME_CRKS18` | char | 1 | evet |  |  |
-| `ODEME_KOD18` | TDBMUHKOD | 35 | evet |  |  |
-| `ODEME_TIP19` | varchar | 2 | evet |  |  |
-| `ODEME_CRKS19` | char | 1 | evet |  |  |
-| `ODEME_KOD19` | TDBMUHKOD | 35 | evet |  |  |
-| `ODEME_TIP20` | varchar | 2 | evet |  |  |
-| `ODEME_CRKS20` | char | 1 | evet |  |  |
-| `ODEME_KOD20` | TDBMUHKOD | 35 | evet |  |  |
-| `KASA_KOD` | varchar | 8 | evet |  |  |
-| `YUVARLAMA` | char | 1 | evet |  |  |
-| `STATU` | char | 1 | evet |  |  |
+| `STKODUZ` | TDBBYTE | 1 | evet |  | Barkodsuz stok kodu uzunluğu |
+| `SAT_FIY_TUR` | char | 1 | evet |  | Gönderilecek satış fiyatı |
+| `DOV_FIY_GON` | char | 1 | evet |  | Döviz fiyatı gönderilsin |
+| `STKOD_BARKOD` | char | 1 | evet |  | Stok kodu/barkod seçimi |
+| `DEPARTMAN` | char | 1 | evet |  | Departman † |
+| `KDV1` | TDBKDVORAN | 5 | evet |  | 1. KDV tutarı / oranı |
+| `KDV2` | TDBKDVORAN | 5 | evet |  | 2. KDV tutarı / oranı |
+| `KDV3` | TDBKDVORAN | 5 | evet |  | 3. KDV tutarı / oranı |
+| `KDV4` | TDBKDVORAN | 5 | evet |  | 4. KDV tutarı / oranı |
+| `KDV5` | TDBKDVORAN | 5 | evet |  | 5. KDV tutarı / oranı |
+| `KDV6` | TDBKDVORAN | 5 | evet |  | 6. KDV tutarı / oranı |
+| `KDV7` | TDBKDVORAN | 5 | evet |  | 7. KDV tutarı / oranı |
+| `KDV8` | TDBKDVORAN | 5 | evet |  | 8. KDV tutarı / oranı |
+| `KDV9` | TDBKDVORAN | 5 | evet |  | 9. KDV tutarı / oranı |
+| `KDV10` | TDBKDVORAN | 5 | evet |  | 10. KDV tutarı / oranı |
+| `ENTEGRASYON` | char | 1 | evet |  | Entegrasyon yapılsın |
+| `KUMULASYON` | char | 1 | evet |  | Toplulaştırma yapılsın |
+| `CARI_AKTARIM` | char | 1 | evet |  | Cari aktarım † |
+| `CR_PATH_GIDEN` | varchar | 25 | evet |  | Giden cari dosya dizini |
+| `CR_PATH_GELEN` | varchar | 25 | evet |  | Gelen cari dosya dizini |
+| `ODEME_TIP1` | varchar | 2 | evet |  | 1. ödeme tipi |
+| `ODEME_CRKS1` | char | 1 | evet |  | 1. ödeme tipinin cari/kasa türü |
+| `ODEME_KOD1` | TDBMUHKOD | 35 | evet |  | 1. ödeme tipinin hesap kodu |
+| `ODEME_TIP2` | varchar | 2 | evet |  | 2. ödeme tipi |
+| `ODEME_CRKS2` | char | 1 | evet |  | 2. ödeme tipinin cari/kasa türü |
+| `ODEME_KOD2` | TDBMUHKOD | 35 | evet |  | 2. ödeme tipinin hesap kodu |
+| `ODEME_TIP3` | varchar | 2 | evet |  | 3. ödeme tipi |
+| `ODEME_CRKS3` | char | 1 | evet |  | 3. ödeme tipinin cari/kasa türü |
+| `ODEME_KOD3` | TDBMUHKOD | 35 | evet |  | 3. ödeme tipinin hesap kodu |
+| `ODEME_TIP4` | varchar | 2 | evet |  | 4. ödeme tipi |
+| `ODEME_CRKS4` | char | 1 | evet |  | 4. ödeme tipinin cari/kasa türü |
+| `ODEME_KOD4` | TDBMUHKOD | 35 | evet |  | 4. ödeme tipinin hesap kodu |
+| `ODEME_TIP5` | varchar | 2 | evet |  | 5. ödeme tipi |
+| `ODEME_CRKS5` | char | 1 | evet |  | 5. ödeme tipinin cari/kasa türü |
+| `ODEME_KOD5` | TDBMUHKOD | 35 | evet |  | 5. ödeme tipinin hesap kodu |
+| `ODEME_TIP6` | varchar | 2 | evet |  | 6. ödeme tipi |
+| `ODEME_CRKS6` | char | 1 | evet |  | 6. ödeme tipinin cari/kasa türü |
+| `ODEME_KOD6` | TDBMUHKOD | 35 | evet |  | 6. ödeme tipinin hesap kodu |
+| `ODEME_TIP7` | varchar | 2 | evet |  | 7. ödeme tipi |
+| `ODEME_CRKS7` | char | 1 | evet |  | 7. ödeme tipinin cari/kasa türü |
+| `ODEME_KOD7` | TDBMUHKOD | 35 | evet |  | 7. ödeme tipinin hesap kodu |
+| `ODEME_TIP8` | varchar | 2 | evet |  | 8. ödeme tipi |
+| `ODEME_CRKS8` | char | 1 | evet |  | 8. ödeme tipinin cari/kasa türü |
+| `ODEME_KOD8` | TDBMUHKOD | 35 | evet |  | 8. ödeme tipinin hesap kodu |
+| `ODEME_TIP9` | varchar | 2 | evet |  | 9. ödeme tipi |
+| `ODEME_CRKS9` | char | 1 | evet |  | 9. ödeme tipinin cari/kasa türü |
+| `ODEME_KOD9` | TDBMUHKOD | 35 | evet |  | 9. ödeme tipinin hesap kodu |
+| `ODEME_TIP10` | varchar | 2 | evet |  | 10. ödeme tipi |
+| `ODEME_CRKS10` | char | 1 | evet |  | 10. ödeme tipinin cari/kasa türü |
+| `ODEME_KOD10` | TDBMUHKOD | 35 | evet |  | 10. ödeme tipinin hesap kodu |
+| `ODEME_TIP11` | varchar | 2 | evet |  | 11. ödeme tipi |
+| `ODEME_CRKS11` | char | 1 | evet |  | 11. ödeme tipinin cari/kasa türü |
+| `ODEME_KOD11` | TDBMUHKOD | 35 | evet |  | 11. ödeme tipinin hesap kodu |
+| `ODEME_TIP12` | varchar | 2 | evet |  | 12. ödeme tipi |
+| `ODEME_CRKS12` | char | 1 | evet |  | 12. ödeme tipinin cari/kasa türü |
+| `ODEME_KOD12` | TDBMUHKOD | 35 | evet |  | 12. ödeme tipinin hesap kodu |
+| `ODEME_TIP13` | varchar | 2 | evet |  | 13. ödeme tipi |
+| `ODEME_CRKS13` | char | 1 | evet |  | 13. ödeme tipinin cari/kasa türü |
+| `ODEME_KOD13` | TDBMUHKOD | 35 | evet |  | 13. ödeme tipinin hesap kodu |
+| `ODEME_TIP14` | varchar | 2 | evet |  | 14. ödeme tipi |
+| `ODEME_CRKS14` | char | 1 | evet |  | 14. ödeme tipinin cari/kasa türü |
+| `ODEME_KOD14` | TDBMUHKOD | 35 | evet |  | 14. ödeme tipinin hesap kodu |
+| `ODEME_TIP15` | varchar | 2 | evet |  | 15. ödeme tipi |
+| `ODEME_CRKS15` | char | 1 | evet |  | 15. ödeme tipinin cari/kasa türü |
+| `ODEME_KOD15` | TDBMUHKOD | 35 | evet |  | 15. ödeme tipinin hesap kodu |
+| `ODEME_TIP16` | varchar | 2 | evet |  | 16. ödeme tipi |
+| `ODEME_CRKS16` | char | 1 | evet |  | 16. ödeme tipinin cari/kasa türü |
+| `ODEME_KOD16` | TDBMUHKOD | 35 | evet |  | 16. ödeme tipinin hesap kodu |
+| `ODEME_TIP17` | varchar | 2 | evet |  | 17. ödeme tipi |
+| `ODEME_CRKS17` | char | 1 | evet |  | 17. ödeme tipinin cari/kasa türü |
+| `ODEME_KOD17` | TDBMUHKOD | 35 | evet |  | 17. ödeme tipinin hesap kodu |
+| `ODEME_TIP18` | varchar | 2 | evet |  | 18. ödeme tipi |
+| `ODEME_CRKS18` | char | 1 | evet |  | 18. ödeme tipinin cari/kasa türü |
+| `ODEME_KOD18` | TDBMUHKOD | 35 | evet |  | 18. ödeme tipinin hesap kodu |
+| `ODEME_TIP19` | varchar | 2 | evet |  | 19. ödeme tipi |
+| `ODEME_CRKS19` | char | 1 | evet |  | 19. ödeme tipinin cari/kasa türü |
+| `ODEME_KOD19` | TDBMUHKOD | 35 | evet |  | 19. ödeme tipinin hesap kodu |
+| `ODEME_TIP20` | varchar | 2 | evet |  | 20. ödeme tipi |
+| `ODEME_CRKS20` | char | 1 | evet |  | 20. ödeme tipinin cari/kasa türü |
+| `ODEME_KOD20` | TDBMUHKOD | 35 | evet |  | 20. ödeme tipinin hesap kodu |
+| `KASA_KOD` | varchar | 8 | evet |  | Kasa kodu † |
+| `YUVARLAMA` | char | 1 | evet |  | Yuvarlama tutarı |
+| `STATU` | char | 1 | evet |  | Durum |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | Şube kodu |
-| `IPTALLER` | char | 1 | evet |  |  |
-| `ILKTARIH` | char | 1 | evet |  |  |
+| `IPTALLER` | char | 1 | evet |  | İadeler dikkate alınsın |
+| `ILKTARIH` | char | 1 | evet |  | Dosyadaki ilk tarih kullanılsın |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
-| `ONLTIP` | varchar | 1 | evet |  |  |
-| `ONLGONDMAKADI` | varchar | 50 | evet |  |  |
-| `ONLALDMAKADI` | varchar | 50 | evet |  |  |
-| `ONLALDQADI` | varchar | 15 | evet |  |  |
-| `ONLVTTIP` | varchar | 1 | evet |  |  |
-| `ONLVTISIM` | varchar | 80 | evet |  |  |
-| `ONLVTKULISIM` | varchar | 30 | evet |  |  |
-| `ONLVTSIFRE` | varchar | 30 | evet |  |  |
-| `VERESIYE` | varchar | 8 | evet |  |  |
-| `ONLINEAKTARIM` | char | 1 | evet |  |  |
-| `PUANUYGULAMASI` | char | 1 | evet |  |  |
-| `ZRAPORU` | char | 1 | evet |  |  |
+| `ONLTIP` | varchar | 1 | evet |  | Kullanılmıyor |
+| `ONLGONDMAKADI` | varchar | 50 | evet |  | Kullanılmıyor |
+| `ONLALDMAKADI` | varchar | 50 | evet |  | Kullanılmıyor |
+| `ONLALDQADI` | varchar | 15 | evet |  | Kullanılmıyor |
+| `ONLVTTIP` | varchar | 1 | evet |  | Kullanılmıyor |
+| `ONLVTISIM` | varchar | 80 | evet |  | Kullanılmıyor |
+| `ONLVTKULISIM` | varchar | 30 | evet |  | Kullanılmıyor |
+| `ONLVTSIFRE` | varchar | 30 | evet |  | Kullanılmıyor |
+| `VERESIYE` | varchar | 8 | evet |  | Veresiye ayarı |
+| `ONLINEAKTARIM` | char | 1 | evet |  | Online aktarım † |
+| `PUANUYGULAMASI` | char | 1 | evet |  | Puan uygulaması † |
+| `ZRAPORU` | char | 1 | evet |  | Z raporu entegre edilsin |
 
 Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`, `YEDEK7`, `YEDEK8`, `YEDEK9`, `YEDEK10`
 
@@ -143,8 +143,8 @@ POS muhasebe kodları
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `ORAN` | TDBSMALLINT | 2 | hayır | PK |  |
-| `MUHKOD` | TDBMUHKOD | 35 | evet |  |  |
+| `ORAN` | TDBSMALLINT | 2 | hayır | PK | Oran |
+| `MUHKOD` | TDBMUHKOD | 35 | evet |  | Muhasebe hesap kodu |
 | `KDV` | char | 1 | hayır | PK | KDV |
 
 Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`
@@ -160,15 +160,15 @@ Terazi parametreleri
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `TERAZITIPI` | TDBBYTE | 1 | hayır | PK |  |
+| `TERAZITIPI` | TDBBYTE | 1 | hayır | PK | Terazi tipi † |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | Şube kodu |
-| `STFILENAME` | varchar | 30 | evet |  |  |
-| `TERAZIPATHGID` | varchar | 60 | evet |  |  |
-| `TERAZIPATHGEL` | varchar | 60 | evet |  |  |
-| `UPTDBDATETIMEKODU` | char | 1 | evet |  |  |
-| `SATFIYTUR` | char | 1 | evet |  |  |
-| `DEPARTMAN` | char | 1 | evet |  |  |
-| `STKODBARKOD` | char | 1 | evet |  |  |
+| `STFILENAME` | varchar | 30 | evet |  | Stok dosyası adı |
+| `TERAZIPATHGID` | varchar | 60 | evet |  | Teraziye giden dosya dizini |
+| `TERAZIPATHGEL` | varchar | 60 | evet |  | Kullanılmıyor |
+| `UPTDBDATETIMEKODU` | char | 1 | evet |  | Kullanılmıyor |
+| `SATFIYTUR` | char | 1 | evet |  | Gönderilecek satış fiyatı |
+| `DEPARTMAN` | char | 1 | evet |  | Departman † |
+| `STKODBARKOD` | char | 1 | evet |  | Stok kodu/barkod seçimi |
 
 Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`, `YEDEK7`, `YEDEK8`, `YEDEK9`, `YEDEK10`, `YEDEK11`, `YEDEK12`, `YEDEK13`, `YEDEK14`, `YEDEK15`, `YEDEK16`, `YEDEK17`, `YEDEK18`, `YEDEK19`, `YEDEK20`
 
@@ -183,11 +183,11 @@ POS ödeme tipleri
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `POS_TIPI` | TDBBYTE | 1 | hayır | PK/FK |  |
+| `POS_TIPI` | TDBBYTE | 1 | hayır | PK/FK | POS tipi † |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | Şube kodu |
-| `ODEME_TIP` | varchar | 2 | hayır | PK |  |
-| `ODEME_CRKS` | char | 1 | evet |  |  |
-| `ODEME_KOD` | TDBMUHKOD | 35 | evet |  |  |
+| `ODEME_TIP` | varchar | 2 | hayır | PK | Ödeme tipi † |
+| `ODEME_CRKS` | char | 1 | evet |  | Ödeme tipinin cari/kasa türü |
+| `ODEME_KOD` | TDBMUHKOD | 35 | evet |  | Ödeme tipinin hesap kodu |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -208,12 +208,12 @@ POS cihazından aktarılan kayıtlar
 |---|---|---|---|---|---|
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | Şube kodu |
 | `DEPO_KODU` | TDBSMALLINT | 2 | hayır | PK | Depo kodu |
-| `MAGAZANO` | varchar | 6 | hayır | PK |  |
-| `POSNO` | varchar | 6 | hayır | PK |  |
-| `KASIYERNO` | varchar | 8 | hayır | PK |  |
+| `MAGAZANO` | varchar | 6 | hayır | PK | Mağaza numarası † |
+| `POSNO` | varchar | 6 | hayır | PK | POS numarası † |
+| `KASIYERNO` | varchar | 8 | hayır | PK | Kasiyer numarası † |
 | `TARIH` | TDBDATETIME | 8 | hayır | PK | İşlem tarihi |
-| `SAAT` | varchar | 12 | hayır | PK |  |
-| `AKTARILDI` | TDBBYTE | 1 | evet |  |  |
+| `SAAT` | varchar | 12 | hayır | PK | Saat † |
+| `AKTARILDI` | TDBBYTE | 1 | evet |  | Aktarıldı mı † |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -230,13 +230,13 @@ Mağaza tanımları
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `SUBEKODU` | TDBSMALLINT | 2 | hayır | PK/FK |  |
+| `SUBEKODU` | TDBSMALLINT | 2 | hayır | PK/FK | Banka şube kodu |
 | `ISIM` | varchar | 50 | evet |  | Ad |
 | `CARIKOD` | TDBCARIKOD | 15 | evet | FK | Cari kodu |
-| `CARIKOD2` | TDBCARIKOD | 15 | evet | FK |  |
-| `DEPOKODU` | TDBSMALLINT | 2 | evet |  |  |
-| `MUHKOD` | TDBMUHKOD | 35 | evet | FK |  |
-| `MUHKOD2` | TDBMUHKOD | 35 | evet |  |  |
+| `CARIKOD2` | TDBCARIKOD | 15 | evet | FK | 2. cari kodu † |
+| `DEPOKODU` | TDBSMALLINT | 2 | evet |  | Depo kodu † |
+| `MUHKOD` | TDBMUHKOD | 35 | evet | FK | Muhasebe hesap kodu |
+| `MUHKOD2` | TDBMUHKOD | 35 | evet |  | 2. muhasebe kodu † |
 
 
 ## TBLMICROSSTHAR
@@ -250,13 +250,13 @@ Micros stok hareketleri *
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `TARIH` | TDBDATETIME | 8 | evet |  | İşlem tarihi |
-| `UNITE` | varchar | 4 | evet |  |  |
-| `KASAKODU` | varchar | 2 | evet |  |  |
+| `UNITE` | varchar | 4 | evet |  | Ünite |
+| `KASAKODU` | varchar | 2 | evet |  | Kasa kodu |
 | `STOKKODU` | TDBSTOKKOD | 35 | evet |  | Stok kodu |
 | `MIKTAR` | TDBFLOAT | 13 | evet |  | Miktar |
-| `FIYAT` | TDBFLOAT | 13 | evet |  |  |
-| `FLAG` | char | 1 | evet |  |  |
-| `SUBE` | TDBSMALLINT | 2 | evet |  |  |
+| `FIYAT` | TDBFLOAT | 13 | evet |  | Fiyat |
+| `FLAG` | char | 1 | evet |  | Tür (1 alış, 2 satış, 3 sarf, 4 üretim) |
+| `SUBE` | TDBSMALLINT | 2 | evet |  | Şube † |
 | `KDV` | decimal | 5 | evet |  | KDV |
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
 

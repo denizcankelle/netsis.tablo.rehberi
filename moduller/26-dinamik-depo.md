@@ -46,9 +46,9 @@ Hücre bazında depo durumu
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `STOKKODU` | TDBSTOKKOD | 35 | hayır | PK/FK | Stok kodu |
-| `HUCREKODU` | varchar | 15 | hayır | PK/FK |  |
-| `NETBAKIYE` | TDBFLOAT | 13 | evet |  |  |
-| `BRUTBAKIYE` | TDBFLOAT | 13 | evet |  |  |
+| `HUCREKODU` | varchar | 15 | hayır | PK/FK | Hücre kodu † |
+| `NETBAKIYE` | TDBFLOAT | 13 | evet |  | Net bakiye † |
+| `BRUTBAKIYE` | TDBFLOAT | 13 | evet |  | Brüt bakiye † |
 
 Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `I_YEDEK3`, `I_YEDEK4`, `F_YEDEK5`, `F_YEDEK6`, `D_YEDEK7`, `D_YEDEK8`, `V_YEDEK10`, `V_YEDEK11`
 
@@ -64,9 +64,9 @@ Hacim grupları
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
-| `HACIMGRKOD` | varchar | 8 | hayır | PK/FK |  |
-| `HUCREGRKOD` | varchar | 8 | hayır | FK |  |
-| `KAPASITE` | TDBFLOAT | 13 | evet |  |  |
+| `HACIMGRKOD` | varchar | 8 | hayır | PK/FK | Hacim grup kodu † |
+| `HUCREGRKOD` | varchar | 8 | hayır | FK | Hücre grup kodu † |
+| `KAPASITE` | TDBFLOAT | 13 | evet |  | Kapasite |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -85,17 +85,17 @@ Dinamik depo hareketleri
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `INCKEY` | TDBINTEGER | 4 | hayır | PK |  |
+| `INCKEY` | TDBINTEGER | 4 | hayır | PK | Kayıt numarası |
 | `STOKKODU` | TDBSTOKKOD | 35 | hayır | FK | Stok kodu |
-| `HUCREKODU` | varchar | 15 | hayır | FK |  |
-| `GC` | char | 1 | hayır |  |  |
+| `HUCREKODU` | varchar | 15 | hayır | FK | Hücre kodu † |
+| `GC` | char | 1 | hayır |  | Yön (giriş/çıkış) |
 | `TARIH` | TDBDATETIME | 8 | hayır |  | İşlem tarihi |
-| `HTUR` | char | 1 | evet |  |  |
-| `NETMIKTAR` | TDBFLOAT | 13 | evet |  |  |
-| `BRUTMIKTAR` | TDBFLOAT | 13 | evet |  |  |
-| `STHARINC` | TDBINTEGER | 4 | evet | FK |  |
-| `DEPOHARFISNO` | varchar | 15 | evet |  |  |
-| `HARKONT` | TDBINTEGER | 4 | evet |  |  |
+| `HTUR` | char | 1 | evet |  | Hareket türü |
+| `NETMIKTAR` | TDBFLOAT | 13 | evet |  | Net miktar † |
+| `BRUTMIKTAR` | TDBFLOAT | 13 | evet |  | Brüt miktar † |
+| `STHARINC` | TDBINTEGER | 4 | evet | FK | Bağlı stok hareketi |
+| `DEPOHARFISNO` | varchar | 15 | evet |  | Depo hareket fiş numarası † |
+| `HARKONT` | TDBINTEGER | 4 | evet |  | Hareket kontrol sayısı |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 
@@ -113,12 +113,12 @@ Hücre grupları
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
-| `HUCREGRKOD` | varchar | 8 | hayır | PK |  |
+| `HUCREGRKOD` | varchar | 8 | hayır | PK | Hücre grup kodu † |
 | `ACIKLAMA` | varchar | 100 | evet |  | Açıklama |
-| `EN` | TDBSMALLINT | 2 | evet |  |  |
-| `BOY` | TDBSMALLINT | 2 | evet |  |  |
-| `YUKSEKLIK` | TDBSMALLINT | 2 | evet |  |  |
-| `HUCREADEDI` | TDBFLOAT | 13 | evet |  |  |
+| `EN` | TDBSMALLINT | 2 | evet |  | En |
+| `BOY` | TDBSMALLINT | 2 | evet |  | Boy |
+| `YUKSEKLIK` | TDBSMALLINT | 2 | evet |  | Yükseklik |
+| `HUCREADEDI` | TDBFLOAT | 13 | evet |  | Hücre adedi † |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -137,10 +137,10 @@ Depo hücre tanımları
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `HUCREKODU` | varchar | 15 | hayır | PK |  |
+| `HUCREKODU` | varchar | 15 | hayır | PK | Hücre kodu † |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `DEPO_KODU` | TDBSMALLINT | 2 | evet |  | Depo kodu |
-| `HUCREGRKOD` | varchar | 8 | evet | FK |  |
+| `HUCREGRKOD` | varchar | 8 | evet | FK | Hücre grup kodu † |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -160,13 +160,13 @@ Dinamik depo parametreleri
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | Şube kodu |
-| `SERIFATURADAMI` | char | 1 | evet |  |  |
-| `IRSKAYIT_TUTSUN` | char | 1 | evet |  |  |
-| `URUNHACIMKONTROLU` | char | 1 | evet |  |  |
-| `HUCREMALGRUBUKONT` | char | 1 | evet |  |  |
-| `KAPASITEKONTROLU` | char | 1 | evet |  |  |
-| `BAKIYEZORLANSIN` | char | 1 | evet |  |  |
-| `BRUTNET_TAKIBI` | char | 1 | evet |  |  |
+| `SERIFATURADAMI` | char | 1 | evet |  | Seri faturada sorulsun mu |
+| `IRSKAYIT_TUTSUN` | char | 1 | evet |  | İrsaliye kayıt tutulsun † |
+| `URUNHACIMKONTROLU` | char | 1 | evet |  | Ürün hacim kontrolü yapılsın |
+| `HUCREMALGRUBUKONT` | char | 1 | evet |  | Hücre mal grubu kontrolü † |
+| `KAPASITEKONTROLU` | char | 1 | evet |  | Kapasite kontrolü yapılsın |
+| `BAKIYEZORLANSIN` | char | 1 | evet |  | Bakiye zorunlu olsun † |
+| `BRUTNET_TAKIBI` | char | 1 | evet |  | Brüt net takibi † |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -186,11 +186,11 @@ Dinamik depo sayımları
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
-| `HUCREKODU` | varchar | 15 | hayır | FK |  |
+| `HUCREKODU` | varchar | 15 | hayır | FK | Hücre kodu † |
 | `STOK_KODU` | TDBSTOKKOD | 35 | hayır | FK | Stok kodu |
 | `TARIH` | TDBDATETIME | 8 | evet |  | İşlem tarihi |
-| `NETMIKTAR` | TDBFLOAT | 13 | evet |  |  |
-| `BRUTMIKTAR` | TDBFLOAT | 13 | evet |  |  |
+| `NETMIKTAR` | TDBFLOAT | 13 | evet |  | Net miktar † |
+| `BRUTMIKTAR` | TDBFLOAT | 13 | evet |  | Brüt miktar † |
 | `SERI_NO` | varchar | 50 | evet |  | Seri numarası |
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
@@ -213,11 +213,11 @@ Dinamik depo teslim/bakiye kayıtları *
 |---|---|---|---|---|---|
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `FISNO` | TDBBELGENO | 15 | hayır | PK | Fiş / belge numarası |
-| `STRA_SIPKONT` | TDBSMALLINT | 2 | hayır | PK |  |
+| `STRA_SIPKONT` | TDBSMALLINT | 2 | hayır | PK | Siparişteki satır numarası |
 | `STHAR_ACIKLAMA` | varchar | 35 | hayır | PK | Açıklama |
 | `STOK_KODU` | TDBSTOKKOD | 35 | hayır |  | Stok kodu |
-| `FIRMA_DOVTUT` | TDBFLOAT | 13 | evet |  |  |
-| `FIRMA_DOVMAL` | TDBFLOAT | 13 | evet |  |  |
+| `FIRMA_DOVTUT` | TDBFLOAT | 13 | evet |  | Siparişte teslim edilen miktar |
+| `FIRMA_DOVMAL` | TDBFLOAT | 13 | evet |  | Firma döviz maliyeti |
 
 Yedek alanlar: `F_YEDEK3`, `F_YEDEK4`
 

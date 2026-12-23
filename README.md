@@ -51,7 +51,8 @@ Alan listesi olmayan 90 tablo: [liste](moduller/99-alan-bilgisi-olmayanlar.md)
 ## Okuma notları
 
 - Açıklamasının sonunda `*` olan tablolar yalnızca adına bakılarak yorumlandı.
-- Açıklaması boş alanlar henüz yazılmadı.
+- Sonunda `†` olan alan açıklamaları alanın adından çıkarıldı; kullanmadan önce kendi veritabanınızda doğrulayın.
+- Uzunluk, tip gibi teknik bilgisi boş olan alanlarda bu bilgi henüz doğrulanmadı.
 - `TDB` ile başlayan tipler Netsis'in kendi tanımladığı veri tipleridir (`TDBFLOAT` sayı, `TDBDATETIME` tarih gibi).
 - Örnek sorgular yalnızca okuma yapar. `kurulum.sql` dosyasını gerçek Netsis veritabanında çalıştırmayın.
 

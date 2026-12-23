@@ -21,24 +21,24 @@ Entegrasyonda bekleyen muhasebe kayıtları
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
-| `MGECDK` | varchar | 2 | evet |  |  |
-| `KS_KOD` | varchar | 8 | evet |  |  |
+| `MGECDK` | varchar | 2 | evet |  | Kaydın türü |
+| `KS_KOD` | varchar | 8 | evet |  | Kasa kodu |
 | `TARIH` | TDBDATETIME | 8 | evet |  | İşlem tarihi |
 | `KOD` | varchar | 35 | evet |  | Kod |
 | `ACIKLAMA` | varchar | 50 | evet |  | Açıklama |
 | `MIKTAR` | TDBFLOAT | 13 | evet |  | Miktar |
 | `TUTAR` | TDBFLOAT | 13 | evet |  | Tutar |
-| `KULL_ID` | TDBSMALLINT | 2 | evet |  |  |
-| `EVRAKTARIHI` | TDBDATETIME | 8 | evet |  |  |
-| `MUHREFKOD` | TDBREFKOD | 15 | evet |  |  |
-| `REFKOD` | varchar | 8 | evet |  |  |
-| `ENTEGREFKEY` | TDBENTKEY | 50 | evet |  |  |
-| `KAYITTIPI` | TDBBYTE | 1 | evet |  |  |
+| `KULL_ID` | TDBSMALLINT | 2 | evet |  | Kaydı yapan kullanıcı |
+| `EVRAKTARIHI` | TDBDATETIME | 8 | evet |  | Evrak tarihi |
+| `MUHREFKOD` | TDBREFKOD | 15 | evet |  | Muhasebe referans kodu † |
+| `REFKOD` | varchar | 8 | evet |  | Belgede referans kodu sorulsun |
+| `ENTEGREFKEY` | TDBENTKEY | 50 | evet |  | Entegrasyon referans anahtarı |
+| `KAYITTIPI` | TDBBYTE | 1 | evet |  | Kayıt tipi |
 | `DOVIZ_TIPI` | TDBBYTE | 1 | evet |  | Döviz tipi |
 | `DOVTUT` | TDBFLOAT | 13 | evet |  | Döviz tutarı |
 | `UPDATE_KODU` | char | 1 | evet |  | Güncelleme kodu |
-| `MODULCHOICE` | varchar | 30 | evet |  |  |
-| `YONTEM` | char | 1 | evet |  |  |
+| `MODULCHOICE` | varchar | 30 | evet |  | Kaydın geldiği modül |
+| `YONTEM` | char | 1 | evet |  | Yöntem (T transfer, E entegrasyon) |
 | `SIRA` | TDBINTEGER | 4 | hayır | PK | Sıra numarası |
 | `PROJE_KODU` | TDBPROJEKOD | 15 | evet | FK | Proje kodu |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
@@ -62,8 +62,8 @@ Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`, `YEDE
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
-| `ENTEG_REF_KOD` | varchar | 8 | hayır | PK |  |
-| `ENTEG_ISIM` | varchar | 35 | evet |  |  |
+| `ENTEG_REF_KOD` | varchar | 8 | hayır | PK | İşlem tipi kodu |
+| `ENTEG_ISIM` | varchar | 35 | evet |  | İşlem tipi adı |
 
 Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`
 
@@ -77,17 +77,17 @@ Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
-| `OZELKOD2DEGERI` | char | 1 | evet |  |  |
-| `ALIS_HES_KOD_1` | TDBMUHKOD | 35 | evet |  |  |
-| `ALIS_HES_KOD_2` | TDBMUHKOD | 35 | evet |  |  |
-| `ALIS_HES_KOD_3` | TDBMUHKOD | 35 | evet |  |  |
-| `ALIS_HES_KOD_4` | TDBMUHKOD | 35 | evet |  |  |
-| `ALIS_HES_KOD_5` | TDBMUHKOD | 35 | evet |  |  |
-| `VERISK_HES_KOD_1` | TDBMUHKOD | 35 | evet |  |  |
-| `VERISK_HES_KOD_2` | TDBMUHKOD | 35 | evet |  |  |
-| `VERISK_HES_KOD_3` | TDBMUHKOD | 35 | evet |  |  |
-| `VERISK_HES_KOD_4` | TDBMUHKOD | 35 | evet |  |  |
-| `VERISK_HES_KOD_5` | TDBMUHKOD | 35 | evet |  |  |
+| `OZELKOD2DEGERI` | char | 1 | evet |  | Özel kod 2 değeri |
+| `ALIS_HES_KOD_1` | TDBMUHKOD | 35 | evet |  | 1. alış iskontosu hesap kodu |
+| `ALIS_HES_KOD_2` | TDBMUHKOD | 35 | evet |  | 2. alış iskontosu hesap kodu |
+| `ALIS_HES_KOD_3` | TDBMUHKOD | 35 | evet |  | 3. alış iskontosu hesap kodu |
+| `ALIS_HES_KOD_4` | TDBMUHKOD | 35 | evet |  | 4. alış iskontosu hesap kodu |
+| `ALIS_HES_KOD_5` | TDBMUHKOD | 35 | evet |  | 5. alış iskontosu hesap kodu |
+| `VERISK_HES_KOD_1` | TDBMUHKOD | 35 | evet |  | 1. verilen iskonto hesap kodu |
+| `VERISK_HES_KOD_2` | TDBMUHKOD | 35 | evet |  | 2. verilen iskonto hesap kodu |
+| `VERISK_HES_KOD_3` | TDBMUHKOD | 35 | evet |  | 3. verilen iskonto hesap kodu |
+| `VERISK_HES_KOD_4` | TDBMUHKOD | 35 | evet |  | 4. verilen iskonto hesap kodu |
+| `VERISK_HES_KOD_5` | TDBMUHKOD | 35 | evet |  | 5. verilen iskonto hesap kodu |
 
 
 ## TBLENTKUMULASYON
@@ -101,7 +101,7 @@ Entegrasyonda toplulaştırılan muhasebe kodları
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | İşletme kodu |
-| `MUHASEBE_KODU` | TDBMUHKOD | 35 | hayır | PK |  |
+| `MUHASEBE_KODU` | TDBMUHKOD | 35 | hayır | PK | Muhasebe hesap kodu |
 | `ACIKLAMA` | varchar | 50 | evet |  | Açıklama |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
@@ -123,9 +123,9 @@ Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`, `YEDE
 |---|---|---|---|---|---|
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | PK | İşletme kodu |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK | Şube kodu |
-| `KAYNAKHESKOD` | TDBMUHKOD | 35 | hayır | PK |  |
-| `ISLEMTIPI` | varchar | 8 | hayır | PK |  |
-| `HEDEFHESKOD` | TDBMUHKOD | 35 | evet |  |  |
+| `KAYNAKHESKOD` | TDBMUHKOD | 35 | hayır | PK | Kaynak hesap kodu † |
+| `ISLEMTIPI` | varchar | 8 | hayır | PK | İşlem tipi |
+| `HEDEFHESKOD` | TDBMUHKOD | 35 | evet |  | Hedef hesap kodu † |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
