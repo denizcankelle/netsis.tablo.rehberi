@@ -61,7 +61,7 @@ A reference to the SQL Server database of Logo Netsis, a Turkish ERP system, org
 
 Other guides: [Logo Tiger](https://github.com/denizcankelle/tiger.tablo.rehberi), [SAP S/4HANA](https://github.com/denizcankelle/sap.hana.tablo.rehberi)
 
-Search and table equivalents across ten programs: [ERP Table Guide](https://denizcankelle.github.io/erp.tablo.rehberi/)
+Search and table equivalents across all programs: [ERP Table Guide](https://denizcankelle.github.io/erp.tablo.rehberi/en/)
 
 ## Turkish terms
 
