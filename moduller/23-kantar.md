@@ -43,6 +43,25 @@ Kantar tartım kayıtları
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `S_YEDEK1` (varchar 20), `S_YEDEK2` (varchar 20), `S_YEDEK3` (varchar 20), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13)
 
+**Otomatik artan:** `TARTIM_NO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLTARTIMBLG_IND_1` | `PLAKA`, `TARTIM_NO` | evet | nonclustered |
+| `TBLTARTIMBLG_IND_2` | `KANTARKOD` | hayır | nonclustered |
+| `TBLTARTIMBLG_PKEY` | `TARTIM_NO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLTARTIMBLG_FKEY` | `STOK_KODU` ‡ |
+| `TBLTARTIMBLG_FKEY1` | `CARI_KOD` ‡ |
+
+**Varsayılan değerler:** `DISTARTIM` = 0, `IRSALIYE_KESILDI` = 'H', `ILK` = 0, `SON` = 0
+
 
 ## TBLKANTPRM
 
@@ -86,4 +105,19 @@ Kantar parametreleri
 | `FIRE_GIRILSIN` | char | 1 | evet |  | Fire girilsin † |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C_YEDEK4` (char 1), `S_YEDEK1` (varchar 8), `S_YEDEK2` (varchar 8), `S_YEDEK3` (varchar 8), `S_YEDEK4` (varchar 8), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `B_YEDEK1` (TDBBYTE 1), `B_YEDEK2` (TDBBYTE 1), `B_YEDEK3` (TDBBYTE 1), `L_YEDEK1` (TDBINTEGER 4), `L_YEDEK2` (TDBINTEGER 4), `L_YEDEK3` (TDBINTEGER 4), `D_YEDEK1` (TDBDATETIME 8)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLKANTPRM_IND_1` | `SUBE_KODU` | hayır | nonclustered |
+| `TBLKANTPRM_PKEY` | `KANTARKOD` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLKANTPRM_FKEY` | `SUBE_KODU` |
+
+**Varsayılan değerler:** `COMPORT` = -1, `DARA_AKTARILSIN` = 'H', `DATABIT` = -8, `FATURA_BAS` = 'H', `FIRE_GIRILSIN` = 'H', `FIS_BASILSIN` = 'H', `FIS_BASILSIN2` = 'E', `FIS_PORTU` = 0, `MIKTAR_SORGULA` = 'H', `MIKTAR_DUZELT` = 'H', `PARITY` = 'N', `SIP_BOS_GECSIN` = 'H', `SIPARIS_ENTEGRE` = 'H', `SON_TARTIM` = 'H', `STOPBIT` = -1, `TESLIMAT_SORGULANSIN` = 'H', `BPS` = -9600
 

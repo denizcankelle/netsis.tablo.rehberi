@@ -55,6 +55,22 @@ Müşteri bazında mal analizi
 
 Yedek alanlar: `S_YEDEK1` (varchar 15), `S_YEDEK2` (varchar 25), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLMUSMAL_IDX_YAPKOD1` | `YAPKOD`, `STOK_KODU` | hayır | nonclustered |
+| `TBLMUSMAL_IND` | `ISLETME_KODU`, `SUBE_KODU`, `CARI_KOD`, `STOK_KODU`, `YAPKOD` | evet | nonclustered |
+| `TBLMUSMAL_IND_1` | `ISLETME_KODU` | hayır | nonclustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLMUSMAL_FKEY1` | `ISLETME_KODU` |
+
+**Varsayılan değerler:** `BRUTSATT` = 0, `IADEMIK` = 0, `IADETUT` = 0, `NETSATT` = 0, `SATMIK` = 0
+
 
 ## TBLSATMAL
 
@@ -78,6 +94,22 @@ Satıcı bazında mal analizi
 | `YAPKOD` | varchar | 15 | evet |  | Esnek yapılandırma kodu |
 
 Yedek alanlar: `S_YEDEK1` (varchar 15), `S_YEDEK2` (varchar 25), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLSATMAL_IDX_YAPKOD1` | `YAPKOD`, `STOK_KODU` | hayır | nonclustered |
+| `TBLSATMAL_IND` | `ISLETME_KODU`, `SUBE_KODU`, `CARI_KOD`, `STOK_KODU`, `YAPKOD` | evet | nonclustered |
+| `TBLSATMAL_IND_1` | `ISLETME_KODU` | hayır | nonclustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLSATMAL_FKEY1` | `ISLETME_KODU` |
+
+**Varsayılan değerler:** `BRUTSATT` = 0, `IADEMIK` = 0, `IADETUT` = 0, `NETSATT` = 0, `SATMIK` = 0
 
 
 ## TBLSAT12
@@ -125,6 +157,21 @@ Satıcı bazında 12 aylık alış analizi
 
 Yedek alanlar: `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `S_YEDEK1` (varchar 15), `S_YEDEK2` (varchar 25)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLSAT12_IDX_YAPKOD1` | `YAPKOD`, `STOK_KODU` | hayır | nonclustered |
+| `TBLSAT12_IND_2` | `ISLETME_KODU`, `SUBE_KODU`, `STOK_KODU`, `YAPKOD`, `CARI_KOD` | evet | nonclustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLSAT12_FKEY1` | `SUBE_KODU` |
+
+**Varsayılan değerler:** `NETSATT_12` = 0, `NETSATT_1` = 0, `NETSATT_2` = 0, `NETSATT_3` = 0, `NETSATT_4` = 0, `NETSATT_5` = 0, `NETSATT_6` = 0, `NETSATT_7` = 0, `NETSATT_8` = 0, `NETSATT_9` = 0, `NETSATT_10` = 0, `NETSATT_11` = 0, `SATMIK_1` = 0, `SATMIK_2` = 0, `SATMIK_3` = 0, `SATMIK_4` = 0, `SATMIK_5` = 0, `SATMIK_6` = 0, `SATMIK_7` = 0, `SATMIK_8` = 0, `SATMIK_9` = 0, `SATMIK_10` = 0, `SATMIK_11` = 0, `SATMIK_12` = 0, `T_MIKTAR` = 0, `T_NET` = 0
+
 
 ## TBLSAT12DUMY
 
@@ -140,6 +187,20 @@ Satıcı 12 aylık analizinin genel toplamları
 | `DUMY` | char | 1 | hayır | PK | Toplam tablosuyla bağlantı alanı (1) |
 | `GENELTOPMIK` | TDBFLOAT | 13 | evet |  | Genel toplam miktar † |
 | `GENELTOPNET` | TDBFLOAT | 13 | evet |  | Genel toplam tutar |
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLSAT12DUMYPKEY` | `ISLETME_KODU`, `DUMY` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLSAT12DUMY_FKEY` | `ISLETME_KODU` |
+
+**Varsayılan değerler:** `GENELTOPMIK` = 0, `GENELTOPNET` = 0
 
 
 ## TBLMUSCIRO
@@ -174,6 +235,22 @@ Müşteri ciro analizi
 
 Yedek alanlar: `S_YEDEK1` (varchar 15), `S_YEDEK2` (varchar 15), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLMUSCIRO_IND_1` | `ISLETME_KODU` | hayır | nonclustered |
+| `TBLMUSCIRO_PKEY` | `ISLETME_KODU`, `SUBE_KODU`, `CARI_KOD` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLMUSCIRO_FKEY` | `SUBE_KODU` |
+| `TBLMUSCIRO_FKEY1` | `ISLETME_KODU` |
+
+**Varsayılan değerler:** `AY_10` = 0, `AY_11` = 0, `AY_12` = 0, `BRUT_SATIS` = 0, `NET_SATIS` = 0, `AY_1` = 0, `AY_2` = 0, `AY_3` = 0, `AY_4` = 0, `AY_5` = 0, `AY_6` = 0, `AY_7` = 0, `AY_8` = 0, `AY_9` = 0, `IADE` = 0
+
 
 ## TBLMUSDUMY
 
@@ -192,6 +269,21 @@ Müşteri ciro analizinin genel toplamları
 | `TOPLAM_IADE` | TDBFLOAT | 13 | evet |  | Toplam iade |
 
 Yedek alanlar: `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLMUSDUMY_IND_1` | `ISLETME_KODU` | hayır | nonclustered |
+| `TBLMUSDUMY_PKEY` | `ISLETME_KODU`, `DUMY` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLMUSDUMY_FKEY` | `ISLETME_KODU` |
+
+**Varsayılan değerler:** `TOPLAM_BRUT` = 0, `TOPLAM_NET` = 0, `TOPLAM_IADE` = 0
 
 
 ## TBLSATCIRO
@@ -226,6 +318,22 @@ Satıcı ciro analizi
 
 Yedek alanlar: `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLSATCIRO_IND_1` | `ISLETME_KODU` | hayır | nonclustered |
+| `TBLSATCIRO_PKEY` | `ISLETME_KODU`, `SUBE_KODU`, `CARI_KOD` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLSATCIRO_FKEY` | `SUBE_KODU` |
+| `TBLSATCIRO_FKEY1` | `ISLETME_KODU` |
+
+**Varsayılan değerler:** `AY_10` = 0, `AY_11` = 0, `AY_12` = 0, `BRUT_SATIS` = 0, `NET_SATIS` = 0, `AY_1` = 0, `AY_2` = 0, `AY_3` = 0, `AY_4` = 0, `AY_5` = 0, `AY_6` = 0, `AY_7` = 0, `AY_8` = 0, `AY_9` = 0, `IADE` = 0
+
 
 ## TBLSATDUMY
 
@@ -244,6 +352,21 @@ Satıcı ciro analizinin genel toplamları
 | `TOPLAM_IADE` | TDBFLOAT | 13 | evet |  | Toplam iade |
 
 Yedek alanlar: `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLSATDUMY_IND_2` | `ISLETME_KODU` | hayır | nonclustered |
+| `TBLSATDUMYPKEY` | `ISLETME_KODU`, `DUMY` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLSATDUMY_FKEY` | `ISLETME_KODU` |
+
+**Varsayılan değerler:** `TOPLAM_BRUT` = 0, `TOPLAM_NET` = 0, `TOPLAM_IADE` = 0
 
 
 ## TBLTIPDETAY
@@ -347,6 +470,20 @@ Hareket tipine göre giriş/çıkış analizi
 | `TCIKMIK2` | TDBFLOAT | 13 | evet |  | 2. birimde toplam çıkış miktarı |
 | `YAPKOD` | varchar | 15 | evet |  | Esnek yapılandırma kodu |
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TIPDETAY_IND` | `ISLETME_KODU`, `SUBE_KODU`, `STOK_KODU`, `DEPO_KODU`, `YAPKOD` | evet | nonclustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLSATDUMY_FKEY` | `SUBE_KODU` |
+
+**Varsayılan değerler:** `CIKMIK_1` = 0, `CIKMIK_2` = 0, `CIKMIK_3` = 0, `CIKMIK_4` = 0, `CIKMIK_5` = 0, `CIKMIK_6` = 0, `CIKMIK_7` = 0, `CIKMIK_8` = 0, `CIKMIK_9` = 0, `CIKMIK_10` = 0, `CIKMIK_11` = 0, `CIKMIK_12` = 0, `CIKMIK_13` = 0, `CIKMIK2_1` = 0, `CIKMIK2_2` = 0, `CIKMIK2_3` = 0, `CIKMIK2_4` = 0, `CIKMIK2_5` = 0, `CIKMIK2_6` = 0, `CIKMIK2_7` = 0, `CIKMIK2_8` = 0, `CIKMIK2_9` = 0, `CIKMIK2_10` = 0, `CIKMIK2_11` = 0, `CIKMIK2_12` = 0, `CIKMIK2_13` = 0, `CIKTUT_1` = 0, `CIKTUT_2` = 0, `CIKTUT_3` = 0, `CIKTUT_4` = 0, `CIKTUT_5` = 0, `CIKTUT_6` = 0, `CIKTUT_7` = 0, `CIKTUT_8` = 0, `CIKTUT_9` = 0, `CIKTUT_10` = 0, `CIKTUT_11` = 0, `CIKTUT_12` = 0, `CIKTUT_13` = 0, `DEPO_KODU` = 0, `DEVIRMIK` = 0, `GIRMIK_1` = 0, `GIRMIK_2` = 0, `GIRMIK_3` = 0, `GIRMIK_4` = 0, `GIRMIK_5` = 0, `GIRMIK_6` = 0, `GIRMIK_7` = 0, `GIRMIK_8` = 0, `GIRMIK_9` = 0, `GIRMIK_10` = 0, `GIRMIK_11` = 0, `GIRMIK_12` = 0, `GIRMIK_13` = 0, `GIRMIK2_1` = 0, `GIRMIK2_2` = 0, `GIRMIK2_3` = 0, `GIRMIK2_4` = 0, `GIRMIK2_5` = 0, `GIRMIK2_6` = 0, `GIRMIK2_7` = 0, `GIRMIK2_8` = 0, `GIRMIK2_9` = 0, `GIRMIK2_10` = 0, `GIRMIK2_11` = 0, `GIRMIK2_12` = 0, `GIRMIK2_13` = 0, `GIRTUT_1` = 0, `GIRTUT_2` = 0, `GIRTUT_3` = 0, `GIRTUT_4` = 0, `GIRTUT_5` = 0, `GIRTUT_6` = 0, `GIRTUT_7` = 0, `GIRTUT_8` = 0, `GIRTUT_9` = 0, `GIRTUT_10` = 0, `GIRTUT_11` = 0, `GIRTUT_12` = 0, `GIRTUT_13` = 0, `TCIKMIK` = 0, `TCIKMIK2` = 0, `TCIKTUT` = 0, `TGIRMIK` = 0, `TGIRMIK2` = 0, `TGIRTUT` = 0
+
 
 ## TBLSIPDETAY
 
@@ -381,6 +518,21 @@ Detaylı sipariş analizi
 
 Yedek alanlar: `S_YEDEK1` (varchar 15), `S_YEDEK2` (varchar 25), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `D_YEDEK10` (TDBDATETIME 8)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLSIPDETAY_IND_1` | `SIPNO` | hayır | nonclustered |
+| `TBLSIPDETAY_IND_2` | `SUBE_KODU` | hayır | nonclustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLSIPDETAY_FKEY` | `SUBE_KODU` |
+
+**Varsayılan değerler:** `DEPOKODU` = 0, `DOVFIAT` = 0, `DOVTIP` = 0, `IKINCIMIK` = 0, `NFIAT` = 0, `SIPMIK` = 0, `TESMIK` = 0, `FIAT` = 0
+
 
 ## TBLURETSERI
 
@@ -397,6 +549,22 @@ Serili üretim analizi verileri
 | `MAMUL_INCKEY` | TDBINTEGER | 4 | evet |  | Mamul kayıt numarası † |
 | `HAM_INCKEY` | TDBINTEGER | 4 | evet |  | Hammadde kayıt numarası † |
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
+
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLURETSERI_IND_1` | `ISLETME_KODU` | hayır | nonclustered |
+| `TBLURETSERI_PKEY` | `INCKEYNO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLURETSERI_FKEY` | `ISLETME_KODU` |
+| `TBLURETSERI_FKEY1` | `SUBE_KODU` |
 
 
 ## TBLPLANLAMA_RAPORU_DETAY
@@ -429,6 +597,23 @@ Sevkiyat planlama analizi (detay)
 | `SEVK_MIK` | TDBFLOAT | 13 | evet |  | Sevk miktarı † |
 | `YUKLE_MIK` | TDBFLOAT | 13 | evet |  | Yükleme miktarı |
 | `YAPKOD` | varchar | 15 | evet |  | Esnek yapılandırma kodu |
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLPLANLAMA_RAPORU_DETAY_IND1` | `ISLETME_KODU`, `SUBE_KODU`, `STOK_KODU`, `YAPKOD`, `SIPNO`, `INCKEYNO` | evet | nonclustered |
+| `TBLPLANLAMA_RAPORU_DETAY_IND2` | `ISLETME_KODU`, `SUBE_KODU`, `SIPNO`, `STOK_KODU`, `YAPKOD`, `INCKEYNO` | evet | nonclustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLPLANLAMA_RAPORU_DETAY_FKEY1` | `CARI_KOD` ‡ |
+| `TBLPLANLAMA_RAPORU_DETAY_FKEY2` | `SUBE_KODU` |
+| `TBLPLANLAMA_RAPORU_DETAY_FKEY3` | `ISLETME_KODU` |
+
+**Varsayılan değerler:** `INCKEYNO` = 0, `KALAN_MUSSIP_BAK` = 0, `KALAN_STOK_BAK` = 0, `MUS_SIP_MIK` = 0, `MUS_TES_MIK` = 0, `MUSTERI_SIP_BAK` = 0, `SEVK_MIK` = 0, `SONRA_BAK` = 0, `SONRA_TESLIM_ET` = 0, `TESLIM_ET` = 0, `URET_SATIN_AL` = 0, `YUKLE_MIK` = 0
 
 
 ## TBLPLANLAMA_RAPORU_ICMAL
@@ -464,6 +649,21 @@ Sevkiyat planlama analizi (icmal)
 | `SEVKSON_STOK_BAK` | TDBFLOAT | 13 | evet |  | Sevk sonrası stok bakiyesi |
 | `YAPKOD` | varchar | 15 | evet |  | Esnek yapılandırma kodu |
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLPLANLAMA_RAPORU_ICMAL_IND1` | `ISLETME_KODU`, `SUBE_KODU`, `STOK_KODU`, `YAPKOD` | evet | nonclustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLPLANLAMA_RAPORU_ICMAL_FKEY1` | `SUBE_KODU` |
+| `TBLPLANLAMA_RAPORU_ICMAL_FKEY2` | `ISLETME_KODU` |
+
+**Varsayılan değerler:** `ISEMRI_BAK` = 0, `KALAN_MUSSIP_BAK` = 0, `KALAN_STOK_BAK` = 0, `MUS_SIP_MIK` = 0, `MUS_TES_MIK` = 0, `MUSTERI_SIP_BAK` = 0, `SATICI_SIP_BAK` = 0, `SEVK_MIK` = 0, `SEVKSON_MUSTERI_SIP_BAK` = 0, `SEVKSON_STOK_BAK` = 0, `SIPARIS_AL` = 0, `SONRA_GIRIS` = 0, `SONRA_BAK` = 0, `SONRA_TESLIM_ET` = 0, `STOK_BAK` = 0, `TESLIM_ET` = 0, `URET_SATIN_AL` = 0, `YUKLE_MIK` = 0
+
 
 ## TBLSIPMALMUS
 
@@ -496,6 +696,22 @@ Müşteri ve mal bazında sipariş analizi
 
 Yedek alanlar: `S_YEDEK1` (varchar 15), `S_YEDEK2` (varchar 25), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLSIPMALMUS_IDX_YAPKOD1` | `YAPKOD`, `STOK_KODU` | hayır | nonclustered |
+| `TBLSIPMALMUS_IND_1` | `ISLETME_KODU`, `SUBE_KODU`, `STOK_KODU`, `YAPKOD`, `CARI_KOD` | evet | nonclustered |
+| `TBLSIPMALMUS_IND_2` | `ISLETME_KODU`, `SUBE_KODU`, `CARI_KOD`, `STOK_KODU` | evet | nonclustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLSIPMALMUS_FKEY1` | `SUBE_KODU` |
+
+**Varsayılan değerler:** `BAGFARKMIK` = 0, `BAGSIPMIK` = 0, `BAGTESMIK` = 0, `FARKMIK` = 0, `FARKTUT` = 0, `STAYFARKMIK` = 0, `STAYSIPMIK` = 0, `STAYTESMIK` = 0, `STOK_MIK` = 0, `TOPSIPMIK` = 0, `TOPSIPTUT` = 0, `TOPTESMIK` = 0, `TOPTESTUT` = 0
+
 
 ## TBLACIKREC
 
@@ -519,6 +735,21 @@ Açık reçete analizinin sonuçları
 | `ANAMAMULYAPKOD` | varchar | 15 | evet |  | Ana mamul yapılandırma kodu † |
 | `MAMULYAPKOD` | varchar | 15 | evet |  | Mamul yapılandırma kodu † |
 | `HAMYAPKOD` | varchar | 15 | evet |  | Hammaddenin yapılandırma kodu |
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `ACIKREC_IND` | `ISLETME_KODU` ‡, `SUBE_KODU`, `ANAMAMUL_KODU`, `ANAMAMULYAPKOD`, `SIRA` | evet | nonclustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLACIKREC_FKEY` | `SUBE_KODU` |
+| `TBLACIKREC_FKEY1` | `ISLETME_KODU` ‡ |
+
+**Varsayılan değerler:** `GEC_FLAG` = 0, `RECETEMIKTAR` = 0, `SETNO` = 0
 
 
 ## TBLAL12
@@ -564,6 +795,22 @@ Açık reçete analizinin sonuçları
 
 Yedek alanlar: `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `S_YEDEK1` (varchar 15), `S_YEDEK2` (varchar 25)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `AL12_IND` | `ISLETME_KODU`, `SUBE_KODU`, `CARI_KOD`, `STOK_KODU`, `YAPKOD` | evet | nonclustered |
+| `TBLAL12_IND_2` | `ISLETME_KODU`, `SUBE_KODU`, `STOK_KODU`, `YAPKOD`, `CARI_KOD` | evet | nonclustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLAL12_FKEY` | `ISLETME_KODU` |
+| `TBLAL12_FKEY1` | `SUBE_KODU` |
+
+**Varsayılan değerler:** `NETSATT_1` = 0, `NETSATT_2` = 0, `NETSATT_3` = 0, `NETSATT_4` = 0, `NETSATT_5` = 0, `NETSATT_6` = 0, `NETSATT_7` = 0, `NETSATT_8` = 0, `NETSATT_9` = 0, `NETSATT_10` = 0, `NETSATT_11` = 0, `NETSATT_12` = 0, `SATMIK_1` = 0, `SATMIK_2` = 0, `SATMIK_3` = 0, `SATMIK_4` = 0, `SATMIK_5` = 0, `SATMIK_6` = 0, `SATMIK_7` = 0, `SATMIK_8` = 0, `SATMIK_9` = 0, `SATMIK_10` = 0, `SATMIK_11` = 0, `SATMIK_12` = 0, `T_MIKTAR` = 0, `T_NET` = 0
+
 
 ## TBLAL12DUMY
 
@@ -579,6 +826,20 @@ Yedek alanlar: `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (T
 | `DUMY` | char | 1 | hayır | FK | Toplam tablosuyla bağlantı alanı (1) |
 | `GENELTOPMIK` | TDBFLOAT | 13 | evet |  | Genel toplam miktar † |
 | `GENELTOPNET` | TDBFLOAT | 13 | evet |  | Genel toplam tutar |
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLAL12DUMY_PKEY` | `ISLETME_KODU`, `DUMY` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLAL12DUMY_FKEY` | `ISLETME_KODU`, `DUMY` |
+
+**Varsayılan değerler:** `GENELTOPMIK` = 0, `GENELTOPNET` = 0
 
 
 ## TBLDETANAL
@@ -614,6 +875,26 @@ Mal/müşteri iskonto analizi
 | `YAPKOD` | varchar | 15 | evet |  | Esnek yapılandırma kodu |
 
 Yedek alanlar: `S_YEDEK1` (varchar 15), `S_YEDEK2` (varchar 25), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `DETANAL_IND` | `STOK_KODU`, `YAPKOD`, `CARI_KOD`, `GRUP_KODU`, `SUBE_KODU` | evet |  |
+| `TBLDETANAL_IDX_YAPKOD1` | `YAPKOD`, `STOK_KODU` | hayır |  |
+| `TBLDETANAL_IND_2` | `SUBE_KODU`, `STGRUP`, `STOK_KODU` | hayır |  |
+| `TBLDETANAL_IND_3` | `CARI_KOD`, `STGRUP`, `STOK_KODU` | hayır |  |
+| `TBLDETANAL_IND_4` | `IL`, `STGRUP`, `STOK_KODU` | hayır |  |
+| `TBLDETANAL_IND_5` | `GRUP_KODU`, `STGRUP`, `STOK_KODU` | hayır |  |
+| `TBLDETANAL_IND_6` | `STGRUP`, `STOK_KODU` | hayır |  |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLDETANAL_FKEY` | `SUBE_KODU` |
+
+**Varsayılan değerler:** `AFATALT1` = 0, `AFATALT2` = 0, `AFATALT3` = 0, `ALMIK` = 0, `AMALFTUT` = 0, `ASATTUT` = 0, `BALTUT` = 0, `BSATTUT` = 0, `NALTUT` = 0, `NSATTUT` = 0, `SATMIK` = 0, `SFATALT1` = 0, `SFATALT2` = 0, `SFATALT3` = 0, `SMALFTUT` = 0, `SSATTUT` = 0
 
 
 ## TBLDETMAL
@@ -734,6 +1015,24 @@ Detaylı maliyet analizi
 | `CUROAYNAKDIG4ORT` | TDBFLOAT | 13 | evet |  | Dövizli ayın nakil 4. diğer gider ortalaması |
 | `CUROAYNAKDIG5ORT` | TDBFLOAT | 13 | evet |  | Dövizli ayın nakil 5. diğer gider ortalaması |
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLDETMAL_IND_1` | `KOD` | hayır |  |
+| `TBLDETMAL_IND_2` | `TARIH` | hayır |  |
+| `TBLDETMAL_IND_3` | `ISLETME_KODU` | hayır |  |
+| `TBLDETMAL_PKEY` | `KOD`, `TARIH` | evet |  |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLDETMAL_FKEY` | `ISLETME_KODU` |
+| `TBLDETMAL_FKEY1` | `KOD` |
+
+**Varsayılan değerler:** `AMBORT` = 0, `AMORTORT` = 0, `CURAMORTORT` = 0, `CURAMBORT` = 0, `CURDEVDUZORT` = 0, `CURDEVIRDUZ` = 0, `CURDIGER1ORT` = 0, `CURDIGER2ORT` = 0, `CURDIGER3ORT` = 0, `CURDIGER4ORT` = 0, `CURDIGER5ORT` = 0, `CURENERJIORT` = 0, `CURHAMORT` = 0, `CURISCORT` = 0, `CURNAKISCORT` = 0, `CURNAKHAMORT` = 0, `CURNAKENERJIORT` = 0, `CURNAKAMORTORT` = 0, `CURNAKYARDSERORT` = 0, `CURNAKYEDEKPORT` = 0, `CURNAKAMBALAJORT` = 0, `CURNAKDIG1ORT` = 0, `CURNAKDIG2ORT` = 0, `CURNAKDIG3ORT` = 0, `CURNAKDIG4ORT` = 0, `CURNAKDIG5ORT` = 0, `CURNAKISCTUT` = 0, `CURNAKHAMTUT` = 0, `CURNAKENERTUT` = 0, `CURNAKAMORTUT` = 0, `CURNAKYARDSTUT` = 0, `CURNAKYEDEKPTUT` = 0, `CURNAKAMBTUT` = 0, `CURNAKDIG1TUT` = 0, `CURNAKDIG2TUT` = 0, `CURNAKDIG3TUT` = 0, `CURNAKDIG4TUT` = 0, `CURNAKDIG5TUT` = 0, `CUROAYNAKISCORT` = 0, `CUROAYNAKHAMORT` = 0, `CUROAYNAKENERJIORT` = 0, `CUROAYNAKAMORTORT` = 0, `CUROAYNAKYARDSERORT` = 0, `CUROAYNAKYEDEKPORT` = 0, `CUROAYNAKAMBALAJORT` = 0, `CUROAYNAKDIG1ORT` = 0, `CUROAYNAKDIG2ORT` = 0, `CUROAYNAKDIG3ORT` = 0, `CUROAYNAKDIG4ORT` = 0, `CUROAYNAKDIG5ORT` = 0, `CURYARDSERORT` = 0, `CURYARORT` = 0, `CURYEDEKPORT` = 0, `DEVDUZORT` = 0, `DEVIRBAK` = 0, `DEVIRDUZ` = 0, `DIGER1ORT` = 0, `DIGER2ORT` = 0, `DIGER3ORT` = 0, `DIGER4ORT` = 0, `DIGER5ORT` = 0, `ENERJIORT` = 0, `HAMORT` = 0, `ISCORT` = 0, `NAKAMORTUT` = 0, `NAKAMBTUT` = 0, `NAKAMORTORT` = 0, `NAKAMBALAJORT` = 0, `NAKDIG1ORT` = 0, `NAKDIG2ORT` = 0, `NAKDIG3ORT` = 0, `NAKDIG4ORT` = 0, `NAKDIG5ORT` = 0, `NAKDIG1TUT` = 0, `NAKDIG2TUT` = 0, `NAKDIG3TUT` = 0, `NAKDIG4TUT` = 0, `NAKDIG5TUT` = 0, `NAKENERTUT` = 0, `NAKENERJIORT` = 0, `NAKHAMTUT` = 0, `NAKHAMORT` = 0, `NAKISCTUT` = 0, `NAKISCORT` = 0, `NAKYARDSTUT` = 0, `NAKYARDSERORT` = 0, `NAKYEDEKPTUT` = 0, `NAKYEDEKPORT` = 0, `OAYNAKISCORT` = 0, `OAYNAKHAMORT` = 0, `OAYNAKENERJIORT` = 0, `OAYNAKAMORTORT` = 0, `OAYNAKYARDSERORT` = 0, `OAYNAKYEDEKPORT` = 0, `OAYNAKAMBALAJORT` = 0, `OAYNAKDIG1ORT` = 0, `OAYNAKDIG2ORT` = 0, `OAYNAKDIG3ORT` = 0, `OAYNAKDIG4ORT` = 0, `OAYNAKDIG5ORT` = 0, `URETMIK` = 0, `YARDSERORT` = 0, `YARORT` = 0, `YEDEKPORT` = 0
+
 
 ## TBLFINANSTEMP
 
@@ -756,6 +1055,22 @@ Finansman raporu verileri
 | `DEGIS_TUTAR` | TDBFLOAT | 13 | evet |  | Değişken tutar |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | Şube kodu |
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
+
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLFINANSTEMP_PKEY` | `SUBE_KODU`, `TARIH`, `TIP`, `SUBTIP`, `INCKEYNO` | evet |  |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLFINANSTEMP_FKEY` | `SUBE_KODU` |
+
+**Varsayılan değerler:** `DEGIS_TUTAR` = 0, `DOVIZ_TIPI` = 0, `DOVIZ_TUTAR` = 0, `NEGATIF_TUTAR` = 0, `POZITIF_TUTAR` = 0, `SUBTIP` = 0, `TIP` = 0
 
 
 ## TBLMAL12
@@ -826,6 +1141,22 @@ Finansman raporu verileri
 
 Yedek alanlar: `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `S_YEDEK1` (varchar 15), `S_YEDEK2` (varchar 25)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `MAL12_IND` | `ISLETME_KODU`, `SUBE_KODU`, `STOK_KODU`, `YAPKOD` | evet | nonclustered |
+| `TBLMAL12_IDX_YAPKOD1` | `YAPKOD`, `STOK_KODU` | hayır | nonclustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLMAL12_FKEY` | `ISLETME_KODU` |
+| `TBLMAL12_FKEY1` | `SUBE_KODU` |
+
+**Varsayılan değerler:** `CIKMIK_1` = 0, `CIKMIK_2` = 0, `CIKMIK_3` = 0, `CIKMIK_4` = 0, `CIKMIK_5` = 0, `CIKMIK_6` = 0, `CIKMIK_7` = 0, `CIKMIK_8` = 0, `CIKMIK_9` = 0, `CIKMIK_10` = 0, `CIKMIK_11` = 0, `CIKMIK_12` = 0, `CIKNET_1` = 0, `CIKNET_2` = 0, `CIKNET_3` = 0, `CIKNET_4` = 0, `CIKNET_5` = 0, `CIKNET_6` = 0, `CIKNET_7` = 0, `CIKNET_8` = 0, `CIKNET_9` = 0, `CIKNET_10` = 0, `CIKNET_11` = 0, `CIKNET_12` = 0, `GIRMIK_3` = 0, `GIRMIK_4` = 0, `GIRMIK_5` = 0, `GIRMIK_6` = 0, `GIRMIK_7` = 0, `GIRMIK_8` = 0, `GIRMIK_9` = 0, `GIRMIK_10` = 0, `GIRMIK_11` = 0, `GIRMIK_12` = 0, `GIRMIK_1` = 0, `GIRMIK_2` = 0, `GIRNET_1` = 0, `GIRNET_2` = 0, `GIRNET_3` = 0, `GIRNET_4` = 0, `GIRNET_5` = 0, `GIRNET_6` = 0, `GIRNET_7` = 0, `GIRNET_8` = 0, `GIRNET_9` = 0, `GIRNET_10` = 0, `GIRNET_11` = 0, `GIRNET_12` = 0, `T_CIKIS_MIKTAR` = 0, `T_CIKIS_NET` = 0, `T_GIRIS_MIKTAR` = 0, `T_GIRIS_NET` = 0
+
 
 ## TBLMAL12DUMY
 
@@ -845,6 +1176,20 @@ Yedek alanlar: `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (T
 | `TOPCIKNET` | TDBFLOAT | 13 | evet |  | Toplam net çıkış tutarı |
 
 Yedek alanlar: `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `S_YEDEK1` (varchar 15), `S_YEDEK2` (varchar 25)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLMAL12DUMY_PKEY` | `ISLETME_KODU`, `DUMY` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLMAL12DUMY_FKEY` | `ISLETME_KODU` |
+
+**Varsayılan değerler:** `TOPCIKMIK` = 0, `TOPCIKNET` = 0, `TOPGIRMIK` = 0, `TOPGIRNET` = 0
 
 
 ## TBLMALCIRO
@@ -871,6 +1216,23 @@ Mal bazında ciro ve satış analizi
 | `DUMY` | char | 1 | evet |  | Toplam tablosuyla bağlantı alanı (1) |
 | `YAPKOD` | varchar | 15 | evet |  | Esnek yapılandırma kodu |
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLMALCIRO_IDX_YAPKOD1` | `YAPKOD`, `STOK_KODU` | hayır | nonclustered |
+| `TBLMALCIRO_IND` | `ISLETME_KODU`, `SUBE_KODU`, `STOK_KODU`, `YAPKOD` | evet | nonclustered |
+| `TBLMALDUMY_IND_1` | `ISLETME_KODU` | hayır | nonclustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLMALCIRO_FKEY` | `SUBE_KODU` |
+| `TBLMALCIRO_FKEY1` | `ISLETME_KODU` |
+
+**Varsayılan değerler:** `ALMIK` = 0, `BRUTALT` = 0, `BRUTSATT` = 0, `IADEALMIK` = 0, `IADEALT` = 0, `IADESATMIK` = 0, `IADESATT` = 0, `NETALT` = 0, `NETSATT` = 0, `SATMIK` = 0, `DUMY` = 1
+
 
 ## TBLMALDUMY
 
@@ -890,6 +1252,21 @@ Mal ciro analizinin genel toplamları
 | `BRUTSAT_TOP` | TDBFLOAT | 13 | evet |  | Brüt satış toplamı |
 | `NETSAT_TOP` | TDBFLOAT | 13 | evet |  | Net satış toplamı |
 | `IADESAT_TOP` | TDBFLOAT | 13 | evet |  | Satış iade toplamı |
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLMALDUMY_IND_2` | `ISLETME_KODU` | hayır | nonclustered |
+| `TBLMALDUMY_PKEY` | `ISLETME_KODU`, `DUMY` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLMALDUMY_FKEY` | `ISLETME_KODU` |
+
+**Varsayılan değerler:** `BRUTAL_TOP` = 0, `BRUTSAT_TOP` = 0, `IADEAL_TOP` = 0, `IADESAT_TOP` = 0, `NETAL_TOP` = 0, `NETSAT_TOP` = 0, `DUMY` = 1
 
 
 ## TBLIMALAT
@@ -913,6 +1290,21 @@ Hammadde imalat defteri verileri
 | `ACIKLAMA` | varchar | 40 | evet |  | Açıklama |
 
 Yedek alanlar: `YEDEK1` (varchar 25), `YEDEK2` (varchar 25), `YEDEK3` (TDBFLOAT 13), `YEDEK4` (TDBFLOAT 13), `YEDEK5` (TDBFLOAT 13), `YEDEK6` (TDBFLOAT 13), `YEDEK7` (TDBFLOAT 13), `YEDEK8` (TDBFLOAT 13), `YEDEK9` (char 1), `YEDEK10` (char 1), `YEDEK11` (TDBSMALLINT 2), `YEDEK12` (TDBSMALLINT 2)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLIMALAT_IND_1` | `FLAG` | hayır |  |
+| `TBLIMALAT_IND_2` | `SUBE_KODU` | hayır |  |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLIMALAT_FKEY` | `SUBE_KODU` |
+
+**Varsayılan değerler:** `MIKTAR` = 0, `YEDEK3` = 0, `YEDEK4` = 0, `YEDEK5` = 0, `YEDEK6` = 0, `YEDEK7` = 0, `YEDEK8` = 0, `YEDEK11` = 0, `YEDEK12` = 0
 
 
 ## TBLSIP12TOP
@@ -939,6 +1331,22 @@ Bütçe planlama toplamları *
 | `MIKTAR_12` | TDBFLOAT | 13 | evet |  | 12. ay miktarı |
 | `YAPKOD` | varchar | 15 | evet |  | Esnek yapılandırma kodu |
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLSIP12TOP_IDX_YAPKOD1` | `YAPKOD`, `STOK_KODU` | hayır | nonclustered |
+| `TBLSIP12TOPPKEYIDX` | `SUBE_KODU`, `STOK_KODU`, `YAPKOD` | evet | nonclustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLSIP12TOP_FKEY` | `STOK_KODU` |
+| `TBLSIP12TOP_FKEY1` | `SUBE_KODU` |
+
+**Varsayılan değerler:** `MIKTAR_1` = 0, `MIKTAR_2` = 0, `MIKTAR_3` = 0, `MIKTAR_4` = 0, `MIKTAR_5` = 0, `MIKTAR_6` = 0, `MIKTAR_7` = 0, `MIKTAR_8` = 0, `MIKTAR_9` = 0, `MIKTAR_10` = 0, `MIKTAR_11` = 0, `MIKTAR_12` = 0
+
 
 ## TBLSIPTTOP
 
@@ -960,4 +1368,22 @@ Anlık üretim planlama toplamları *
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLSIPTTOP_IDX_YAPKOD1` | `YAPKOD`, `STOK_KODU` | hayır | nonclustered |
+| `TBLSIPTTOP_IND_1` | `SUBE_KODU`, `STOK_KODU`, `YAPKOD` | evet | nonclustered |
+| `TBLSIPTTOPPKEYIDX` | `SUBE_KODU`, `STOK_KODU`, `YAPKOD` | evet | nonclustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLSIPTTOP_FKEY` | `STOK_KODU` |
+| `TBLSIPTTOP_FKEY1` | `SUBE_KODU` |
+| `TBLSIPTTOPFKEY` | `YAPKOD` |
+
+**Varsayılan değerler:** `BAKIYE` = 0, `MIKTAR` = 0, `URM` = 0
 

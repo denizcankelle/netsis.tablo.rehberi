@@ -27,6 +27,7 @@ summary code{font-weight:600}
 summary span{color:var(--mut);display:block;font-size:.92rem}
 .ic{padding:0 12px 12px}
 .tb{overflow-x:auto}
+ul{margin:.4rem 0;padding-left:1.2rem;font-size:.9rem}
 table{border-collapse:collapse;width:100%;font-size:.9rem}
 th,td{text-align:left;padding:6px 10px 6px 0;border-top:1px solid var(--line);vertical-align:top}
 th{color:var(--mut);font-weight:500}
@@ -74,6 +75,7 @@ function ara(){
   e.innerHTML=`<summary><code>${vurgu(t.t,k)}</code> · ${kac(V.m[t.m])}<span>${vurgu(t.d,k)}</span>${ek}</summary>`;
   const ac=()=>{if(e.dataset.y)return;e.dataset.y=1;const c=document.createElement('div');c.className='ic';
    c.innerHTML=(t.a.length?`<div class="tb"><table><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th><th class="g">Uzunluk</th><th class="g">Boş</th><th>Anahtar</th></tr></thead><tbody>${t.a.map(({v})=>`<tr><td><code>${vurgu(v[0],k)}</code></td><td>${vurgu(v[5],k)}</td><td>${kac(v[1])}</td><td class="g">${kac(v[2])}</td><td class="g">${kac(v[3])}</td><td>${kac(v[4])}</td></tr>`).join('')}</tbody></table></div>`:'<p>Bu tablonun alan listesi henüz yok.</p>')+
+   (t.i?`<p>İndeksler</p><ul>${t.i.map(x=>`<li><code>${kac(x[0])}</code>: ${kac(x[1])}${x[2]==='evet'?' (benzersiz)':''}</li>`).join('')}</ul>`:'')+
    `<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/${t.f}#${t.a.length?t.t.toLowerCase():''}">GitHub'da aç</a></p>`;
    e.append(c)};
   e.addEventListener('toggle',()=>e.open&&ac());
@@ -81,7 +83,7 @@ function ara(){
   return e}));
 }
 fetch('veri.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(v=>{
- V=v;T=v.t.map(([t,m,d,f,c])=>{const a=c.map(x=>({v:x,s:sade(x[0]+' '+x[5])}));return{t,m,d,f,a,ad:sade(t),s:sade(t+' '+d),h:a.map(x=>x.s).join(' ')}});
+ V=v;T=v.t.map(([t,m,d,f,c,i])=>{const a=c.map(x=>({v:x,s:sade(x[0]+' '+x[5])}));return{t,m,d,f,a,i,ad:sade(t),s:sade(t+' '+d),h:a.map(x=>x.s).join(' ')}});
  v.m.forEach((x,i)=>$('m').add(new Option(x,i)));
  const u=new URLSearchParams(location.search);$('q').value=u.get('q')||'';const i=v.m.indexOf(u.get('m'));if(i>=0)$('m').value=i;
  let z;$('q').addEventListener('input',()=>{clearTimeout(z);z=setTimeout(ara,120)});$('m').addEventListener('change',ara);ara();

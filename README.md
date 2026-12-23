@@ -1,6 +1,6 @@
 # Netsis Tabloları
 
-Logo Netsis veritabanındaki tablolar için modüllere ayrılmış Türkçe başvuru kaynağı. 648 tablonun alan listesi, tipleri ve anahtarları burada.
+Logo Netsis veritabanındaki tablolar için modüllere ayrılmış Türkçe başvuru kaynağı. 649 tablonun alan listesi, tipleri, anahtarları, indeksleri ve varsayılan değerleri burada.
 
 > **Not:** Tablo ve alan açıklamaları yapay zekâ yardımıyla hazırlanmıştır. Bu proje Logo Yazılım'ın resmî dokümanı değildir ve hata içerebilir. Tablolar sürüme göre değişebilir; kullanmadan önce kendi veritabanınızda kontrol edin.
 
@@ -9,7 +9,7 @@ Logo Netsis veritabanındaki tablolar için modüllere ayrılmış Türkçe baş
 | Modül | Tablo sayısı |
 |---|---|
 | [Genel](moduller/01-genel.md) | 8 |
-| [Cari](moduller/02-cari.md) | 45 |
+| [Cari](moduller/02-cari.md) | 46 |
 | [Stok](moduller/03-stok.md) | 59 |
 | [Fatura ve Sipariş](moduller/04-fatura-ve-siparis.md) | 45 |
 | [Çek ve Senet](moduller/05-cek-ve-senet.md) | 27 |
@@ -36,11 +36,11 @@ Logo Netsis veritabanındaki tablolar için modüllere ayrılmış Türkçe baş
 | [Dinamik Depo](moduller/26-dinamik-depo.md) | 9 |
 | [Maliyet Muhasebesi](moduller/27-maliyet-muhasebesi.md) | 8 |
 | [Dağıtım](moduller/28-dagitim.md) | 28 |
-| [Makine Bakım](moduller/29-makine-bakim.md) | 23 |
+| [Makine Bakım](moduller/29-makine-bakim.md) | 24 |
 | [Süreç Yönetimi](moduller/30-surec-yonetimi.md) | 15 |
 | [Dış Ticaret](moduller/31-dis-ticaret.md) | 35 |
 
-Alan listesi olmayan 228 tablo: [liste](moduller/99-alan-bilgisi-olmayanlar.md)
+Alan listesi olmayan 227 tablo: [liste](moduller/99-alan-bilgisi-olmayanlar.md)
 
 ## Diğer dosyalar
 
@@ -60,8 +60,10 @@ Logo Tiger kullanıyorsanız: [Tiger Tablo Rehberi](https://github.com/denizcank
 
 - Açıklamasının sonunda `*` olan tablolar yalnızca adına bakılarak yorumlandı.
 - Sonunda `†` olan alan açıklamaları alanın adından çıkarıldı; kullanmadan önce kendi veritabanınızda doğrulayın.
+- İndeks ve yabancı anahtarlarda `‡` olan alan adı o tablonun alan listesinde yok; kaynakta farklı yazılmış olabilir.
 - Uzunluk, tip gibi teknik bilgisi boş olan alanlarda bu bilgi henüz doğrulanmadı.
 - `TDB` ile başlayan tipler Netsis'in kendi tanımladığı veri tipleridir (`TDBFLOAT` sayı, `TDBDATETIME` tarih gibi).
+- İndeks tablosunda `clustered` kayıtların fiziksel sırasını belirleyen indekstir. Filtrede ve birleştirmede indeksin ilk alanlarını kullanan sorgular genelde daha hızlı çalışır.
 - Örnek sorgular yalnızca okuma yapar. `kurulum.sql` dosyasını gerçek Netsis veritabanında çalıştırmayın.
 
 ## Katkı

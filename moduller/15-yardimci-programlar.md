@@ -54,6 +54,19 @@ Ondalık hane ayarları
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 4), `L_YEDEK2` (TDBINTEGER 4), `L_YEDEK3` (TDBINTEGER 4), `L_YEDEK4` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `D_YEDEK3` (TDBDATETIME 8), `D_YEDEK4` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `IDX_TBLNDS_1` | `KULLANICINO`, `MODNO`, `PRGNO` | hayır | nonclustered |
+| `PK_NDS` | `SUBE_KODU`, `KULLANICINO`, `MODNO`, `PRGNO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `NSD_FKEY` | `SUBE_KODU` |
+
 
 ## TBLSUBELER
 
@@ -79,6 +92,22 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 | `AKTIF` | char | 1 | hayır |  | Aktiflik bilgisi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `I_YEDEK1` (TDBBYTE 1), `I_YEDEK2` (TDBSMALLINT 2), `T_YEDEK1` (TDBDATETIME 8), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `S_YEDEK1` (varchar 15), `S_YEDEK2` (varchar 50)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `SUBELER_PKEY` | `SUBE_KODU` | evet | clustered |
+| `TBLSUBELER_IND_1` | `AKTIF` | hayır | nonclustered |
+| `TBLSUBELER_IND1` | `ISLETME_KODU`, `SUBE_KODU` | evet | nonclustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `ISLETMEKODU_FKEY1` | `ISLETME_KODU` |
+
+**Varsayılan değerler:** `AKTIF` = 'E'
 
 
 ## TBLPAKETDBPARAM
@@ -108,6 +137,18 @@ Diğer paketlerle veritabanı bağlantıları
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `S_YEDEK1` (varchar 30), `S_YEDEK2` (varchar 30), `S_YEDEK3` (varchar 30), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `T_YEDEK1` (TDBBYTE 1), `T_YEDEK2` (TDBBYTE 1)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLPAKETDBPARAM_PKEY` | `ISLETME_KODU` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLPAKETDBPARAM_FKEY` | `ISLETME_KODU` |
+
 
 ## TBLPRGPRM
 
@@ -130,6 +171,18 @@ SMS servisi parametreleri
 
 Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (int 4), `YEDEK4` (int 4), `YEDEK5` (float 8), `YEDEK6` (float 8), `YEDEK7` (datetime 8), `YEDEK8` (datetime 8), `YEDEK9` (varchar 50), `YEDEK10` (varchar 50)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLPRGPRM_PK` | `SUBE_KODU`, `PRGID`, `ANAHTAR` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLPRGPRM_FK` | `SUBE_KODU` |
+
 
 ## TBLPRGENETPRM
 
@@ -150,6 +203,12 @@ e-Netsis parametreleri
 | `DUZELTMETARIHI` | datetime | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (int 4), `YEDEK4` (int 4), `YEDEK5` (float 8), `YEDEK6` (float 8), `YEDEK7` (datetime 8), `YEDEK8` (datetime 8), `YEDEK9` (varchar 50), `YEDEK10` (varchar 50)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `PRGOZELPRM_PKEY` | `SUBE_KODU`, `ANAHTAR` | evet | clustered |
 
 
 ## TBLNDIBAGLANTI
@@ -174,6 +233,19 @@ NDI bağlantı tanımları
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `F_YEDEK1` (TDBFLOAT 13), `C_YEDEK1` (char 1), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBSMALLINT 2)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `PK_TBLNDIBAGLANTI` | `SUBE_KODU`, `ISLETME_KODU` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `FK_ISLETME_KODU` | `ISLETME_KODU` |
+| `FK_SUBE_KODU` | `SUBE_KODU` |
 
 
 ## TBLSABLONMAS
@@ -206,6 +278,24 @@ Veri transfer şablonları
 
 Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `YEDEK4` (TDBINTEGER 4), `YEDEK5` (TDBDATETIME 8), `YEDEK6` (TDBDATETIME 8), `YEDEK7` (TDBFLOAT 13), `YEDEK8` (TDBFLOAT 13), `YEDEK9` (varchar 100), `YEDEK10` (varchar 100)
 
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLSABLONMAS_IND1` | `SUBE_KODU`, `SABLON_ADI`, `INCKEYNO` | evet | nonclustered |
+| `TBLSABLONMAS_IND2` | `SABLON_ADI` | evet | nonclustered |
+| `TBLSABLONMAS_PKEY` | `INCKEYNO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLSABLONMAS_FKEY` | `SUBE_KODU` |
+
+**Varsayılan değerler:** `CIKISSIPKONT` = 'H', `DOSWIN` = 'N', `FULLTRAN` = 'H', `HAREKET_TURU` = 'A', `IMEXPORTTYPE` = 0, `IMPORT` = 'H', `ISLEMKES` = 'H', `LOGGOSTER` = 'H', `SIPIRSCREATE` = 'H', `STARTROW` = -1, `YEDEK3` = 0, `YEDEK4` = 0, `YEDEK7` = 0, `YEDEK8` = 0
+
 
 ## TBLSABLONTRA
 
@@ -229,6 +319,22 @@ Veri transfer şablonu satırları
 | `THOUSANDSEP` | char | 1 | evet |  | Binlik ayracı |
 | `DEFVALUE` | varchar | 30 | evet |  | Varsayılan değer |
 | `DECCOUNT` | TDBSMALLINT | 2 | evet |  | Ondalık hane sayısı |
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLSABLONTRA_IND1` | `INCKEYNO` | hayır | nonclustered |
+| `TBLSABLONTRA_IND2` | `INCKEYNO`, `LROW`, `COL`, `TABLE_NAME`, `FIELDNAME` | evet | nonclustered |
+| `TBLSABLONTRA_PKEY` | `INCKEYNO`, `TABLE_NAME`, `FIELDNAME`, `FIELDTYPE` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLSABLONTRA_FKEY` | `INCKYENO` ‡ |
+
+**Varsayılan değerler:** `DECCOUNT` = 0, `FIELDTYPE` = 0, `THOUSANDSEP` = '.', `LROW` = -1, `TRIM` = 'H', `COL` = 0, `LEN` = 0, `DECIMALSEP` = '.'
 
 
 ## TBLSMSMAS
@@ -257,6 +363,22 @@ Gönderilen SMS başlıkları
 
 Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (int 4), `YEDEK4` (int 4), `YEDEK5` (float 8), `YEDEK6` (float 8), `YEDEK7` (datetime 8), `YEDEK8` (datetime 8), `YEDEK9` (varchar 50), `YEDEK10` (varchar 50)
 
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLSMSMAS_PKEY` | `INCKEYNO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLSMSMAS_FKEY` | `SUBE_KODU` |
+
+**Varsayılan değerler:** `DURUM` = 1, `GONDERILDIGITARIH` = getdate()
+
 
 ## TBLSMSTRA
 
@@ -282,6 +404,21 @@ SMS gönderim satırları
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 4), `L_YEDEK2` (TDBINTEGER 4), `L_YEDEK3` (TDBINTEGER 4), `L_YEDEK4` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `D_YEDEK3` (TDBDATETIME 8), `D_YEDEK4` (TDBDATETIME 8)
 
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLSMSTRA_PKEY` | `INCKEYNO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLSMSTRA_FKEY1` | `INCKEYNO` |
+| `TBLSMSTRA_FKEY2` | `SUBE_KODU` |
+
 
 ## TBLISLETMELER
 
@@ -298,6 +435,15 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 | `AKTIF` | char | 1 | hayır |  | Aktiflik bilgisi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `S_YEDEK1` (varchar 15)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `ISLETMELER_PKEY` | `ISLETME_KODU` | evet | clustered |
+| `TBLISLETMELER_IND_1` | `AKTIF` | hayır | nonclustered |
+
+**Varsayılan değerler:** `AKTIF` = 'E'
 
 
 ## TBLEPOSTAKUYRUK
@@ -323,6 +469,21 @@ Gönderilmeyi bekleyen e-postalar
 | `DOSYALAR` | varchar | 255 | evet |  | Dosyalar † |
 | `MESAJ` | TDBMEMO | 16 | hayır |  | Mesaj † |
 
+**Otomatik artan:** `SIRANO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLEPOSTAKUYRUK_IND_1` | `ISLETME_KODU` | hayır | nonclustered |
+| `TBLEPOSTAKUYRUK_PKEY` | `SIRANO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLEPOSTAKUYRUK_FKEY` | `ISLETME_KODU` |
+
 
 ## TBLENETKULRAP
 
@@ -342,6 +503,14 @@ e-Netsis raporlarının kullanıcı yetkileri
 | `KAYITTARIHI` | datetime | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | varchar | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | datetime | 8 | evet |  | Son düzeltme tarihi |
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `ENETKULRAP_PKEY` | `SUBE_KODU`, `KULLANICI_NO`, `DOSYAADI` | evet | clustered |
+
+**Varsayılan değerler:** `ERISIM` = 'E'
 
 
 ## TBLENETOZELDURUM
@@ -367,6 +536,18 @@ e-Netsis özel durum tanımları
 
 Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK3` (int 4), `IYEDEK4` (int 4), `FYEDEK5` (float 8), `FYEDEK6` (float 8), `DYEDEK7` (datetime 8), `DYEDEK8` (datetime 8), `SYEDEK9` (varchar 50), `SYEDEK10` (varchar 50)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLENETOZELDURUM_PKEY` | `SIRA` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLENETOZELDURUM_FKEY` | `SUBE_KODU` |
+
 
 ## TBLENETPORTLETMAS
 
@@ -389,6 +570,18 @@ e-Netsis portal tanımları
 
 Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (int 4), `YEDEK4` (int 4), `YEDEK5` (float 8), `YEDEK6` (float 8), `YEDEK7` (datetime 8), `YEDEK8` (datetime 8), `YEDEK9` (varchar 50), `YEDEK10` (varchar 50)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLENETPORTLET_PKEY` | `PORTLETKODU` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLENETPORTLET_FKEY` | `SUBE_KODU` |
+
 
 ## TBLSMSPHONELIST
 
@@ -409,6 +602,21 @@ SMS telefon listeleri *
 | `KAYITTARIHI` | datetime | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | varchar | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | datetime | 8 | evet |  | Son düzeltme tarihi |
+
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `INX_TITLE` | `TITLE` | evet | nonclustered |
+| `PK_TBLSMSPHONELIST` | `INCKEYNO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `FK_TBLSMSPHONELIST_TBLSUBELER` | `SUBE_KODU` |
 
 
 ## TBLPAKETMAS
@@ -434,6 +642,12 @@ Paket (ambalaj) tanımları
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLPAKETMAS_PKEY` | `PAKET_KODU` | evet | clustered |
 
 
 ## TBLENETPORTLETTRA
@@ -468,6 +682,21 @@ e-Netsis portal detayları *
 
 Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (int 4), `YEDEK4` (int 4), `YEDEK5` (float 8), `YEDEK6` (float 8), `YEDEK7` (datetime 8), `YEDEK8` (datetime 8), `YEDEK9` (varchar 50), `YEDEK10` (varchar 50)
 
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLENETPORTLETTRA_IND_1` | `PORTLETGUID` | evet | nonclustered |
+| `TBLENETPORTLETTRA_PKEY` | `INCKEYNO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLENETPORTLETTRA_FKEY1` | `PORTLETKODU` |
+
 
 ## TBLENETSIPSABLON
 
@@ -489,6 +718,20 @@ e-Netsis sipariş şablonları *
 | `DUZELTMETARIHI` | datetime | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK3` (int 4), `IYEDEK4` (int 4), `FYEDEK5` (float 8), `FYEDEK6` (float 8), `DYEDEK7` (datetime 8), `DYEDEK8` (datetime 8), `SYEDEK9` (varchar 50), `SYEDEK10` (varchar 50)
+
+**Otomatik artan:** `SIRA`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLENETSIPSABLON_PKEY` | `SIRA` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLENETSIPSABLON_FKEY` | `SUBE_KODU` |
 
 
 ## TBLSAHAACIKLAMA

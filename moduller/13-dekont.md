@@ -28,6 +28,19 @@ Dekont seri ve numaraları
 | `SERI_NO` | varchar | 2 | hayır | PK/FK | Seri numarası |
 | `DEKONT_NO` | TDBINTEGER | 4 | hayır |  | Dekont numarası † |
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLDEKONO_PK` | `SUBE_KODU`, `SERI_NO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLDEKONO_FK` | `SUBE_KODU` |
+| `TBLDEKONO_FK1` | `SERI_NO` |
+
 
 ## TBLDAMGASOZ
 
@@ -49,6 +62,14 @@ Damga vergisi oran ve tutarları
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `D_YEDEK7` (TDBDATETIME 8), `D_YEDEK8` (TDBDATETIME 8), `V_YEDEK10` (varchar 50), `V_YEDEK11` (varchar 50)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLDAMGASOZ_PKEY` | `SOZKODU` | evet | clustered |
+
+**Varsayılan değerler:** `DEGER` = 0
 
 
 ## TBLDAMGAVERGISI
@@ -87,6 +108,26 @@ Damga vergisi kayıtları
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `D_YEDEK7` (TDBDATETIME 8), `D_YEDEK8` (TDBDATETIME 8), `V_YEDEK10` (varchar 50), `V_YEDEK11` (varchar 50)
 
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `DAMGAVERGISI_PK` | `YIL`, `SIRANO` | evet | clustered |
+| `TBLDAMGAVERGISI_IND_1` | `SUBE_KODU`, `YIL`, `SIRANO` | evet | nonclustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `DAMGAVERGISI_FK` | `SUBE_KODU` |
+| `DAMGAVERGISI_FK1` | `SOZCARIKOD` |
+| `DAMGAVERGISI_FK2` | `SOZKODU` |
+| `TBLDAMGAVERGISI_FKEYPROJE` | `PROJEKODU` |
+
+**Varsayılan değerler:** `DOVMATRAH` = 0, `DOVTIP` = 0, `DVORAN` = 0, `DVTUTAR` = 0, `MASRAF` = 0, `MATRAH` = 0, `MIKTAR` = 0
+
 
 ## TBLDEKOPRM
 
@@ -109,6 +150,18 @@ Dekont parametreleri
 | `DOVIZ_TAKIP_HANGISI` | TDBSMALLINT | 2 | evet |  | Takip edilen döviz türü |
 
 Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4` (char 1), `YEDEK5` (char 1), `YEDEK6` (char 1), `YEDEK7` (char 1), `YEDEK8` (char 1), `YEDEK9` (char 1), `YEDEK10` (char 1)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLDEKPRM_PKEY` | `ISLETME_KODU` | evet |  |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLDEKOPRM_FKEY` | `ISLETME_KODU` |
 
 
 ## TBLDEKOTRA
@@ -163,6 +216,25 @@ Dekont satırları
 
 Yedek alanlar: `YEDEK1` (varchar 8), `YEDEK2` (varchar 8), `YEDEK3` (TDBFLOAT 13), `YEDEK4` (TDBFLOAT 13), `YEDEK5` (TDBFLOAT 13), `YEDEK6` (char 1), `YEDEK7` (TDBBYTE 1), `YEDEK8` (TDBSMALLINT 2), `YEDEK9` (TDBINTEGER 4), `YEDEK10` (TDBDATETIME 8)
 
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLDEKOTRA_IND_1` | `INCKEYNO` | evet |  |
+| `TBLDEKOTRA_PK` | `SUBE_KODU`, `SERI_NO`, `DEKONT_NO`, `SIRA_NO` | evet |  |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLDEKOTRA_FK` | `SUBE_KODU` |
+| `TBLDEKOTRA_FK1` | `SUBE_KODU`, `SERI_NO` |
+| `TBLDEKOTRA_FKEYPROJE` | `PROJE_KODU` |
+
+**Varsayılan değerler:** `CMISLENECEK` = 'H', `DOVTUT` = 0, `EXEXPENSETYPE` = 0, `KDV_ORAN` = 0, `KDVDOVIZ` = 0, `MIKTAR` = 0, `SUBEGIRILECEK` = 'H', `TUTAR` = 0, `VALORGUN` = 0, `YEDEK3` = 0, `YEDEK4` = 0, `YEDEK5` = 0, `YEDEK7` = 0, `YEDEK8` = 0, `YEDEK9` = 0
+
 
 ## TBLDEKPRM
 
@@ -184,6 +256,18 @@ Genel dekontta stopaj bilgileri
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLDEKPRM_PKEY` | `ISLETME_KODU` | evet |  |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLDEKPRM_FKEY` | `ISLETME_KODU` |
+
 
 ## TBLDEKSERI
 
@@ -199,6 +283,12 @@ Dekont serileri
 | `ACIKLAMA` | varchar | 35 | evet |  | Açıklama |
 
 Yedek alanlar: `YEDEK1` (varchar 8), `YEDEK2` (varchar 8), `YEDEK3` (TDBSMALLINT 2)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLDEKSERI_PKEY` | `SERI_NO` | evet |  |
 
 
 ## TBLDEKOMAS
@@ -219,6 +309,23 @@ Dekont başlıkları *
 | `DEGISTI` | TDBBYTE | 1 | evet |  | Değiştirildi mi |
 
 Yedek alanlar: `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBSMALLINT 2), `I_YEDEK2` (TDBSMALLINT 2), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8)
+
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLDEKOMAS_IND_1` | `SUBE_KODU`, `SERI_NO`, `DEKONT_NO` | evet | nonclustered |
+| `TBLDEKOMAS_PK` | `INCKEYNO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLDEKOMAS_FK` | `SUBE_KODU` |
+
+**Varsayılan değerler:** `DEGISTI` = 0, `MUH` = 0
 
 
 ## TBLDEKOTRAEK
@@ -251,4 +358,20 @@ Dekont satırlarının ek bilgileri *
 | `VERGI_DAIRESI` | varchar | 50 | evet |  | Vergi dairesi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
+
+**Otomatik artan:** `INCKEY_NO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLDEKOTRAEK_IND1` | `SUBE_KODU`, `DEKSERI_NO`, `DEKDEKONT_NO`, `DEKSIRA_NO` | evet | nonclustered |
+| `TBLDEKOTRAEK_PKEY` | `INCKEY_NO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLDEKOTRAEK_FKEY1` | `SUBE_KODU`, `DEKSERI_NO`, `DEKDEKONT_NO`, `DEKSIRA_NO` |
+| `TBLDEKOTRAEK_FKEY2` | `SUBE_KODU` |
 

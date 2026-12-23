@@ -62,6 +62,23 @@ Müstahsil makbuzları
 
 Yedek alanlar: `S_YEDEK1` (varchar 8), `S_YEDEK2` (varchar 8), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `F_YEDEK5` (TDBFLOAT 13), `C_YEDEK6` (char 1), `B_YEDEK7` (TDBBYTE 1), `I_YEDEK8` (TDBSMALLINT 2), `L_YEDEK9` (TDBINTEGER 4), `D_YEDEK10` (TDBDATETIME 8)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLMUSTAHSI_IND_2` | `TARIH` | hayır | nonclustered |
+| `TBLMUSTAHSI_IND_3` | `SUBE_KODU` | hayır | nonclustered |
+| `TBLMUSTAHSIPKEY` | `FATIRS_NO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLMUSTAHSI_FKEY` | `SUBE_KODU` |
+| `TBLMUSTAHSI_FKEYPROJE` | `PROJE_KODU` |
+
+**Varsayılan değerler:** `AVANS` = 0, `B_YEDEK7` = 0, `BAGKURNO` = 0, `BORSA` = 0, `BRUTTUTAR` = 0, `F_YEDEK3` = 0, `F_YEDEK4` = 0, `F_YEDEK5` = 0, `L_YEDEK9` = 0, `MIKTAR` = 0, `ODEMEGUNU` = 0, `STOPAJ` = 0, `URUN_FIATI` = 0, `MERA` = 0, `CEK_TUTAR` = 0, `FON` = 0
+
 
 ## TBLMUSTNO
 
@@ -74,6 +91,20 @@ Müstahsil makbuzu numaraları
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `SERI` | char | 1 | evet |  | Seri |
 | `NUMARA` | TDBBELGENO | 15 | evet |  | Belge numarası |
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLMUSTNO_IND_1` | `SUBE_KODU`, `SERI` | evet | nonclustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLMUSTNO_FKEY` | `SUBE_KODU` |
+
+**Varsayılan değerler:** `NUMARA` = 0
 
 
 ## TBLMUSTPRM
@@ -110,6 +141,20 @@ Müstahsil parametreleri
 
 Yedek alanlar: `YEDEK1` (TDBBYTE 1), `YEDEK2` (TDBSMALLINT 2), `YEDEK3` (TDBINTEGER 4), `YEDEK4` (TDBFLOAT 13), `YEDEK5` (TDBMUHKOD 35), `YEDEK6` (char 1), `YEDEK7` (char 1), `YEDEK8` (TDBDATETIME 8)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLMUSTPRM_PKEYTBLMUSTPRM_FKEY` | `SUBE_KODU` |  | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLMUSTPRM_FKEY` | `SUBE_KODU` |
+
+**Varsayılan değerler:** `BAGKUR_ORANI` = 0, `BAGKUR_OND` = 1, `BORSA` = 0, `STOPAJ` = 0, `YEDEK1` = 0, `YEDEK2` = 0, `YEDEK3` = 0, `YEDEK4` = 0, `FON` = 0, `MERA` = 0
+
 
 ## TBLTEMPBAG
 
@@ -130,6 +175,18 @@ Müstahsil makbuzu geçici cari verileri
 
 Yedek alanlar: `YEDEK1` (varchar 50), `YEDEK2` (varchar 50)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLTEMPBAG_PKEY` | `SUBE_KODU` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLTEMPBAG_FKEY` | `SUBE_KODU` |
+
 
 ## TBLMUSTAHSIEK
 
@@ -148,4 +205,16 @@ Müstahsil makbuzu ek bilgileri *
 | `KESINTI_TUTAR` | TDBFLOAT | 13 | evet |  | Kesinti tutarı † |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `D_YEDEK3` (TDBDATETIME 8), `D_YEDEK4` (TDBDATETIME 8)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLMUSTAHSIEK_PKEY` | `INCKEYNO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLMUSTAHSIEK_PKEY` | `INCKEYNO` |
 

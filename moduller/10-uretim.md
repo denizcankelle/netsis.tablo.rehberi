@@ -69,6 +69,22 @@
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `D_YEDEK7` (TDBDATETIME 8), `D_YEDEK8` (TDBDATETIME 8), `V_YEDEK10` (varchar 50), `V_YEDEK11` (varchar 50)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLURTYENIALAN_IND1` | `ISLETME_KODU`, `ALANADI` | evet | nonclustered |
+| `TBLURTYENIALAN_IND2` | `ISLETME_KODU`, `BASLIK` | hayır | nonclustered |
+| `TBLURTYENIALAN_IND3` | `ISLETME_KODU`, `COMPONENTTIP` | hayır | nonclustered |
+| `TBLURTYENIALAN_IND4` | `ISLETME_KODU`, `ALANTIPI` | hayır | nonclustered |
+| `TBLURTYENIALAN_PKEY` | `ALANADI` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLURTYENIALAN_FKEY1` | `ISLETME_KODU` |
+
 
 ## TBLURTYENIALANTABLO
 
@@ -94,6 +110,22 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `D_YEDEK7` (TDBDATETIME 8), `D_YEDEK8` (TDBDATETIME 8), `V_YEDEK10` (varchar 50), `V_YEDEK11` (varchar 50)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLURTYENIALANTABLO_IND1` | `TABLOADI`, `GOSTERSIRASI` | evet | nonclustered |
+| `TBLURTYENIALANTABLO_IND2` | `TABLOADI`, `GOSTERSIRASI`, `AKTIF` | hayır | nonclustered |
+| `TBLURTYENIALANTABLO_PKEY` | `TABLOADI`, `ALANADI` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLURTYENIALANTABLO_FKEY1` | `ALANADI` |
+
+**Varsayılan değerler:** `AKTIF` = 'H', `VTDEGISTI` = 'H', `ZORUNLU` = 'H'
+
 
 ## TBLURTYENIALANDEGER
 
@@ -115,6 +147,19 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `D_YEDEK7` (TDBDATETIME 8), `D_YEDEK8` (TDBDATETIME 8), `V_YEDEK10` (varchar 50), `V_YEDEK11` (varchar 50)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLURTKULALANDEGER_PKEY` | `ALANADI`, `GOSTERSIRASI` | evet | clustered |
+| `TBLURTYENIALANDEGER_IND1` | `ALANADI`, `DEGER` | hayır | nonclustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLURTKULALANDEGER_FKEY1` | `ALANADI` |
+
 
 ## TBLURMSUBEDEPO
 
@@ -135,6 +180,20 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `YEDEK4` (TDBINTEGER 4), `YEDEK5` (TDBFLOAT 13), `YEDEK6` (TDBFLOAT 13), `YEDEK7` (TDBDATETIME 8), `YEDEK8` (TDBDATETIME 8), `YEDEK9` (varchar 50), `YEDEK10` (varchar 50)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLURMSUBEDEPO_PK` | `ISLETME_KODU`, `SUBEDEPO`, `SDKOD` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLURMSUBEDEPO_FKEY` | `ISLETME_KODU` |
+
+**Varsayılan değerler:** `SDKOD` = 0, `SUBEDEPO` = 0
 
 
 ## TBLSIP12TMP
@@ -162,6 +221,21 @@ Bütçe planlama girişleri
 | `MIKTAR_11` | TDBFLOAT | 13 | evet |  | 11. ay miktarı |
 | `MIKTAR_12` | TDBFLOAT | 13 | evet |  | 12. ay miktarı |
 | `YAPKOD` | varchar | 15 | evet |  | Esnek yapılandırma kodu |
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLSIP12TMP_IDX_YAPKOD1` | `YAPKOD`, `STOK_KODU` | hayır | nonclustered |
+| `TBLSIP12TMPPKEYIDX` | `SUBE_KODU`, `STOK_KODU`, `YAPKOD` | evet | nonclustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLSIP12TMP_FKEY1` | `SUBE_KODU` |
+
+**Varsayılan değerler:** `MIKTAR_1` = 0, `MIKTAR_2` = 0, `MIKTAR_3` = 0, `MIKTAR_4` = 0, `MIKTAR_5` = 0, `MIKTAR_6` = 0, `MIKTAR_7` = 0, `MIKTAR_8` = 0, `MIKTAR_9` = 0, `MIKTAR_10` = 0, `MIKTAR_11` = 0, `MIKTAR_12` = 0
 
 
 ## TBLSTOKURM
@@ -267,6 +341,21 @@ Yedek alanlar: `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1
 
 Yedek alanlar: `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 35), `S_YEDEK2` (varchar 35), `S_YEDEK3` (varchar 8), `S_YEDEK4` (varchar 8), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `I_YEDEK1` (TDBSMALLINT 2), `I_YEDEK2` (TDBSMALLINT 2), `B_YEDEK1` (TDBBYTE 1), `B_YEDEK2` (TDBBYTE 1), `C_YEDEK1` (char 1), `C_YEDEK2` (char 1)
 
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLSTOKURS_IDX_YAPKOD1` | `YAPKOD`, `URETSON_MAMUL` | hayır | nonclustered |
+| `TBLSTOKURS_IND_1` | `INCKEYNO` | evet | nonclustered |
+| `TBLSTOKURS_IND_2` | `URETSON_FISNO`, `URETSON_MAMUL` | hayır | nonclustered |
+| `TBLSTOKURS_IND_3` | `SUBE_KODU`, `INCKEYNO` | hayır | nonclustered |
+| `TBLSTOKURS_IND_4` | `SUBE_KODU`, `URETSON_FISNO` | hayır | nonclustered |
+| `TBLSTOKURSPKEY` | `INCKEYNO` |  | clustered |
+
+**Varsayılan değerler:** `ONCELIK` = 0, `URETSON_DEPO` = 0, `URETSON_MIKTAR` = 0, `URETSON_MALY1` = 0, `URETSON_MALY2` = 0
+
 
 ## TBLSTOKURSNO
 
@@ -281,6 +370,19 @@ Yedek alanlar: `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | Şube kodu |
 | `SERI` | char | 1 | evet |  | Seri |
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLSTOKURSNO_IND_1` | `SERI` | evet | nonclustered |
+| `TBLSTOKURSNO_PKEY` | `SUBE_KODU` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLSTOKURSNO_FKEY` | `SUBE_KODU` |
+
 
 ## TBLSTOKURSEK
 
@@ -292,6 +394,18 @@ Yedek alanlar: `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1
 |---|---|---|---|---|---|
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
 | `SERI` | char | 1 | evet |  | Seri |
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLSTOKURSEK_PKEY` | `INCKEYNOEK` ‡ | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLSTOKURSEK_FKEY1` | `INCKEYNO` ‡ |
 
 
 ## TBLSETNOTAR
@@ -311,6 +425,21 @@ Planlanan bileşen değişikliği başlıkları
 | `GERCEKLESEN_TARIH` | TDBDATETIME | 8 | evet |  | Gerçekleşen tarih † |
 | `ACIKLAMA` | TDBMEMO | 16 | evet |  | Açıklama |
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `PK__TBLSETNOTAR__10CB707D` | `REVNO` | evet | clustered |
+| `TBLSETNOTAR_IND_1` | `ISLETME_KODU` | hayır | nonclustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLSETNOTAR_FKEY` | `ISLETME_KODU` |
+
+**Varsayılan değerler:** `KAYIT_TARIHI` = getdate()
+
 
 ## TBLREVYANSNO
 
@@ -329,6 +458,22 @@ Reçete değişikliği yansıtma kayıtları
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 
 Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `YEDEK4` (TDBINTEGER 4), `YEDEK5` (TDBFLOAT 13), `YEDEK6` (TDBFLOAT 13), `YEDEK7` (TDBDATETIME 8), `YEDEK8` (TDBDATETIME 8), `YEDEK9` (varchar 50), `YEDEK10` (varchar 50)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLREVYANSNO_IND_1` | `REVNO` | evet | nonclustered |
+| `TBLREVYANSNO_IND_2` | `REVNO`, `KULAMAC` | evet | nonclustered |
+| `TBLREVYANSNO_PKEY` | `YANSITMANO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLREVYANSNO_FKEY1` | `REVNO` |
+
+**Varsayılan değerler:** `KAYITTARIHI` = getdate(), `KULAMAC` = 'R'
 
 
 ## TBLSTOKURMALT
@@ -372,6 +517,26 @@ Alternatif malzemeler
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `I_YEDEK5` (TDBINTEGER 4), `I_YEDEK6` (TDBINTEGER 4), `F_YEDEK7` (TDBFLOAT 13), `F_YEDEK8` (TDBFLOAT 13), `F_YEDEK9` (TDBFLOAT 13), `F_YEDEK10` (TDBFLOAT 13), `D_YEDEK11` (TDBDATETIME 8), `D_YEDEK12` (TDBDATETIME 8), `D_YEDEK13` (TDBDATETIME 8), `D_YEDEK14` (TDBDATETIME 8), `V_YEDEK15` (varchar 20), `V_YEDEK16` (varchar 20)
 
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLSTOKURMALT_IND_1` | `BILESENKODU`, `ALTKODU`, `MAMULKODU`, `ONCELIK` | evet | nonclustered |
+| `TBLSTOKURMALT_IND2` | `INCKEYNO` | evet | nonclustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLSTOKURMALT_FKEY1` | `ISTKODU` |
+| `TBLSTOKURMALT_FKEY2` | `YAPKOD` ‡ |
+| `TBLSTOKURMALT_FKEY3` | `YAPKOD` ‡ |
+| `TBLSTOKURMALT_FKEY4` | `YAPKOD` ‡ |
+
+**Varsayılan değerler:** `DIGERMAL` = 0, `FIREMIKTAR` = 0, `GECISSURE` = 0, `GECISMIK` = 0, `GENELMAL` = 0, `ISCILIKMAL` = 0, `MALIYET_KAT_SABIT` = 'S', `MIKTAR_KAT_SABIT` = 'S', `MIKTAR` = 0, `ONCELIK` = 0, `OPMIK` = 0, `OPR_BIL` = 'B', `PLANLAMA_ORANI` = 0, `SETUPSURE` = 0, `SURE_KAT_SABIT` = 'S', `URETSURE` = 0
+
 
 ## TBLTEMPHAIS
 
@@ -393,6 +558,19 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 | `MIKTAR` | TDBFLOAT | 13 | evet |  | Miktar |
 | `PROJE_KODU` | TDBPROJEKOD | 15 | evet | FK | Proje kodu |
 | `SARFEDILEN_MAMUL` | TDBSTOKKOD | 35 | evet |  | Sarf edilen mamul † |
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLTEMPHAIS_IND_1` | `STOK_KODU` | hayır | nonclustered |
+| `TBLTEMPHAIS_IND_2` | `SUBE_KODU` | hayır | nonclustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLTEMPHAIS_FKEYPROJE` | `PROJE_KODU` |
 
 
 ## TBLURMPAR
@@ -479,6 +657,20 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C_YEDEK4` (char 1), `C_YEDEK5` (char 1), `C_YEDEK6` (char 1), `C_YEDEK7` (char 1), `C_YEDEK8` (char 1), `C_YEDEK9` (char 1), `C_YEDEK10` (char 1)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLURMPAR_PKEY` | `ISLETME_KODU` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLURMPAR_FKEY` | `ISLETME_KODU` |
+
+**Varsayılan değerler:** `BARKODLUISLEM` = 'H', `DAT_ISEMRIBAKTAKIP` = 'H', `FAZLAURORAN` = 0, `HASS` = 0, `HASSTUT` = 0, `HATSUBE` = 0, `ISFAZLAURYAP` = 'E', `LDEPO_1` = 0, `LDEPO_2` = 0, `LDEPO_3` = 0, `LDEPO_4` = 0, `LDEPO_5` = 0, `LDEPO_6` = 0, `LDEPO_7` = 0, `LDEPO_8` = 0, `LDEPO_9` = 0, `LDEPO_10` = 0, `LDEPO_11` = 0, `LDEPO_12` = 0, `LDEPO_13` = 0, `LDEPO_14` = 0, `LDEPO_15` = 0, `MIKDEFALAN` = 'H', `MRPTALEPOLUS` = 'H', `SUBE_1` = 0, `SUBE_2` = 0, `SUBE_3` = 0, `SUBE_4` = 0, `SUBE_5` = 0, `SUBE_6` = 0, `SUBE_7` = 0, `SUBE_8` = 0, `SUBE_9` = 0, `SUBE_10` = 0, `SUBE_11` = 0, `SUBE_12` = 0, `SUBE_13` = 0, `SUBE_14` = 0, `SUBE_15` = 0, `URETDEPO` = 0, `USK_ISEMRIBAKTAKIP` = 'H'
+
 
 ## TBLISEMRI
 
@@ -534,6 +726,29 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C
 
 Yedek alanlar: `YEDEK1` (varchar 80), `YEDEK2` (varchar 80), `YEDEK3` (varchar 80), `YEDEK4` (varchar 10), `YEDEK5` (TDBFLOAT 13)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLISEMRI_IDX_YAPKOD1` | `YAPKOD`, `STOK_KODU` | hayır | nonclustered |
+| `TBLISEMRI_IND_1` | `TARIH`, `ISEMRINO` | hayır | nonclustered |
+| `TBLISEMRI_IND_2` | `STOK_KODU` | hayır | nonclustered |
+| `TBLISEMRI_IND_3` | `TESLIM_TARIHI`, `STOK_KODU` | hayır | nonclustered |
+| `TBLISEMRI_IND_4` | `STOK_KODU`, `YAPKOD`, `TEPETARIH`, `TEPEMAM`, `TEPEYAPKOD`, `TEPESIPNO`, `TEPESIPKONT` | hayır | nonclustered |
+| `TBLISEMRI_PKEY` | `ISEMRINO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLURMPAR_FKEY` | `STOK_KODU` |
+| `TBLISEMRI_FKEYPROJE` | `PROJE_KODU` |
+| `TBLISEMRI_FKEYTMAM` | `STOK_KODU` |
+| `TBLISEMRITYAPKOD` | `YAPKOD` |
+| `TBLISEMRIYAPKODFKEY` | `YAPKOD` |
+
+**Varsayılan değerler:** `MIKTAR` = 0, `ONCELIK` = 0, `SIPKONT` = 0, `TEPESIPKONT` = 0
+
 
 ## TBLISEMRIEK
 
@@ -546,6 +761,18 @@ Yedek alanlar: `YEDEK1` (varchar 80), `YEDEK2` (varchar 80), `YEDEK3` (varchar 8
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `ISEMRI` | TDBBELGENO | 15 | hayır | PK | İş emri † |
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLISEMRIEK_PKEY` | `ISEMRI` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLISEMRIEK_FKEY1` | `ISEMRINO` ‡ |
 
 
 ## TBLISEMRINO
@@ -560,6 +787,19 @@ Yedek alanlar: `YEDEK1` (varchar 80), `YEDEK2` (varchar 80), `YEDEK3` (varchar 8
 |---|---|---|---|---|---|
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | İşletme kodu |
 | `SERI` | char | 1 | evet |  | Seri |
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLISEMRINO_IND_1` | `SERI` | evet | nonclustered |
+| `TBLISEMRINO_PKEY` | `ISLETME_KODU` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLISEMRINO_FKEY` | `ISLETME_KODU` |
 
 
 ## TBLISEMRIREC
@@ -617,6 +857,34 @@ Yedek alanlar: `YEDEK1` (varchar 80), `YEDEK2` (varchar 80), `YEDEK3` (varchar 8
 
 Yedek alanlar: `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 25), `S_YEDEK2` (varchar 25), `S_YEDEK3` (varchar 8), `S_YEDEK4` (varchar 8), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `I_YEDEK1` (TDBSMALLINT 2), `I_YEDEK2` (TDBSMALLINT 2), `B_YEDEK1` (TDBBYTE 1), `B_YEDEK2` (TDBBYTE 1), `C_YEDEK1` (char 1), `C_YEDEK2` (char 1)
 
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLISEMRIREC_IDX_YAPKOD1` | `MAMYAPKOD`, `MAMUL_KODU` | hayır | nonclustered |
+| `TBLISEMRIREC_IDX_YAPKOD2` | `HAMYAPKOD`, `HAM_KODU` | hayır | nonclustered |
+| `TBLISEMRIREC_IND_1` | `ISEMRINO`, `GEC_FLAG`, `MAMUL_KODU`, `HAM_KODU`, `KAYIT_TARIHI`, `OPNO` | evet | nonclustered |
+| `TBLISEMRIREC_IND_2` | `ISEMRINO`, `GEC_FLAG`, `MAMUL_KODU`, `KAYIT_TARIHI`, `OPNO` | evet | nonclustered |
+| `TBLISEMRIREC_IND_5` | `HAM_KODU` | hayır | nonclustered |
+| `TBLISEMRIREC_PKEY` | `INCKEYNO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLISEMRIREC_FKEY1` | `STOK_KODU` ‡ |
+| `TBLISEMRIREC_FKEY3` | `ISTKODU` |
+| `TBLISEMRIREC_FKEYPROJE` | `PROJE_KODU` |
+| `TBLISEMRIREC_FKMAKINE` | `INCKEYNO` |
+| `TBLISEMRIRECFKEY` | `YAPKOD` ‡ |
+| `TBLISEMRIRECFKEY2` | `YAPKOD` ‡ |
+| `TBLISEMRIRECFKEY3` | `YAPKOD` ‡ |
+| `TBLISEMRIREC_FKEY` | `ISEMRINO` |
+
+**Varsayılan değerler:** `ALTERNATIF_POLITIKASI_DAT` = 'H', `ALTERNATIF_POLITIKASI_ACF` = 'H', `ALTERNATIF_POLITIKASI_USK` = 'H', `ALTERNATIF_POLITIKASI_MRP` = 'H', `DIGERMAL` = 0, `GEC_FLAG` = 0, `GEC_SON_MIKTAR` = 0, `GECISSURE` = 0, `GENELMAL` = 0, `ISCILIKMAL` = 0, `MIKTAR` = 0, `ONCELIK` = 0, `OPERASYON_UAK` = 'H', `OPMIK` = 0, `OPR_BIL` = 'B', `OVERLAPMIK` = 0, `PLANLAMA_ORANI` = 0, `SETUPSURE` = 0, `SON_OPERASYON` = 'H', `URETSURE` = 0
+
 
 ## TBLSIPTEMP
 
@@ -632,6 +900,23 @@ Anlık üretim planlama verileri
 | `RECETE_TARIHI` | TDBDATETIME | 8 | evet |  | Reçete tarihi † |
 | `SETNO` | varchar | 25 | evet |  | Revizyon numarası |
 | `YAPKOD` | varchar | 15 | evet | FK | Esnek yapılandırma kodu |
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLSIPTEMP_IDX_YAPKOD1` | `YAPKOD`, `STOK_KODU` | hayır | nonclustered |
+| `TBLSIPTEMP_IND_1` | `ISLETME_KODU`, `STOK_KODU`, `YAPKOD`, `SETNO` | evet | nonclustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLSIPTEMP_FKEY` | `STOK_KODU` |
+| `TBLSIPTEMP_FKEY1` | `ISLETME_KODU` |
+| `TBLSIPTEMPFKEY` | `YAPKOD` |
+
+**Varsayılan değerler:** `MIKTAR` = 0
 
 
 ## TBLESNSTOKURM
@@ -692,6 +977,32 @@ Süper reçete kayıtları
 
 Yedek alanlar: `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 25), `S_YEDEK2` (varchar 25), `S_YEDEK3` (varchar 8), `S_YEDEK4` (varchar 8), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `I_YEDEK1` (TDBSMALLINT 2), `I_YEDEK2` (TDBSMALLINT 2), `B_YEDEK1` (TDBBYTE 1), `B_YEDEK2` (TDBBYTE 1), `C_YEDEK1` (char 1), `C_YEDEK2` (char 1)
 
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLESNSTOKURM_IND_1` | `GEC_FLAG`, `MAMUL_KODU` | hayır | nonclustered |
+| `TBLESNSTOKURM_IND_2` | `GEC_FLAG`, `HAM_KODU` | hayır | nonclustered |
+| `TBLESNSTOKURM_IND_3` | `GEC_FLAG`, `MAMUL_KODU`, `MAMYAPKOD`, `GEC_SON_BILESEN`, `GECSONBILYAPKOD`, `KAYIT_TARIHI`, `OPNO` | evet | nonclustered |
+| `TBLESNSTOKURM_IND_4` | `GECERLILIK_TARIHI` | hayır | nonclustered |
+| `TBLESNSTOKURM_IND_5` | `GEC_FLAG`, `GEC_SON_BILESEN` | hayır | nonclustered |
+| `TBLESNSTOKURM_IND_6` | `MAMUL_KODU` | hayır | nonclustered |
+| `TBLESNSTOKURM_PKEY` | `INCKEYNO` | evet | nonclustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLESNSTOKURM_FKEY` | `STOK_KODU` ‡ |
+| `TBLESNSTOKURM_FKEY1` | `ISTKODU` |
+| `TBLESNSTOKURM_FKEY2` | `YAPKOD` ‡ |
+| `TBLESNSTOKURM_FKEY3` | `YAPKOD` ‡ |
+| `TBLESNSTOKURM_FKEY4` | `YAPKOD` ‡ |
+
+**Varsayılan değerler:** `ALTERNATIF_POLITIKASI_DAT` = 'H', `ALTERNATIF_POLITIKASI_ACF` = 'H', `ALTERNATIF_POLITIKASI_USK` = 'H', `ALTERNATIF_POLITIKASI_MRP` = 'H', `BASLANGIC_TARIHI` = getdate(), `DIGERMAL` = 0, `GEC_FLAG` = 0, `GEC_SON_MIKTAR` = 0, `GEC_SON_SETNO` = 0, `GEC_SON_DURUM` = 'E', `GECISSURE` = 0, `GENELMAL` = 0, `ISCILIKMAL` = 0, `MIKTAR` = -1, `MIKTARSABITLE` = 'H', `ONCELIK` = 0, `OPERASYON_UAK` = 'H', `OPMIK` = -1, `OPR_BIL` = 'B', `OVERLAPMIK` = 0, `PLANLAMA_ORANI` = 0, `SETNO` = 0, `SETUPSURE` = 0, `SON_OPERASYON` = 'H', `STOK_MALIYET` = 'S', `URETSURE` = 0
+
 
 ## TBLBILDEG
 
@@ -733,6 +1044,29 @@ Planlanan bileşen değişiklikleri
 | `ESKIBILYAPKOD` | varchar | 15 | evet | FK | Eski bileşenin yapılandırma kodu |
 | `YENIBILYAPKOD` | varchar | 15 | evet | FK | Yeni bileşenin yapılandırma kodu |
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLBILDEG_IDX_YAPKOD1` | `MAMYAPKOD`, `MAMUL_KODU` | hayır | nonclustered |
+| `TBLBILDEG_IND_4` | `ISLETME_KODU` | hayır | nonclustered |
+| `TBLBILDEG_IND1` | `REVNO`, `MAMUL_KODU`, `MAMYAPKOD`, `ESKIBIL`, `ESKIBILYAPKOD`, `OPNO` | evet | nonclustered |
+| `TBLBILDEG_IND2` | `MAMUL_KODU` | hayır | nonclustered |
+| `TBLBILDEG_IND3` | `ESKIBIL` | hayır | nonclustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLBILDEG_FKEY` | `REVNO` |
+| `TBLBILDEG_FKEY1` | `YENIISTKODU` |
+| `TBLBILDEG_FKEY2` | `ISLETME_KODU` |
+| `TBLBILDEGFKEY` | `MAMYAPKOD` |
+| `TBLBILDEGFKEY2` | `ESKIBILYAPKOD` |
+| `TBLBILDEGFKEY3` | `YENIBILYAPKOD` |
+
+**Varsayılan değerler:** `ISLENDI` = 'H', `OPR_BIL` = 'B', `YENIALTERNATIF_POLITIKASI_DAT` = 'H', `YENIALTERNATIF_POLITIKASI_ACF` = 'H', `YENIALTERNATIF_POLITIKASI_USK` = 'H', `YENIALTERNATIF_POLITIKASI_MRP` = 'H', `YENIDURUM` = 'E', `YENIDIGERMAL` = 0, `YENIGECISSURE` = 0, `YENIGENELMAL` = 0, `YENIISCILIKMAL` = 0, `YENIMIKTAR` = 0, `YENIMIKTARSABITLE` = 'H', `YENIONCELIK` = 0, `YENIOVERLAPMIK` = 0, `YENIOPMIK` = -1, `YENIPLANLAMA_ORANI` = 0, `YENISTOK_MALIYET` = 'S', `YENISETUPSURE` = 0, `YENIURETSURE` = 0
+
 
 ## TBLCONFIGACIKLAMALAR
 
@@ -757,6 +1091,26 @@ Planlanan bileşen değişiklikleri
 
 Yedek alanlar: `C_YEDEK1` (varchar 15), `C_YEDEK2` (varchar 35), `I_YEDEK1` (TDBFLOAT 13), `I_YEDEK2` (TDBDATETIME 8), `I_YEDEK3` (TDBDATETIME 8), `I_YEDEK4` (TDBDATETIME 8), `F_YEDEK1` (TDBDATETIME 8), `F_YEDEK2` (TDBBELGENO 15), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBDATETIME 8), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `D_YEDEK3` (TDBDATETIME 8), `D_YEDEK4` (varchar 5)
 
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLCONFIGACIKLAMALAR_IND_1` | `CONFIGMAS_ID` | hayır | nonclustered |
+| `TBLCONFIGACIKLAMALAR_IND_2` | `ISLETME_KODU`, `SUBE_KODU`, `CONFIGMAS_ID` | hayır | nonclustered |
+| `TBLCONFIGACIKLAMALAR_PKEY` | `INCKEYNO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLCONFIGACIKLAMALAR_FKEY1` | `CONFIGMAS_ID` |
+| `TBLCONFIGACIKLAMALAR_FKEY2` | `ISLETME_KODU` |
+| `TBLCONFIGACIKLAMALAR_FKEY3` | `SUBE_KODU` |
+
+**Varsayılan değerler:** `SYSTEM_MESSAGE` = 'E'
+
 
 ## TBLCONFIGALTERNATIFGRUP
 
@@ -780,6 +1134,25 @@ Konfigürasyon alternatif grupları *
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
+
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLCONFIGALTERNATIFGRUP_IND_1` | `GRUP_KODU` | hayır | nonclustered |
+| `TBLCONFIGALTERNATIFGRUP_IND_2` | `ISLETME_KODU`, `SUBE_KODU`, `GRUP_KODU` | hayır | nonclustered |
+| `TBLCONFIGALTERNATIFGRUP_PKEY` | `INCKEYNO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLCONFIGALTERNATIFGRUP_FKEY1` | `ISLETME_KODU` |
+| `TBLCONFIGALTERNATIFGRUP_FKEY2` | `SUBE_KODU` |
+
+**Varsayılan değerler:** `EKPARCA` = 'H'
 
 
 ## TBLCONFIGBAGLANTI
@@ -806,6 +1179,27 @@ Konfigürasyon bağlantıları *
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `D_YEDEK3` (TDBDATETIME 8), `D_YEDEK4` (TDBDATETIME 8)
 
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLCONFIGBAGLANTI_IND_1` | `STOKKODU`, `ALTGRUP_ID`, `OZELLIK_ID`, `DEGER_ID` | hayır | nonclustered |
+| `TBLCONFIGBAGLANTI_IND_2` | `ISLETME_KODU`, `SUBE_KODU`, `STOKKODU`, `ALTGRUP_ID`, `OZELLIK_ID`, `DEGER_ID` | hayır | nonclustered |
+| `TBLCONFIGBAGLANTI_PKEY` | `INCKEYNO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLCONFIGBAGLANTI_FKEY1` | `STOKKODU` |
+| `TBLCONFIGBAGLANTI_FKEY2` | `ALTGRUP_ID` |
+| `TBLCONFIGBAGLANTI_FKEY3` | `OZELLIK_ID` |
+| `TBLCONFIGBAGLANTI_FKEY4` | `DEGER_ID` |
+| `TBLCONFIGBAGLANTI_FKEY5` | `ISLETME_KODU` |
+| `TBLCONFIGBAGLANTI_FKEY6` | `SUBE_KODU` |
+
 
 ## TBLCONFIGBELGELER
 
@@ -830,6 +1224,27 @@ Konfigürasyona bağlı belgeler *
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C_YEDEK4` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLCONFIGBELGELER_IND_1` | `BELGE_ID`, `BELGE_TIPI`, `CONFIGMAS_ID` | hayır | nonclustered |
+| `TBLCONFIGBELGELER_IND_2` | `CONFIGMAS_ID`, `BELGE_ID`, `BELGE_TIPI` | hayır | nonclustered |
+| `TBLCONFIGBELGELER_IND_3` | `ISLETME_KODU`, `SUBE_KODU`, `BELGE_ID`, `BELGE_TIPI`, `CONFIGMAS_ID` | hayır | nonclustered |
+| `TBLCONFIGBELGELER_IND_4` | `ISLETME_KODU`, `SUBE_KODU`, `CONFIGMAS_ID`, `BELGE_ID`, `BELGE_TIPI` | hayır | nonclustered |
+| `TBLCONFIGBELGELER_IND1` | `BELGE_ID`, `BELGE_TIPI` | evet | nonclustered |
+| `TBLCONFIGBELGELER_PKEY` | `INCKEYNO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLCONFIGBELGELER_FKEY1` | `ISLETME_KODU` |
+| `TBLCONFIGBELGELER_FKEY2` | `SUBE_KODU` |
+| `TBLCONFIGBELGELER_FKEY3` | `CONFIGMAS_ID` |
+
 
 ## TBLCONFIGDEGER
 
@@ -853,6 +1268,26 @@ Konfigürasyon özellik değerleri *
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
+
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLCONFIGDEGER_IND_1` | `OZELLIK_ID`, `DEGER_KODU` | hayır | nonclustered |
+| `TBLCONFIGDEGER_IND_2` | `DEGER_KODU` | hayır | nonclustered |
+| `TBLCONFIGDEGER_IND_3` | `ISLETME_KODU`, `SUBE_KODU`, `OZELLIK_ID`, `DEGER_KODU` | hayır | nonclustered |
+| `TBLCONFIGDEGER_IND_4` | `ISLETME_KODU`, `SUBE_KODU`, `DEGER_KODU` | hayır | nonclustered |
+| `TBLCONFIGDEGER_PKEY` | `INCKEYNO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLCONFIGDEGER_FKEY1` | `OZELLIK_ID` |
+| `TBLCONFIGDEGER_FKEY2` | `ISLETME_KODU` |
+| `TBLCONFIGDEGER_FKEY3` | `SUBE_KODU` |
 
 
 ## TBLCONFIGKURALLAR
@@ -881,6 +1316,23 @@ Konfigürasyon kuralları *
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C_YEDEK4` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
+
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLCONFIGKURALLAR_PKEY` | `INCKEYNO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLCONFIGKURALLAR_FKEY1` | `ISLETME_KODU` |
+| `TBLCONFIGKURALLAR_FKEY2` | `SUBE_KODU` |
+
+**Varsayılan değerler:** `KURAL_DEGER` = 'H'
 
 
 ## TBLCONFIGMAS
@@ -918,6 +1370,27 @@ Konfigürasyon başlıkları *
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLCONFIGMAS_IND_1` | `TASLAK_KODU` | evet | nonclustered |
+| `TBLCONFIGMAS_IND_2` | `ISLETME_KODU`, `SUBE_KODU`, `TASLAK_KODU` | hayır | nonclustered |
+| `TBLCONFIGMAS_PKEY` | `INCKEYNO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLCONFIGMAS_FKEY1` | `ISLETME_KODU` |
+| `TBLCONFIGMAS_FKEY2` | `SUBE_KODU` |
+| `TBLCONFIGMAS_FKEY3` | `BAZ_MAMUL_KODU` |
+| `TBLCONFIGMAS_FKEY4` | `URUN_GRUBU_ID` |
+
+**Varsayılan değerler:** `HAVE_INS_DEL_NODES` = 'H'
+
 
 ## TBLCONFIGOZELLIK
 
@@ -940,6 +1413,23 @@ Konfigürasyon özellikleri *
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
+
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLCONFIGOZELLIK_IND_1` | `OZELLIK_KODU` | hayır | nonclustered |
+| `TBLCONFIGOZELLIK_IND_2` | `ISLETME_KODU`, `SUBE_KODU`, `OZELLIK_KODU` | hayır | nonclustered |
+| `TBLCONFIGOZELLIK_PKEY` | `INCKEYNO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLCONFIGOZELLIK_FKEY1` | `ISLETME_KODU` |
+| `TBLCONFIGOZELLIK_FKEY2` | `SUBE_KODU` |
 
 
 ## TBLCONFIGPARAMS
@@ -966,6 +1456,23 @@ Konfigürasyon parametreleri *
 | `SIPARIS_KONFIG` | char | 1 | evet |  | Sipariş yapılandırılsın † |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C_YEDEK4` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
+
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLCONFIGPARAMS_PKEY` | `INCKEYNO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLCONFIGPARAMS_FKEY1` | `ISLETME_KODU` |
+| `TBLCONFIGPARAMS_FKEY2` | `SUBE_KODU` |
+
+**Varsayılan değerler:** `ON_ONAY_SISTEMI` = 'H', `SIPARIS_KONFIG` = 'H', `TEKLIF_GUNCELLE` = 'H', `TEKLIF_KONFIG` = 'H'
 
 
 ## TBLCONFIGTRA
@@ -1030,6 +1537,29 @@ Konfigürasyon satırları *
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `D_YEDEK3` (TDBDATETIME 8), `D_YEDEK4` (TDBDATETIME 8), `URM_F_YEDEK1` (TDBFLOAT 13), `URM_F_YEDEK2` (TDBFLOAT 13), `URM_C_YEDEK2` (char 1), `URM_C_YEDEK1` (char 1)
 
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLCONFIGTRA_IND_1` | `CONFIGMAS_ID` | hayır | nonclustered |
+| `TBLCONFIGTRA_IND_2` | `ISLETME_KODU`, `SUBE_KODU`, `CONFIGMAS_ID` | hayır | nonclustered |
+| `TBLCONFIGTRA_PKEY` | `INCKEYNO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLCONFIGTRA_FKEY1` | `CONFIGMAS_ID` |
+| `TBLCONFIGTRA_FKEY2` | `MAMUL_KODU` |
+| `TBLCONFIGTRA_FKEY3` | `ISLETME_KODU` |
+| `TBLCONFIGTRA_FKEY4` | `SUBE_KODU` |
+| `TBLCONFIGTRA_FKEY5` | `ALTERNATIFGRUP_ID` |
+| `TBLCONFIGTRA_FKEY7` | `URUN_GRUBU_ID` |
+
+**Varsayılan değerler:** `DEGISEBILIR` = 'E', `HAVE_INS_DEL_NODES` = 'H', `IS_NEW_NODE` = 'H'
+
 
 ## TBLCONFIGURUNGRUP
 
@@ -1052,6 +1582,21 @@ Konfigürasyon ürün grupları *
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLCONFIGURUNGRUP_IND_1` | `GRUP_KODU` | hayır | nonclustered |
+| `TBLCONFIGURUNGRUP_IND_2` | `ISLETME_KODU`, `SUBE_KODU`, `GRUP_KODU` | hayır | nonclustered |
+| `TBLCONFIGURUNGRUP_PKEY` | `INCKEYNO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLCONFIGURUNGRUP_FKEY1` | `ISLETME_KODU` |
+| `TBLCONFIGURUNGRUP_FKEY2` | `SUBE_KODU` |
 
 
 ## TBLISEMRIREZERVESTOK
@@ -1080,6 +1625,23 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK2` (TDBINTEGER 4), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `D_YEDEK3` (TDBDATETIME 8), `D_YEDEK4` (TDBDATETIME 8)
 
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLISEMRIREZERVESTOK_IND_1` | `ISEMRINO`, `STOK_KODU`, `YAPKOD`, `GIR_DEPO` | hayır | nonclustered |
+| `TBLISEMRIREZERVESTOK_IND_2` | `GIR_DEPO`, `ISEMRINO` | hayır | nonclustered |
+| `TBLISEMRIREZERVESTOK_IND_3` | `STOK_KODU`, `YAPKOD` | hayır | nonclustered |
+| `TBLISEMRIREZERVESTOK_PKEY` | `INCKEYNO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLISEMRIREZERVESTOK_FKEY_1` | `ISEMRINO` |
+
 
 ## TBLCONFIGURUNGRUPBAGLANTI
 
@@ -1104,6 +1666,27 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK2` (TDBINTEGER 
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `D_YEDEK3` (TDBDATETIME 8), `D_YEDEK4` (TDBDATETIME 8)
 
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLCONFIGURUNGRUPBAGLANTI_IND_1` | `ALTERNATIFGRUBU_ID`, `URUNGRUBU_ID`, `EKPARCA` | hayır | nonclustered |
+| `TBLCONFIGURUNGRUPBAGLANTI_IND_2` | `ISLETME_KODU`, `SUBE_KODU`, `ALTERNATIFGRUBU_ID`, `URUNGRUBU_ID`, `EKPARCA` | hayır | nonclustered |
+| `TBLCONFIGURUNGRUPBAGLANTI_PKEY` | `INCKEYNO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLCONFIGURUNGRUPBAGLANTI_FKEY1` | `ISLETME_KODU` |
+| `TBLCONFIGURUNGRUPBAGLANTI_FKEY2` | `SUBE_KODU` |
+| `TBLCONFIGURUNGRUPBAGLANTI_FKEY3` | `URUNGRUBU_ID` |
+| `TBLCONFIGURUNGRUPBAGLANTI_FKEY4` | `ALTERNATIFGRUBU_ID` |
+
+**Varsayılan değerler:** `EKPARCA` = 'H'
+
 
 ## TBLCONFIGURUNGRUPMAMULBAGLANTI
 
@@ -1126,6 +1709,27 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
+
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLCONFIGURUNGRUPMAMULBAGLANTI_IND_1` | `STOKKODU`, `URUNGRUBU_ID` | hayır | nonclustered |
+| `TBLCONFIGURUNGRUPMAMULBAGLANTI_IND_2` | `URUNGRUBU_ID`, `STOKKODU` | hayır | nonclustered |
+| `TBLCONFIGURUNGRUPMAMULBAGLANTI_IND_3` | `ISLETME_KODU`, `SUBE_KODU`, `STOKKODU`, `URUNGRUBU_ID` | hayır | nonclustered |
+| `TBLCONFIGURUNGRUPMAMULBAGLANTI_IND_4` | `ISLETME_KODU`, `SUBE_KODU`, `URUNGRUBU_ID`, `STOKKODU` | hayır | nonclustered |
+| `TBLCONFIGURUNGRUPMAMULBAGLANTI_PKEY` | `INCKEYNO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLCONFIGURUNGRUPMAMULBAGLANTI_FKEY1` | `ISLETME_KODU` |
+| `TBLCONFIGURUNGRUPMAMULBAGLANTI_FKEY2` | `SUBE_KODU` |
+| `TBLCONFIGURUNGRUPMAMULBAGLANTI_FKEY3` | `URUNGRUBU_ID` |
+| `TBLCONFIGURUNGRUPMAMULBAGLANTI_FKEY4` | `STOKKODU` |
 
 
 ## TBLCONFIGYENIOZELLIKDEGERLER
@@ -1152,6 +1756,27 @@ Sonradan eklenen özellik değerleri *
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C_YEDEK4` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
+
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLCONFIGYENIOZELLIKDEGERLER_IND_1` | `CONFIGTRA_ID` | hayır | nonclustered |
+| `TBLCONFIGYENIOZELLIKDEGERLER_IND_2` | `ISLETME_KODU`, `SUBE_KODU`, `CONFIGTRA_ID` | hayır | nonclustered |
+| `TBLCONFIGYENIOZELLIKDEGERLER_PKEY` | `INCKEYNO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLCONFIGYENIOZELLIKDEGERLER_FKEY1` | `ISLETME_KODU` |
+| `TBLCONFIGYENIOZELLIKDEGERLER_FKEY2` | `SUBE_KODU` |
+| `TBLCONFIGYENIOZELLIKDEGERLER_FKEY3` | `CONFIGTRA_ID` |
+| `TBLCONFIGYENIOZELLIKDEGERLER_FKEY4` | `OZELLIK_ID` |
+
+**Varsayılan değerler:** `YENI_INSERT_NODE` = 'H'
 
 
 ## TBLALTREC

@@ -24,6 +24,18 @@ Kasa fiş numaraları
 | `TIP` | char | 1 | hayır | PK | Tip |
 | `FISNO` | TDBBELGENO | 15 | evet |  | Fiş / belge numarası |
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLKASANUM_PKEY` | `KSMAS_KOD`, `IO`, `TIP` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLKASANUM_FKEY` | `KSMAS_KOD` |
+
 
 ## TBLKASA
 
@@ -71,9 +83,33 @@ Kasa hareketleri
 | `TAKSIT` | TDBSMALLINT | 2 | evet |  | Taksit bilgisi |
 | `GECERLI` | char | 1 | evet |  | Geçerlilik bilgisi |
 | `BFORMCARIKODU` | TDBCARIKOD | 15 | evet |  | B formu cari kodu |
-| `REFKOD` | TDBREFKOD | 15 | evet |  | Belgede referans kodu sorulsun |
+| `REFKOD` | TDBREFKOD | 15 | evet |  | Referans kodu |
 
 Yedek alanlar: `YEDEK1` (varchar 8), `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`, `YEDEK7`, `YEDEK8` (TDBSMALLINT 2), `YEDEK9` (TDBINTEGER 4), `YEDEK10` (TDBDATETIME 8)
+
+**Otomatik artan:** `SIRA`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `KASAPKEY` | `SIRA` | evet | clustered |
+| `TBLKASA_IND_ONUM` | `ONAYNUM` | hayır | nonclustered |
+| `TBLKASA_IND_OTIP` | `ONAYTIPI` | hayır | nonclustered |
+| `TBLKASATRA_IND_1` | `KSMAS_KOD`, `TARIH`, `IO`, `SIRA` | evet | nonclustered |
+| `TBLKASATRA_IND_2` | `SIRA` | evet | nonclustered |
+| `TBLKASATRA_IND_3` | `SUBE_KODU`, `KSMAS_KOD`, `TARIH`, `TIP`, `IO` | hayır | nonclustered |
+| `TBLKASATRA_IND_4` | `SUBE_KODU`, `TIP`, `SIRA` | hayır | nonclustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLKASA_FKEY` | `KSMAS_KOD` |
+| `TBLKASA_FKEY1` | `SUBE_KODU` |
+| `TBLKASA_FKEYPROJE` | `PROJE_KODU` |
+
+**Varsayılan değerler:** `DOVIZTUT` = 0, `KUR` = 0, `ONAYNUM` = 0, `ONAYTIPI` = 'A', `TUTAR` = 0
 
 
 ## TBLKASAMAS
@@ -107,6 +143,22 @@ Kasa kartları
 
 Yedek alanlar: `YEDEK` (varchar 35)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLKASAMAS_IND_1` | `KSMAS_KOD`, `KSSONDEV_D` | evet | nonclustered |
+| `TBLKASAMAS_IND_2` | `SUBE_KODU`, `KSMAS_KOD`, `KSSONDEV_D` | evet | nonclustered |
+| `TBLKASAMAS_PKEY` | `KSMAS_KOD` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLKASAMAS_FKEY` | `SUBE_KODU` |
+
+**Varsayılan değerler:** `CEVRIMTIPI` = 0, `DOVIZTIPI` = 0, `KSSONDEV_T` = 0, `KSSONDEV_DOVIZ` = 0
+
 
 ## TBLKASAEK
 
@@ -139,4 +191,19 @@ Kasa hareketi ek bilgileri *
 | `VERGI_DAIRESI` | varchar | 50 | evet |  | Vergi dairesi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
+
+**Otomatik artan:** `INCKEY_NO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLKASAEK_IND_1` | `KSMAS_KOD`, `KASATARIH`, `KASAIO`, `KASASIRA` | evet | nonclustered |
+| `TBLKASAEK_PKEY` | `INCKEY_NO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLKASAEK_FKEY` | `SUBE_KODU` |
 

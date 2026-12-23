@@ -31,6 +31,21 @@
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `D_YEDEK7` (TDBDATETIME 8), `D_YEDEK8` (TDBDATETIME 8), `V_YEDEK10` (varchar 50), `V_YEDEK11` (varchar 50)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLUAKAKTIVITESABIT_IND_1` | `ISLETME_KODU` | hayır | nonclustered |
+| `TBLUAKAKTIVITESABITPKEY` | `AKTIVITEKODU` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLUAKAKTIVITESABIT_FKEY` | `ISLETME_KODU` |
+
+**Varsayılan değerler:** `AKTIF` = 'E', `AKTIVITETIPI` = 0
+
 
 ## TBLUAKARIZASABIT
 
@@ -53,6 +68,21 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 | `SUREDAHIL` | char | 1 | evet |  | Süreye dahil mi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `D_YEDEK7` (TDBDATETIME 8), `D_YEDEK8` (TDBDATETIME 8), `V_YEDEK10` (varchar 50), `V_YEDEK11` (varchar 50)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLUAKARIZASABIT_IND_1` | `ISLETME_KODU` | hayır | nonclustered |
+| `TBLUAKARIZASABIT_PKEY` | `ARIZAKODU` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLUAKARIZASABIT_FKEY` | `ISLETME_KODU` |
+
+**Varsayılan değerler:** `AKTIF` = 'E', `SUREDAHIL` = 'E'
 
 
 ## TBLUAKPARAM
@@ -78,6 +108,18 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 
 Yedek alanlar: `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `D_YEDEK5` (TDBDATETIME 8), `D_YEDEK6` (TDBDATETIME 8), `V_YEDEK7` (varchar 50), `V_YEDEK8` (varchar 50)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLUAKARIZASABIT_IND_1` | `ISLETME_KODU` | hayır | nonclustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLUAKARIZASABIT_FKEY` | `ISLETME_KODU` |
+
 
 ## TBLUAKMAS
 
@@ -102,7 +144,7 @@ Yedek alanlar: `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK3` 
 | `BASLANGICTARIH` | TDBDATETIME | 8 | hayır |  | Başlangıç tarihi † |
 | `BASLANGICVARDIYA` | TDBBYTE | 1 | evet |  | Başlangıç vardiya † |
 | `SURE` | TDBFLOAT | 13 | hayır |  | Süre † |
-| `SURETIPI` | TDBBYTE | 1 | evet |  | Süre tipi (0 vadeli, 1 vadesiz) |
+| `SURETIPI` | TDBBYTE | 1 | evet |  | Süre tipi |
 | `BITISTARIHSAAT` | TDBDATETIME | 8 | evet |  | Bitiş tarih saati † |
 | `AKTIVITEKODU` | varchar | 8 | evet | FK | Aktivite kodu † |
 | `ARIZAKODU` | varchar | 8 | evet | FK | Arıza kodu † |
@@ -125,4 +167,28 @@ Yedek alanlar: `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK3` 
 | `STOKURS_INCKEYNO` | varchar | 8 | evet |  | Üretim sonu kayıt numarası † |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `D_YEDEK7` (TDBDATETIME 8), `D_YEDEK8` (TDBDATETIME 8), `V_YEDEK10` (varchar 50), `V_YEDEK11` (varchar 50)
+
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLUAKMAS_IND_1` | `SUBE_KODU`, `ISEMRINO`, `CONFSIRANO` | hayır | nonclustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLUAKMAS_FKEYPROJE` | `PROJE_KODU` ‡ |
+| `TBLUAKMASFKEY1` | `STOK_KODU` ‡ |
+| `TBLUAKMASFKEY2` | `ISTKODU` ‡ |
+| `TBLUAKMASFKEY3` | `INCKEYNO` |
+| `TBLUAKMASFKEY4` | `INCKEYNO` |
+| `TBLUAKMASFKEY5` | `ARIZAKODU` |
+| `TBLUAKMASFKEY6` | `AKTIVITEKODU` |
+| `TBLUAKMASFKEY7` | `SUBE_KODU` |
+| `TBLUAKMASFKEY8` | `ISEMRINO` |
+
+**Varsayılan değerler:** `BASLANGICVARDIYA` = 0, `FIREMIKTAR` = 0, `ISLENDI` = 'H', `SIMULTANEOPR` = -1, `SURE` = 0, `SURETIPI` = 0, `URETILENMIKTAR` = 0, `USKDEPOKODU` = 0
 

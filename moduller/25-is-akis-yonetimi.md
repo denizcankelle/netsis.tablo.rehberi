@@ -34,6 +34,21 @@
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 4), `L_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLWORKPATHPKEY` | `SUBE_KODU`, `PATHKODU` | evet | clustered |
+| `TBLWORKPATH_IND_1` | `SUBE_KODU`, `PATHKODU`, `MODULNO`, `PROGRAMNO`, `PATHTIPI` | evet | nonclustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLWORKPATHFKEY1` | `SUBE_KODU` |
+
+**Varsayılan değerler:** `PATHTIPI` = 'H'
+
 
 ## TBLWORKPATHTRA
 
@@ -58,6 +73,22 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 4), `L_YEDEK2` (TDBINTEGER 4), `L_YEDEK3` (TDBINTEGER 4), `L_YEDEK4` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `D_YEDEK3` (TDBDATETIME 8), `D_YEDEK4` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLWORKPATHTRA_IND_1` | `SUBE_KODU`, `PATHKODU`, `SIRA` | hayır | nonclustered |
+| `TBLWORKPATHTRAPKEY` | `SUBE_KODU`, `PATHKODU`, `KULLANICINO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLWORKPATHTRAFKEY1` | `SUBE_KODU`, `PATHKODU` |
+| `TBLWORKPATHTRAFKEY2` | `SUBE_KODU`, `KULLANICI_NO` ‡ |
+
+**Varsayılan değerler:** `TAKVIMEBAKILSIN` = 'H', `SURE` = 0
 
 
 ## TBLWORKFLOWTRA
@@ -93,6 +124,24 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 4), `L_YEDEK2` (TDBINTEGER 4), `L_YEDEK3` (TDBINTEGER 4), `L_YEDEK4` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `D_YEDEK3` (TDBDATETIME 8), `D_YEDEK4` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLWORKFLOWTRA_IND_1` | `SUBE_KODU`, `KULLANICINO`, `DURUMU`, `ONAYNUMARASI` | hayır | nonclustered |
+| `TBLWORKFLOWTRAPKEY` | `INCKEYNO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLWORKFLOWTRAFKEY1` | `SUBE_KODU`, `PATHKODU`, `KULLANICINO` |
+| `TBLWORKFLOWTRAFKEY2` | `TBLKULLANP` ‡, `SUBE_KODU`, `KULLANICI_NO` ‡ |
+
+**Varsayılan değerler:** `DBOPTYPE` = 'I', `DURUMU` = 'B'
+
 
 ## TBLWORKPATHOPERATOR
 
@@ -121,4 +170,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 4), `L_YEDEK2` (TDBINTEGER 4), `L_YEDEK3` (TDBINTEGER 4), `L_YEDEK4` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `D_YEDEK3` (TDBDATETIME 8), `D_YEDEK4` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLWORKPATHOPERATORPKEY` | `SUBE_KODU`, `MASPATHCODE`, `MASUSERCODE`, `STATUS` | evet | clustered |
+
+**Varsayılan değerler:** `DELEGATIONTYPE` = 0, `DELEGATEDUSER` = -1, `EMAIL` = 'H', `EMAILTYPE` = 0, `EMAILRECEIVER` = -1, `EMAILDESIGN` = 'H', `MASUSERCODE` = -1
 

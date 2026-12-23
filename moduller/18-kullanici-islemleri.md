@@ -52,6 +52,21 @@ Kullanıcı e-posta tanımları
 | `CCMAILKULID` | varchar | 100 | evet |  | CC'ye eklenecek kullanıcı |
 | `SMSKULID` | varchar | 100 | evet |  | SMS gönderilecek kullanıcı |
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLKULEMAIL_IND_1` | `ISLETME_KODU` | hayır | nonclustered |
+| `TBLKULEMAIL_PKEY` | `ISLEMTIPI` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLKULEMAIL_FKEY` | `ISLETME_KODU` |
+
+**Varsayılan değerler:** `ISLEMTIPI` = 'A'
+
 
 ## TBLKULLANHAKP
 
@@ -76,6 +91,19 @@ Kullanıcı modül yetkileri
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `YEDEK1` (TDBINTEGER 4), `YEDEK2` (TDBINTEGER 4), `YEDEK3` (char 1), `YEDEK4` (char 1), `YEDEK5` (TDBDATETIME 8), `YEDEK6` (TDBDATETIME 8)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLKULLANHAKP_PKEY` | `SUBE_KODU`, `KULLANICI_NO`, `MODUL_NO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLKULLANHAKP_FKEY` | `SUBE_KODU`, `KULLANICI_NO` |
+| `TBLKULLANHAKP_FKEY1` | `SUBE_KODU` |
 
 
 ## TBLKULLANP
@@ -132,6 +160,22 @@ Kullanıcılar
 
 Yedek alanlar: `YEDEK1` (varchar 8), `YEDEK2` (char 1), `YEDEK3` (TDBBYTE 1), `YEDEK4` (TDBSMALLINT 2), `YEDEK5` (TDBINTEGER 4), `YEDEK6` (TDBDATETIME 8)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `IND_CARDID` | `SUBE_KODU`, `CARDID` | hayır | nonclustered |
+| `TBLKULLANP_1` | `SUBE_KODU`, `KULLANICI_ISIM` | evet | nonclustered |
+| `TBLKULLANP_PKEY` | `SUBE_KODU`, `KULLANICI_NO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLKULLANP_FKEY` | `SUBE_KODU` |
+
+**Varsayılan değerler:** `ADMINMI` = 'H', `CONNECTION` = 0, `EXPPERIOD` = 0, `GRUPKODU` = -1, `GSIZ_LOGIN_SAYISI` = 0
+
 
 ## TBLKULLANPROGP
 
@@ -157,6 +201,19 @@ Kullanıcı program yetkileri
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `YEDEK1` (TDBINTEGER 4), `YEDEK2` (TDBINTEGER 4), `YEDEK3` (char 1), `YEDEK4` (char 1), `YEDEK5` (TDBDATETIME 8), `YEDEK6` (TDBDATETIME 8)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLKULLANPROGP_PKEY` | `SUBE_KODU`, `KULLANICI_NO`, `MODUL_NO`, `PROGRAM_NO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLKULLANPROGP_FKEY` | `SUBE_KODU`, `KULLANICI_NO`, `MODUL_NO` |
+| `TBLKULLANPROGP_FKEY1` | `SUBE_KODU` |
 
 
 ## TBLKULPARAM
@@ -189,6 +246,20 @@ Kullanıcı parametreleri
 
 Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4` (char 1), `YEDEK5` (char 1), `YEDEK6` (TDBINTEGER 4), `YEDEK7` (TDBINTEGER 4), `YEDEK8` (TDBINTEGER 4), `YEDEK9` (TDBSMALLINT 2), `YEDEK10` (TDBSMALLINT 2)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLKULPARAM_PKEY` | `SUBE_KODU` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLKULPARAM_FKEY` | `SUBE_KODU` |
+
+**Varsayılan değerler:** `GSIZ_LOG_ARA_IP_SURE` = 0, `IZINSIZ_GIRIS` = 'E', `KACGUN` = 0, `KACSAAT` = 0, `LOGIN_KILIT_SURE` = 0, `MAX_GIRIS_SAYI` = 0, `MAX_GSIZ_LOG_SAY` = 0, `MAX_SIFRE_DS` = 0, `MIN_KUL_ISMI` = 0, `MIN_SIFRE_UZ` = 0
+
 
 ## TBLKULLANENET
 
@@ -210,6 +281,18 @@ e-Netsis kullanıcı güvenlik sorusu bilgileri
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `D_YEDEK7` (TDBDATETIME 8), `D_YEDEK8` (TDBDATETIME 8), `V_YEDEK10` (varchar 50), `V_YEDEK11` (varchar 50)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLKULLANENET_PKEY` | `SUBE_KODU`, `KULLANICI_NO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLKULLANENET_FKEY1` | `SUBE_KODU`, `KULLANICI_NO` |
 
 
 ## TBLKOLONGUVENLIK
@@ -236,4 +319,18 @@ Kolon bazında geçerli değerler
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `D_YEDEK7` (TDBDATETIME 8), `D_YEDEK8` (TDBDATETIME 8), `V_YEDEK10` (varchar 50), `V_YEDEK11` (varchar 50)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `KOLONGUVENLIK_PK` | `KULLANICI_NO`, `SUBE_KODU`, `NESNEADI`, `KOLONADI` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `KOLONGUVENLIK_FK` | `SUBE_KODU`, `KULLANICI_NO` |
+
+**Varsayılan değerler:** `NULLKONTROLYAPILSINMI` = 'H'
 

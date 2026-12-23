@@ -36,6 +36,22 @@ Form bazı güvenlik tanımları
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `D_YEDEK7` (TDBDATETIME 8), `D_YEDEK8` (TDBDATETIME 8), `V_YEDEK10` (varchar 50), `V_YEDEK11` (varchar 50)
 
+**Otomatik artan:** `RECID`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLNFDMAS_IND1` | `SUBE_KODU`, `KULLANICI_NO`, `MODULNO`, `PROGNO`, `FORMADI` | evet | nonclustered |
+| `TBLNFDMAS_PKEY` | `RECID` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLNFDMAS_FKEY1` | `SUBE_KODU`, `KULLANICI_NO` |
+| `TBLNFDMAS_FKEY2` | `SUBE_KODU` |
+
 
 ## TBLNFDTRA
 
@@ -66,6 +82,22 @@ Form bazı güvenlik alanları
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (smallint 2), `IYEDEK2` (smallint 2), `IYEDEK3` (int 4), `FYEDEK1` (TDBFLOAT 13), `TYEDEK1` (TDBDATETIME 8)
+
+**Otomatik artan:** `RECID`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLNFDTRA_IND1` | `MASID`, `CNAME`, `COLID` | evet | nonclustered |
+| `TBLNFDTRA_IND2` | `CNAME`, `COLID` | hayır | nonclustered |
+| `TBLNFDTRA_PKEY` | `RECID` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLNFDTRA_FKEY1` | `RECID` |
 
 
 ## TBLPARAM
@@ -241,6 +273,20 @@ Genel Netsis parametreleri
 
 Yedek alanlar: `YEDEK1` (varchar 35), `YEDEK2` (varchar 35), `YEDEK3` (varchar 35), `YEDEK4` (varchar 35), `YEDEK5` (varchar 35), `YEDEK6` (varchar 8), `YEDEK7` (varchar 8), `YEDEK8` (varchar 8), `YEDEK9` (varchar 8), `YEDEK10` (varchar 8), `YEDEK11` (char 1), `YEDEK12` (char 1), `YEDEK13` (char 1), `YEDEK14` (char 1), `YEDEK15` (char 1), `YEDEK16` (char 1), `YEDEK17` (char 1), `YEDEK18` (char 1), `YEDEK19` (char 1), `YEDEK20` (char 1), `YEDEK21` (TDBBYTE 1), `YEDEK22` (TDBBYTE 1), `YEDEK23` (TDBBYTE 1), `YEDEK24` (TDBBYTE 1), `YEDEK25` (TDBBYTE 1), `YEDEK26` (TDBSMALLINT 2), `YEDEK27` (TDBSMALLINT 2), `YEDEK28` (TDBSMALLINT 2), `YEDEK29` (TDBSMALLINT 2), `YEDEK30` (TDBSMALLINT 2), `YEDEK31` (TDBINTEGER 4), `YEDEK32` (TDBINTEGER 4), `YEDEK33` (TDBINTEGER 4), `YEDEK34` (TDBINTEGER 4), `YEDEK35` (TDBINTEGER 4), `YEDEK36` (TDBDATETIME 8), `YEDEK37` (TDBDATETIME 8), `YEDEK60` (char 1), `YEDEK61` (char 1), `YEDEK62` (char 1), `YEDEK63` (char 1), `YEDEK64` (char 1), `YEDEK65` (TDBBYTE 1), `YEDEK66` (TDBBYTE 1), `YEDEK67` (TDBBYTE 1), `YEDEK68` (TDBINTEGER 4), `YEDEK69` (TDBINTEGER 4)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLPARAM_PKEY` | `SUBE_KODU` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLPARAM_FKEY` | `SUBE_KODU` |
+
+**Varsayılan değerler:** `CONCURRENT_USER_CNT` = 0, `DOVIZ_CEVRIM` = 0, `EPOSTAVAR` = 'H', `FIRMA_DOV_TIPI` = 0, `FORMBAZIGUVENLIK` = 'H', `HIZLIREHBERKULLAN` = 'H', `HS_SEV` = 0, `ILERIGUVENLIKSISTEMI` = 'H', `ISLTIPBAZHESKODDEGISIM` = 'H', `KAC_KDV` = 0, `KDV_ORAN_1` = 0, `KDV_ORAN_2` = 0, `KDV_ORAN_3` = 0, `KDV_ORAN_4` = 0, `KDV_ORAN_5` = 0, `PAKET_KULLANICI_SAY` = 0, `SATIS_KOD_ADEDI` = 0, `SCRIPTSYSTEM` = 'H', `SEVIYELER1` = 0, `SEVIYELER2` = 0, `SEVIYELER3` = 0, `SEVIYELER4` = 0, `SEVIYELER5` = 0, `SEVIYELER6` = 0, `SEVIYELER7` = 0, `SEVIYELER8` = 0, `SEVIYELER9` = 0, `SEVIYELER10` = 0, `WORKPLACEVARMI` = 'H'
+
 
 ## TBLEVRAK
 
@@ -264,6 +310,19 @@ Cari ve stok kartına eklenen dosyalar
 | `BILGIBOYUT` | TDBINTEGER | 4 | hayır |  | Dosya boyutu |
 | `BILGI` | image | 16 | evet |  | Stok notu |
 
+**Otomatik artan:** `KAYITNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLEVRAK_IND_1` | `TABLOTIPI`, `KOD`, `EVRAKTIPI` | hayır | nonclustered |
+| `TBLEVRAK_IND_2` | `TABLOTIPI`, `ACIKLAMA` | hayır | nonclustered |
+| `TBLEVRAK_IND_3` | `TABLOTIPI`, `DOSYAADI` | hayır | nonclustered |
+| `TBLEVRAK_PKEY` | `KAYITNO` | evet | clustered |
+
+**Varsayılan değerler:** `KAYITTAR` = getdate()
+
 
 ## TBLIMZALOG
 
@@ -285,6 +344,24 @@ Dosya imzalama logları
 | `IMZAVERSION` | TDBBYTE | 1 | hayır |  | İmza sürümü † |
 | `IMZA` | image | 16 | hayır |  | İmza † |
 
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `PK_TBLIMZALOG` | `INCKEYNO` | evet | clustered |
+| `TBLIMZALOG_IND1` | `SUBE_KODU`, `KULLANICI_NO` | hayır | nonclustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `FK_TBLIMZALOG_TBLKULLANP` | `KULLANICI_NO` |
+| `FK_TBLIMZALOG_TBLSUBELER` | `SUBE_KODU` |
+
+**Varsayılan değerler:** `ZAMAN` = getdate()
+
 
 ## TBLKODHARICHAR
 
@@ -299,6 +376,18 @@ Hariç tutulan şube kayıtları
 | `TABLENAME` | varchar | 50 | hayır | PK | Tablo adı |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | Şube kodu |
 | `KOD` | varchar | 35 | hayır | PK | Kod |
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLKODHARICHAR_PKEY` | `TABLENAME`, `SUBE_KODU`, `KOD` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLKODHARICHAR_FKEY` | `SUBE_KODU` |
 
 
 ## TBLKODTANIMMAS
@@ -320,6 +409,12 @@ Kod yapısı tanımları *
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK2` (TDBDATETIME 8), `D_YEDEK3` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLKODTANIMMAS_PKEY` | `KOD` | evet | clustered |
 
 
 ## TBLKODTANIMTRA
@@ -347,4 +442,20 @@ Kod yapısı detayları *
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C_YEDEK4` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK2` (TDBDATETIME 8), `D_YEDEK3` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
+
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLKODTANIMTRA_PKEY` | `INCKEYNO` | evet | nonclustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLKODTANIMTRA_FKEY` | `PKOD` |
+
+**Varsayılan değerler:** `DINAMIK` = 0, `SOR` = 0
 

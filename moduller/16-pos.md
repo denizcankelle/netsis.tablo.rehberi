@@ -132,6 +132,20 @@ POS parametreleri
 
 Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4` (char 1), `YEDEK5` (char 1), `YEDEK6` (char 1), `YEDEK7` (char 1), `YEDEK8` (char 1), `YEDEK9` (char 1), `YEDEK10` (char 1)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLPOSPARAM_PKEY` | `SUBE_KODU`, `POS_TIPI` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLPOSPARAM_FKEY` | `SUBE_KODU` |
+
+**Varsayılan değerler:** `CARI_AKTARIM` = 'H', `DEPARTMAN` = 1, `DOV_FIY_GON` = 'H', `ENTEGRASYON` = 'H', `ILKTARIH` = 'H', `IPTALLER` = 'H', `KDV10` = 0, `KUMULASYON` = 'H', `ODEME_CRKS1` = 'K', `ODEME_CRKS2` = 'K', `ODEME_CRKS3` = 'K', `ODEME_CRKS4` = 'K', `ODEME_CRKS5` = 'K', `ODEME_CRKS6` = 'K', `ODEME_CRKS7` = 'K', `ODEME_CRKS8` = 'K', `ODEME_CRKS9` = 'K', `ODEME_CRKS10` = 'K', `ODEME_CRKS11` = 'K', `ODEME_CRKS12` = 'K', `ODEME_CRKS13` = 'K', `ODEME_CRKS14` = 'K', `ODEME_CRKS15` = 'K', `ODEME_CRKS16` = 'K', `ODEME_CRKS17` = 'K', `ODEME_CRKS18` = 'K', `ODEME_CRKS19` = 'K', `ODEME_CRKS20` = 'K', `ONLINEAKTARIM` = 'H', `PUANUYGULAMASI` = 'H', `SAT_FIY_TUR` = 1, `STATU` = 1, `STKODUZ` = -13, `STKOD_BARKOD` = 'H', `YUVARLAMA` = 1, `ZRAPORU` = 'H', `KDV1` = 0, `KDV2` = 0, `KDV3` = 0, `KDV4` = 0, `KDV5` = 0, `KDV6` = 0, `KDV7` = 0, `KDV8` = 0, `KDV9` = 0
+
 
 ## TBLMUHASEBEKODLAR
 
@@ -148,6 +162,14 @@ POS muhasebe kodları
 | `KDV` | char | 1 | hayır | PK | KDV |
 
 Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (varchar 100), `YEDEK3` (TDBBYTE 1), `YEDEK4` (TDBFLOAT 13)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLMUHASEBEKODLARPKEY` | `ORAN`, `KDV` | evet | clustered |
+
+**Varsayılan değerler:** `YEDEK3` = 0
 
 
 ## TBLTERAZIPARAM
@@ -172,6 +194,20 @@ Terazi parametreleri
 
 Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4` (char 1), `YEDEK5` (char 1), `YEDEK6` (varchar 100), `YEDEK7` (varchar 100), `YEDEK8` (varchar 100), `YEDEK9` (varchar 100), `YEDEK10` (varchar 100), `YEDEK11` (TDBBYTE 1), `YEDEK12` (TDBBYTE 1), `YEDEK13` (TDBBYTE 1), `YEDEK14` (TDBBYTE 1), `YEDEK15` (TDBBYTE 1), `YEDEK16` (TDBFLOAT 13), `YEDEK17` (TDBFLOAT 13), `YEDEK18` (TDBFLOAT 13), `YEDEK19` (TDBFLOAT 13), `YEDEK20` (TDBFLOAT 13)
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLTERAZIPARAM_PKEY` | `SUBE_KODU`, `TERAZITIPI` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLTERAZIPARAM_FKEY` | `SUBE_KODU` |
+
+**Varsayılan değerler:** `DEPARTMAN` = 1, `SATFIYTUR` = 1, `STKODBARKOD` = 1, `TERAZITIPI` = 0, `YEDEK11` = 0, `YEDEK12` = 0, `YEDEK13` = 0, `YEDEK14` = 0, `YEDEK15` = 0
+
 
 ## TBLPOSODEME
 
@@ -194,6 +230,20 @@ POS ödeme tipleri
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `SYEDEK` (varchar 20), `CYEDEK` (char 1)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLPOSODEME_PKEY` | `SUBE_KODU`, `POS_TIPI`, `ODEME_TIP` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLPOSODEME_FKEY` | `SUBE_KODU`, `POS_TIPI` |
+
+**Varsayılan değerler:** `ODEME_CRKS` = 'K'
 
 
 ## TBLPOSAKTARILANLAR
@@ -219,6 +269,22 @@ POS cihazından aktarılan kayıtlar
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLPOSAKTARILANLAR_IND_1` | `SUBE_KODU`, `DEPO_KODU`, `AKTARILDI` | hayır | nonclustered |
+| `TBLPOSAKTARILANLAR_IND_2` | `AKTARILDI` | hayır | nonclustered |
+| `TBLPOSAKTARILANLAR_PKEY` | `SUBE_KODU`, `DEPO_KODU`, `MAGAZANO`, `POSNO`, `KASIYERNO`, `TARIH`, `SAAT` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLPOSAKTARILANLAR_FKEY` | `SUBE_KODU` |
+
+**Varsayılan değerler:** `AKTARILDI` = 0, `DEPO_KODU` = 0
+
 
 ## TBLMAGAZALAR
 
@@ -238,6 +304,22 @@ Mağaza tanımları
 | `MUHKOD` | TDBMUHKOD | 35 | evet | FK | Muhasebe hesap kodu |
 | `MUHKOD2` | TDBMUHKOD | 35 | evet |  | 2. muhasebe kodu † |
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLMAGAZALAR_PKEY` | `SUBEKODU` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLMAGAZALAR_FKEY` | `SUBEKODU` |
+| `TBLMAGAZALAR_FKEY2` | `MUHKOD` |
+| `TBLMAGAZALAR_FKEY3` | `MUHKOD` |
+| `TBLMAGAZALAR_FKEY4` | `CARIKOD` |
+| `TBLMAGAZALAR_FKEY5` | `CARIKOD2` |
+
 
 ## TBLMICROSSTHAR
 
@@ -255,8 +337,22 @@ Micros stok hareketleri *
 | `STOKKODU` | TDBSTOKKOD | 35 | evet |  | Stok kodu |
 | `MIKTAR` | TDBFLOAT | 13 | evet |  | Miktar |
 | `FIYAT` | TDBFLOAT | 13 | evet |  | Fiyat |
-| `FLAG` | char | 1 | evet |  | Tür (1 alış, 2 satış, 3 sarf, 4 üretim) |
+| `FLAG` | char | 1 | evet |  | Durum işareti (varsayılan H) |
 | `SUBE` | TDBSMALLINT | 2 | evet |  | Şube † |
 | `KDV` | decimal | 5 | evet |  | KDV |
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
+
+**Otomatik artan:** `INCKEYNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLMICROSSTHAR_KEY1` | `TARIH`, `UNITE`, `KASAKODU`, `STOKKODU` | evet | nonclustered |
+| `TBLMICROSSTHAR_KEY2` | `STOKKODU` | hayır | nonclustered |
+| `TBLMICROSSTHAR_KEY3` | `FLAG` | hayır | nonclustered |
+| `TBLMICROSSTHAR_KEY4` | `SUBE` | hayır | nonclustered |
+| `TBLMICROSSTHAR_PKEY` | `INCKEYNO` | evet | clustered |
+
+**Varsayılan değerler:** `FIYAT` = 0, `MIKTAR` = 0, `FLAG` = 'H', `KDV` = 0
 

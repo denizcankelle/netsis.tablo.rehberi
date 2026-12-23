@@ -30,6 +30,21 @@ Modül dizaynları
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLDIZAYNMOD_IND_1` | `DIZAYNADI` | hayır | nonclustered |
+| `TBLDIZAYNMOD_PKEY` | `SUBE_KODU`, `MODULID` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLDIZAYNMOD_FKEY` | `SUBE_KODU`, `MODULID` |
+
+**Varsayılan değerler:** `KAYITTARIHI` = getdate(), `LOGTUTULSUN` = 'H', `MODULID` = 0
+
 
 ## TBLDIZAYNSABIT
 
@@ -46,6 +61,24 @@ Belge dizaynı alanları
 | `DIZAYNTIPI` | TDBINTEGER | 4 | hayır |  | Dizayn tipi † |
 | `DZNADI` | varchar | 8 | hayır |  | Dizayn adı |
 | `DZNACIK` | varchar | 50 | evet |  | Dizayn açıklaması |
+
+**Otomatik artan:** `DIZAYNNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLDIZAYNSABIT_IND_1` | `SUBE_KODU`, `DZNADI` | evet | nonclustered |
+| `TBLDIZAYNSABIT_IND_2` | `SUBE_KODU`, `DIZAYNTIPI` | hayır | nonclustered |
+| `TBLDIZAYNSABIT_IND_3` | `SUBE_KODU` | hayır | nonclustered |
+| `TBLDIZAYNSABIT_PKEY` | `DIZAYNNO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLDIZAYNSABIT_FKEY` | `SUBE_KODU` |
+| `TBLDIZAYNSABIT_FKEY2` | `ISLETME_KODU` ‡ |
 
 
 ## TBLDZNBASIMLOG
@@ -73,6 +106,23 @@ Dizayn basım logları
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `HATA` | varchar | 255 | evet |  | Hata † |
+
+**Otomatik artan:** `KAYITNO`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLDZNBASIMLOG_PKEY` | `KAYITNO` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLDZNBASIMLOG_FKEYKULLANICI` | `SUBE_KODU`, `KULLANICI_NO` ‡ |
+| `TBLDZNBASIMLOG_FKEYSUBE` | `SUBE_KODU` |
+
+**Varsayılan değerler:** `KAYITTARIHI` = getdate(), `TARIH` = getdate()
 
 
 ## TBLDIZAYNGENEL
@@ -109,6 +159,23 @@ Belge dizaynı genel bilgileri
 | `BASVESAKLA` | TDBBYTE | 1 | evet |  | Basıp sakla |
 
 Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (varchar 2), `YEDEK3` (TDBBYTE 1), `YEDEK4` (TDBBYTE 1), `YEDEK5` (TDBFLOAT 13), `YEDEK6` (TDBFLOAT 13)
+
+**Otomatik artan:** `GENELID`
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLDIZAYNGENEL_IND_1` | `SABITID` | evet | nonclustered |
+| `TBLDIZAYNGENEL_PKEY` | `GENELID` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLDIZAYNGENEL_FKEY_1` | `SABITID` |
+
+**Varsayılan değerler:** `BASKIONIZLEME` = 'H', `BASMAMODU` = 'N', `NUMARAARTSIN` = 'E', `YAZICIKODU` = 'S1'
 
 
 ## TBLDIZAYNKALEM
@@ -199,4 +266,19 @@ Belge dizaynı kalem alanları
 | `WORDKEY` | varchar | 50 | evet |  | Şablondaki alan adı |
 
 Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4` (char 1), `YEDEK5` (char 1), `YEDEK6` (char 1), `YEDEK7` (TDBBYTE 1), `YEDEK8` (TDBBYTE 1), `YEDEK9` (TDBINTEGER 4), `YEDEK10` (TDBINTEGER 4), `YEDEK11` (TDBFLOAT 13), `YEDEK12` (varchar 10)
+
+**İndeksler**
+
+| İndeks | Alanlar | Benzersiz | Tür |
+|---|---|---|---|
+| `TBLDIZAYNKALEM_IND_1` | `GENELID` | hayır | nonclustered |
+| `TBLDIZAYNKALEM_PKEY` | `GENELID`, `SAHAYERI`, `SATIR`, `SUTUN`, `KOSULHASH` | evet | clustered |
+
+**Yabancı anahtarlar**
+
+| Ad | Alanlar |
+|---|---|
+| `TBLDIZAYNKALEM_FKEY` | `GENELID` |
+
+**Varsayılan değerler:** `SATIR` = 0, `SAYISAL` = 1, `SUTUN` = 0
 
