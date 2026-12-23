@@ -1,0 +1,29 @@
+-- Customer turnover and its share of the total (for ABC analysis)
+-- Sales returns (purchase invoices of the return type) are deducted; customers with zero or negative net turnover are not listed.
+-- A: the first 80% of the cumulative share, B: up to 95%, C: the rest
+DECLARE @START_DATE DATE = '20260101';
+DECLARE @END_DATE DATE = '20270101'; -- this day is not included
+
+WITH TURNOVER AS (
+    SELECT CARI_KODU,
+           SUM(CASE WHEN FTIRSIP = '1' THEN GENELTOPLAM - KDV ELSE KDV - GENELTOPLAM END) AS AMOUNT
+    FROM TBLFATUIRS
+    WHERE TARIH >= @START_DATE AND TARIH < @END_DATE
+      AND ((FTIRSIP = '1' AND ISNULL(TIPI, 0) NOT IN (4, 5))
+        OR (FTIRSIP = '2' AND TIPI IN (4, 5)))
+    GROUP BY CARI_KODU
+    HAVING SUM(CASE WHEN FTIRSIP = '1' THEN GENELTOPLAM - KDV ELSE KDV - GENELTOPLAM END) > 0
+),
+SHARES AS (
+    SELECT CARI_KODU, AMOUNT,
+           100.0 * AMOUNT / NULLIF(SUM(AMOUNT) OVER (), 0) AS PERCENTAGE,
+           100.0 * (SUM(AMOUNT) OVER (ORDER BY AMOUNT DESC, CARI_KODU ROWS UNBOUNDED PRECEDING) - AMOUNT)
+                 / NULLIF(SUM(AMOUNT) OVER (), 0) AS PREVIOUS_CUMULATIVE
+    FROM TURNOVER
+)
+SELECT p.CARI_KODU, c.CARI_ISIM, p.AMOUNT,
+       CAST(p.PERCENTAGE AS DECIMAL(5, 2)) AS PERCENTAGE,
+       CASE WHEN p.PREVIOUS_CUMULATIVE < 80 THEN 'A' WHEN p.PREVIOUS_CUMULATIVE < 95 THEN 'B' ELSE 'C' END AS CLASS
+FROM SHARES p
+JOIN TBLCASABIT c ON c.CARI_KOD = p.CARI_KODU
+ORDER BY p.AMOUNT DESC;

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLKKMAS table: Quality control headers | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLKKMAS: Quality control headers. Descriptions and types of its 51 fields: KKNO, KKDEPKOD, KKISCI, DATYAPILDI, USKYAPILDI, REDDATYAPILDI.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLKKMAS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLKKMAS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLKKMAS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLKKMAS", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLKKMAS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m20">Quality Control</a></nav>
+<h1><code>TBLKKMAS</code> table</h1>
+<p>Quality control headers. Part of the Quality Control module in the Logo Netsis database.</p>
+<p>Primary key: <code>KKNO</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>KKNO</code></td><td>Quality control number</td><td>varchar (8)</td></tr>
+<tr><td><code>KKDEPKOD</code></td><td>Quality department code</td><td>varchar (8)</td></tr>
+<tr><td><code>KKISCI</code></td><td>Person who did the inspection</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>DATYAPILDI</code></td><td>Whether the transfer to the acceptance warehouse was made</td><td>char (1)</td></tr>
+<tr><td><code>USKYAPILDI</code></td><td>Whether the production completion record was made</td><td>char (1)</td></tr>
+<tr><td><code>REDDATYAPILDI</code></td><td>Whether the transfer to the rejection warehouse was made</td><td>char (1)</td></tr>
+<tr><td><code>STHAR_GCMIK</code></td><td>Movement quantity</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>INCKEYNO</code></td><td>Auto-increment record number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>ISEMRINO</code></td><td>Work order number</td><td>TDBBELGENO (15)</td></tr>
+<tr><td><code>IRSALIYENO</code></td><td>Delivery note number</td><td>TDBBELGENO (15)</td></tr>
+<tr><td><code>STOKKODU</code></td><td>Stock code</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>STHAR_ACIKLAMA</code></td><td>Account code of the document</td><td>varchar (15)</td></tr>
+<tr><td><code>STHAR_TARIH</code></td><td>Movement date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>STHAR_DEPO</code></td><td>Warehouse code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>STHAR_HTUR</code></td><td>Movement type</td><td>char (1)</td></tr>
+<tr><td><code>STHAR_GCKOD</code></td><td>Direction (G in, C out)</td><td>char (1)</td></tr>
+<tr><td><code>STHAR_GCMIK2</code></td><td>Quantity 2</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>PROJE_KODU</code></td><td>Project code</td><td>TDBPROJEKOD (15)</td></tr>
+<tr><td><code>REVNO</code></td><td>Revision number</td><td>varchar (25)</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>USKDEPOKODU</code></td><td>Production completion warehouse</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>KABULMIKTAR</code></td><td>Accepted quantity</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>REDMIKTAR</code></td><td>Rejected quantity</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>TUM_PARTI_KABUL_RED</code></td><td>Accept/reject the whole lot</td><td>char (1)</td></tr>
+<tr><td><code>KABULREDKODU</code></td><td>Acceptance/rejection code</td><td>varchar (2)</td></tr>
+<tr><td><code>KKBITISTARIHI</code></td><td>Quality control end date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Description</td><td>text (16)</td></tr>
+<tr><td><code>SERIIRSTASINDI</code></td><td>Whether the serial was carried to the delivery note</td><td>char (1)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>User who created the record</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Record creation date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Last modified by</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Last modification date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>ACIK1</code></td><td>Description 1</td><td>varchar (30)</td></tr>
+<tr><td><code>ACIK2</code></td><td>Description 2</td><td>varchar (30)</td></tr>
+<tr><td><code>ACIK3</code></td><td>Description 3</td><td>varchar (45)</td></tr>
+<tr><td><code>ACIK4</code></td><td>Description 4</td><td>varchar (45)</td></tr>
+<tr><td><code>STOKURS_INCKEYNO</code></td><td>Production completion record (TBLSTOKURS.INCKEYNO)</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>HURDAMIK</code></td><td>Scrap quantity</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>MYNKOD</code></td><td>Inspection code</td><td>varchar (8)</td></tr>
+<tr><td><code>C_YEDEK1</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK2</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>I_YEDEK3</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>I_YEDEK4</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>F_YEDEK5</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK6</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>D_YEDEK7</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK8</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>V_YEDEK10</code></td><td>Reserved field</td><td>varchar (50)</td></tr>
+<tr><td><code>V_YEDEK11</code></td><td>Reserved field</td><td>varchar (50)</td></tr>
+<tr><td><code>F_YEDEK7</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK8</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
+<tr><td><code>TBLKKMAS_IND_1</code></td><td>KKNO, ISEMRINO (unique)</td></tr>
+<tr><td><code>TBLKKMAS_IND_2</code></td><td>KKNO, INCKEYNO (unique)</td></tr>
+<tr><td><code>TBLKKMAS_IND_3</code></td><td>F_YEDEK5</td></tr>
+<tr><td><code>TBLKKMAS_IND_4</code></td><td>F_YEDEK6</td></tr>
+<tr><td><code>TBLKKMAS_IND_5</code></td><td>F_YEDEK7</td></tr>
+<tr><td><code>TBLKKMAS_IND_6</code></td><td>SUBE_KODU, KKNO (unique)</td></tr>
+<tr><td><code>TBLKKMASPKEY</code></td><td>KKNO (unique)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/21-kalite-kontrol.md#tblkkmas">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLKKMAS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLBUTCEMAS table: Budget headers | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLBUTCEMAS: Budget headers. Descriptions and types of its 28 fields: ISLETME_KODU, SUBE_KODU, INCKEYNO, BUTCE_KODU, BUTCE_ISMI, ACIKLAMA.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLBUTCEMAS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLBUTCEMAS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLBUTCEMAS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLBUTCEMAS", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLBUTCEMAS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m19">MRP</a></nav>
+<h1><code>TBLBUTCEMAS</code> table</h1>
+<p>Budget headers *. Part of the MRP module in the Logo Netsis database.</p>
+<p>Primary key: <code>INCKEYNO</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ISLETME_KODU</code></td><td>Enterprise code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>INCKEYNO</code></td><td>Auto-increment record number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>BUTCE_KODU</code></td><td>Budget code</td><td>varchar (35)</td></tr>
+<tr><td><code>BUTCE_ISMI</code></td><td>Budget name</td><td>varchar (100)</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Description</td><td>text (16)</td></tr>
+<tr><td><code>DURUMU</code></td><td>Status</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>DONEMTIPI</code></td><td>Period type (0 monthly, 1 date range)</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>AJM_JOB_ID</code></td><td>Scheduled job number †</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>RAPOR_DURUMU</code></td><td>Report status †</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>SON_RAPOR_TARIHI</code></td><td>Last report date</td><td>datetime (8)</td></tr>
+<tr><td><code>REFERANS_BUTCE_ID</code></td><td>Reference budget number †</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>REVIZE_TARIHI</code></td><td>Revision date</td><td>datetime (8)</td></tr>
+<tr><td><code>DEVIR_BUTCE_ID</code></td><td>Carry-forward budget number †</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>User who created the record</td><td>varchar (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Record creation date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Last modified by</td><td>varchar (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Last modification date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>C_YEDEK1</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK2</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>I_YEDEK1</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>I_YEDEK2</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>F_YEDEK1</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK2</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>D_YEDEK1</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK2</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>S_YEDEK1</code></td><td>Reserved field</td><td>varchar (50)</td></tr>
+<tr><td><code>S_YEDEK2</code></td><td>Reserved field</td><td>varchar (50)</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
+<tr><td><code>TBLBUTCEMAS_IND_1</code></td><td>ISLETME_KODU, SUBE_KODU, BUTCE_KODU, DURUMU (unique)</td></tr>
+<tr><td><code>TBLBUTCEMAS_IND_2</code></td><td>ISLETME_KODU, SUBE_KODU, REFERANS_BUTCE_ID</td></tr>
+<tr><td><code>TBLBUTCEMAS_PKEY</code></td><td>INCKEYNO (unique)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/20-mrp.md#tblbutcemas">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLBUTCEMAS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,18 @@
+-- Monthly net sales summary (sales invoices - sales returns), excluding VAT
+-- Sales return: a purchase invoice of the return type (TIPI 4, 5).
+-- A sales invoice of the return type is a return to the vendor and is not counted as sales.
+DECLARE @YEAR INT = 2026;
+
+SELECT MONTH(TARIH) AS MONTH_NO,
+       SUM(CASE WHEN FTIRSIP = '1' THEN 1 ELSE 0 END) AS INVOICE_COUNT,
+       SUM(CASE WHEN FTIRSIP = '1' THEN GENELTOPLAM - KDV ELSE 0 END) AS SALES,
+       SUM(CASE WHEN FTIRSIP = '2' THEN GENELTOPLAM - KDV ELSE 0 END) AS RETURNS,
+       SUM(CASE WHEN FTIRSIP = '1' THEN GENELTOPLAM - KDV ELSE KDV - GENELTOPLAM END) AS NET_SALES,
+       SUM(CASE WHEN FTIRSIP = '1' THEN KDV ELSE -KDV END) AS NET_VAT,
+       SUM(CASE WHEN FTIRSIP = '1' THEN GENELTOPLAM ELSE -GENELTOPLAM END) AS NET_SALES_WITH_VAT
+FROM TBLFATUIRS
+WHERE YEAR(TARIH) = @YEAR
+  AND ((FTIRSIP = '1' AND ISNULL(TIPI, 0) NOT IN (4, 5))
+    OR (FTIRSIP = '2' AND TIPI IN (4, 5)))
+GROUP BY MONTH(TARIH)
+ORDER BY MONTH_NO;

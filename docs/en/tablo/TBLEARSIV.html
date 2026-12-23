@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLEARSIV table: E-archive invoices | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLEARSIV: E-archive invoices. Descriptions and types of its 31 fields: INCKEYNO, SUBE_KODU, GIB_FATIRS_NO, FTIRSIP, TIP, FATIRS_NO.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLEARSIV.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLEARSIV.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLEARSIV.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLEARSIV", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLEARSIV.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m3">Invoices and Orders</a></nav>
+<h1><code>TBLEARSIV</code> table</h1>
+<p>E-archive invoices. Part of the Invoices and Orders module in the Logo Netsis database.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>INCKEYNO</code></td><td>Auto-increment record number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>GIB_FATIRS_NO</code></td><td>e-Document number (not used on order headers)</td><td>varchar (16)</td></tr>
+<tr><td><code>FTIRSIP</code></td><td>Document type (1 sales inv., 2 purchase inv., 3 sales del. note, 4 purchase del. note, 6 sales order, 7 purchase order)</td><td>char (1)</td></tr>
+<tr><td><code>TIP</code></td><td>Type</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>FATIRS_NO</code></td><td>Document number</td><td>TDBBELGENO (15)</td></tr>
+<tr><td><code>CARI_KODU</code></td><td>Account code</td><td>TDBCARIKOD (15)</td></tr>
+<tr><td><code>TARIH</code></td><td>Transaction date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>GUNCELLEMETARIHI</code></td><td>Update date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>XMLBYTES</code></td><td>Envelope content</td><td>varbinary (-1)</td></tr>
+<tr><td><code>DURUM</code></td><td>Status</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>User who created the record</td><td>varchar (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Record creation date</td><td>datetime (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Last modified by</td><td>varchar (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Last modification date</td><td>datetime (8)</td></tr>
+<tr><td><code>UUID</code></td><td>Unique number of the e-document (ETTN)</td><td>varchar (200)</td></tr>
+<tr><td><code>RESPONSECODE</code></td><td>Reply code</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>RESPONSEDESC</code></td><td>Status description</td><td>varchar (1000)</td></tr>
+<tr><td><code>EARSIVID</code></td><td>E-archive number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>YEDEK1</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK2</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK3</code></td><td>Reserved field</td><td>int (4)</td></tr>
+<tr><td><code>YEDEK4</code></td><td>Reserved field</td><td>int (4)</td></tr>
+<tr><td><code>YEDEK5</code></td><td>Reserved field</td><td>float (8)</td></tr>
+<tr><td><code>YEDEK6</code></td><td>Reserved field</td><td>float (8)</td></tr>
+<tr><td><code>YEDEK7</code></td><td>Reserved field</td><td>datetime (8)</td></tr>
+<tr><td><code>YEDEK8</code></td><td>Reserved field</td><td>datetime (8)</td></tr>
+<tr><td><code>YEDEK9</code></td><td>Reserved field</td><td>varchar (250)</td></tr>
+<tr><td><code>YEDEK10</code></td><td>Reserved field</td><td>varchar (250)</td></tr>
+<tr><td><code>YEDEK11</code></td><td>Reserved field</td><td>varchar (250)</td></tr>
+<tr><td><code>YEDEK12</code></td><td>Reserved field</td><td>varchar (250)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/04-fatura-ve-siparis.md#tblearsiv">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLEARSIV.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

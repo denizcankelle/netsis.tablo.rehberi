@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLCARISTOK table: Account-specific stock codes and planning information | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLCARISTOK: Account-specific stock codes and planning information. Descriptions and types of its 79 fields: STOK_KODU, CARI_KOD, CARISTOK_KODU, CARISTOKISMI, OLCU_BR, LOT_SIZE.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLCARISTOK.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLCARISTOK.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLCARISTOK.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLCARISTOK", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLCARISTOK.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m1">Customer/Vendor Accounts</a></nav>
+<h1><code>TBLCARISTOK</code> table</h1>
+<p>Account-specific stock codes and planning information. Part of the Customer/Vendor Accounts module in the Logo Netsis database.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>STOK_KODU</code></td><td>Stock code</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>CARI_KOD</code></td><td>Account code</td><td>TDBCARIKOD (15)</td></tr>
+<tr><td><code>CARISTOK_KODU</code></td><td>Stock code used by the account</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>CARISTOKISMI</code></td><td>Stock name used by the account</td><td>varchar (50)</td></tr>
+<tr><td><code>OLCU_BR</code></td><td>Unit of measure</td><td>varchar (2)</td></tr>
+<tr><td><code>LOT_SIZE</code></td><td>Lot size</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>TEDARIK_SURESI</code></td><td>Lead time</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>MINSIPARISMIKTARI</code></td><td>Minimum order quantity</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KILIT</code></td><td>Lock information</td><td>char (1)</td></tr>
+<tr><td><code>YUKLEME_PERIYOD_TIPI</code></td><td>Loading period</td><td>char (1)</td></tr>
+<tr><td><code>YUKLEME_GUNU</code></td><td>Loading day</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>NAKLIYE_SURESI</code></td><td>Transport time</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>KESINLESME_PERIYOD_TIPI</code></td><td>Firming period</td><td>char (1)</td></tr>
+<tr><td><code>KESINLESME_SURESI</code></td><td>Firming time</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>HABER_PERIYOD_TIPI</code></td><td>Notice period</td><td>char (1)</td></tr>
+<tr><td><code>PLAN_HAFTA_SAYISI</code></td><td>Number of planned weeks</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>PLAN_AY_SAYISI</code></td><td>Number of planned months</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>DAGITIM_ORANI</code></td><td>Order distribution rate</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SIPARIS_POLITIKA</code></td><td>Order policy (K discrete, S fixed)</td><td>char (1)</td></tr>
+<tr><td><code>FAZTESORAN</code></td><td>Over-delivery rate</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>User who created the record</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Record creation date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Last modified by</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Last modification date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>SATISKDVORANI</code></td><td>Sales VAT rate</td><td>TDBKDVORAN (5)</td></tr>
+<tr><td><code>ALISKDVORANI</code></td><td>Purchase VAT rate</td><td>TDBKDVORAN (5)</td></tr>
+<tr><td><code>INCKEYNO</code></td><td>Auto-increment record number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>FAZLAURORAN</code></td><td>Rate of production above the work order</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YAPKOD</code></td><td>Flexible configuration code</td><td>varchar (15)</td></tr>
+<tr><td><code>ABCKODU</code></td><td>ABC code</td><td>varchar (8)</td></tr>
+<tr><td><code>PERFORMANSKODU</code></td><td>Performance code</td><td>varchar (4)</td></tr>
+<tr><td><code>AZAMI_STOK</code></td><td>Maximum stock level</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ASGARI_STOK</code></td><td>Minimum stock level</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KUL_MIK</code></td><td>Usage quantity</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ISLETME_KODU</code></td><td>Enterprise code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>KULL1N</code></td><td>User-defined numeric field 1</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KULL2N</code></td><td>User-defined numeric field 2</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KULL3N</code></td><td>User-defined numeric field 3</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KULL4N</code></td><td>User-defined numeric field 4</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KULL5N</code></td><td>User-defined numeric field 5</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KULL6N</code></td><td>User-defined numeric field 6</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KULL7N</code></td><td>User-defined numeric field 7</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KULL8N</code></td><td>User-defined numeric field 8</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KULL1S</code></td><td>User-defined text field 1</td><td>varchar (25)</td></tr>
+<tr><td><code>KULL2S</code></td><td>User-defined text field 2</td><td>varchar (25)</td></tr>
+<tr><td><code>KULL3S</code></td><td>User-defined text field 3</td><td>varchar (25)</td></tr>
+<tr><td><code>KULL4S</code></td><td>User-defined text field 4</td><td>varchar (25)</td></tr>
+<tr><td><code>KULL5S</code></td><td>User-defined text field 5</td><td>varchar (25)</td></tr>
+<tr><td><code>KULL6S</code></td><td>User-defined text field 6</td><td>varchar (25)</td></tr>
+<tr><td><code>KULL7S</code></td><td>User-defined text field 7</td><td>varchar (25)</td></tr>
+<tr><td><code>KULL8S</code></td><td>User-defined text field 8</td><td>varchar (25)</td></tr>
+<tr><td><code>EXTRAINFO</code></td><td>Multiple loading day information</td><td>text (16)</td></tr>
+<tr><td><code>BASTAR</code></td><td>Start date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>ONCELIK</code></td><td>Priority</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>SIPARISKARSILAMA</code></td><td>Order fulfillment (M as much as possible, T in full)</td><td>char (1)</td></tr>
+<tr><td><code>SIPARISTAKIP</code></td><td>Order tracking</td><td>char (1)</td></tr>
+<tr><td><code>PLANLAMATIPI</code></td><td>Planning type</td><td>char (1)</td></tr>
+<tr><td><code>MAXSIPARISMIKTARI</code></td><td>Maximum order quantity</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ZAMANSKALASI</code></td><td>Time scale</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>TEDARIKCITERCIH</code></td><td>Supplier preference</td><td>char (1)</td></tr>
+<tr><td><code>AUPSIPARISBAK</code></td><td>Whether orders are considered in the master production schedule</td><td>char (1)</td></tr>
+<tr><td><code>MALIYET</code></td><td>Cost</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KAPASITEPERYOTTIPI</code></td><td>Capacity period</td><td>char (1)</td></tr>
+<tr><td><code>KAPASITE</code></td><td>Capacity</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>TEDARIK_MIKTARI</code></td><td>Supply quantity</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>FASON</code></td><td>Subcontracting information</td><td>char (1)</td></tr>
+<tr><td><code>SAT_SIP_YONTEM</code></td><td>Purchase order planning method</td><td>char (1)</td></tr>
+<tr><td><code>ISEMRI_YONTEM</code></td><td>Work order planning method</td><td>char (1)</td></tr>
+<tr><td><code>ORANLAMA_DONEMI</code></td><td>Evaluation period of the distribution rate</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>FASON_ISEMRI</code></td><td>Subcontract work order information</td><td>char (1)</td></tr>
+<tr><td><code>KABULYUZDESI</code></td><td>Acceptance percentage</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>REZERV_BAK_TAKIP</code></td><td>Reserved balance tracking</td><td>char (1)</td></tr>
+<tr><td><code>ONEMSIZ_STOK</code></td><td>Whether it is an insignificant stock item †</td><td>char (1)</td></tr>
+<tr><td><code>KESINLESEN_GUNCELLENMESIN</code></td><td>Do not update firmed records</td><td>char (1)</td></tr>
+<tr><td><code>SIPARIS_ONAYLI</code></td><td>Whether the order is approved</td><td>char (1)</td></tr>
+<tr><td><code>REC_ISEM_OLUS</code></td><td>Whether it is included when creating work orders from the BOM</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK1</code></td><td>Reserved field</td><td>varchar (15)</td></tr>
+<tr><td><code>YEDEK2</code></td><td>Reserved field</td><td>char (1)</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
+<tr><td><code>TBLCARISTOK_IDX_YAPKOD1</code></td><td>YAPKOD, STOK_KODU, CARI_KOD</td></tr>
+<tr><td><code>TBLCARISTOK_IND_1</code></td><td>CARISTOK_KODU, CARI_KOD, YAPKOD, SUBE_KODU, BASTAR (unique)</td></tr>
+<tr><td><code>TBLCARISTOK_IND_2</code></td><td>STOK_KODU, CARI_KOD, YAPKOD, BASTAR, SUBE_KODU (unique)</td></tr>
+<tr><td><code>TBLCARISTOK_IND_3</code></td><td>SUBE_KODU, BASTAR, STOK_KODU, YAPKOD, CARI_KOD (unique)</td></tr>
+<tr><td><code>TBLCARISTOK_IND_4</code></td><td>BASTAR, SUBE_KODU, CARI_KOD, STOK_KODU, YAPKOD (unique)</td></tr>
+<tr><td><code>TBLCARISTOK_PKEY</code></td><td>INCKEYNO (unique)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/02-cari.md#tblcaristok">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLCARISTOK.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

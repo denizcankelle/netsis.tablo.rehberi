@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLPLANLAMA_RAPORU_ICMAL table: Shipment planning analysis (summary) | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLPLANLAMA_RAPORU_ICMAL: Shipment planning analysis (summary). Descriptions and types of its 22 fields: ISLETME_KODU, SUBE_KODU, STOK_KODU, MUSTERI_SIP_BAK, STOK_BAK, SATICI_SIP_BAK.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLPLANLAMA_RAPORU_ICMAL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLPLANLAMA_RAPORU_ICMAL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLPLANLAMA_RAPORU_ICMAL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLPLANLAMA_RAPORU_ICMAL", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLPLANLAMA_RAPORU_ICMAL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m13">Reports</a></nav>
+<h1><code>TBLPLANLAMA_RAPORU_ICMAL</code> table</h1>
+<p>Shipment planning analysis (summary). Part of the Reports module in the Logo Netsis database.</p>
+<p>Primary key: <code>STOK_KODU</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ISLETME_KODU</code></td><td>Enterprise code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>STOK_KODU</code></td><td>Stock code</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>MUSTERI_SIP_BAK</code></td><td>Sales order balance</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>STOK_BAK</code></td><td>Stock balance</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SATICI_SIP_BAK</code></td><td>Purchase order balance</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ISEMRI_BAK</code></td><td>Work order balance</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SONRA_GIRIS</code></td><td>Receipt of the next purchase order</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>TESLIM_ET</code></td><td>Quantity delivered</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SONRA_BAK</code></td><td>Balance after delivery</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SONRA_TESLIM_ET</code></td><td>Quantity to be delivered later</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KALAN_MUSSIP_BAK</code></td><td>Remaining sales order balance</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KALAN_STOK_BAK</code></td><td>Remaining stock balance</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>URET_SATIN_AL</code></td><td>Quantity that must be produced/purchased</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SIPARIS_AL</code></td><td>Order quantity that must be received</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>MUS_SIP_MIK</code></td><td>Sales order quantity</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>MUS_TES_MIK</code></td><td>Quantity delivered to the customer</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SEVK_MIK</code></td><td>Shipped quantity</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YUKLE_MIK</code></td><td>Loaded quantity</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SEVKSON_MUSTERI_SIP_BAK</code></td><td>Sales order balance after shipping</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SEVKSON_STOK_BAK</code></td><td>Stock balance after shipping</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YAPKOD</code></td><td>Flexible configuration code</td><td>varchar (15)</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
+<tr><td><code>TBLPLANLAMA_RAPORU_ICMAL_IND1</code></td><td>ISLETME_KODU, SUBE_KODU, STOK_KODU, YAPKOD (unique)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/14-rapor.md#tblplanlama_raporu_icmal">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLPLANLAMA_RAPORU_ICMAL.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

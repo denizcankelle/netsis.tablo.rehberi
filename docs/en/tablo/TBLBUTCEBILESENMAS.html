@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLBUTCEBILESENMAS table: Budget components | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLBUTCEBILESENMAS: Budget components. Descriptions and types of its 52 fields: INCKEYNO, BUTCE_ID, BILESEN_KODU, BILESEN_ISMI, ACIKLAMA, BILESEN_TIPI.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLBUTCEBILESENMAS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLBUTCEBILESENMAS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLBUTCEBILESENMAS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLBUTCEBILESENMAS", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLBUTCEBILESENMAS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m19">MRP</a></nav>
+<h1><code>TBLBUTCEBILESENMAS</code> table</h1>
+<p>Budget components *. Part of the MRP module in the Logo Netsis database.</p>
+<p>Primary key: <code>INCKEYNO</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>INCKEYNO</code></td><td>Auto-increment record number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>BUTCE_ID</code></td><td>Budget number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>BILESEN_KODU</code></td><td>Component code</td><td>varchar (35)</td></tr>
+<tr><td><code>BILESEN_ISMI</code></td><td>Component name</td><td>varchar (100)</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Description</td><td>text (16)</td></tr>
+<tr><td><code>BILESEN_TIPI</code></td><td>Component type</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>BUTCE_BILESEN_TIPI</code></td><td>Budget component type</td><td>varchar (35)</td></tr>
+<tr><td><code>DURUMU</code></td><td>Status</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>DOVIZ_TIPI</code></td><td>Currency type</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>HESAP_KODU</code></td><td>G/L account code</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>BILANCO_HESAP_KODU</code></td><td>Balance sheet account code †</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>NAKIT_HESAP_KODU</code></td><td>Cash flow account code</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ODEME_KODU</code></td><td>Payment code</td><td>varchar (35)</td></tr>
+<tr><td><code>KDV_HESAP_KODU</code></td><td>VAT account code</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>KDV_ORAN</code></td><td>VAT rate</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>UST_BILESEN_ID</code></td><td>Parent component number †</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>G_MIKTAR_BILGI</code></td><td>Actual quantity query †</td><td>image (16)</td></tr>
+<tr><td><code>G_MIKTAR_BILGI_VERSIYON</code></td><td>Actual quantity query version †</td><td>varchar (15)</td></tr>
+<tr><td><code>P_MIKTAR_BILGI</code></td><td>Planned quantity query †</td><td>image (16)</td></tr>
+<tr><td><code>P_MIKTAR_BILGI_VERSIYON</code></td><td>Planned quantity query version †</td><td>varchar (15)</td></tr>
+<tr><td><code>F_MIKTAR_BILGI</code></td><td>Estimated quantity query †</td><td>image (16)</td></tr>
+<tr><td><code>F_MIKTAR_BILGI_VERSIYON</code></td><td>Estimated quantity query version †</td><td>varchar (15)</td></tr>
+<tr><td><code>G_TUTAR_FIYAT_BILGI</code></td><td>Actual amount query †</td><td>image (16)</td></tr>
+<tr><td><code>G_TUTAR_FIYAT_BILGI_VERSIYON</code></td><td>Actual amount query version †</td><td>varchar (15)</td></tr>
+<tr><td><code>G_DTUTAR_FIYAT_BILGI</code></td><td>Actual foreign currency amount query †</td><td>image (16)</td></tr>
+<tr><td><code>G_DTUTAR_FIYAT_BILGI_VERSIYON</code></td><td>Actual foreign currency amount query version †</td><td>varchar (15)</td></tr>
+<tr><td><code>G_FIRMDTUTFIYAT_BILGI</code></td><td>Actual company currency query †</td><td>image (16)</td></tr>
+<tr><td><code>G_FIRMDTUTFIYAT_BILGI_VERSIYON</code></td><td>Actual company currency query version †</td><td>varchar (15)</td></tr>
+<tr><td><code>P_TUTAR_FIYAT_BILGI</code></td><td>Planned amount query †</td><td>image (16)</td></tr>
+<tr><td><code>P_TUTAR_FIYAT_BILGI_VERSIYON</code></td><td>Planned amount query version †</td><td>varchar (15)</td></tr>
+<tr><td><code>F_TUTAR_FIYAT_BILGI</code></td><td>Estimated amount query †</td><td>image (16)</td></tr>
+<tr><td><code>F_TUTAR_FIYAT_BILGI_VERSIYON</code></td><td>Estimated amount query version †</td><td>varchar (15)</td></tr>
+<tr><td><code>F_DTUTAR_FIYAT_BILGI</code></td><td>Estimated foreign currency amount query †</td><td>image (16)</td></tr>
+<tr><td><code>F_DTUTAR_FIYAT_BILGI_VERSIYON</code></td><td>Estimated foreign currency amount query version †</td><td>varchar (15)</td></tr>
+<tr><td><code>F_FIRMDTUTFIYAT_BILGI</code></td><td>Estimated company currency query †</td><td>image (16)</td></tr>
+<tr><td><code>F_FIRMDTUTFIYAT_BILGI_VERSIYON</code></td><td>Estimated company currency query version †</td><td>varchar (15)</td></tr>
+<tr><td><code>REFERANS_BILESEN_ID</code></td><td>Reference component number †</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>DEVIR_BILESEN_ID</code></td><td>Carry-forward component number †</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>User who created the record</td><td>varchar (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Record creation date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Last modified by</td><td>varchar (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Last modification date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>C_YEDEK1</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK2</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>I_YEDEK1</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>I_YEDEK2</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>F_YEDEK1</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK2</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>D_YEDEK1</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK2</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>S_YEDEK1</code></td><td>Reserved field</td><td>varchar (50)</td></tr>
+<tr><td><code>S_YEDEK2</code></td><td>Reserved field</td><td>varchar (50)</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
+<tr><td><code>TBLBUTCEBILESENMAS_IND_1</code></td><td>BUTCE_ID, BILESEN_TIPI</td></tr>
+<tr><td><code>TBLBUTCEBILESENMAS_IND_2</code></td><td>BUTCE_ID, BUTCE_BILESEN_TIPI, BILESEN_TIPI</td></tr>
+<tr><td><code>TBLBUTCEBILESENMAS_IND_3</code></td><td>BUTCE_ID, DURUMU</td></tr>
+<tr><td><code>TBLBUTCEBILESENMAS_IND_4</code></td><td>BUTCE_ID, UST_BILESEN_ID</td></tr>
+<tr><td><code>TBLBUTCEBILESENMAS_IND_5</code></td><td>BUTCE_ID, BILESEN_KODU (unique)</td></tr>
+<tr><td><code>TBLBUTCEBILESENMAS_IND_6</code></td><td>BUTCE_ID, HESAP_KODU</td></tr>
+<tr><td><code>TBLBUTCEBILESENMAS_PKEY</code></td><td>INCKEYNO (unique)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/20-mrp.md#tblbutcebilesenmas">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLBUTCEBILESENMAS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

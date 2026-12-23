@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLIMZALOG table: File signing logs | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLIMZALOG: File signing logs. Descriptions and types of its 9 fields: INCKEYNO, SUBE_KODU, KULLANICI_NO, ZAMAN, ACIKLAMA, MODULNO.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLIMZALOG.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLIMZALOG.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLIMZALOG.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLIMZALOG", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLIMZALOG.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m0">General</a></nav>
+<h1><code>TBLIMZALOG</code> table</h1>
+<p>File signing logs. Part of the General module in the Logo Netsis database.</p>
+<p>Primary key: <code>INCKEYNO</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>INCKEYNO</code></td><td>Auto-increment record number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>KULLANICI_NO</code></td><td>User number</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>ZAMAN</code></td><td>Time</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Description</td><td>varchar (255)</td></tr>
+<tr><td><code>MODULNO</code></td><td>Module number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>PROGNO</code></td><td>Program number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>IMZAVERSION</code></td><td>Signature version</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>IMZA</code></td><td>Signature</td><td>image (16)</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
+<tr><td><code>PK_TBLIMZALOG</code></td><td>INCKEYNO (unique)</td></tr>
+<tr><td><code>TBLIMZALOG_IND1</code></td><td>SUBE_KODU, KULLANICI_NO</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/01-genel.md#tblimzalog">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLIMZALOG.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

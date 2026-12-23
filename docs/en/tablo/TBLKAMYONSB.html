@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLKAMYONSB table: Transport vehicles | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLKAMYONSB: Transport vehicles. Descriptions and types of its 22 fields: SUBE_KODU, ISLETME_KODU, PLAKA, ISIM, MODEL, DARASI.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLKAMYONSB.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLKAMYONSB.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLKAMYONSB.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLKAMYONSB", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLKAMYONSB.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m3">Invoices and Orders</a></nav>
+<h1><code>TBLKAMYONSB</code> table</h1>
+<p>Transport vehicles. Part of the Invoices and Orders module in the Logo Netsis database.</p>
+<p>Primary key: <code>PLAKA</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>ISLETME_KODU</code></td><td>Enterprise code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>PLAKA</code></td><td>License plate</td><td>varchar (15)</td></tr>
+<tr><td><code>ISIM</code></td><td>Name</td><td>varchar (20)</td></tr>
+<tr><td><code>MODEL</code></td><td>Model</td><td>varchar (20)</td></tr>
+<tr><td><code>DARASI</code></td><td>Tare</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>FIRMA_KODU</code></td><td>Account code</td><td>varchar (15)</td></tr>
+<tr><td><code>FIRMA_ISMI</code></td><td>Account name</td><td>varchar (50)</td></tr>
+<tr><td><code>EHL_NO</code></td><td>Driving license number</td><td>varchar (10)</td></tr>
+<tr><td><code>EHL_TAR</code></td><td>Driving license date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>EHL_IL</code></td><td>Province that issued the driving license</td><td>varchar (15)</td></tr>
+<tr><td><code>RUH_NO</code></td><td>Vehicle registration number</td><td>varchar (10)</td></tr>
+<tr><td><code>RUH_TAR</code></td><td>Vehicle registration date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>TES_EDEN</code></td><td>Delivered by</td><td>varchar (20)</td></tr>
+<tr><td><code>ARACKODU</code></td><td>Vehicle code</td><td>TDBGRUPKOD (8)</td></tr>
+<tr><td><code>ARACTIPKOD</code></td><td>Vehicle type code</td><td>TDBGRUPKOD (8)</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Description</td><td>varchar (30)</td></tr>
+<tr><td><code>BIRIMMALIYET</code></td><td>Unit cost</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ISTIHABADEDI</code></td><td>Load capacity</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>C_YEDEK1</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>S_YEDEK1</code></td><td>Reserved field</td><td>varchar (8)</td></tr>
+<tr><td><code>F_YEDEK1</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
+<tr><td><code>TBLKAMYONSB_IND_1</code></td><td>ARACKODU</td></tr>
+<tr><td><code>TBLKAMYONSB_IND_2</code></td><td>ISLETME_KODU, SUBE_KODU, PLAKA (unique)</td></tr>
+<tr><td><code>TBLKAMYONSB_IND_3</code></td><td>ISLETME_KODU, SUBE_KODU, ARACKODU</td></tr>
+<tr><td><code>TBLKAMYONSB_PKEY</code></td><td>PLAKA (unique)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/04-fatura-ve-siparis.md#tblkamyonsb">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLKAMYONSB.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

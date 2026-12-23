@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLCRMPAZAKT table: Marketing activities | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLCRMPAZAKT: Marketing activities. Descriptions and types of its 30 fields: PAZAKTKOD, SUBE_KODU, PAZAKTTIPKOD, KULLANICI_NO, DURUM, BASTARIH.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLCRMPAZAKT.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLCRMPAZAKT.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLCRMPAZAKT.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLCRMPAZAKT", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLCRMPAZAKT.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m18">CRM</a></nav>
+<h1><code>TBLCRMPAZAKT</code> table</h1>
+<p>Marketing activities. Part of the CRM module in the Logo Netsis database.</p>
+<p>Primary key: <code>PAZAKTKOD</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>PAZAKTKOD</code></td><td>Marketing activity code</td><td>TDBAKTIVITEKOD (35)</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>PAZAKTTIPKOD</code></td><td>Marketing activity type code</td><td>TDBGRUPKOD (8)</td></tr>
+<tr><td><code>KULLANICI_NO</code></td><td>User number</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>DURUM</code></td><td>Status</td><td>char (1)</td></tr>
+<tr><td><code>BASTARIH</code></td><td>Start date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>BITTARIH</code></td><td>End date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>BEKLENENBUTCE</code></td><td>Expected revenue</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>PLANBUTCE</code></td><td>Planned budget</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>GERCEKBUTCE</code></td><td>Amount paid for the activity</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>DOVIZTIPI</code></td><td>Currency type</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>DOVBEKLENENBUTCE</code></td><td>Expected budget in foreign currency</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>DOVPLANBUTCE</code></td><td>Planned budget in foreign currency</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>DOVGERCEKBUTCE</code></td><td>Actual budget in foreign currency</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Description</td><td>varchar (255)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>User who created the record</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Record creation date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Last modified by</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Last modification date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>PAZAKTISIM</code></td><td>Marketing activity name</td><td>varchar (100)</td></tr>
+<tr><td><code>C_YEDEK1</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK2</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>L_YEDEK1</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>L_YEDEK2</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>F_YEDEK1</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK2</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>D_YEDEK1</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK2</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>S_YEDEK1</code></td><td>Reserved field</td><td>varchar (50)</td></tr>
+<tr><td><code>S_YEDEK2</code></td><td>Reserved field</td><td>varchar (50)</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
+<tr><td><code>TBLCRMPAZAKT_IND1</code></td><td>SUBE_KODU, PAZAKTKOD (unique)</td></tr>
+<tr><td><code>TBLCRMPAZAKT_IND2</code></td><td>SUBE_KODU, ACIKLAMA</td></tr>
+<tr><td><code>TBLCRMPAZAKT_IND3</code></td><td>SUBE_KODU, KULLANICI_NO</td></tr>
+<tr><td><code>TBLCRMPAZAKT_IND4</code></td><td>SUBE_KODU, BASTARIH, BITTARIH</td></tr>
+<tr><td><code>TBLCRMPAZAKT_IND5</code></td><td>SUBE_KODU, DURUM</td></tr>
+<tr><td><code>TBLCRMPAZAKT_IND6</code></td><td>SUBE_KODU, PAZAKTTIPKOD</td></tr>
+<tr><td><code>TBLCRMPAZAKT_PKEY</code></td><td>PAZAKTKOD (unique)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/19-crm.md#tblcrmpazakt">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLCRMPAZAKT.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

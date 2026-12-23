@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLMAKINE_TAKVIM table: Machine maintenance calendar | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLMAKINE_TAKVIM: Machine maintenance calendar. Descriptions and types of its 4 fields: DEMIR_KODU, BAKIMBASTAR, BAKIMBITTAR, ACIKLAMA.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLMAKINE_TAKVIM.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLMAKINE_TAKVIM.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLMAKINE_TAKVIM.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLMAKINE_TAKVIM", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLMAKINE_TAKVIM.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m28">Machine Maintenance</a></nav>
+<h1><code>TBLMAKINE_TAKVIM</code> table</h1>
+<p>Machine maintenance calendar. Part of the Machine Maintenance module in the Logo Netsis database.</p>
+<p>Primary key: <code>DEMIR_KODU, BAKIMBASTAR</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>DEMIR_KODU</code></td><td>Fixed asset code</td><td>varchar (30)</td></tr>
+<tr><td><code>BAKIMBASTAR</code></td><td>Maintenance start date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>BAKIMBITTAR</code></td><td>Maintenance end date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Description</td><td>TDBMEMO (16)</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
+<tr><td><code>TBLMAKINE_TAKVIM_PKEY</code></td><td>DEMIR_KODU, BAKIMBASTAR (unique)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/29-makine-bakim.md#tblmakine_takvim">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLMAKINE_TAKVIM.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

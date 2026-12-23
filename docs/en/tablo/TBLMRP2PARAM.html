@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLMRP2PARAM table: MRP parameters | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLMRP2PARAM: MRP parameters. Descriptions and types of its 55 fields: ISLETME_KODU, VARDIYA1BAS, VARDIYA2BAS, VARDIYA3BAS, VARDIYA4BAS, VARDIYA1SURE.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLMRP2PARAM.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLMRP2PARAM.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLMRP2PARAM.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLMRP2PARAM", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLMRP2PARAM.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m19">MRP</a></nav>
+<h1><code>TBLMRP2PARAM</code> table</h1>
+<p>MRP parameters. Part of the MRP module in the Logo Netsis database.</p>
+<p>Primary key: <code>ISLETME_KODU</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ISLETME_KODU</code></td><td>Enterprise code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>VARDIYA1BAS</code></td><td>Start time of shift 1</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>VARDIYA2BAS</code></td><td>Start time of shift 2</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>VARDIYA3BAS</code></td><td>Start time of shift 3</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>VARDIYA4BAS</code></td><td>Start time of shift 4</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>VARDIYA1SURE</code></td><td>Duration of shift 1</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>VARDIYA2SURE</code></td><td>Duration of shift 2</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>VARDIYA3SURE</code></td><td>Duration of shift 3</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>VARDIYA4SURE</code></td><td>Duration of shift 4</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>VARDIYA1KISISAY</code></td><td>Number of workers on shift 1</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>VARDIYA2KISISAY</code></td><td>Number of workers on shift 2</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>VARDIYA3KISISAY</code></td><td>Number of workers on shift 3</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>VARDIYA4KISISAY</code></td><td>Number of workers on shift 4</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SURETIPI</code></td><td>Term type (0 with a term, 1 without a term)</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>ISEMMAMULBAZINDA</code></td><td>Plan work orders by finished product</td><td>char (1)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>User who created the record</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Record creation date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Last modified by</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Last modification date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>RECETESIZSTKMGPAL</code></td><td>Include stock items without a BOM in the plan</td><td>char (1)</td></tr>
+<tr><td><code>MRPYAZILIM</code></td><td>Planning method used</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>HESAPLAMASURESI</code></td><td>Maximum calculation time</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>TAMAMLAMATIPI</code></td><td>Completion type</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>DETAYLICIZELGELEMESURESI</code></td><td>Detailed scheduling time</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>AMACFONSIYONU</code></td><td>Objective function of scheduling</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>MUSTERIBAZINDAPLANLAMA</code></td><td>Plan by customer</td><td>char (1)</td></tr>
+<tr><td><code>PLANLISSIPARISLERIKULLAN</code></td><td>Not used</td><td>char (1)</td></tr>
+<tr><td><code>GUNCELDURUMBILGISIKULLAN</code></td><td>Use current status information</td><td>char (1)</td></tr>
+<tr><td><code>MSMQADRESS</code></td><td>Message queue address</td><td>varchar (255)</td></tr>
+<tr><td><code>PAKETDOSYAYOLU</code></td><td>Path of outgoing/incoming files</td><td>varchar (255)</td></tr>
+<tr><td><code>FORECAST_PERIYOT_TIPI</code></td><td>Forecast period type</td><td>char (1)</td></tr>
+<tr><td><code>FORECAST_PERIYOT_SURE</code></td><td>Forecast period length †</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>MPS_PERIYOT_TIPI</code></td><td>Master production schedule period type</td><td>char (1)</td></tr>
+<tr><td><code>MPS_PERIYOT_SURE</code></td><td>Master production schedule period length †</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>AZAMI_STOK_BAK</code></td><td>Consider the maximum stock level</td><td>char (1)</td></tr>
+<tr><td><code>KAPASITE_BAK</code></td><td>Consider the factory capacity</td><td>char (1)</td></tr>
+<tr><td><code>SATSIPKONTROL</code></td><td>Check purchase orders</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>ISEMIRKONTROL</code></td><td>Check work orders</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>SIPSATIRBAZINDAPLANLAMA</code></td><td>Plan by order line</td><td>char (1)</td></tr>
+<tr><td><code>MGPDENISEMRINIDUZELT</code></td><td>Allow changing work orders from the plan</td><td>char (1)</td></tr>
+<tr><td><code>FORECAST_KUMULE_BILGISI</code></td><td>Forecast cumulative information</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>FORECAST_CARPAN</code></td><td>Forecast multiplier</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>SATICISECMEYONTEMI</code></td><td>Vendor selection method when creating the MRP</td><td>char (1)</td></tr>
+<tr><td><code>ISEMRITAKVIMKONTROL</code></td><td>Whether the factory calendar is checked for work orders in the MRP (E: yes)</td><td>char (1)</td></tr>
+<tr><td><code>SIPARISTAKVIMKONTROL</code></td><td>Whether the company calendar is checked for purchase orders in the MRP (E: yes)</td><td>char (1)</td></tr>
+<tr><td><code>IUPC_YEDEK1</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>IUPC_YEDEK2</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>IUPC_YEDEK3</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>IUPC_YEDEK4</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>IUPL_YEDEK1</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>IUPL_YEDEK2</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>IUPD_YEDEK1</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>IUPD_YEDEK2</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>IUPS_YEDEK1</code></td><td>Reserved field</td><td>varchar (50)</td></tr>
+<tr><td><code>IUPS_YEDEK2</code></td><td>Reserved field</td><td>varchar (50)</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
+<tr><td><code>TBLMRP2PARAM_PKEY</code></td><td>ISLETME_KODU (unique)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/20-mrp.md#tblmrp2param">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLMRP2PARAM.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

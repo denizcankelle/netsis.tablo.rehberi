@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLSABLONMAS table: Data transfer templates | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLSABLONMAS: Data transfer templates. Descriptions and types of its 27 fields: SUBE_KODU, SABLON_ADI, INCKEYNO, HAREKET_TURU, ISLEMKES, SIPIRSCREATE.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLSABLONMAS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLSABLONMAS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLSABLONMAS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLSABLONMAS", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLSABLONMAS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m14">Utilities</a></nav>
+<h1><code>TBLSABLONMAS</code> table</h1>
+<p>Data transfer templates. Part of the Utilities module in the Logo Netsis database.</p>
+<p>Primary key: <code>INCKEYNO</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>SABLON_ADI</code></td><td>Template name</td><td>varchar (15)</td></tr>
+<tr><td><code>INCKEYNO</code></td><td>Auto-increment record number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>HAREKET_TURU</code></td><td>Transaction type code</td><td>char (1)</td></tr>
+<tr><td><code>ISLEMKES</code></td><td>Stop processing on error</td><td>char (1)</td></tr>
+<tr><td><code>SIPIRSCREATE</code></td><td>Create a delivery note from the order</td><td>char (1)</td></tr>
+<tr><td><code>CIKISSIPKONT</code></td><td>Not used</td><td>char (1)</td></tr>
+<tr><td><code>DOSWIN</code></td><td>Text character encoding</td><td>char (1)</td></tr>
+<tr><td><code>LOGNAME</code></td><td>Log file</td><td>varchar (70)</td></tr>
+<tr><td><code>STARTROW</code></td><td>Start row</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>TFILENAME</code></td><td>Text file name</td><td>varchar (70)</td></tr>
+<tr><td><code>LOGGOSTER</code></td><td>Show the log</td><td>char (1)</td></tr>
+<tr><td><code>FULLTRAN</code></td><td>Transfer in a single transaction</td><td>char (1)</td></tr>
+<tr><td><code>SIFRE</code></td><td>Not used</td><td>varchar (15)</td></tr>
+<tr><td><code>IMPORT</code></td><td>Direction (load/save)</td><td>char (1)</td></tr>
+<tr><td><code>IMEXPORTTYPE</code></td><td>File type</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>EXPORTWHERE</code></td><td>Not used</td><td>TDBMEMO (16)</td></tr>
+<tr><td><code>YEDEK1</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK2</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK3</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>YEDEK4</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>YEDEK5</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>YEDEK6</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>YEDEK7</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YEDEK8</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YEDEK9</code></td><td>Reserved field</td><td>varchar (100)</td></tr>
+<tr><td><code>YEDEK10</code></td><td>Reserved field</td><td>varchar (100)</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
+<tr><td><code>TBLSABLONMAS_IND1</code></td><td>SUBE_KODU, SABLON_ADI, INCKEYNO (unique)</td></tr>
+<tr><td><code>TBLSABLONMAS_IND2</code></td><td>SABLON_ADI (unique)</td></tr>
+<tr><td><code>TBLSABLONMAS_PKEY</code></td><td>INCKEYNO (unique)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/15-yardimci-programlar.md#tblsablonmas">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLSABLONMAS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

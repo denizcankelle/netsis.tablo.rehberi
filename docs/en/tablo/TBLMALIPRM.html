@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLMALIPRM table: Cost accounting parameters | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLMALIPRM: Cost accounting parameters. Descriptions and types of its 42 fields: ISLETME_KODU, X151YAZ, SNO, X151DETAY, X151KOD, X151DKOD.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLMALIPRM.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLMALIPRM.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLMALIPRM.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLMALIPRM", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLMALIPRM.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m26">Cost Accounting</a></nav>
+<h1><code>TBLMALIPRM</code> table</h1>
+<p>Cost accounting parameters. Part of the Cost Accounting module in the Logo Netsis database.</p>
+<p>Primary key: <code>ISLETME_KODU</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ISLETME_KODU</code></td><td>Enterprise code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>X151YAZ</code></td><td>Write production transfer of line 151</td><td>char (1)</td></tr>
+<tr><td><code>SNO</code></td><td>Branch number</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>X151DETAY</code></td><td>Write account 151 in detail</td><td>char (1)</td></tr>
+<tr><td><code>X151KOD</code></td><td>Subsidiary code of account 151</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>X151DKOD</code></td><td>Detail code of account 151</td><td>char (1)</td></tr>
+<tr><td><code>X710DETAY</code></td><td>Write account 710 in detail</td><td>char (1)</td></tr>
+<tr><td><code>X710KOD</code></td><td>Subsidiary code of account 710</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>X710DKOD</code></td><td>Detail code of account 710</td><td>char (1)</td></tr>
+<tr><td><code>X711BENZER</code></td><td>Use a similar account for account 711</td><td>char (1)</td></tr>
+<tr><td><code>X711DETAY</code></td><td>Write account 711 in detail</td><td>char (1)</td></tr>
+<tr><td><code>X711KOD</code></td><td>Subsidiary code of account 711</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>X711DKOD</code></td><td>Detail code of account 711</td><td>char (1)</td></tr>
+<tr><td><code>BRIM_ORAN</code></td><td>Treat unit coefficients as percentages</td><td>char (1)</td></tr>
+<tr><td><code>SADECE710</code></td><td>Line transfer for account 710. only</td><td>char (1)</td></tr>
+<tr><td><code>STOKMALIYET</code></td><td>Add the idle time cost to the total cost</td><td>char (1)</td></tr>
+<tr><td><code>SDEPOKODU</code></td><td>Warehouse the idle time cost is calculated for</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>STOKMUHKOD</code></td><td>Stock account code mask</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>MALGIDER_1</code></td><td>Cost expense 1</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>MALGIDER_2</code></td><td>Cost expense 2</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>MALGIDER_3</code></td><td>Cost expense 3</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>MALGIDER_4</code></td><td>Cost expense 4</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>MALGIDER_5</code></td><td>Cost expense 5</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>User who created the record</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Record creation date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Last modified by</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Last modification date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>YEDEK1</code></td><td>Reserved field</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>YEDEK2</code></td><td>Reserved field</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>YEDEK3</code></td><td>Reserved field</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>YEDEK4</code></td><td>Reserved field</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>YEDEK5</code></td><td>Reserved field</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>YEDEK6</code></td><td>Reserved field</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>YEDEK7</code></td><td>Reserved field</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>YEDEK8</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK9</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK10</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK11</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK12</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK13</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK14</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK15</code></td><td>Reserved field</td><td>char (1)</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
+<tr><td><code>TBLMALIPRM_PKEY</code></td><td>ISLETME_KODU (unique)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/27-maliyet-muhasebesi.md#tblmaliprm">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLMALIPRM.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

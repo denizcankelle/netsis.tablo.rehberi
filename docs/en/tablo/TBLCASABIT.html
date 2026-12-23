@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLCASABIT table: Customer/vendor account cards | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLCASABIT: Customer/vendor account cards. Descriptions and types of its 69 fields: SUBE_KODU, ISLETME_KODU, CARI_KOD, CARI_TEL, CARI_IL, ULKE_KODU.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLCASABIT.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLCASABIT.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLCASABIT.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLCASABIT", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLCASABIT.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m1">Customer/Vendor Accounts</a></nav>
+<h1><code>TBLCASABIT</code> table</h1>
+<p>Customer/vendor account cards. Part of the Customer/Vendor Accounts module in the Logo Netsis database.</p>
+<p>Primary key: <code>CARI_KOD</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>ISLETME_KODU</code></td><td>Enterprise code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>CARI_KOD</code></td><td>Account code</td><td>TDBCARIKOD (15)</td></tr>
+<tr><td><code>CARI_TEL</code></td><td>Phone</td><td>TDBTELFAX (20)</td></tr>
+<tr><td><code>CARI_IL</code></td><td>City</td><td>varchar (15)</td></tr>
+<tr><td><code>ULKE_KODU</code></td><td>Country code</td><td>varchar (4)</td></tr>
+<tr><td><code>CARI_ISIM</code></td><td>Account name / title</td><td>varchar (100)</td></tr>
+<tr><td><code>CARI_TIP</code></td><td>Account type</td><td>char (1)</td></tr>
+<tr><td><code>GRUP_KODU</code></td><td>Group code</td><td>TDBGRUPKOD (8)</td></tr>
+<tr><td><code>RAPOR_KODU1</code></td><td>Report code 1</td><td>varchar (8)</td></tr>
+<tr><td><code>RAPOR_KODU2</code></td><td>Report code 2</td><td>varchar (8)</td></tr>
+<tr><td><code>RAPOR_KODU3</code></td><td>Report code 3</td><td>varchar (8)</td></tr>
+<tr><td><code>RAPOR_KODU4</code></td><td>Report code 4</td><td>varchar (8)</td></tr>
+<tr><td><code>RAPOR_KODU5</code></td><td>Report code 5</td><td>varchar (8)</td></tr>
+<tr><td><code>CARI_ADRES</code></td><td>Address</td><td>varchar (100)</td></tr>
+<tr><td><code>CARI_ILCE</code></td><td>District</td><td>varchar (15)</td></tr>
+<tr><td><code>VERGI_DAIRESI</code></td><td>Tax office</td><td>varchar (15)</td></tr>
+<tr><td><code>VERGI_NUMARASI</code></td><td>Tax number</td><td>varchar (15)</td></tr>
+<tr><td><code>FAX</code></td><td>Fax</td><td>TDBTELFAX (20)</td></tr>
+<tr><td><code>POSTAKODU</code></td><td>Postal code</td><td>varchar (8)</td></tr>
+<tr><td><code>DETAY_KODU</code></td><td>Detail code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>NAKLIYE_KATSAYISI</code></td><td>Transport coefficient</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>RISK_SINIRI</code></td><td>Risk limit</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>TEMINATI</code></td><td>Collateral amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>CARISK</code></td><td>Risk of customer&#x27;s own checks</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>CCRISK</code></td><td>Risk of endorsed checks</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SARISK</code></td><td>Risk of customer&#x27;s own promissory notes</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SCRISK</code></td><td>Risk of endorsed promissory notes</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>CM_BORCT</code></td><td>Total debit</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>CM_ALACT</code></td><td>Total credit</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>CM_RAP_TARIH</code></td><td>Report base date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>KOSULKODU</code></td><td>Condition code</td><td>varchar (8)</td></tr>
+<tr><td><code>ISKONTO_ORANI</code></td><td>Discount rate</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>VADE_GUNU</code></td><td>Payment term in days</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>LISTE_FIATI</code></td><td>List price to use</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>ACIK1</code></td><td>Description 1</td><td>varchar (50)</td></tr>
+<tr><td><code>ACIK2</code></td><td>Description 2</td><td>varchar (50)</td></tr>
+<tr><td><code>ACIK3</code></td><td>Description 3</td><td>varchar (50)</td></tr>
+<tr><td><code>M_KOD</code></td><td>G/L account code</td><td>varchar (35)</td></tr>
+<tr><td><code>DOVIZ_TIPI</code></td><td>Currency type</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>DOVIZ_TURU</code></td><td>Currency type</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>HESAPTUTMASEKLI</code></td><td>Account keeping method (Y aging, K special closing)</td><td>char (1)</td></tr>
+<tr><td><code>DOVIZLIMI</code></td><td>Whether it is in foreign currency (E yes, H no)</td><td>char (1)</td></tr>
+<tr><td><code>UPDATE_KODU</code></td><td>Update code</td><td>char (1)</td></tr>
+<tr><td><code>PLASIYER_KODU</code></td><td>Salesperson code</td><td>TDBPLASIYER (8)</td></tr>
+<tr><td><code>LOKALDEPO</code></td><td>Warehouse code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>EMAIL</code></td><td>E-mail address</td><td>varchar (60)</td></tr>
+<tr><td><code>WEB</code></td><td>Web address</td><td>varchar (60)</td></tr>
+<tr><td><code>KURFARKIBORC</code></td><td>Exchange difference debit account</td><td>varchar (35)</td></tr>
+<tr><td><code>KURFARKIALAC</code></td><td>Exchange difference credit account</td><td>varchar (35)</td></tr>
+<tr><td><code>FIYATGRUBU</code></td><td>Price group</td><td>varchar (15)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>User who created the record</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Record creation date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Last modified by</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Last modification date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>ODEMETIPI</code></td><td>Payment type</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>ONAYTIPI</code></td><td>Approval status</td><td>char (1)</td></tr>
+<tr><td><code>ONAYNUM</code></td><td>Approval number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>MUSTERIBAZIKDV</code></td><td>Different VAT per customer/product</td><td>char (1)</td></tr>
+<tr><td><code>AGIRLIK_ISK</code></td><td>Regional difference discount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>S_YEDEK1</code></td><td>Reserved field</td><td>varchar (8)</td></tr>
+<tr><td><code>S_YEDEK2</code></td><td>Reserved field</td><td>varchar (8)</td></tr>
+<tr><td><code>F_YEDEK1</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK2</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>C_YEDEK1</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK2</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>B_YEDEK1</code></td><td>Reserved field</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>I_YEDEK1</code></td><td>Reserved field</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>L_YEDEK1</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
+<tr><td><code>TBLCASABIT_IND_ACK1</code></td><td>ISLETME_KODU, SUBE_KODU, ACIK1, CARI_KOD (unique)</td></tr>
+<tr><td><code>TBLCASABIT_IND_ACK2</code></td><td>ISLETME_KODU, SUBE_KODU, ACIK2, CARI_KOD (unique)</td></tr>
+<tr><td><code>TBLCASABIT_IND_ACK3</code></td><td>ISLETME_KODU, SUBE_KODU, ACIK3, CARI_KOD (unique)</td></tr>
+<tr><td><code>TBLCASABIT_IND_ADI</code></td><td>ISLETME_KODU, SUBE_KODU, CARI_ISIM</td></tr>
+<tr><td><code>TBLCASABIT_IND_GRPKOD</code></td><td>ISLETME_KODU, SUBE_KODU, GRUP_KODU, CARI_KOD (unique)</td></tr>
+<tr><td><code>TBLCASABIT_IND_IL</code></td><td>ISLETME_KODU, SUBE_KODU, CARI_IL, CARI_KOD (unique)</td></tr>
+<tr><td><code>TBLCASABIT_IND_ILCE</code></td><td>ISLETME_KODU, SUBE_KODU, CARI_ILCE, CARI_KOD (unique)</td></tr>
+<tr><td><code>TBLCASABIT_IND_KOD</code></td><td>ISLETME_KODU, SUBE_KODU, CARI_KOD (unique)</td></tr>
+<tr><td><code>TBLCASABIT_IND_RAPKD1</code></td><td>ISLETME_KODU, SUBE_KODU, RAPOR_KODU1, CARI_KOD (unique)</td></tr>
+<tr><td><code>TBLCASABIT_IND_RAPKD2</code></td><td>ISLETME_KODU, SUBE_KODU, RAPOR_KODU2, CARI_KOD (unique)</td></tr>
+<tr><td><code>TBLCASABIT_IND_RAPKD3</code></td><td>ISLETME_KODU, SUBE_KODU, RAPOR_KODU3, CARI_KOD (unique)</td></tr>
+<tr><td><code>TBLCASABIT_IND_RAPKD4</code></td><td>ISLETME_KODU, SUBE_KODU, RAPOR_KODU4, CARI_KOD (unique)</td></tr>
+<tr><td><code>TBLCASABIT_IND_RAPKD5</code></td><td>ISLETME_KODU, SUBE_KODU, RAPOR_KODU5, CARI_KOD (unique)</td></tr>
+<tr><td><code>TBLCASABIT_IND_TIP</code></td><td>ISLETME_KODU, SUBE_KODU, CARI_TIP, CARI_KOD (unique)</td></tr>
+<tr><td><code>TBLCASABIT_IND_ULKE</code></td><td>ISLETME_KODU, SUBE_KODU, ULKE_KODU, CARI_KOD (unique)</td></tr>
+<tr><td><code>TBLCASABIT_IND_WKRTIP</code></td><td>ISLETME_KODU, SUBE_KODU, ONAYTIPI</td></tr>
+<tr><td><code>TBLCASABIT_IND_WRKON</code></td><td>ISLETME_KODU, SUBE_KODU, ONAYNUM</td></tr>
+<tr><td><code>TBLCASABIT_PKEY</code></td><td>CARI_KOD (unique)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/02-cari.md#tblcasabit">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLCASABIT.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

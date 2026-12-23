@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLKASA table: Cash transactions | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLKASA: Cash transactions. Descriptions and types of its 45 fields: KSMAS_KOD, TARIH, FISNO, IO, TIP, ACIKLAMA.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLKASA.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLKASA.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLKASA.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLKASA", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLKASA.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m5">Cash</a></nav>
+<h1><code>TBLKASA</code> table</h1>
+<p>Cash transactions. Part of the Cash module in the Logo Netsis database.</p>
+<p>Primary key: <code>SIRA</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>KSMAS_KOD</code></td><td>Cash account code</td><td>varchar (8)</td></tr>
+<tr><td><code>TARIH</code></td><td>Transaction date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>FISNO</code></td><td>Slip / document number</td><td>varchar (17)</td></tr>
+<tr><td><code>IO</code></td><td>Direction (G income, C expense)</td><td>char (1)</td></tr>
+<tr><td><code>TIP</code></td><td>Type</td><td>char (1)</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Description</td><td>varchar (100)</td></tr>
+<tr><td><code>TUTAR</code></td><td>Amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>CARI_MUH</code></td><td>Counter account type (C customer/vendor, M accounting, B bank)</td><td>char (1)</td></tr>
+<tr><td><code>KOD</code></td><td>Code</td><td>varchar (35)</td></tr>
+<tr><td><code>DOVIZTUT</code></td><td>Foreign currency amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KUR</code></td><td>Exchange rate</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>PLASIYER_KODU</code></td><td>Salesperson code</td><td>TDBPLASIYER (8)</td></tr>
+<tr><td><code>ODEMETURU</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>UPDATE_KODU</code></td><td>Update code</td><td>char (1)</td></tr>
+<tr><td><code>ZAMAN</code></td><td>Time</td><td>varchar (8)</td></tr>
+<tr><td><code>KULL_ID</code></td><td>User who made the entry</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>SIRA</code></td><td>Sequence number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>KREDI_KART_NO</code></td><td>Credit card number; check or note number for check/note collections</td><td>varchar (50)</td></tr>
+<tr><td><code>KDV_ORAN</code></td><td>VAT rate</td><td>TDBKDVORAN (5)</td></tr>
+<tr><td><code>KDV_DAHIL</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>PROJE_KODU</code></td><td>Project code</td><td>TDBPROJEKOD (15)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>User who created the record</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Record creation date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Last modified by</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Last modification date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>ONAYTIPI</code></td><td>Approval status</td><td>char (1)</td></tr>
+<tr><td><code>ONAYNUM</code></td><td>Approval number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>KAYNAK</code></td><td>Record source</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>ENTEGREFKEY</code></td><td>Integration reference key</td><td>TDBENTKEY (50)</td></tr>
+<tr><td><code>KRTSOZMASINCKEYNO</code></td><td>Record number of the card contract</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>TAKSIT</code></td><td>Installment information</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>GECERLI</code></td><td>Validity information</td><td>char (1)</td></tr>
+<tr><td><code>BFORMCARIKODU</code></td><td>B form account code</td><td>TDBCARIKOD (15)</td></tr>
+<tr><td><code>REFKOD</code></td><td>Reference code</td><td>TDBREFKOD (15)</td></tr>
+<tr><td><code>YEDEK1</code></td><td>Reserved field</td><td>varchar (8)</td></tr>
+<tr><td><code>YEDEK2</code></td><td>Reserved field</td><td></td></tr>
+<tr><td><code>YEDEK3</code></td><td>Reserved field</td><td></td></tr>
+<tr><td><code>YEDEK4</code></td><td>Reserved field</td><td></td></tr>
+<tr><td><code>YEDEK5</code></td><td>Reserved field</td><td></td></tr>
+<tr><td><code>YEDEK6</code></td><td>Reserved field</td><td></td></tr>
+<tr><td><code>YEDEK7</code></td><td>Reserved field</td><td></td></tr>
+<tr><td><code>YEDEK8</code></td><td>Reserved field</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>YEDEK9</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>YEDEK10</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
+<tr><td><code>KASAPKEY</code></td><td>SIRA (unique)</td></tr>
+<tr><td><code>TBLKASA_IND_ONUM</code></td><td>ONAYNUM</td></tr>
+<tr><td><code>TBLKASA_IND_OTIP</code></td><td>ONAYTIPI</td></tr>
+<tr><td><code>TBLKASATRA_IND_1</code></td><td>KSMAS_KOD, TARIH, IO, SIRA (unique)</td></tr>
+<tr><td><code>TBLKASATRA_IND_2</code></td><td>SIRA (unique)</td></tr>
+<tr><td><code>TBLKASATRA_IND_3</code></td><td>SUBE_KODU, KSMAS_KOD, TARIH, TIP, IO</td></tr>
+<tr><td><code>TBLKASATRA_IND_4</code></td><td>SUBE_KODU, TIP, SIRA</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/06-kasa.md#tblkasa">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLKASA.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

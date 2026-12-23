@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLTEKLIFMAS table: Requisition/quotation headers | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLTEKLIFMAS: Requisition/quotation headers. Descriptions and types of its 84 fields: SUBE_KODU, FTIRSIP, FATIRS_NO, CARI_KODU, TARIH, TIPI.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLTEKLIFMAS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLTEKLIFMAS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLTEKLIFMAS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLTEKLIFMAS", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLTEKLIFMAS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m10">Requisitions and Quotations</a></nav>
+<h1><code>TBLTEKLIFMAS</code> table</h1>
+<p>Requisition/quotation headers. Part of the Requisitions and Quotations module in the Logo Netsis database.</p>
+<p>Primary key: <code>SUBE_KODU, FTIRSIP, FATIRS_NO, CARI_KODU</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>FTIRSIP</code></td><td>Document type (1 sales inv., 2 purchase inv., 3 sales del. note, 4 purchase del. note, 6 sales order, 7 purchase order)</td><td>char (1)</td></tr>
+<tr><td><code>FATIRS_NO</code></td><td>Document number</td><td>TDBBELGENO (15)</td></tr>
+<tr><td><code>CARI_KODU</code></td><td>Account code</td><td>TDBCARIKOD (15)</td></tr>
+<tr><td><code>TARIH</code></td><td>Transaction date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>TIPI</code></td><td>Type</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>BRUTTUTAR</code></td><td>Gross amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SAT_ISKT</code></td><td>Total line discounts</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>MFAZ_ISKT</code></td><td>Free goods discount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>GEN_ISK1T</code></td><td>General discount amount 1</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>GEN_ISK2T</code></td><td>General discount amount 2</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>GEN_ISK3T</code></td><td>General discount amount 3</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>GEN_ISK1O</code></td><td>General discount rate 1</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>GEN_ISK2O</code></td><td>General discount rate 2</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>GEN_ISK3O</code></td><td>General discount rate 3</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KDV</code></td><td>KDV</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>FAT_ALTM1</code></td><td>Additional cost 1</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>FAT_ALTM2</code></td><td>Additional cost 2</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Description</td><td>varchar (20)</td></tr>
+<tr><td><code>KOD1</code></td><td>Code 1</td><td>char (1)</td></tr>
+<tr><td><code>KOD2</code></td><td>Code 2</td><td>char (1)</td></tr>
+<tr><td><code>ODEMEGUNU</code></td><td>Payment day</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>ODEMETARIHI</code></td><td>Payment date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>KDV_DAHILMI</code></td><td>Whether VAT is included</td><td>char (1)</td></tr>
+<tr><td><code>FATKALEM_ADEDI</code></td><td>Number of lines</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>SIPARIS_TEST</code></td><td>Linked order/delivery date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>TOPLAM_MIK</code></td><td>Total weight/quantity</td><td>decimal (9)</td></tr>
+<tr><td><code>TOPDEPO</code></td><td>Bulk warehouse code</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>CARI_KOD2</code></td><td>Delivery account code</td><td>TDBCARIKOD (15)</td></tr>
+<tr><td><code>UPDATE_KODU</code></td><td>Update code</td><td>char (1)</td></tr>
+<tr><td><code>SIRANO</code></td><td>Sequence number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>KDV_DAHIL_BRUT_TOP</code></td><td>Gross total including VAT (not used on order headers)</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KDV_TENZIL</code></td><td>VAT reduction (pharmaceutical wholesaler)</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>MALFAZLASIKDVSI</code></td><td>VAT on free goods (pharmaceutical wholesaler)</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>GENELTOPLAM</code></td><td>Document grand total</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YUVARLAMA</code></td><td>Rounding amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SATIS_KOND</code></td><td>Sales condition</td><td>varchar (4)</td></tr>
+<tr><td><code>PLA_KODU</code></td><td>Salesperson code</td><td>varchar (8)</td></tr>
+<tr><td><code>DOVIZTIP</code></td><td>Currency type</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>DOVIZTUT</code></td><td>Foreign currency amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KS_KODU</code></td><td>Cash account code</td><td>varchar (8)</td></tr>
+<tr><td><code>BAG_TUTAR</code></td><td>Account contract information</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>HIZMET_FAT</code></td><td>Whether it is a service invoice (E yes, H no)</td><td>char (1)</td></tr>
+<tr><td><code>VADEBAZT</code></td><td>Base date for the payment term</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>KAPATILMIS</code></td><td>Whether it is closed</td><td>char (1)</td></tr>
+<tr><td><code>AMBAR_KBLNO</code></td><td>Goods receipt / requisition-quotation number</td><td>varchar (15)</td></tr>
+<tr><td><code>PROJE_KODU</code></td><td>Project code</td><td>TDBPROJEKOD (15)</td></tr>
+<tr><td><code>KOSULKODU</code></td><td>Condition code</td><td>varchar (8)</td></tr>
+<tr><td><code>FIYATTARIHI</code></td><td>Validity date of the price</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>KOSULTARIHI</code></td><td>Validity date of the condition</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>GENISK1TIP</code></td><td>General discount type 1</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>GENISK2TIP</code></td><td>General discount type 2</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>GENISK3TIP</code></td><td>General discount type 3</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>EXPORTTYPE</code></td><td>Export type</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>EXGUMRUKNO</code></td><td>Export customs number</td><td>varchar (10)</td></tr>
+<tr><td><code>EXGUMTARIH</code></td><td>Export customs date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>EXFIILITARIH</code></td><td>Actual export date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>EXPORTREFNO</code></td><td>Export reference number</td><td>varchar (10)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>User who created the record</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Record creation date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Last modified by</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Last modification date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>GELSUBE_KODU</code></td><td>Source branch code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>GITSUBE_KODU</code></td><td>Destination branch code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>ONAYTIPI</code></td><td>Approval status</td><td>char (1)</td></tr>
+<tr><td><code>ONAYNUM</code></td><td>Approval number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>ISLETME_KODU</code></td><td>Enterprise code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>ODEKOD</code></td><td>Payment plan code</td><td>TDBGRUPKOD (8)</td></tr>
+<tr><td><code>BRMALIYET</code></td><td>Unit cost</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KOSVADEGUNU</code></td><td>Payment term days of the condition</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>YAPKOD</code></td><td>Flexible configuration code</td><td>varchar (15)</td></tr>
+<tr><td><code>YEDEK22</code></td><td>Reserved field</td><td>varchar (2)</td></tr>
+<tr><td><code>YEDEK</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK2</code></td><td>Reserved field</td><td>varchar (7)</td></tr>
+<tr><td><code>S_YEDEK1</code></td><td>Reserved field</td><td>TDBBELGENO (15)</td></tr>
+<tr><td><code>S_YEDEK2</code></td><td>Reserved field</td><td>varchar (8)</td></tr>
+<tr><td><code>F_YEDEK3</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK4</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK5</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>C_YEDEK6</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>B_YEDEK7</code></td><td>Reserved field</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>I_YEDEK8</code></td><td>Reserved field</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>L_YEDEK9</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>D_YEDEK10</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
+<tr><td><code>TBLTEKLIFMAS_IND_2</code></td><td>FTIRSIP, CARI_KODU</td></tr>
+<tr><td><code>TBLTEKLIFMAS_IND_3</code></td><td>TARIH, FTIRSIP</td></tr>
+<tr><td><code>TBLTEKLIFMAS_IND_4</code></td><td>FTIRSIP, SIRANO</td></tr>
+<tr><td><code>TBLTEKLIFMAS_IND_5</code></td><td>FTIRSIP, UPDATE_KODU</td></tr>
+<tr><td><code>TBLTEKLIFMAS_IND_6</code></td><td>SUBE_KODU, FTIRSIP</td></tr>
+<tr><td><code>TBLTEKLIFMAS_IND_7</code></td><td>S_YEDEK1</td></tr>
+<tr><td><code>TBLTEKLIFMAS_IND_8</code></td><td>ISLETME_KODU, SUBE_KODU</td></tr>
+<tr><td><code>TBLTEKLIFMAS_IND_ONUM</code></td><td>ONAYNUM</td></tr>
+<tr><td><code>TBLTEKLIFMAS_IND_OTIP</code></td><td>ONAYTIPI</td></tr>
+<tr><td><code>TBLTEKLIFMAS_PKEY</code></td><td>SUBE_KODU, FTIRSIP, FATIRS_NO, CARI_KODU (unique)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/11-talep-ve-teklif.md#tblteklifmas">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLTEKLIFMAS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

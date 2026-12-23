@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLMUPLAN table: Chart of accounts | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLMUPLAN: Chart of accounts. Descriptions and types of its 33 fields: SUBE_KODU, ISLETME_KODU, HESAP_KODU, AGM, HS_ADI, HS_YD_ADI.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLMUPLAN.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLMUPLAN.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLMUPLAN.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLMUPLAN", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLMUPLAN.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m7">Accounting</a></nav>
+<h1><code>TBLMUPLAN</code> table</h1>
+<p>Chart of accounts. Part of the Accounting module in the Logo Netsis database.</p>
+<p>Primary key: <code>HESAP_KODU</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>ISLETME_KODU</code></td><td>Enterprise code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>HESAP_KODU</code></td><td>G/L account code</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>AGM</code></td><td>Account type (main/group/subsidiary)</td><td>char (1)</td></tr>
+<tr><td><code>HS_ADI</code></td><td>Account name</td><td>varchar (50)</td></tr>
+<tr><td><code>HS_YD_ADI</code></td><td>Account name in a foreign language</td><td>varchar (50)</td></tr>
+<tr><td><code>HS_GRKOD</code></td><td>Account group code</td><td>varchar (8)</td></tr>
+<tr><td><code>OLCU_BIRIM</code></td><td>Unit of measure</td><td>varchar (2)</td></tr>
+<tr><td><code>HS_BLKZ</code></td><td>Account type (balance sheet, profit/loss etc.)</td><td>char (1)</td></tr>
+<tr><td><code>CALIS_TIP</code></td><td>Working type</td><td>char (1)</td></tr>
+<tr><td><code>CALIS_BAG</code></td><td>Customer/vendor account link</td><td>char (1)</td></tr>
+<tr><td><code>DOVIZLIMI</code></td><td>Whether it is in foreign currency (E yes, H no)</td><td>char (1)</td></tr>
+<tr><td><code>DOVIZ_TIPI</code></td><td>Currency type</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>HESAPLAMATURU</code></td><td>Currency/inflation calculation type</td><td>char (1)</td></tr>
+<tr><td><code>DOVIZKONTROL</code></td><td>If E, entering a foreign currency is mandatory when posting to this account</td><td>char (1)</td></tr>
+<tr><td><code>UPDATE_KODU</code></td><td>Update code</td><td>char (1)</td></tr>
+<tr><td><code>REFKODLU_CALIS</code></td><td>Work with reference codes</td><td>char (1)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>User who created the record</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Record creation date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Last modified by</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Last modification date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>ONAYTIPI</code></td><td>Approval status</td><td>char (1)</td></tr>
+<tr><td><code>ONAYNUM</code></td><td>Approval number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>ENF_FARK_HESKOD</code></td><td>Inflation difference account</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>YEDEK1</code></td><td>Reserved field</td><td>varchar (8)</td></tr>
+<tr><td><code>YEDEK2</code></td><td>Reserved field</td><td>varchar (8)</td></tr>
+<tr><td><code>YEDEK3</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YEDEK4</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YEDEK5</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK6</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK7</code></td><td>Reserved field</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>YEDEK8</code></td><td>Reserved field</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>YEDEK9</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
+<tr><td><code>TBLMUPLAN_IND_AGM</code></td><td>ISLETME_KODU, SUBE_KODU, AGM, HESAP_KODU (unique)</td></tr>
+<tr><td><code>TBLMUPLAN_IND_ENFFKOD</code></td><td>ISLETME_KODU, SUBE_KODU, ENF_FARK_HESKOD</td></tr>
+<tr><td><code>TBLMUPLAN_IND_GRKOD</code></td><td>ISLETME_KODU, SUBE_KODU, AGM, HESAP_KODU, HS_GRKOD (unique)</td></tr>
+<tr><td><code>TBLMUPLAN_IND_HESADI</code></td><td>ISLETME_KODU, SUBE_KODU, HS_ADI</td></tr>
+<tr><td><code>TBLMUPLAN_IND_HSBLKZ</code></td><td>ISLETME_KODU, SUBE_KODU, HS_BLKZ (unique)</td></tr>
+<tr><td><code>TBLMUPLAN_IND_WKRTIP</code></td><td>ISLETME_KODU, SUBE_KODU, ONAYTIPI</td></tr>
+<tr><td><code>TBLMUPLAN_IND_WRKON</code></td><td>ISLETME_KODU, SUBE_KODU, ONAYNUM</td></tr>
+<tr><td><code>TBLMUPLAN_PKEY</code></td><td>HESAP_KODU (unique)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/08-muhasebe.md#tblmuplan">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLMUPLAN.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

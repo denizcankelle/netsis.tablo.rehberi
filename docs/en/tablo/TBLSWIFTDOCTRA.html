@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLSWIFTDOCTRA table: MT940 statement transactions | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLSWIFTDOCTRA: MT940 statement transactions. Descriptions and types of its 40 fields: INCKEYNO, DOSYA_ID, SIRA_NO, VALOR_TARIHI, GIRIS_TARIHI, GOSTERGE.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLSWIFTDOCTRA.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLSWIFTDOCTRA.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLSWIFTDOCTRA.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLSWIFTDOCTRA", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLSWIFTDOCTRA.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m8">Bank</a></nav>
+<h1><code>TBLSWIFTDOCTRA</code> table</h1>
+<p>MT940 statement transactions. Part of the Bank module in the Logo Netsis database.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>INCKEYNO</code></td><td>Auto-increment record number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>DOSYA_ID</code></td><td>Linked file record (TBLSWIFTDOCMAS.INCKEYNO)</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>SIRA_NO</code></td><td>Sequence number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>VALOR_TARIHI</code></td><td>Value date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>GIRIS_TARIHI</code></td><td>Record date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>GOSTERGE</code></td><td>Direction (D debit, C credit)</td><td>varchar (1)</td></tr>
+<tr><td><code>PARA_BIRIM</code></td><td>Currency</td><td>varchar (1)</td></tr>
+<tr><td><code>TUTAR</code></td><td>Amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>HAREKET_KODU</code></td><td>Transaction code</td><td>varchar (5)</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Description</td><td>varchar (-1)</td></tr>
+<tr><td><code>AKTARILDI</code></td><td>Whether it was transferred (1/0)</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>AKTARIM_TARIH</code></td><td>Transfer date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>KURAL_KODU</code></td><td>Rule code (TBLSWIFTKURAL.KURAL_KODU)</td><td>varchar (15)</td></tr>
+<tr><td><code>ALACAK_NETHESKODU</code></td><td>Credit bank account code †</td><td>varchar (15)</td></tr>
+<tr><td><code>BORC_NETHESKODU</code></td><td>Debit bank account code †</td><td>varchar (15)</td></tr>
+<tr><td><code>ANALIZ_KODU</code></td><td>Analysis code †</td><td>varchar (35)</td></tr>
+<tr><td><code>BELGE_TIPI</code></td><td>Document type</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>ISLEM_TIPI</code></td><td>Transaction type</td><td>char (1)</td></tr>
+<tr><td><code>KOD</code></td><td>Code</td><td>varchar (35)</td></tr>
+<tr><td><code>METIN</code></td><td>Text †</td><td>varchar (500)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>User who created the record</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Record creation date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Last modified by</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Last modification date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>BELGENO</code></td><td>Document number</td><td>varchar (20)</td></tr>
+<tr><td><code>KURAL_AMACI</code></td><td>Whether it is for information only (1: yes)</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>C_YEDEK1</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK2</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>I_YEDEK1</code></td><td>Reserved field</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>I_YEDEK2</code></td><td>Reserved field</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>I_YEDEK3</code></td><td>Reserved field</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>I_YEDEK4</code></td><td>Reserved field</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>F_YEDEK1</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK2</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK3</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK4</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>D_YEDEK1</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK2</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK3</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK4</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/09-banka.md#tblswiftdoctra">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLSWIFTDOCTRA.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

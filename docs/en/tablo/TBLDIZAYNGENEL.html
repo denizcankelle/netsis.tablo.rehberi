@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLDIZAYNGENEL table: General information of the document design | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLDIZAYNGENEL: General information of the document design. Descriptions and types of its 28 fields: GENELID, SABITID, SATSAY, SUTSAY, MAXKALADEDI, KALBASSAT.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLDIZAYNGENEL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLDIZAYNGENEL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLDIZAYNGENEL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLDIZAYNGENEL", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLDIZAYNGENEL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m11">Form Design</a></nav>
+<h1><code>TBLDIZAYNGENEL</code> table</h1>
+<p>General information of the document design. Part of the Form Design module in the Logo Netsis database.</p>
+<p>Primary key: <code>GENELID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>GENELID</code></td><td>Record number of the general information</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>SABITID</code></td><td>Record number of the design field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>SATSAY</code></td><td>Number of rows</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>SUTSAY</code></td><td>Number of columns</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>MAXKALADEDI</code></td><td>Maximum number of lines per page</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>KALBASSAT</code></td><td>Row where the lines start</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>NAKLIYEKSAT</code></td><td>Carried-forward subtotal row</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>TOPKALSONUNDA</code></td><td>Totals at the end of the lines</td><td>char (1)</td></tr>
+<tr><td><code>TOPBASSAT</code></td><td>Row where the totals start</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>BASIMADEDI</code></td><td>Number of copies</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>KDVDAHILMI</code></td><td>Whether VAT is included</td><td>char (1)</td></tr>
+<tr><td><code>PRINTERPORT</code></td><td>Printer port</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>BASMAMODU</code></td><td>Print mode</td><td>char (1)</td></tr>
+<tr><td><code>YAZICIKODU</code></td><td>Printer type the design is printed on</td><td>varchar (2)</td></tr>
+<tr><td><code>NUMARAARTSIN</code></td><td>Whether to increment the number on invoices with a carried-forward subtotal</td><td>char (1)</td></tr>
+<tr><td><code>DBNAKYEKACIK</code></td><td>Description of the carried-forward subtotal</td><td>varchar (30)</td></tr>
+<tr><td><code>NORMALFONTBUYUKLUK</code></td><td>Normal font size</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>CONDENSEFONTBUYUKLUK</code></td><td>Condensed font size</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>SATIRARALIK</code></td><td>Line spacing</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>BASKIONIZLEME</code></td><td>Show a print preview</td><td>char (1)</td></tr>
+<tr><td><code>SABLONDOSYAPATH</code></td><td>Template file path</td><td>varchar (255)</td></tr>
+<tr><td><code>BASVESAKLA</code></td><td>Print and store</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>YEDEK1</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK2</code></td><td>Reserved field</td><td>varchar (2)</td></tr>
+<tr><td><code>YEDEK3</code></td><td>Reserved field</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>YEDEK4</code></td><td>Reserved field</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>YEDEK5</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YEDEK6</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
+<tr><td><code>TBLDIZAYNGENEL_IND_1</code></td><td>SABITID (unique)</td></tr>
+<tr><td><code>TBLDIZAYNGENEL_PKEY</code></td><td>GENELID (unique)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/12-dizayn.md#tbldizayngenel">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLDIZAYNGENEL.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

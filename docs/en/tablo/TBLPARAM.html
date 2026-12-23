@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLPARAM table: General Netsis parameters | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLPARAM: General Netsis parameters. Descriptions and types of its 207 fields: SUBE_KODU, LOCAL_DEPO, PROMOSYON, FIAT_SISTEMI, HES_SEV_SAB, HS_SEV.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLPARAM.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLPARAM.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLPARAM.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLPARAM", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLPARAM.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m0">General</a></nav>
+<h1><code>TBLPARAM</code> table</h1>
+<p>General Netsis parameters. Part of the General module in the Logo Netsis database.</p>
+<p>Primary key: <code>SUBE_KODU</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>LOCAL_DEPO</code></td><td>Whether the warehouse feature is enabled</td><td>char (1)</td></tr>
+<tr><td><code>PROMOSYON</code></td><td>Promotion code</td><td>char (1)</td></tr>
+<tr><td><code>FIAT_SISTEMI</code></td><td>Whether the special price system is enabled</td><td>char (1)</td></tr>
+<tr><td><code>HES_SEV_SAB</code></td><td>Whether the account level is fixed</td><td>char (1)</td></tr>
+<tr><td><code>HS_SEV</code></td><td>Number of chart of accounts levels</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>SEVIYELER1</code></td><td>Length of account level 1</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>SEVIYELER2</code></td><td>Length of account level 2</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>SEVIYELER3</code></td><td>Length of account level 3</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>SEVIYELER4</code></td><td>Length of account level 4</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>SEVIYELER5</code></td><td>Length of account level 5</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>SEVIYELER6</code></td><td>Length of account level 6</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>SEVIYELER7</code></td><td>Length of account level 7</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>SEVIYELER8</code></td><td>Length of account level 8</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>SEVIYELER9</code></td><td>Length of account level 9</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>SEVIYELER10</code></td><td>Length of account level 10</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>BIRDEN_FAZLA_KASA</code></td><td>Use more than one cash account</td><td>char (1)</td></tr>
+<tr><td><code>FIRMA_DOV_TIPI</code></td><td>Company currency type</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>PLASIYER_VAR</code></td><td>Whether the salesperson feature is enabled</td><td>char (1)</td></tr>
+<tr><td><code>DOVIZ_TAKIBI</code></td><td>Track foreign currency</td><td>char (1)</td></tr>
+<tr><td><code>DOVIZ_CEVRIM</code></td><td>Currency conversion setting</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>LOG_TUTULACAK</code></td><td>Keep a log</td><td>char (1)</td></tr>
+<tr><td><code>CRAPKOD</code></td><td>Ask for the report code on account transactions</td><td>char (1)</td></tr>
+<tr><td><code>ENT_KAYIT_TAR</code></td><td>Integration posting date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>MH_HES_ENT</code></td><td>Whether accounting integration is enabled</td><td>char (1)</td></tr>
+<tr><td><code>MSEN_ENT</code></td><td>Customer promissory note integration</td><td>char (1)</td></tr>
+<tr><td><code>MSEN_HES_KOD</code></td><td>Customer promissory note G/L account code</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>MCEK_ENT</code></td><td>Customer check integration</td><td>char (1)</td></tr>
+<tr><td><code>MCEK_HES_KOD</code></td><td>Customer check G/L account code</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>BSEN_ENT</code></td><td>Own promissory note integration</td><td>char (1)</td></tr>
+<tr><td><code>BSEN_HES_KOD</code></td><td>Own promissory note G/L account code</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>BCEK_ENT</code></td><td>Own check integration</td><td>char (1)</td></tr>
+<tr><td><code>BCEK_HES_KOD</code></td><td>Own check G/L account code</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>MUH_MUSTD</code></td><td>Whether the customer G/L account is detailed</td><td>char (1)</td></tr>
+<tr><td><code>MUH_SATD</code></td><td>Whether the vendor G/L account is detailed</td><td>char (1)</td></tr>
+<tr><td><code>MUST_HES_KOD</code></td><td>Customer G/L account code</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>SAT_HES_KOD</code></td><td>Vendor G/L account code</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ALIS_HES_DET</code></td><td>Whether the purchase account is kept per stock item</td><td>char (1)</td></tr>
+<tr><td><code>ALIS_HES_KOD</code></td><td>Purchase G/L account code</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>IADEAL_HES_KOD</code></td><td>Purchase returns G/L account code</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>SATIS_HES_DET</code></td><td>Whether the sales account is kept per stock item</td><td>char (1)</td></tr>
+<tr><td><code>SATIS_HES_KOD</code></td><td>Sales G/L account code</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>IADESAT_HES_KOD</code></td><td>Sales returns G/L account code</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>SAT_HES_KOD1</code></td><td>Additional sales G/L account code 1</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>SAT_HES_KOD2</code></td><td>Additional sales G/L account code 2</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>SAT_HES_KOD3</code></td><td>Additional sales G/L account code 3</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>SATIS_FATURA_ENT</code></td><td>Sales invoice integration</td><td>char (1)</td></tr>
+<tr><td><code>ALIS_FATURA_ENT</code></td><td>Purchase invoice integration</td><td>char (1)</td></tr>
+<tr><td><code>DEPO_TRANS_ENT</code></td><td>Warehouse transfer integration</td><td>char (1)</td></tr>
+<tr><td><code>OKOD1_SATMUHKODD</code></td><td>Special code 1 changes the sales account</td><td>char (1)</td></tr>
+<tr><td><code>SATIS_KOD_ADEDI</code></td><td>Number of sales codes</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>KODUN_DEGERI_1</code></td><td>Sales special code value 1</td><td>char (1)</td></tr>
+<tr><td><code>KODUN_DEGERI_2</code></td><td>Sales special code value 2</td><td>char (1)</td></tr>
+<tr><td><code>KODUN_DEGERI_3</code></td><td>Sales special code value 3</td><td>char (1)</td></tr>
+<tr><td><code>KODUN_DEGERI_4</code></td><td>Sales special code value 4</td><td>char (1)</td></tr>
+<tr><td><code>SATIS_KODU_1</code></td><td>Sales G/L account code 1</td><td>char (1)</td></tr>
+<tr><td><code>SATIS_KODU_2</code></td><td>Sales G/L account code 2</td><td>char (1)</td></tr>
+<tr><td><code>SATIS_KODU_3</code></td><td>Sales G/L account code 3</td><td>char (1)</td></tr>
+<tr><td><code>SATIS_KODU_4</code></td><td>Sales G/L account code 4</td><td>char (1)</td></tr>
+<tr><td><code>SAT_ISK_ENT</code></td><td>Sales discount integration</td><td>char (1)</td></tr>
+<tr><td><code>ALIS_ISK_ENT</code></td><td>Purchase discount integration</td><td>char (1)</td></tr>
+<tr><td><code>OZELKOD2DEGISIM</code></td><td>Special code 2 changes the account</td><td>char (1)</td></tr>
+<tr><td><code>OZELKOD2DEGERI</code></td><td>Special code 2 value</td><td>char (1)</td></tr>
+<tr><td><code>ALIS_HES_KOD_1</code></td><td>Purchase discount G/L account code 1</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ALIS_HES_KOD_2</code></td><td>Purchase discount G/L account code 2</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ALIS_HES_KOD_3</code></td><td>Purchase discount G/L account code 3</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ALIS_HES_KOD_4</code></td><td>Purchase discount G/L account code 4</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ALIS_HES_KOD_5</code></td><td>Purchase discount G/L account code 5</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>VERISK_HES_KOD_1</code></td><td>Discount given G/L account code 1</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>VERISK_HES_KOD_2</code></td><td>Discount given G/L account code 2</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>VERISK_HES_KOD_3</code></td><td>Discount given G/L account code 3</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>VERISK_HES_KOD_4</code></td><td>Discount given G/L account code 4</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>VERISK_HES_KOD_5</code></td><td>Discount given G/L account code 5</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ALISM_HES_KOD_1</code></td><td>Purchase additional cost G/L account code 1</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ALISM_HES_KOD_2</code></td><td>Purchase additional cost G/L account code 2</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>SATISM_HES_KOD_1</code></td><td>Sales additional cost G/L account code 1</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>SATISM_HES_KOD_2</code></td><td>Sales additional cost G/L account code 2</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>MIK_MUHA_GECSIN</code></td><td>Transfer quantity to accounting</td><td>char (1)</td></tr>
+<tr><td><code>SAT_ISK_AL_DEGIS</code></td><td>Sales/purchase discount account change †</td><td>char (1)</td></tr>
+<tr><td><code>BIRDEN_FAZLA_KDV</code></td><td>Whether there is more than one VAT rate</td><td>char (1)</td></tr>
+<tr><td><code>KAC_KDV</code></td><td>Number of VAT rates</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>KDV_ORAN_1</code></td><td>VAT rate 1</td><td>TDBKDVORAN (5)</td></tr>
+<tr><td><code>KDV_ORAN_2</code></td><td>VAT rate 2</td><td>TDBKDVORAN (5)</td></tr>
+<tr><td><code>KDV_ORAN_3</code></td><td>VAT rate 3</td><td>TDBKDVORAN (5)</td></tr>
+<tr><td><code>KDV_ORAN_4</code></td><td>VAT rate 4</td><td>TDBKDVORAN (5)</td></tr>
+<tr><td><code>KDV_ORAN_5</code></td><td>VAT rate 5</td><td>TDBKDVORAN (5)</td></tr>
+<tr><td><code>IND_KDV_HES_KOD_1</code></td><td>Deductible VAT account 1</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>IND_KDV_HES_KOD_2</code></td><td>Deductible VAT account 2</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>IND_KDV_HES_KOD_3</code></td><td>Deductible VAT account 3</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>IND_KDV_HES_KOD_4</code></td><td>Deductible VAT account 4</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>IND_KDV_HES_KOD_5</code></td><td>Deductible VAT account 5</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>TAHED_KDV_HES_KOD_1</code></td><td>Collected VAT account 1</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>TAHED_KDV_HES_KOD_2</code></td><td>Collected VAT account 2</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>TAHED_KDV_HES_KOD_3</code></td><td>Collected VAT account 3</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>TAHED_KDV_HES_KOD_4</code></td><td>Collected VAT account 4</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>TAHED_KDV_HES_KOD_5</code></td><td>Collected VAT account 5</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>IADEKDVIND_1</code></td><td>Returns deductible VAT account 1</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>IADEKDVIND_2</code></td><td>Returns deductible VAT account 2</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>IADEKDVIND_3</code></td><td>Returns deductible VAT account 3</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>IADEKDVIND_4</code></td><td>Returns deductible VAT account 4</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>IADEKDVIND_5</code></td><td>Returns deductible VAT account 5</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>IADEKDVODE_1</code></td><td>Returns payable VAT account 1</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>IADEKDVODE_2</code></td><td>Returns payable VAT account 2</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>IADEKDVODE_3</code></td><td>Returns payable VAT account 3</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>IADEKDVODE_4</code></td><td>Returns payable VAT account 4</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>IADEKDVODE_5</code></td><td>Returns payable VAT account 5</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>MALBAZINDA_ISKONTO</code></td><td>Item-based discount integration</td><td>char (1)</td></tr>
+<tr><td><code>HANGI_ISKONTO</code></td><td>Discount to transfer per item</td><td>char (1)</td></tr>
+<tr><td><code>ALISK_MBAZ</code></td><td>Purchase discount per item</td><td>char (1)</td></tr>
+<tr><td><code>SATISK_MBAZ</code></td><td>Sales discount per item</td><td>char (1)</td></tr>
+<tr><td><code>ALISK_HANGI_SATKOD</code></td><td>Detail account the purchase discount is posted to</td><td>char (1)</td></tr>
+<tr><td><code>SATISK_HANGI_SATKOD</code></td><td>Detail account the sales discount is posted to</td><td>char (1)</td></tr>
+<tr><td><code>HANGI_MIKTAR</code></td><td>Quantity to transfer</td><td>char (1)</td></tr>
+<tr><td><code>MALBAZKDV</code></td><td>Transfer VAT per item</td><td>char (1)</td></tr>
+<tr><td><code>KF_ENT_BORCKOD</code></td><td>Exchange difference debit account</td><td>varchar (35)</td></tr>
+<tr><td><code>KF_ENT_ALACKOD</code></td><td>Exchange difference credit account</td><td>varchar (35)</td></tr>
+<tr><td><code>YUVARLAMA_KODU</code></td><td>Rounding G/L account code</td><td>varchar (35)</td></tr>
+<tr><td><code>ORTAKISLEMTIP</code></td><td>Shared operation type</td><td>varchar (8)</td></tr>
+<tr><td><code>USER_SOR</code></td><td>Ask for the user</td><td>char (1)</td></tr>
+<tr><td><code>PAKET_KULLANICI_SAY</code></td><td>Number of licensed users</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>CONCURRENT_USER_CNT</code></td><td>Number of concurrent sessions with the same name</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>OTOMATIK_ISLEM_TIPI</code></td><td>Automatic operation type</td><td>char (1)</td></tr>
+<tr><td><code>TARIH_KILIT_SIFRE</code></td><td>Date lock password</td><td>varchar (20)</td></tr>
+<tr><td><code>EPOSTAVAR</code></td><td>Use e-mail</td><td>char (1)</td></tr>
+<tr><td><code>SMTPSNAME</code></td><td>SMTP server name</td><td>varchar (100)</td></tr>
+<tr><td><code>SMTPUNAME</code></td><td>SMTP user name</td><td>varchar (100)</td></tr>
+<tr><td><code>SMTPUPWD</code></td><td>SMTP password</td><td>varchar (50)</td></tr>
+<tr><td><code>ILERIGUVENLIKSISTEMI</code></td><td>Whether the advanced security system is enabled</td><td>char (1)</td></tr>
+<tr><td><code>WORKPLACEVARMI</code></td><td>Whether the workplace feature is used</td><td>char (1)</td></tr>
+<tr><td><code>FORMBAZIGUVENLIK</code></td><td>Whether form-based security is enabled</td><td>char (1)</td></tr>
+<tr><td><code>HIZLIREHBERKULLAN</code></td><td>Use quick lookup</td><td>char (1)</td></tr>
+<tr><td><code>OKOD1_ALMUHKODD</code></td><td>Special code 1 changes the purchase account</td><td>char (1)</td></tr>
+<tr><td><code>ALIS_KODU_1</code></td><td>Purchase G/L account code 1</td><td>char (1)</td></tr>
+<tr><td><code>ALIS_KODU_2</code></td><td>Purchase G/L account code 2</td><td>char (1)</td></tr>
+<tr><td><code>ALIS_KODU_3</code></td><td>Purchase G/L account code 3</td><td>char (1)</td></tr>
+<tr><td><code>ALIS_KODU_4</code></td><td>Purchase G/L account code 4</td><td>char (1)</td></tr>
+<tr><td><code>ALIS_KODUN_DEGERI_1</code></td><td>Purchase special code value 1</td><td>char (1)</td></tr>
+<tr><td><code>ALIS_KODUN_DEGERI_2</code></td><td>Purchase special code value 2</td><td>char (1)</td></tr>
+<tr><td><code>ALIS_KODUN_DEGERI_3</code></td><td>Purchase special code value 3</td><td>char (1)</td></tr>
+<tr><td><code>ALIS_KODUN_DEGERI_4</code></td><td>Purchase special code value 4</td><td>char (1)</td></tr>
+<tr><td><code>ISLTIPBAZHESKODDEGISIM</code></td><td>Change the account code by transaction type</td><td>char (1)</td></tr>
+<tr><td><code>SCRIPTSYSTEM</code></td><td>Script system setting</td><td>char (1)</td></tr>
+<tr><td><code>KDV_ORAN_6</code></td><td>VAT rate 6</td><td>TDBKDVORAN (5)</td></tr>
+<tr><td><code>KDV_ORAN_7</code></td><td>VAT rate 7</td><td>TDBKDVORAN (5)</td></tr>
+<tr><td><code>IND_KDV_HES_KOD_6</code></td><td>Deductible VAT account 6</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>IND_KDV_HES_KOD_7</code></td><td>Deductible VAT account 7</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>TAHED_KDV_HES_KOD_6</code></td><td>Collected VAT account 6</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>TAHED_KDV_HES_KOD_7</code></td><td>Collected VAT account 7</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>IADEKDVIND_6</code></td><td>Returns deductible VAT account 6</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>IADEKDVIND_7</code></td><td>Returns deductible VAT account 7</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>IADEKDVODE_6</code></td><td>Returns payable VAT account 6</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>IADEKDVODE_7</code></td><td>Returns payable VAT account 7</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>MUHENTEG</code></td><td>Integration pool setting</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>MUHCEVRIMICI</code></td><td>Post directly to accounting</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>MUHTERSKAYIT</code></td><td>Use reversing entries for accounting corrections</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>MALDAGSATISENTEG</code></td><td>Sales invoice goods distribution integration</td><td>char (1)</td></tr>
+<tr><td><code>MALDAGALISENTEG</code></td><td>Purchase invoice goods distribution integration</td><td>char (1)</td></tr>
+<tr><td><code>MALDAGSATISKONTOKOD</code></td><td>Goods distribution sales discount account</td><td>char (1)</td></tr>
+<tr><td><code>MALDAGSATGELIRKOD</code></td><td>Goods distribution sales revenue account</td><td>char (1)</td></tr>
+<tr><td><code>FISBAS</code></td><td>Print the slip (E yes, H no)</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK1</code></td><td>Reserved field</td><td>varchar (35)</td></tr>
+<tr><td><code>YEDEK2</code></td><td>Reserved field</td><td>varchar (35)</td></tr>
+<tr><td><code>YEDEK3</code></td><td>Reserved field</td><td>varchar (35)</td></tr>
+<tr><td><code>YEDEK4</code></td><td>Reserved field</td><td>varchar (35)</td></tr>
+<tr><td><code>YEDEK5</code></td><td>Reserved field</td><td>varchar (35)</td></tr>
+<tr><td><code>YEDEK6</code></td><td>Reserved field</td><td>varchar (8)</td></tr>
+<tr><td><code>YEDEK7</code></td><td>Reserved field</td><td>varchar (8)</td></tr>
+<tr><td><code>YEDEK8</code></td><td>Reserved field</td><td>varchar (8)</td></tr>
+<tr><td><code>YEDEK9</code></td><td>Reserved field</td><td>varchar (8)</td></tr>
+<tr><td><code>YEDEK10</code></td><td>Reserved field</td><td>varchar (8)</td></tr>
+<tr><td><code>YEDEK11</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK12</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK13</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK14</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK15</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK16</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK17</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK18</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK19</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK20</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK21</code></td><td>Reserved field</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>YEDEK22</code></td><td>Reserved field</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>YEDEK23</code></td><td>Reserved field</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>YEDEK24</code></td><td>Reserved field</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>YEDEK25</code></td><td>Reserved field</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>YEDEK26</code></td><td>Reserved field</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>YEDEK27</code></td><td>Reserved field</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>YEDEK28</code></td><td>Reserved field</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>YEDEK29</code></td><td>Reserved field</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>YEDEK30</code></td><td>Reserved field</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>YEDEK31</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>YEDEK32</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>YEDEK33</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>YEDEK34</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>YEDEK35</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>YEDEK36</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>YEDEK37</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>YEDEK60</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK61</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK62</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK63</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK64</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK65</code></td><td>Reserved field</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>YEDEK66</code></td><td>Reserved field</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>YEDEK67</code></td><td>Reserved field</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>YEDEK68</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>YEDEK69</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
+<tr><td><code>TBLPARAM_PKEY</code></td><td>SUBE_KODU (unique)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/01-genel.md#tblparam">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLPARAM.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

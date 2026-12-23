@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLNFDTRA table: Form-based security fields | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLNFDTRA: Form-based security fields. Descriptions and types of its 24 fields: RECID, MASID, CNAME, CTYPE, COLID, CENABLE.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLNFDTRA.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLNFDTRA.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLNFDTRA.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLNFDTRA", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLNFDTRA.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m0">General</a></nav>
+<h1><code>TBLNFDTRA</code> table</h1>
+<p>Form-based security fields. Part of the General module in the Logo Netsis database.</p>
+<p>Primary key: <code>RECID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>RECID</code></td><td>Record number</td><td>int (4)</td></tr>
+<tr><td><code>MASID</code></td><td>Parent header record</td><td>int (4)</td></tr>
+<tr><td><code>CNAME</code></td><td>Name of the restricted field</td><td>varchar (50)</td></tr>
+<tr><td><code>CTYPE</code></td><td>Security type</td><td>varchar (20)</td></tr>
+<tr><td><code>COLID</code></td><td>No longer used</td><td>tinyint (1)</td></tr>
+<tr><td><code>CENABLE</code></td><td>Whether the field can be changed</td><td>char (1)</td></tr>
+<tr><td><code>CVISIBLE</code></td><td>Whether the field is visible</td><td>char (1)</td></tr>
+<tr><td><code>CCOLOR</code></td><td>No longer used</td><td>int (4)</td></tr>
+<tr><td><code>CCAPTION</code></td><td>No longer used</td><td>varchar (50)</td></tr>
+<tr><td><code>CFORMAT</code></td><td>No longer used</td><td>varchar (15)</td></tr>
+<tr><td><code>CONDALIK</code></td><td>No longer used</td><td>tinyint (1)</td></tr>
+<tr><td><code>CUZUNLUK</code></td><td>No longer used</td><td>tinyint (1)</td></tr>
+<tr><td><code>CGENISLIK</code></td><td>No longer used</td><td>tinyint (1)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>User who created the record</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Record creation date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Last modified by</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Last modification date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>CYEDEK1</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>CYEDEK2</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>IYEDEK1</code></td><td>Reserved field</td><td>smallint (2)</td></tr>
+<tr><td><code>IYEDEK2</code></td><td>Reserved field</td><td>smallint (2)</td></tr>
+<tr><td><code>IYEDEK3</code></td><td>Reserved field</td><td>int (4)</td></tr>
+<tr><td><code>FYEDEK1</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>TYEDEK1</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
+<tr><td><code>TBLNFDTRA_IND1</code></td><td>MASID, CNAME, COLID (unique)</td></tr>
+<tr><td><code>TBLNFDTRA_IND2</code></td><td>CNAME, COLID</td></tr>
+<tr><td><code>TBLNFDTRA_PKEY</code></td><td>RECID (unique)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/01-genel.md#tblnfdtra">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLNFDTRA.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

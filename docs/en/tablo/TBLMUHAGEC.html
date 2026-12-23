@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLMUHAGEC table: Accounting records waiting for integration | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLMUHAGEC: Accounting records waiting for integration. Descriptions and types of its 37 fields: SUBE_KODU, MGECDK, KS_KOD, TARIH, KOD, ACIKLAMA.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLMUHAGEC.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLMUHAGEC.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLMUHAGEC.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLMUHAGEC", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLMUHAGEC.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m6">Integration</a></nav>
+<h1><code>TBLMUHAGEC</code> table</h1>
+<p>Accounting records waiting for integration. Part of the Integration module in the Logo Netsis database.</p>
+<p>Primary key: <code>SIRA</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>MGECDK</code></td><td>Kind of record</td><td>varchar (2)</td></tr>
+<tr><td><code>KS_KOD</code></td><td>Cash account code</td><td>varchar (8)</td></tr>
+<tr><td><code>TARIH</code></td><td>Transaction date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>KOD</code></td><td>Code</td><td>varchar (35)</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Description</td><td>varchar (50)</td></tr>
+<tr><td><code>MIKTAR</code></td><td>Quantity</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>TUTAR</code></td><td>Amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KULL_ID</code></td><td>User who made the entry</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>EVRAKTARIHI</code></td><td>Document date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>MUHREFKOD</code></td><td>Accounting reference code</td><td>TDBREFKOD (15)</td></tr>
+<tr><td><code>REFKOD</code></td><td>Ask for a reference code on documents</td><td>varchar (8)</td></tr>
+<tr><td><code>ENTEGREFKEY</code></td><td>Integration reference key</td><td>TDBENTKEY (50)</td></tr>
+<tr><td><code>KAYITTIPI</code></td><td>Record type</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>DOVIZ_TIPI</code></td><td>Currency type</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>DOVTUT</code></td><td>Foreign currency amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>UPDATE_KODU</code></td><td>Update code</td><td>char (1)</td></tr>
+<tr><td><code>MODULCHOICE</code></td><td>Module the record came from</td><td>varchar (30)</td></tr>
+<tr><td><code>YONTEM</code></td><td>Method (T transfer, E integration)</td><td>char (1)</td></tr>
+<tr><td><code>SIRA</code></td><td>Sequence number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>PROJE_KODU</code></td><td>Project code</td><td>TDBPROJEKOD (15)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>User who created the record</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Record creation date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Last modified by</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Last modification date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>ONAYTIPI</code></td><td>Approval status</td><td>char (1)</td></tr>
+<tr><td><code>ONAYNUM</code></td><td>Approval number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>YEDEK1</code></td><td>Reserved field</td><td>varchar (15)</td></tr>
+<tr><td><code>YEDEK2</code></td><td>Reserved field</td><td>varchar (15)</td></tr>
+<tr><td><code>YEDEK3</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YEDEK4</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YEDEK5</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK6</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK7</code></td><td>Reserved field</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>YEDEK8</code></td><td>Reserved field</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>YEDEK9</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>YEDEK10</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
+<tr><td><code>TBLMUHAGEC_IND_1</code></td><td>SUBE_KODU, MGECDK, TARIH, SIRA (unique)</td></tr>
+<tr><td><code>TBLMUHAGEC_IND_2</code></td><td>ENTEGREFKEY</td></tr>
+<tr><td><code>TBLMUHAGEC_IND_3</code></td><td>SUBE_KODU, KULL_ID, TARIH, MGECDK</td></tr>
+<tr><td><code>TBLMUHAGEC_IND_ONUM</code></td><td>ONAYNUM</td></tr>
+<tr><td><code>TBLMUHAGEC_IND_OTIP</code></td><td>ONAYTIPI</td></tr>
+<tr><td><code>TBLMUHAGECPKEY</code></td><td>SIRA (unique)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/07-entegrasyon.md#tblmuhagec">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLMUHAGEC.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

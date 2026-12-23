@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLSTOKKOLI table: Contents of mixed cases | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLSTOKKOLI: Contents of mixed cases. Descriptions and types of its 16 fields: KOLISTOK_KODU, KOLIYAPKOD, BILESENSTOK_KODU, BILESENYAPKOD, MIKTAR, ORAN.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLSTOKKOLI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLSTOKKOLI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLSTOKKOLI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLSTOKKOLI", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLSTOKKOLI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m2">Stock</a></nav>
+<h1><code>TBLSTOKKOLI</code> table</h1>
+<p>Contents of mixed cases. Part of the Stock module in the Logo Netsis database.</p>
+<p>Primary key: <code>INCKEYNO</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>KOLISTOK_KODU</code></td><td>Stock code of the case</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>KOLIYAPKOD</code></td><td>Configuration code of the case</td><td>varchar (15)</td></tr>
+<tr><td><code>BILESENSTOK_KODU</code></td><td>Stock code of the component</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>BILESENYAPKOD</code></td><td>Configuration code of the component</td><td>varchar (15)</td></tr>
+<tr><td><code>MIKTAR</code></td><td>Quantity</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ORAN</code></td><td>Rate</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>BILGIAMACLI</code></td><td>Whether it is for information only</td><td>char (1)</td></tr>
+<tr><td><code>FIYAT</code></td><td>Price</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>User who created the record</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Record creation date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Last modified by</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Last modification date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>PROJE_KODU</code></td><td>Project code</td><td>TDBPROJEKOD (15)</td></tr>
+<tr><td><code>BILESENOZELFIYAT</code></td><td>Apply a component-specific price</td><td>char (1)</td></tr>
+<tr><td><code>BILESENISKONTO</code></td><td>Exclude the component from discounts</td><td>char (1)</td></tr>
+<tr><td><code>INCKEYNO</code></td><td>Auto-increment record number</td><td>TDBINTEGER (4)</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
+<tr><td><code>TBLSTOKKOLI_IND_1</code></td><td>KOLISTOK_KODU, KOLIYAPKOD, BILESENSTOK_KODU, BILESENYAPKOD (unique)</td></tr>
+<tr><td><code>TBLSTOKKOLI_PKEY</code></td><td>INCKEYNO (unique)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/03-stok.md#tblstokkoli">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLSTOKKOLI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

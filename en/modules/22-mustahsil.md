@@ -1,0 +1,164 @@
+# Producer Receipts (Müstahsil)
+
+[← Home](../README.md) · [Türkçe](../../moduller/22-mustahsil.md) · 5 tables
+
+| Table | Description |
+|---|---|
+| [`TBLMUSTAHSI`](#tblmustahsi) | Producer receipts (müstahsil) |
+| [`TBLMUSTNO`](#tblmustno) | Producer receipt numbers |
+| [`TBLMUSTPRM`](#tblmustprm) | Producer receipt parameters |
+| [`TBLTEMPBAG`](#tbltempbag) | Temporary account data of producer receipts |
+| [`TBLMUSTAHSIEK`](#tblmustahsiek) | Additional information of producer receipts * |
+
+## TBLMUSTAHSI
+
+Producer receipts (müstahsil)
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
+| `FATIRS_NO` | TDBBELGENO | 15 | Document number |
+| `TIPI` | TDBSMALLINT | 2 | Type |
+| `CARI_ISIM` | varchar | 50 | Account name / title |
+| `CARI_ADRES` | varchar | 50 | Address |
+| `CARI_IL` | varchar | 15 | City |
+| `CARI_ILCE` | varchar | 15 | District |
+| `CARI_VERGI_DAIRE` | varchar | 15 | Tax office of the account |
+| `CARI_VERGI_NO` | varchar | 15 | Tax number of the producer |
+| `TARIH` | TDBDATETIME | 8 | Transaction date |
+| `CARI_KODU` | TDBCARIKOD | 15 | Account code |
+| `BRUTTUTAR` | TDBFLOAT | 13 | Gross amount |
+| `FATKALEM_ADEDI` | TDBSMALLINT | 2 | Number of lines |
+| `FON` | TDBFLOAT | 13 | Fund deduction |
+| `STOPAJ` | TDBFLOAT | 13 | Income tax withholding |
+| `BORSA` | TDBFLOAT | 13 | Commodity exchange deduction |
+| `AVANS` | TDBFLOAT | 13 | Advance |
+| `CEK_NO` | TDBBELGENO | 15 | Check number |
+| `BANKA` | varchar | 9 | Bank |
+| `CEK_TARIH` | TDBDATETIME | 8 | Date of the check given for the receipt |
+| `CEK_TUTAR` | TDBFLOAT | 13 | Amount of the check given for the receipt |
+| `BAGKURNO` | TDBFLOAT | 13 | Social security (Bagkur) premium field on the grand total screen |
+| `MERA` | TDBFLOAT | 13 | Pasture levy |
+| `ODEMEGUNU` | TDBBYTE | 1 | Payment day |
+| `BAGKUR` | varchar | 50 | Social security (Bagkur) office, exemption, pension or SSK number |
+| `BABA_ADI` | varchar | 50 | Father's name of the account the receipt is issued to |
+| `DOGUMYT` | varchar | 50 | Place/date of birth |
+| `MIKTAR` | TDBFLOAT | 13 | Quantity |
+| `URUN_KODU` | TDBSTOKKOD | 35 | Product code |
+| `URUN_ISMI` | varchar | 50 | Product name |
+| `URUN_FIATI` | TDBFLOAT | 13 | Product price |
+| `TESMNO` | TDBCARIKOD | 15 | Delivery receipt number |
+| `KASA_KODU` | varchar | 8 | Cash account the amount is posted to on a closed or miscellaneous receipt |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | User who created the record |
+| `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
+| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+| `PROJE_KODU` | TDBPROJEKOD | 15 | Project code |
+| `TCNO` | varchar | 15 | National ID number |
+| `S_YEDEK1` | varchar | 8 | Reserved field |
+| `S_YEDEK2` | varchar | 8 | Reserved field |
+| `F_YEDEK3` | TDBFLOAT | 13 | Reserved field |
+| `F_YEDEK4` | TDBFLOAT | 13 | Reserved field |
+| `F_YEDEK5` | TDBFLOAT | 13 | Reserved field |
+| `C_YEDEK6` | char | 1 | Reserved field |
+| `B_YEDEK7` | TDBBYTE | 1 | Reserved field |
+| `I_YEDEK8` | TDBSMALLINT | 2 | Reserved field |
+| `L_YEDEK9` | TDBINTEGER | 4 | Reserved field |
+| `D_YEDEK10` | TDBDATETIME | 8 | Reserved field |
+
+## TBLMUSTNO
+
+Producer receipt numbers
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
+| `SERI` | char | 1 | Series |
+| `NUMARA` | TDBBELGENO | 15 | Document number |
+
+## TBLMUSTPRM
+
+Producer receipt parameters
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
+| `STOPAJ` | TDBFLOAT | 13 | Income tax withholding |
+| `STOPAJ_MUHASEBE_KODU` | TDBMUHKOD | 35 | Income tax withholding account code |
+| `FON` | TDBFLOAT | 13 | Fund deduction |
+| `FON_MUHASEBE_KODU` | TDBMUHKOD | 35 | Fund deduction account code |
+| `BORSA` | TDBFLOAT | 13 | Commodity exchange deduction |
+| `BORSA_MUHASEBE_KODU` | TDBMUHKOD | 35 | Commodity exchange deduction account code |
+| `BAGKUR_ORANI` | TDBBYTE | 1 | Social security (Bagkur) premium rate (percent or per mille) |
+| `BAGKUR_OND` | TDBBYTE | 1 | Whether the Bagkur rate is percent or per mille |
+| `BAGKUR_KODU` | varchar | 35 | Bagkur code |
+| `MBAZ_SORAN` | char | 1 | Income tax withholding rate per item |
+| `ZEYTIN` | char | 1 | Olive oil price feature |
+| `IRSALIYE` | char | 1 | Use the delivery note link |
+| `TUTARDAN_BIRIM_FIATA` | char | 1 | Calculate the unit price from the amount |
+| `MERA` | TDBFLOAT | 13 | Pasture levy |
+| `MERA_MUHASEBE_KODU` | TDBMUHKOD | 35 | Pasture levy account code |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | User who created the record |
+| `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
+| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+| `EMANETSIRANO` | char | 1 | Consignment tracking setting/sequence number |
+| `YEDEK1` | TDBBYTE | 1 | Reserved field |
+| `YEDEK2` | TDBSMALLINT | 2 | Reserved field |
+| `YEDEK3` | TDBINTEGER | 4 | Reserved field |
+| `YEDEK4` | TDBFLOAT | 13 | Reserved field |
+| `YEDEK5` | TDBMUHKOD | 35 | Reserved field |
+| `YEDEK6` | char | 1 | Reserved field |
+| `YEDEK7` | char | 1 | Reserved field |
+| `YEDEK8` | TDBDATETIME | 8 | Reserved field |
+
+## TBLTEMPBAG
+
+Temporary account data of producer receipts
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
+| `ADSOY` | varchar | 50 | First and last name |
+| `VERGID` | varchar | 50 | Tax office |
+| `VERGIS` | varchar | 50 | Tax number † |
+| `ADRES` | varchar | 50 | Address |
+| `DONEM` | varchar | 50 | Period † |
+| `YEDEK1` | varchar | 50 | Reserved field |
+| `YEDEK2` | varchar | 50 | Reserved field |
+
+## TBLMUSTAHSIEK
+
+Additional information of producer receipts *
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER | 4 | Auto-increment record number |
+| `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
+| `FATIRS_NO` | TDBBELGENO | 15 | Document number |
+| `KES_INCKEYNO` | TDBINTEGER | 4 | Deduction record number |
+| `KESINTI_TUTAR` | TDBFLOAT | 13 | Deduction amount |
+| `C_YEDEK1` | char | 1 | Reserved field |
+| `C_YEDEK2` | char | 1 | Reserved field |
+| `I_YEDEK1` | TDBINTEGER | 4 | Reserved field |
+| `I_YEDEK2` | TDBINTEGER | 4 | Reserved field |
+| `I_YEDEK3` | TDBINTEGER | 4 | Reserved field |
+| `I_YEDEK4` | TDBINTEGER | 4 | Reserved field |
+| `F_YEDEK1` | TDBFLOAT | 13 | Reserved field |
+| `F_YEDEK2` | TDBFLOAT | 13 | Reserved field |
+| `F_YEDEK3` | TDBFLOAT | 13 | Reserved field |
+| `F_YEDEK4` | TDBFLOAT | 13 | Reserved field |
+| `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
+| `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
+| `D_YEDEK3` | TDBDATETIME | 8 | Reserved field |
+| `D_YEDEK4` | TDBDATETIME | 8 | Reserved field |

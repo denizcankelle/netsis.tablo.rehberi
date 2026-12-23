@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLPRJDETAYSABLON table: Project detail report templates | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLPRJDETAYSABLON: Project detail report templates. Descriptions and types of its 18 fields: ISLETME_KODU, SUBE_KODU, RAPORKODU, ACIKLAMA, COKLUYIL, KUMULE.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLPRJDETAYSABLON.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLPRJDETAYSABLON.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLPRJDETAYSABLON.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLPRJDETAYSABLON", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLPRJDETAYSABLON.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m7">Accounting</a></nav>
+<h1><code>TBLPRJDETAYSABLON</code> table</h1>
+<p>Project detail report templates. Part of the Accounting module in the Logo Netsis database.</p>
+<p>Primary key: <code>RAPORKODU</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ISLETME_KODU</code></td><td>Enterprise code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>RAPORKODU</code></td><td>Report code</td><td>varchar (15)</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Description</td><td>varchar (255)</td></tr>
+<tr><td><code>COKLUYIL</code></td><td>Whether databases of past years are also reported (E yes, H no)</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>KUMULE</code></td><td>Not used (0)</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>PROJEKISIT</code></td><td>Project constraint</td><td>TDBMEMO (16)</td></tr>
+<tr><td><code>RAPORKISIT</code></td><td>Report constraint</td><td>TDBMEMO (16)</td></tr>
+<tr><td><code>CYEDEK1</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>CYEDEK2</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>IYEDEK1</code></td><td>Reserved field</td><td>int (4)</td></tr>
+<tr><td><code>IYEDEK2</code></td><td>Reserved field</td><td>int (4)</td></tr>
+<tr><td><code>FYEDEK1</code></td><td>Reserved field</td><td>float (8)</td></tr>
+<tr><td><code>FYEDEK2</code></td><td>Reserved field</td><td>float (8)</td></tr>
+<tr><td><code>DYEDEK1</code></td><td>Reserved field</td><td>datetime (8)</td></tr>
+<tr><td><code>DYEDEK2</code></td><td>Reserved field</td><td>datetime (8)</td></tr>
+<tr><td><code>SYEDEK1</code></td><td>Reserved field</td><td>varchar (50)</td></tr>
+<tr><td><code>SYEDEK2</code></td><td>Reserved field</td><td>varchar (50)</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
+<tr><td><code>PRJDETAYSABLON_IND1</code></td><td>ISLETME_KODU, SUBE_KODU, RAPORKODU (unique)</td></tr>
+<tr><td><code>PRJDETAYSABLON_IND2</code></td><td>ISLETME_KODU, SUBE_KODU, ACIKLAMA</td></tr>
+<tr><td><code>TBLPRJDETAYSABLONPKEY</code></td><td>RAPORKODU (unique)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/08-muhasebe.md#tblprjdetaysablon">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLPRJDETAYSABLON.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

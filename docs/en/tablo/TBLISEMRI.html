@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLISEMRI table: Work orders | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLISEMRI: Work orders. Descriptions and types of its 46 fields: ISEMRINO, TARIH, STOK_KODU, MIKTAR, ACIKLAMA, TESLIM_TARIHI.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLISEMRI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLISEMRI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLISEMRI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLISEMRI", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLISEMRI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m9">Production</a></nav>
+<h1><code>TBLISEMRI</code> table</h1>
+<p>Work orders. Part of the Production module in the Logo Netsis database.</p>
+<p>Primary key: <code>ISEMRINO</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ISEMRINO</code></td><td>Work order number</td><td>TDBBELGENO (15)</td></tr>
+<tr><td><code>TARIH</code></td><td>Transaction date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>STOK_KODU</code></td><td>Stock code</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>MIKTAR</code></td><td>Quantity</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Description</td><td>varchar (35)</td></tr>
+<tr><td><code>TESLIM_TARIHI</code></td><td>Delivery date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>SIPARIS_NO</code></td><td>Order number</td><td>TDBBELGENO (15)</td></tr>
+<tr><td><code>KAPALI</code></td><td>Whether it is closed</td><td>char (1)</td></tr>
+<tr><td><code>PROJE_KODU</code></td><td>Project code</td><td>TDBPROJEKOD (15)</td></tr>
+<tr><td><code>REVNO</code></td><td>Revision number</td><td>varchar (8)</td></tr>
+<tr><td><code>ONCELIK</code></td><td>Priority</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>REFISEMRINO</code></td><td>Reference work order number</td><td>TDBBELGENO (15)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>User who created the record</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Record creation date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Last modified by</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Last modification date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>YAPKOD</code></td><td>Flexible configuration code</td><td>varchar (15)</td></tr>
+<tr><td><code>SIPKONT</code></td><td>Line number on the order</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>TEPEMAM</code></td><td>Not used</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>TEPEYAPKOD</code></td><td>Not used</td><td>varchar (15)</td></tr>
+<tr><td><code>TEPETARIH</code></td><td>Not used</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>CALISMAZAMANI</code></td><td>Not used</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>TEPESIPNO</code></td><td>Not used</td><td>TDBBELGENO (15)</td></tr>
+<tr><td><code>TEPESIPKONT</code></td><td>Not used</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>ONAYTIPI</code></td><td>Approval status</td><td>char (1)</td></tr>
+<tr><td><code>ONAYNUM</code></td><td>Approval number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>SUBEKODU</code></td><td>Bank branch code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>REWORK</code></td><td>Whether it is a rework order</td><td>char (1)</td></tr>
+<tr><td><code>DEPO_KODU</code></td><td>Warehouse code</td><td>smallint (2)</td></tr>
+<tr><td><code>SERINO</code></td><td>Serial number</td><td>varchar (50)</td></tr>
+<tr><td><code>FASONCARI</code></td><td>Subcontractor account</td><td>varchar (15)</td></tr>
+<tr><td><code>CIKIS_DEPO_KODU</code></td><td>Issue warehouse code</td><td>smallint (2)</td></tr>
+<tr><td><code>ASORTIKOD</code></td><td>Assortment code</td><td>varchar (15)</td></tr>
+<tr><td><code>ISEMRI_SIRA</code></td><td>Work order sequence</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>USK_STATUS</code></td><td>Production completion status</td><td>char (1)</td></tr>
+<tr><td><code>REZERVASYON_STATUS</code></td><td>Reservation status</td><td>char (1)</td></tr>
+<tr><td><code>SIRA_ONCELIK</code></td><td>Sequence priority</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>USTISEMRI_ID</code></td><td>Parent work order number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>BASLAYABILECEGI_TARIH</code></td><td>Earliest start date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>SERINO2</code></td><td>Serial number 2</td><td>varchar (50)</td></tr>
+<tr><td><code>HAT_KODU</code></td><td>Line code</td><td>varchar (35)</td></tr>
+<tr><td><code>YEDEK1</code></td><td>Reserved field</td><td>varchar (80)</td></tr>
+<tr><td><code>YEDEK2</code></td><td>Reserved field</td><td>varchar (80)</td></tr>
+<tr><td><code>YEDEK3</code></td><td>Reserved field</td><td>varchar (80)</td></tr>
+<tr><td><code>YEDEK4</code></td><td>Reserved field</td><td>varchar (10)</td></tr>
+<tr><td><code>YEDEK5</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
+<tr><td><code>TBLISEMRI_IDX_YAPKOD1</code></td><td>YAPKOD, STOK_KODU</td></tr>
+<tr><td><code>TBLISEMRI_IND_1</code></td><td>TARIH, ISEMRINO</td></tr>
+<tr><td><code>TBLISEMRI_IND_2</code></td><td>STOK_KODU</td></tr>
+<tr><td><code>TBLISEMRI_IND_3</code></td><td>TESLIM_TARIHI, STOK_KODU</td></tr>
+<tr><td><code>TBLISEMRI_IND_4</code></td><td>STOK_KODU, YAPKOD, TEPETARIH, TEPEMAM, TEPEYAPKOD, TEPESIPNO, TEPESIPKONT</td></tr>
+<tr><td><code>TBLISEMRI_PKEY</code></td><td>ISEMRINO (unique)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/10-uretim.md#tblisemri">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLISEMRI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

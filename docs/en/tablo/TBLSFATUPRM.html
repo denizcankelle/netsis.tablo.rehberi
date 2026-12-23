@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLSFATUPRM table: Sales invoice parameters | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLSFATUPRM: Sales invoice parameters. Descriptions and types of its 239 fields: SUBE_KODU, MAL_BAZI_ISKONTOSU, MAL_FAZLASI_ISKONTO, MAL_FAZLASI_KDVSI, MALFAZKDVSIBRUTNET, ISKONTO3.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLSFATUPRM.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLSFATUPRM.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLSFATUPRM.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLSFATUPRM", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLSFATUPRM.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m3">Invoices and Orders</a></nav>
+<h1><code>TBLSFATUPRM</code> table</h1>
+<p>Sales invoice parameters. Part of the Invoices and Orders module in the Logo Netsis database.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>MAL_BAZI_ISKONTOSU</code></td><td>Whether there is an item-based discount</td><td>char (1)</td></tr>
+<tr><td><code>MAL_FAZLASI_ISKONTO</code></td><td>Whether there is a free goods discount</td><td>char (1)</td></tr>
+<tr><td><code>MAL_FAZLASI_KDVSI</code></td><td>Charge VAT on the free goods discount</td><td>char (1)</td></tr>
+<tr><td><code>MALFAZKDVSIBRUTNET</code></td><td>Calculate VAT on free goods from the gross price</td><td>char (1)</td></tr>
+<tr><td><code>ISKONTO3</code></td><td>Whether general discount 1 is enabled</td><td>char (1)</td></tr>
+<tr><td><code>ISKONTO3_TANIM</code></td><td>Name of general discount 1 on the document</td><td>varchar (20)</td></tr>
+<tr><td><code>ISKONTO4</code></td><td>Whether general discount 2 is enabled</td><td>char (1)</td></tr>
+<tr><td><code>ISKONTO4_TANIM</code></td><td>Name of general discount 2 on the document</td><td>varchar (20)</td></tr>
+<tr><td><code>ISKONTO5</code></td><td>Whether general discount 3 is enabled</td><td>char (1)</td></tr>
+<tr><td><code>ISKONTO5_TANIM</code></td><td>Name of general discount 3 on the document</td><td>varchar (20)</td></tr>
+<tr><td><code>ISKONTO5_HESAPLANSI</code></td><td>Calculate general discount 3 from the weight</td><td>char (1)</td></tr>
+<tr><td><code>FAT_ALTM1_VARMI</code></td><td>Whether additional cost 1 is used</td><td>char (1)</td></tr>
+<tr><td><code>FAT_ALTM1_TANIM</code></td><td>Name of additional cost 1 on the document</td><td>varchar (20)</td></tr>
+<tr><td><code>FAT_ALTM1_HESAPLANSI</code></td><td>Calculate additional cost 1 from transport</td><td>char (1)</td></tr>
+<tr><td><code>FAT_ALTM2_VARMI</code></td><td>Whether additional cost 2 is used</td><td>char (1)</td></tr>
+<tr><td><code>NAKLIYE_KDV_ORANI</code></td><td>VAT rate of additional cost 1</td><td>decimal (5)</td></tr>
+<tr><td><code>FAT_ALTM2_TANIM</code></td><td>Name of additional cost 2 on the document</td><td>varchar (20)</td></tr>
+<tr><td><code>FAT_ALTM2_HESAPLANSI</code></td><td>Calculate additional cost 2 from insurance/fund</td><td>char (1)</td></tr>
+<tr><td><code>SIGORTA_FON_ORANI</code></td><td>Insurance/fund rate information</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SIGORTA_FON_KDV_ORAN</code></td><td>Insurance/fund VAT rate information</td><td>TDBKDVORAN (5)</td></tr>
+<tr><td><code>EKSI_BAKIYE_GOSTERIM</code></td><td>Show negative balances</td><td>char (1)</td></tr>
+<tr><td><code>OZEL_KOD1</code></td><td>Use special code 1</td><td>char (1)</td></tr>
+<tr><td><code>OZEL_KOD1_SECIM11</code></td><td>Special code 1, option 1 (field 1)</td><td>char (1)</td></tr>
+<tr><td><code>OZEL_KOD1_SECIM12</code></td><td>Special code 1, option 1 (field 2)</td><td>char (1)</td></tr>
+<tr><td><code>OZEL_KOD1_SECIM21</code></td><td>Special code 1, option 2 (field 1)</td><td>char (1)</td></tr>
+<tr><td><code>OZEL_KOD1_SECIM22</code></td><td>Special code 1, option 2 (field 2)</td><td>char (1)</td></tr>
+<tr><td><code>OZEL_KOD1_SECIM31</code></td><td>Special code 1, option 3 (field 1)</td><td>char (1)</td></tr>
+<tr><td><code>OZEL_KOD1_SECIM32</code></td><td>Special code 1, option 3 (field 2)</td><td>char (1)</td></tr>
+<tr><td><code>OZEL_KOD1_SECIM41</code></td><td>Special code 1, option 4 (field 1)</td><td>char (1)</td></tr>
+<tr><td><code>OZEL_KOD1_SECIM42</code></td><td>Special code 1, option 4 (field 2)</td><td>char (1)</td></tr>
+<tr><td><code>OZEL_KOD2</code></td><td>Use special code 2</td><td>char (1)</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Description</td><td>char (1)</td></tr>
+<tr><td><code>FATURADA_SERI_VARMI</code></td><td>Whether serials are tracked on documents</td><td>char (1)</td></tr>
+<tr><td><code>TUTARDAN_BIRIM_FIATA</code></td><td>Calculate the unit price from the amount</td><td>char (1)</td></tr>
+<tr><td><code>MUSTERI_RISK_UYARISI</code></td><td>Track customer risk</td><td>char (1)</td></tr>
+<tr><td><code>AMBNO_TAKIBI</code></td><td>Track the storeroom slip number on delivery notes</td><td>char (1)</td></tr>
+<tr><td><code>CARIDE_BOLUNSUN</code></td><td>Post to the account split by due dates</td><td>char (1)</td></tr>
+<tr><td><code>DEP_SIPNO</code></td><td>Order number on inter-warehouse transfers</td><td>char (1)</td></tr>
+<tr><td><code>AMBARCIKISTAKODDEGIS</code></td><td>Allow changing the account code on storeroom issues</td><td>char (1)</td></tr>
+<tr><td><code>FIAT_DEGISIM</code></td><td>Allow changing the price</td><td>char (1)</td></tr>
+<tr><td><code>SIPHERTES</code></td><td>Ask for a delivery date per order line</td><td>char (1)</td></tr>
+<tr><td><code>ALISTAEK</code></td><td>Not used in this table (Purchase additional query setting)</td><td>char (1)</td></tr>
+<tr><td><code>SATISTAEK</code></td><td>Whether additional queries are enabled on documents</td><td>char (1)</td></tr>
+<tr><td><code>ALTIN</code></td><td>Pure gold VAT account</td><td>char (1)</td></tr>
+<tr><td><code>BENZIN</code></td><td>Calculate the quantity from the amount</td><td>char (1)</td></tr>
+<tr><td><code>MUSTMALBAZIFIAT</code></td><td>Price per customer/item</td><td>char (1)</td></tr>
+<tr><td><code>KDVDEGIS</code></td><td>Ask for VAT on every line</td><td>char (1)</td></tr>
+<tr><td><code>SIPKN</code></td><td>Behavior for repeated stock items on orders</td><td>char (1)</td></tr>
+<tr><td><code>SABISKMALBAZ</code></td><td>Apply the account discount per item</td><td>char (1)</td></tr>
+<tr><td><code>KULLANICI_ADEDI</code></td><td>Not used in this table (Number of users)</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>URET_RECETE</code></td><td>Bring in the production BOM</td><td>char (1)</td></tr>
+<tr><td><code>FARKLI_BIRIMDEN_GIRI</code></td><td>Entry in a different unit of measure</td><td>char (1)</td></tr>
+<tr><td><code>DEP_TRANS_CARIYE</code></td><td>Post warehouse transfers to the account</td><td>char (1)</td></tr>
+<tr><td><code>MALIYET_TIPI</code></td><td>Transfer cost type</td><td>char (1)</td></tr>
+<tr><td><code>IRS_ODEME_GUN_TAKIBI</code></td><td>Track days in bulk invoicing</td><td>char (1)</td></tr>
+<tr><td><code>ISK_MAL_KODU_OKUMAUZ</code></td><td>Not used in this table (Item code read length for discounts)</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>FAT_SIPARIS_TAKIBI</code></td><td>Track orders</td><td>char (1)</td></tr>
+<tr><td><code>FON_BRUT_NET</code></td><td>Whether insurance/fund is gross or net</td><td>char (1)</td></tr>
+<tr><td><code>SIRALAMA_TURU</code></td><td>Document sorting option</td><td>char (1)</td></tr>
+<tr><td><code>KDV_SORULSUN</code></td><td>Ask on every document whether VAT is included or excluded</td><td>char (1)</td></tr>
+<tr><td><code>KDV_DH</code></td><td>Whether VAT is usually excluded</td><td>char (1)</td></tr>
+<tr><td><code>SON_KESILEN_FATURAMI</code></td><td>Not used in this table (Whether it is the last issued invoice)</td><td>char (1)</td></tr>
+<tr><td><code>GETIRME_SIRASI</code></td><td>How repeated stock items are brought in</td><td>char (1)</td></tr>
+<tr><td><code>EK_ALAN</code></td><td>Use the extra field</td><td>char (1)</td></tr>
+<tr><td><code>STOK_AYIR</code></td><td>Allocate from stock on orders</td><td>char (1)</td></tr>
+<tr><td><code>EXTRE</code></td><td>Not used in this table (Statement setting)</td><td>char (1)</td></tr>
+<tr><td><code>EBAT_GIRILECEK</code></td><td>Enter dimension information</td><td>char (1)</td></tr>
+<tr><td><code>ALIS_FIATI</code></td><td>Not used in this table (Purchase price setting)</td><td>char (1)</td></tr>
+<tr><td><code>ALISLAR_BASILSIN</code></td><td>Enable order approval</td><td>char (1)</td></tr>
+<tr><td><code>ISKONTO3_ORANLANSIN</code></td><td>Inter-branch transfer setting</td><td>char (1)</td></tr>
+<tr><td><code>EBATLAR_KACA_BOLUNSU</code></td><td>Divisor of the dimension product</td><td>char (1)</td></tr>
+<tr><td><code>IKINCI_MIKTAR_GIRILS</code></td><td>Ask for the second quantity</td><td>char (1)</td></tr>
+<tr><td><code>EBAT_TUTULSUN</code></td><td>Store the dimensions</td><td>char (1)</td></tr>
+<tr><td><code>BFISK_ILK</code></td><td>Deduct general discount 3 first</td><td>char (1)</td></tr>
+<tr><td><code>KAPLAMA</code></td><td>Calculate coating</td><td>char (1)</td></tr>
+<tr><td><code>KOD2_ZORLANSIN</code></td><td>Special code 2 is mandatory</td><td>char (1)</td></tr>
+<tr><td><code>ACIK_ZORLANSIN</code></td><td>Description is mandatory</td><td>char (1)</td></tr>
+<tr><td><code>YUZDE_SORULSUN</code></td><td>Ask for percentage/amount on discounts</td><td>char (1)</td></tr>
+<tr><td><code>DESTEKLEME_FONU</code></td><td>Not used in this table (Support fund)</td><td>char (1)</td></tr>
+<tr><td><code>BRUT_GECSIN</code></td><td>Record prices as gross</td><td>char (1)</td></tr>
+<tr><td><code>ECZA_DEPOSU</code></td><td>Not used in this table (Pharmaceutical wholesaler feature)</td><td>char (1)</td></tr>
+<tr><td><code>GECICI_KDV_SIFIRLAMA</code></td><td>Temporary VAT zeroing</td><td>char (1)</td></tr>
+<tr><td><code>KOD2_SKOD</code></td><td>Special code used for zeroing VAT</td><td>char (1)</td></tr>
+<tr><td><code>IRS_CARI</code></td><td>Post delivery notes to the account</td><td>char (1)</td></tr>
+<tr><td><code>FON_SADECE_ALISTA</code></td><td>Not used in this table (Fund on purchases only)</td><td>char (1)</td></tr>
+<tr><td><code>ADET_ISKONTOSU</code></td><td>Amount discount by unit of measure 2</td><td>char (1)</td></tr>
+<tr><td><code>BOLGF_HERSATIR</code></td><td>Ask for the regional difference on every line</td><td>char (1)</td></tr>
+<tr><td><code>KOLAY</code></td><td>Not used in this table (Easy entry setting)</td><td>char (1)</td></tr>
+<tr><td><code>BAZTSOR</code></td><td>Ask for the payment term base date</td><td>char (1)</td></tr>
+<tr><td><code>SATIR_BAZI_FIAT</code></td><td>Price selection per line</td><td>char (1)</td></tr>
+<tr><td><code>TRANSIT_IRS</code></td><td>Not used in this table (Transit delivery note)</td><td>char (1)</td></tr>
+<tr><td><code>IRS_TARIHI_KALSIN</code></td><td>Keep the delivery note date in stock when invoicing</td><td>char (1)</td></tr>
+<tr><td><code>KDV_AYRILSIN</code></td><td>Post VAT to the account separately</td><td>char (1)</td></tr>
+<tr><td><code>KDV_OZEL_KODU</code></td><td>Special code used for separating VAT</td><td>char (1)</td></tr>
+<tr><td><code>FIAT_HANESI_MILYAR</code></td><td>Not used in this table (Billion digits in prices)</td><td>char (1)</td></tr>
+<tr><td><code>KDVDAHILONCEKDVDUSUL</code></td><td>On VAT-included invoices deduct VAT first</td><td>char (1)</td></tr>
+<tr><td><code>FARKLI_TESLIM_YERI</code></td><td>Use a different delivery place</td><td>char (1)</td></tr>
+<tr><td><code>FIAT_KONTROLU</code></td><td>Whether prices are checked</td><td>char (1)</td></tr>
+<tr><td><code>FIAT_ORANI_YUKSEK</code></td><td>Upper limit of the price check</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>FIAT_ORANI_DUSUK</code></td><td>Lower limit of the price check</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>SIPARISFIFO</code></td><td>Run the order system as FIFO</td><td>char (1)</td></tr>
+<tr><td><code>DOVIZ_TAKIP</code></td><td>Track foreign currency</td><td>char (1)</td></tr>
+<tr><td><code>ASIPMAZ</code></td><td>Not used in this table (Do not allow changing the order number on purchases)</td><td>char (1)</td></tr>
+<tr><td><code>SSIPMAZ</code></td><td>Do not allow changing the order number on documents</td><td>char (1)</td></tr>
+<tr><td><code>EKSIDE_CIKMA</code></td><td>Issue behavior on negative balance</td><td>char (1)</td></tr>
+<tr><td><code>DOVIZ_TAKIP_HANGISI</code></td><td>Currency type tracked</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>KADEMELI</code></td><td>Number of cascading discounts to ask for</td><td>char (1)</td></tr>
+<tr><td><code>VADE_GUN</code></td><td>Ask for payment term days on every line</td><td>char (1)</td></tr>
+<tr><td><code>STANDART_BASIM</code></td><td>Not used in this table (Standard printing)</td><td>char (1)</td></tr>
+<tr><td><code>SIP_IRS_MUDAHALE_ETM</code></td><td>Do not change the price on documents linked to an order</td><td>char (1)</td></tr>
+<tr><td><code>SAT_FIATA_MUD_ETME</code></td><td>Do not allow changing the price on documents</td><td>char (1)</td></tr>
+<tr><td><code>KDV_VADE_TAR</code></td><td>Move the VAT due date to the next month</td><td>char (1)</td></tr>
+<tr><td><code>SATIR_ONLINE</code></td><td>Not used in this table (Save at line entry)</td><td>char (1)</td></tr>
+<tr><td><code>DEP_TRANS_ONAYLI</code></td><td>Whether inter-branch transfers need approval</td><td>char (1)</td></tr>
+<tr><td><code>SATISFIAT_DOVFIAT</code></td><td>Treat the sales price as a foreign currency price</td><td>char (1)</td></tr>
+<tr><td><code>BARKODSYS</code></td><td>Not used in this table (Barcode system)</td><td>char (1)</td></tr>
+<tr><td><code>YEDEKP</code></td><td>Not used in this table (Spare parameter)</td><td>char (1)</td></tr>
+<tr><td><code>TOPLU_DEPO</code></td><td>Bulk warehouse when creating delivery notes from orders</td><td>char (1)</td></tr>
+<tr><td><code>DEPODA_ISKONTO</code></td><td>Discount on warehouse transfers</td><td>char (1)</td></tr>
+<tr><td><code>SONRABAS</code></td><td>Not used in this table (Deferred printing)</td><td>char (1)</td></tr>
+<tr><td><code>ACIK_TEKRAR</code></td><td>Repeat the description on lines</td><td>char (1)</td></tr>
+<tr><td><code>BAGLANTI_TAKIBI</code></td><td>Not used in this table (Contract tracking)</td><td>char (1)</td></tr>
+<tr><td><code>BARKODDOSYADANMI</code></td><td>Read the barcode/manufacturer code from a file</td><td>char (1)</td></tr>
+<tr><td><code>FIYAT_LISTESI</code></td><td>Not used in this table (Price list setting)</td><td>char (1)</td></tr>
+<tr><td><code>ISK_VADE_MUDAHALE</code></td><td>Allow changing discounts and payment terms</td><td>char (1)</td></tr>
+<tr><td><code>SIPKURGUNCELLE</code></td><td>Update the order exchange rate on the invoice</td><td>char (1)</td></tr>
+<tr><td><code>LOKAL_MUH</code></td><td>Accounting per warehouse</td><td>char (1)</td></tr>
+<tr><td><code>VADE_TAR</code></td><td>Ask for the line payment term as a date</td><td>char (1)</td></tr>
+<tr><td><code>STOK_LOKAL_DEPO</code></td><td>Bring in the warehouse from the stock card</td><td>char (1)</td></tr>
+<tr><td><code>MIKTAR_BIR_GELSIN</code></td><td>Default the quantity to 1</td><td>char (1)</td></tr>
+<tr><td><code>SATIS_DEPO_KODU</code></td><td>Bulk warehouse code on documents</td><td>char (1)</td></tr>
+<tr><td><code>ITHMUHYAZMA</code></td><td>Not used in this table (Do not write accounting records for imports)</td><td>char (1)</td></tr>
+<tr><td><code>NUMUNE_TAKIBI_VARMI</code></td><td>Not used in this table (Whether samples are tracked)</td><td>char (1)</td></tr>
+<tr><td><code>YURT_DISI_GIDER</code></td><td>Not used in this table (Foreign expense)</td><td>varchar (35)</td></tr>
+<tr><td><code>YURT_ICI_GIDER</code></td><td>Not used in this table (Domestic expense)</td><td>varchar (35)</td></tr>
+<tr><td><code>SATIS_KODU</code></td><td>Not used in this table (Sales code)</td><td>char (1)</td></tr>
+<tr><td><code>OZEL_NAKLIYE</code></td><td>Special transport system</td><td>char (1)</td></tr>
+<tr><td><code>SIPTE_STOK_KONT</code></td><td>Stock check on orders</td><td>char (1)</td></tr>
+<tr><td><code>CARIYE_ISK_YAZILSIN</code></td><td>Write the first discount to the account description</td><td>char (1)</td></tr>
+<tr><td><code>SF_FIAT0</code></td><td>Allow a price of 0 on invoices</td><td>char (1)</td></tr>
+<tr><td><code>ALIS_PRM_AYRI</code></td><td>Change the delivery note due date on the invoice</td><td>char (1)</td></tr>
+<tr><td><code>FACIK_KUL</code></td><td>Use the invoice description</td><td>char (1)</td></tr>
+<tr><td><code>KERESTE</code></td><td>Timber feature</td><td>char (1)</td></tr>
+<tr><td><code>MIKKONT</code></td><td>Allow a quantity of 0</td><td>char (1)</td></tr>
+<tr><td><code>KDVEKLENSIN</code></td><td>Add VAT to the cost</td><td>char (1)</td></tr>
+<tr><td><code>CEVRIMDE_FIYAT_DEG</code></td><td>Not used in this table (Change the price on unit conversion)</td><td>char (1)</td></tr>
+<tr><td><code>AF_FIAT0</code></td><td>Not used in this table (Allow a price of 0 on purchases)</td><td>char (1)</td></tr>
+<tr><td><code>ACIKLAR1</code></td><td>Name of additional query field 1</td><td>varchar (25)</td></tr>
+<tr><td><code>ACIKLAR2</code></td><td>Name of additional query field 2</td><td>varchar (25)</td></tr>
+<tr><td><code>ACIKLAR3</code></td><td>Name of additional query field 3</td><td>varchar (25)</td></tr>
+<tr><td><code>ACIKLAR4</code></td><td>Name of additional query field 4</td><td>varchar (25)</td></tr>
+<tr><td><code>ACIKLAR5</code></td><td>Name of additional query field 5</td><td>varchar (25)</td></tr>
+<tr><td><code>ACIKLAR6</code></td><td>Name of additional query field 6</td><td>varchar (25)</td></tr>
+<tr><td><code>ACIKLAR7</code></td><td>Name of additional query field 7</td><td>varchar (25)</td></tr>
+<tr><td><code>ACIKLAR8</code></td><td>Name of additional query field 8</td><td>varchar (25)</td></tr>
+<tr><td><code>ACIKLAR9</code></td><td>Name of additional query field 9</td><td>varchar (25)</td></tr>
+<tr><td><code>ACIKLAR10</code></td><td>Name of additional query field 10</td><td>varchar (25)</td></tr>
+<tr><td><code>ACIKLAR11</code></td><td>Name of additional query field 11</td><td>varchar (25)</td></tr>
+<tr><td><code>ACIKLAR12</code></td><td>Name of additional query field 12</td><td>varchar (25)</td></tr>
+<tr><td><code>ACIKLAR13</code></td><td>Name of additional query field 13</td><td>varchar (25)</td></tr>
+<tr><td><code>ACIKLAR14</code></td><td>Name of additional query field 14</td><td>varchar (25)</td></tr>
+<tr><td><code>ACIKLAR15</code></td><td>Name of additional query field 15</td><td>varchar (25)</td></tr>
+<tr><td><code>ACIKLAR16</code></td><td>Name of additional query field 16</td><td>varchar (25)</td></tr>
+<tr><td><code>HIZMETDEPO</code></td><td>Warehouse of the service feature</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>REFKOD</code></td><td>Ask for a reference code on documents</td><td>varchar (15)</td></tr>
+<tr><td><code>SIRALAMASORULSUN</code></td><td>Ask for the sorting option</td><td>char (1)</td></tr>
+<tr><td><code>BARKODLUISLEM</code></td><td>Process with barcodes</td><td>char (1)</td></tr>
+<tr><td><code>PROJE_KODU</code></td><td>Project code</td><td>TDBPROJEKOD (15)</td></tr>
+<tr><td><code>TECTERKDVKODU</code></td><td>Deferral-cancellation VAT account</td><td>varchar (35)</td></tr>
+<tr><td><code>BORCLUKDVKODU</code></td><td>VAT debit account of export-registered invoices</td><td>varchar (35)</td></tr>
+<tr><td><code>FAZTESORAN</code></td><td>Over-delivery rate</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ASGARIAZAMI</code></td><td>Minimum/maximum stock check</td><td>char (1)</td></tr>
+<tr><td><code>IRSFATENGELLE</code></td><td>Block delivery notes/invoices without an order</td><td>char (1)</td></tr>
+<tr><td><code>KDVCKODMASKE</code></td><td>VAT account code mask</td><td>varchar (15)</td></tr>
+<tr><td><code>IRSSAKLANSIN</code></td><td>Keep delivery notes that have been invoiced</td><td>char (1)</td></tr>
+<tr><td><code>OTV_SIFIRLAMA</code></td><td>Temporary special consumption tax zeroing</td><td>char (1)</td></tr>
+<tr><td><code>OTV_SIFIR_KOD2</code></td><td>Special code used for zeroing special consumption tax</td><td>char (1)</td></tr>
+<tr><td><code>TEVKIFATORANIPAY</code></td><td>Numerator of the withholding rate</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>TEVKIFATORANIPAYDA</code></td><td>Denominator of the withholding rate</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>MIKTARNETLESTIRILSIN</code></td><td>Not used in this table (Convert quantity to net)</td><td>char (1)</td></tr>
+<tr><td><code>ISKFARKLIHESAP</code></td><td>Calculate discounts from the gross price</td><td>char (1)</td></tr>
+<tr><td><code>SATIRBAZIKOSUL</code></td><td>Ask for a condition code per line</td><td>char (1)</td></tr>
+<tr><td><code>KOSULKODUFATSERI</code></td><td>Invoice series linked to the condition code</td><td>char (1)</td></tr>
+<tr><td><code>SATIRBAZITESLIMCARI</code></td><td>Ask for a delivery account per line</td><td>char (1)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>User who created the record</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Record creation date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Last modified by</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Last modification date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>OLCUBIRIMITABLODAN</code></td><td>Take the unit of measure from the table</td><td>char (1)</td></tr>
+<tr><td><code>OLCUBIRIMKODU</code></td><td>Default unit of measure</td><td>char (1)</td></tr>
+<tr><td><code>FIYATBIRIMISOR</code></td><td>Ask for the price unit</td><td>char (1)</td></tr>
+<tr><td><code>BAKIYEKADARGETIR</code></td><td>Bring in BOMs up to the balance</td><td>char (1)</td></tr>
+<tr><td><code>TUTARONDALIK</code></td><td>Not used in this table (Amount decimal places)</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>TECTEROTVKODU</code></td><td>Deferral-cancellation special consumption tax account</td><td>varchar (35)</td></tr>
+<tr><td><code>BORCLUOTVKODU</code></td><td>Special consumption tax debit account of export-registered invoices</td><td>varchar (35)</td></tr>
+<tr><td><code>OZELHESAPKONTROL</code></td><td>Check for invoices with special account closing</td><td>char (1)</td></tr>
+<tr><td><code>IRSALIYEPARCALAMA</code></td><td>Allow partial invoicing of delivery notes</td><td>char (1)</td></tr>
+<tr><td><code>IRSKN</code></td><td>Not used in this table (Behavior for repeated stock items on delivery notes)</td><td>char (1)</td></tr>
+<tr><td><code>KONSINYE</code></td><td>Consignment invoice feature</td><td>char (1)</td></tr>
+<tr><td><code>KDVBORCKODU</code></td><td>Exchange difference debit VAT account</td><td>varchar (35)</td></tr>
+<tr><td><code>KDVALACAKKODU</code></td><td>Exchange difference credit VAT account</td><td>varchar (35)</td></tr>
+<tr><td><code>IHREXPORTMIK</code></td><td>Post the foreign trade quantity to stock</td><td>char (1)</td></tr>
+<tr><td><code>SIPMALIYET</code></td><td>Enter the transport coefficient on orders</td><td>char (1)</td></tr>
+<tr><td><code>IRSMALIYET</code></td><td>Enter the transport coefficient on documents</td><td>char (1)</td></tr>
+<tr><td><code>DATMALIYET</code></td><td>Enter the transport coefficient on warehouse transfers</td><td>char (1)</td></tr>
+<tr><td><code>KOSULDEGISMESIN</code></td><td>Do not change the price on documents with conditions</td><td>char (1)</td></tr>
+<tr><td><code>OTV_AYRILSIN</code></td><td>Separate special consumption tax</td><td>char (1)</td></tr>
+<tr><td><code>DAT_TESAYRI</code></td><td>Delivery setting for warehouse transfers linked to orders</td><td>char (1)</td></tr>
+<tr><td><code>KOSGRUPUYGULAMAYERI</code></td><td>Where the group condition is applied</td><td>char (1)</td></tr>
+<tr><td><code>GRPKOSMALFBAG</code></td><td>Whether the free goods condition is verified</td><td>char (1)</td></tr>
+<tr><td><code>GRPKOSISKPOLITIKA</code></td><td>Discount policy for conflicting group conditions</td><td>char (1)</td></tr>
+<tr><td><code>KAPALIFATURACARI</code></td><td>Post closed invoices to the account</td><td>char (1)</td></tr>
+<tr><td><code>HIZLITAHSILAT</code></td><td>Open the collection screen on closed invoices</td><td>char (1)</td></tr>
+<tr><td><code>FAT_ALT_LIMIT</code></td><td>Lower limit of the invoice</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>OKCBILGI</code></td><td>Fiscal cash register feature</td><td>char (1)</td></tr>
+<tr><td><code>IHREXPORTREF</code></td><td>Export reference on delivery notes</td><td>char (1)</td></tr>
+<tr><td><code>IHR_OTV_HESAPLA</code></td><td>Calculate special consumption tax on exports</td><td>char (1)</td></tr>
+<tr><td><code>IHR_OTV_HESAP_KOD2</code></td><td>Special code used for special consumption tax on exports</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK1</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK2</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK3</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK4</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK5</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK6</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK7</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK8</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK9</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK10</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK11</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK12</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK13</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK14</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK15</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK16</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK17</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK18</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK19</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK20</code></td><td>Reserved field</td><td>char (1)</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
+<tr><td><code>TBLSFATUPRM_PKEY</code></td><td>SUBE_KODU</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/04-fatura-ve-siparis.md#tblsfatuprm">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLSFATUPRM.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

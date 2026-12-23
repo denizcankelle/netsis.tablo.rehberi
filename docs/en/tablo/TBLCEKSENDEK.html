@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLCEKSENDEK table: Check/note records posted from vouchers | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLCEKSENDEK: Check/note records posted from vouchers. Descriptions and types of its 42 fields: SUBE_KODU, INCKEYNO, SERI_NO, DEKONT_NO, DEKONT_PRGNO, CEKSENTIP.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLCEKSENDEK.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLCEKSENDEK.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLCEKSENDEK.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLCEKSENDEK", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLCEKSENDEK.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m4">Checks and Promissory Notes</a></nav>
+<h1><code>TBLCEKSENDEK</code> table</h1>
+<p>Check/note records posted from vouchers. Part of the Checks and Promissory Notes module in the Logo Netsis database.</p>
+<p>Primary key: <code>INCKEYNO</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>INCKEYNO</code></td><td>Auto-increment record number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>SERI_NO</code></td><td>Serial number</td><td>varchar (2)</td></tr>
+<tr><td><code>DEKONT_NO</code></td><td>Voucher number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>DEKONT_PRGNO</code></td><td>Voucher transaction number</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>CEKSENTIP</code></td><td>Check/note type</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>FISNO</code></td><td>Slip / document number</td><td>TDBBELGENO (15)</td></tr>
+<tr><td><code>ISLEM_TARIHI</code></td><td>Transaction date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DEKTUTAR</code></td><td>Voucher amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>DEKDOVTIPI</code></td><td>Voucher currency type</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>DEKDOVTUT</code></td><td>Voucher foreign currency amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>DEKDOVKUR</code></td><td>Voucher exchange rate</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>DEKKURFARKI</code></td><td>Voucher exchange difference</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>TAHTEMHES_KOD</code></td><td>Collection/collateral account code</td><td>varchar (35)</td></tr>
+<tr><td><code>GIDERHES_KOD</code></td><td>Expense account code</td><td>varchar (35)</td></tr>
+<tr><td><code>VIRMANHES_KOD</code></td><td>Transfer account code</td><td>varchar (35)</td></tr>
+<tr><td><code>ALACAKCARI_KODU</code></td><td>Credited account code</td><td>varchar (35)</td></tr>
+<tr><td><code>BORCCARI_KODU</code></td><td>Debited account code</td><td>varchar (35)</td></tr>
+<tr><td><code>TAHSILMASRAFTUT</code></td><td>Collection expense</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>BANKABORCBEDELI</code></td><td>Amount credited to the bank after expenses</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>PROTMASRAFTUT</code></td><td>Protest expense</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>GENGIDMASRAFTUT</code></td><td>General expense</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>DEKONTACIK</code></td><td>Voucher description</td><td>varchar (50)</td></tr>
+<tr><td><code>CARIACIK</code></td><td>Account description</td><td>varchar (50)</td></tr>
+<tr><td><code>YEVMIYEACIK</code></td><td>Journal description</td><td>varchar (50)</td></tr>
+<tr><td><code>DEKPLASKODU</code></td><td>Voucher salesperson code</td><td>TDBPLASIYER (8)</td></tr>
+<tr><td><code>DEKREFKODU</code></td><td>Voucher reference code</td><td>TDBREFKOD (15)</td></tr>
+<tr><td><code>CARIMUHASEBE</code></td><td>Account type (C customer/vendor, M accounting)</td><td>char (1)</td></tr>
+<tr><td><code>BANKAKODU</code></td><td>Bank code</td><td>varchar (35)</td></tr>
+<tr><td><code>SC_NO</code></td><td>Check/note number</td><td>varchar (15)</td></tr>
+<tr><td><code>SC_CIKTRH</code></td><td>Portfolio exit date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>SC_ODETRH</code></td><td>Payment date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>SC_VERILENK</code></td><td>Account or G/L account code it was given to</td><td>varchar (35)</td></tr>
+<tr><td><code>SC_BANKNO</code></td><td>Bank number</td><td>varchar (20)</td></tr>
+<tr><td><code>SC_SONDUR</code></td><td>Latest status</td><td>char (1)</td></tr>
+<tr><td><code>SC_YERI</code></td><td>Current location</td><td>char (1)</td></tr>
+<tr><td><code>TUTAR</code></td><td>Amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KURFARKI</code></td><td>Exchange difference amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SC_ALB_NO</code></td><td>Receipt payroll slip number</td><td>varchar (15)</td></tr>
+<tr><td><code>SC_VERB_NO</code></td><td>Issue payroll slip number</td><td>varchar (15)</td></tr>
+<tr><td><code>YERI</code></td><td>Bank/place of payment</td><td>varchar (25)</td></tr>
+<tr><td><code>TERSISLEM</code></td><td>Whether it is a reversal</td><td>char (1)</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
+<tr><td><code>TBLCEKSENDEK_IND_2</code></td><td>SUBE_KODU, SERI_NO, DEKONT_NO (unique)</td></tr>
+<tr><td><code>TBLCEKSENDEKPKEY</code></td><td>INCKEYNO (unique)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/05-cek-ve-senet.md#tblceksendek">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLCEKSENDEK.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

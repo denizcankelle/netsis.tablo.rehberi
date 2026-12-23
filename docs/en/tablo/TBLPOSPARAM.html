@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLPOSPARAM table: POS parameters | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLPOSPARAM: POS parameters. Descriptions and types of its 117 fields: POS_TIPI, ST_FILE_NAME, POS_PATH_GID, POS_PATH_GEL, UPDATE_KODU, STKODUZ.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLPOSPARAM.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLPOSPARAM.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLPOSPARAM.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLPOSPARAM", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLPOSPARAM.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m15">POS</a></nav>
+<h1><code>TBLPOSPARAM</code> table</h1>
+<p>POS parameters. Part of the POS module in the Logo Netsis database.</p>
+<p>Primary key: <code>POS_TIPI, SUBE_KODU</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>POS_TIPI</code></td><td>POS type used</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>ST_FILE_NAME</code></td><td>Stock file sent to the POS</td><td>varchar (12)</td></tr>
+<tr><td><code>POS_PATH_GID</code></td><td>Outgoing file directory</td><td>varchar (60)</td></tr>
+<tr><td><code>POS_PATH_GEL</code></td><td>Incoming file directory</td><td>varchar (60)</td></tr>
+<tr><td><code>UPDATE_KODU</code></td><td>Update code</td><td>char (1)</td></tr>
+<tr><td><code>STKODUZ</code></td><td>Stock code length for items without a barcode</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>SAT_FIY_TUR</code></td><td>Sales price to send</td><td>char (1)</td></tr>
+<tr><td><code>DOV_FIY_GON</code></td><td>Send the foreign currency price</td><td>char (1)</td></tr>
+<tr><td><code>STKOD_BARKOD</code></td><td>Stock code/barcode selection</td><td>char (1)</td></tr>
+<tr><td><code>DEPARTMAN</code></td><td>Department</td><td>char (1)</td></tr>
+<tr><td><code>KDV1</code></td><td>VAT amount / rate 1</td><td>TDBKDVORAN (5)</td></tr>
+<tr><td><code>KDV2</code></td><td>VAT amount / rate 2</td><td>TDBKDVORAN (5)</td></tr>
+<tr><td><code>KDV3</code></td><td>VAT amount / rate 3</td><td>TDBKDVORAN (5)</td></tr>
+<tr><td><code>KDV4</code></td><td>VAT amount / rate 4</td><td>TDBKDVORAN (5)</td></tr>
+<tr><td><code>KDV5</code></td><td>VAT amount / rate 5</td><td>TDBKDVORAN (5)</td></tr>
+<tr><td><code>KDV6</code></td><td>VAT amount / rate 6</td><td>TDBKDVORAN (5)</td></tr>
+<tr><td><code>KDV7</code></td><td>VAT amount / rate 7</td><td>TDBKDVORAN (5)</td></tr>
+<tr><td><code>KDV8</code></td><td>VAT amount / rate 8</td><td>TDBKDVORAN (5)</td></tr>
+<tr><td><code>KDV9</code></td><td>VAT amount / rate 9</td><td>TDBKDVORAN (5)</td></tr>
+<tr><td><code>KDV10</code></td><td>VAT amount / rate 10</td><td>TDBKDVORAN (5)</td></tr>
+<tr><td><code>ENTEGRASYON</code></td><td>Run the integration</td><td>char (1)</td></tr>
+<tr><td><code>KUMULASYON</code></td><td>Summarize records</td><td>char (1)</td></tr>
+<tr><td><code>CARI_AKTARIM</code></td><td>Whether accounts are transferred to the POS</td><td>char (1)</td></tr>
+<tr><td><code>CR_PATH_GIDEN</code></td><td>Directory of outgoing account files</td><td>varchar (25)</td></tr>
+<tr><td><code>CR_PATH_GELEN</code></td><td>Directory of incoming account files</td><td>varchar (25)</td></tr>
+<tr><td><code>ODEME_TIP1</code></td><td>Payment type 1</td><td>varchar (2)</td></tr>
+<tr><td><code>ODEME_CRKS1</code></td><td>Customer-vendor/cash kind of payment type 1</td><td>char (1)</td></tr>
+<tr><td><code>ODEME_KOD1</code></td><td>Account code of payment type 1</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ODEME_TIP2</code></td><td>Payment type 2</td><td>varchar (2)</td></tr>
+<tr><td><code>ODEME_CRKS2</code></td><td>Customer-vendor/cash kind of payment type 2</td><td>char (1)</td></tr>
+<tr><td><code>ODEME_KOD2</code></td><td>Account code of payment type 2</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ODEME_TIP3</code></td><td>Payment type 3</td><td>varchar (2)</td></tr>
+<tr><td><code>ODEME_CRKS3</code></td><td>Customer-vendor/cash kind of payment type 3</td><td>char (1)</td></tr>
+<tr><td><code>ODEME_KOD3</code></td><td>Account code of payment type 3</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ODEME_TIP4</code></td><td>Payment type 4</td><td>varchar (2)</td></tr>
+<tr><td><code>ODEME_CRKS4</code></td><td>Customer-vendor/cash kind of payment type 4</td><td>char (1)</td></tr>
+<tr><td><code>ODEME_KOD4</code></td><td>Account code of payment type 4</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ODEME_TIP5</code></td><td>Payment type 5</td><td>varchar (2)</td></tr>
+<tr><td><code>ODEME_CRKS5</code></td><td>Customer-vendor/cash kind of payment type 5</td><td>char (1)</td></tr>
+<tr><td><code>ODEME_KOD5</code></td><td>Account code of payment type 5</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ODEME_TIP6</code></td><td>Payment type 6</td><td>varchar (2)</td></tr>
+<tr><td><code>ODEME_CRKS6</code></td><td>Customer-vendor/cash kind of payment type 6</td><td>char (1)</td></tr>
+<tr><td><code>ODEME_KOD6</code></td><td>Account code of payment type 6</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ODEME_TIP7</code></td><td>Payment type 7</td><td>varchar (2)</td></tr>
+<tr><td><code>ODEME_CRKS7</code></td><td>Customer-vendor/cash kind of payment type 7</td><td>char (1)</td></tr>
+<tr><td><code>ODEME_KOD7</code></td><td>Account code of payment type 7</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ODEME_TIP8</code></td><td>Payment type 8</td><td>varchar (2)</td></tr>
+<tr><td><code>ODEME_CRKS8</code></td><td>Customer-vendor/cash kind of payment type 8</td><td>char (1)</td></tr>
+<tr><td><code>ODEME_KOD8</code></td><td>Account code of payment type 8</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ODEME_TIP9</code></td><td>Payment type 9</td><td>varchar (2)</td></tr>
+<tr><td><code>ODEME_CRKS9</code></td><td>Customer-vendor/cash kind of payment type 9</td><td>char (1)</td></tr>
+<tr><td><code>ODEME_KOD9</code></td><td>Account code of payment type 9</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ODEME_TIP10</code></td><td>Payment type 10</td><td>varchar (2)</td></tr>
+<tr><td><code>ODEME_CRKS10</code></td><td>Customer-vendor/cash kind of payment type 10</td><td>char (1)</td></tr>
+<tr><td><code>ODEME_KOD10</code></td><td>Account code of payment type 10</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ODEME_TIP11</code></td><td>Payment type 11</td><td>varchar (2)</td></tr>
+<tr><td><code>ODEME_CRKS11</code></td><td>Customer-vendor/cash kind of payment type 11</td><td>char (1)</td></tr>
+<tr><td><code>ODEME_KOD11</code></td><td>Account code of payment type 11</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ODEME_TIP12</code></td><td>Payment type 12</td><td>varchar (2)</td></tr>
+<tr><td><code>ODEME_CRKS12</code></td><td>Customer-vendor/cash kind of payment type 12</td><td>char (1)</td></tr>
+<tr><td><code>ODEME_KOD12</code></td><td>Account code of payment type 12</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ODEME_TIP13</code></td><td>Payment type 13</td><td>varchar (2)</td></tr>
+<tr><td><code>ODEME_CRKS13</code></td><td>Customer-vendor/cash kind of payment type 13</td><td>char (1)</td></tr>
+<tr><td><code>ODEME_KOD13</code></td><td>Account code of payment type 13</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ODEME_TIP14</code></td><td>Payment type 14</td><td>varchar (2)</td></tr>
+<tr><td><code>ODEME_CRKS14</code></td><td>Customer-vendor/cash kind of payment type 14</td><td>char (1)</td></tr>
+<tr><td><code>ODEME_KOD14</code></td><td>Account code of payment type 14</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ODEME_TIP15</code></td><td>Payment type 15</td><td>varchar (2)</td></tr>
+<tr><td><code>ODEME_CRKS15</code></td><td>Customer-vendor/cash kind of payment type 15</td><td>char (1)</td></tr>
+<tr><td><code>ODEME_KOD15</code></td><td>Account code of payment type 15</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ODEME_TIP16</code></td><td>Payment type 16</td><td>varchar (2)</td></tr>
+<tr><td><code>ODEME_CRKS16</code></td><td>Customer-vendor/cash kind of payment type 16</td><td>char (1)</td></tr>
+<tr><td><code>ODEME_KOD16</code></td><td>Account code of payment type 16</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ODEME_TIP17</code></td><td>Payment type 17</td><td>varchar (2)</td></tr>
+<tr><td><code>ODEME_CRKS17</code></td><td>Customer-vendor/cash kind of payment type 17</td><td>char (1)</td></tr>
+<tr><td><code>ODEME_KOD17</code></td><td>Account code of payment type 17</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ODEME_TIP18</code></td><td>Payment type 18</td><td>varchar (2)</td></tr>
+<tr><td><code>ODEME_CRKS18</code></td><td>Customer-vendor/cash kind of payment type 18</td><td>char (1)</td></tr>
+<tr><td><code>ODEME_KOD18</code></td><td>Account code of payment type 18</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ODEME_TIP19</code></td><td>Payment type 19</td><td>varchar (2)</td></tr>
+<tr><td><code>ODEME_CRKS19</code></td><td>Customer-vendor/cash kind of payment type 19</td><td>char (1)</td></tr>
+<tr><td><code>ODEME_KOD19</code></td><td>Account code of payment type 19</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ODEME_TIP20</code></td><td>Payment type 20</td><td>varchar (2)</td></tr>
+<tr><td><code>ODEME_CRKS20</code></td><td>Customer-vendor/cash kind of payment type 20</td><td>char (1)</td></tr>
+<tr><td><code>ODEME_KOD20</code></td><td>Account code of payment type 20</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>KASA_KOD</code></td><td>Cash account used when transferring accounts to the POS</td><td>varchar (8)</td></tr>
+<tr><td><code>YUVARLAMA</code></td><td>Rounding amount</td><td>char (1)</td></tr>
+<tr><td><code>STATU</code></td><td>Status</td><td>char (1)</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>IPTALLER</code></td><td>Take returns into account</td><td>char (1)</td></tr>
+<tr><td><code>ILKTARIH</code></td><td>Use the first date in the file</td><td>char (1)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>User who created the record</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Record creation date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Last modified by</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Last modification date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>ONLTIP</code></td><td>Not used</td><td>varchar (1)</td></tr>
+<tr><td><code>ONLGONDMAKADI</code></td><td>Not used</td><td>varchar (50)</td></tr>
+<tr><td><code>ONLALDMAKADI</code></td><td>Not used</td><td>varchar (50)</td></tr>
+<tr><td><code>ONLALDQADI</code></td><td>Not used</td><td>varchar (15)</td></tr>
+<tr><td><code>ONLVTTIP</code></td><td>Not used</td><td>varchar (1)</td></tr>
+<tr><td><code>ONLVTISIM</code></td><td>Not used</td><td>varchar (80)</td></tr>
+<tr><td><code>ONLVTKULISIM</code></td><td>Not used</td><td>varchar (30)</td></tr>
+<tr><td><code>ONLVTSIFRE</code></td><td>Not used</td><td>varchar (30)</td></tr>
+<tr><td><code>VERESIYE</code></td><td>Credit sales setting</td><td>varchar (8)</td></tr>
+<tr><td><code>ONLINEAKTARIM</code></td><td>Online transfer</td><td>char (1)</td></tr>
+<tr><td><code>PUANUYGULAMASI</code></td><td>Loyalty points feature</td><td>char (1)</td></tr>
+<tr><td><code>ZRAPORU</code></td><td>Integrate the Z report</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK1</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK2</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK3</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK4</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK5</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK6</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK7</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK8</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK9</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK10</code></td><td>Reserved field</td><td>char (1)</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
+<tr><td><code>TBLPOSPARAM_PKEY</code></td><td>SUBE_KODU, POS_TIPI (unique)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/16-pos.md#tblposparam">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLPOSPARAM.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

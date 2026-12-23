@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLSTOKFIAT table: Stock price list | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLSTOKFIAT: Stock price list. Descriptions and types of its 15 fields: INCKEYNO, STOKKODU, A_S, FIYAT1, FIYAT2, FIYAT3.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLSTOKFIAT.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLSTOKFIAT.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLSTOKFIAT.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLSTOKFIAT", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLSTOKFIAT.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m2">Stock</a></nav>
+<h1><code>TBLSTOKFIAT</code> table</h1>
+<p>Stock price list. Part of the Stock module in the Logo Netsis database.</p>
+<p>Primary key: <code>INCKEYNO</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>INCKEYNO</code></td><td>Auto-increment record number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>STOKKODU</code></td><td>Stock code</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>A_S</code></td><td>Purchase/sales price (A purchase, S sales)</td><td>char (1)</td></tr>
+<tr><td><code>FIYAT1</code></td><td>Price 1</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>FIYAT2</code></td><td>Price 2</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>FIYAT3</code></td><td>Price 3</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>FIYAT4</code></td><td>Price 4</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>FIYATDOVIZTIPI</code></td><td>Currency type of the price</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>KAYITTAR</code></td><td>Record date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DEGISIKTAR</code></td><td>Date of last change</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>BASTAR</code></td><td>Start date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>BITTAR</code></td><td>End date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>FIYATGRUBU</code></td><td>Price group</td><td>varchar (15)</td></tr>
+<tr><td><code>KAYITKULLID</code></td><td>User who saved it</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>DEGISIKLIKKULLID</code></td><td>User who changed it</td><td>TDBSMALLINT (2)</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
+<tr><td><code>TBLSTOKFIAT_IND_1</code></td><td>STOKKODU, FIYATGRUBU, BASTAR (unique)</td></tr>
+<tr><td><code>TBLSTOKFIAT_IND_2</code></td><td>STOKKODU, FIYATGRUBU, BASTAR, A_S, BITTAR, FIYATDOVIZTIPI (unique)</td></tr>
+<tr><td><code>TBLSTOKFIAT_IND_FGRUP</code></td><td>STOKKODU, FIYATGRUBU, BASTAR, A_S (unique)</td></tr>
+<tr><td><code>TBLSTOKFIAT_PKEY</code></td><td>INCKEYNO (unique)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/03-stok.md#tblstokfiat">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLSTOKFIAT.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

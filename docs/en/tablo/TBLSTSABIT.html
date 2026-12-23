@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLSTSABIT table: Stock cards | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLSTSABIT: Stock cards. Descriptions and types of its 127 fields: SUBE_KODU, ISLETME_KODU, STOK_KODU, URETICI_KODU, STOK_ADI, GRUP_KODU.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLSTSABIT.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLSTSABIT.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLSTSABIT.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLSTSABIT", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLSTSABIT.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m2">Stock</a></nav>
+<h1><code>TBLSTSABIT</code> table</h1>
+<p>Stock cards. Part of the Stock module in the Logo Netsis database.</p>
+<p>Primary key: <code>STOK_KODU</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>ISLETME_KODU</code></td><td>Enterprise code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>STOK_KODU</code></td><td>Stock code</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>URETICI_KODU</code></td><td>Manufacturer code</td><td>varchar (35)</td></tr>
+<tr><td><code>STOK_ADI</code></td><td>Stock name</td><td>varchar (100)</td></tr>
+<tr><td><code>GRUP_KODU</code></td><td>Group code</td><td>TDBGRUPKOD (8)</td></tr>
+<tr><td><code>KOD_1</code></td><td>Report code 1</td><td>TDBGRUPKOD (8)</td></tr>
+<tr><td><code>KOD_2</code></td><td>Report code 2</td><td>TDBGRUPKOD (8)</td></tr>
+<tr><td><code>KOD_3</code></td><td>Report code 3</td><td>TDBGRUPKOD (8)</td></tr>
+<tr><td><code>KOD_4</code></td><td>Report code 4</td><td>TDBGRUPKOD (8)</td></tr>
+<tr><td><code>KOD_5</code></td><td>Report code 5</td><td>TDBGRUPKOD (8)</td></tr>
+<tr><td><code>SATICI_KODU</code></td><td>Vendor account code</td><td>TDBCARIKOD (15)</td></tr>
+<tr><td><code>OLCU_BR1</code></td><td>Unit of measure 1</td><td>varchar (2)</td></tr>
+<tr><td><code>OLCU_BR2</code></td><td>Unit of measure 2</td><td>varchar (2)</td></tr>
+<tr><td><code>PAY_1</code></td><td>Conversion numerator of unit of measure 2</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>PAYDA_1</code></td><td>Conversion denominator of unit of measure 2</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>OLCU_BR3</code></td><td>Unit of measure 3</td><td>varchar (2)</td></tr>
+<tr><td><code>PAY2</code></td><td>Conversion numerator of unit of measure 3</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>PAYDA2</code></td><td>Conversion denominator of unit of measure 3</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>FIAT_BIRIMI</code></td><td>Unit of measure the price is based on</td><td>char (1)</td></tr>
+<tr><td><code>AZAMI_STOK</code></td><td>Maximum stock level</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ASGARI_STOK</code></td><td>Minimum stock level</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>TEMIN_SURESI</code></td><td>Procurement time</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KUL_MIK</code></td><td>Usage quantity</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>RISK_SURESI</code></td><td>Expiry/risk period</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>ZAMAN_BIRIMI</code></td><td>Unit of the risk period</td><td>varchar (3)</td></tr>
+<tr><td><code>SATIS_FIAT1</code></td><td>Sales price 1</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SATIS_FIAT2</code></td><td>Sales price 2</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SATIS_FIAT3</code></td><td>Sales price 3</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SATIS_FIAT4</code></td><td>Sales price 4</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SAT_DOV_TIP</code></td><td>Sales currency type</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>DOV_ALIS_FIAT</code></td><td>Foreign currency purchase price</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>DOV_MAL_FIAT</code></td><td>Foreign currency cost price</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>DOV_SATIS_FIAT</code></td><td>Foreign currency sales price</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>MUH_DETAYKODU</code></td><td>Accounting detail code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>BIRIM_AGIRLIK</code></td><td>Unit weight</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>NAKLIYET_TUT</code></td><td>Unit transport amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KDV_ORANI</code></td><td>VAT rate</td><td>TDBKDVORAN (5)</td></tr>
+<tr><td><code>ALIS_DOV_TIP</code></td><td>Purchase currency type</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>DEPO_KODU</code></td><td>Warehouse code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>DOV_TUR</code></td><td>Not used</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>URET_OLCU_BR</code></td><td>Production unit of measure</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>BILESENMI</code></td><td>Whether it is a component in production</td><td>char (1)</td></tr>
+<tr><td><code>MAMULMU</code></td><td>Whether it is a finished product</td><td>char (1)</td></tr>
+<tr><td><code>FORMUL_TOPLAMI</code></td><td>BOM formula total</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>UPDATE_KODU</code></td><td>Update code</td><td>char (1)</td></tr>
+<tr><td><code>MAX_ISKONTO</code></td><td>Maximum discount (pharmaceutical wholesaler)</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ECZACI_KARI</code></td><td>Pharmacist&#x27;s margin (pharmaceutical wholesaler)</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>MIKTAR</code></td><td>Quantity</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>MAL_FAZLASI</code></td><td>Not used</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KDV_TENZIL_ORAN</code></td><td>VAT reduction rate (pharmaceutical wholesaler)</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KILIT</code></td><td>Lock information</td><td>char (1)</td></tr>
+<tr><td><code>ONCEKI_KOD</code></td><td>Stock code before the code change</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>SONRAKI_KOD</code></td><td>Stock code after the code change</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>BARKOD1</code></td><td>Barcode 1</td><td>varchar (35)</td></tr>
+<tr><td><code>BARKOD2</code></td><td>Barcode 2</td><td>varchar (35)</td></tr>
+<tr><td><code>BARKOD3</code></td><td>Barcode 3</td><td>varchar (35)</td></tr>
+<tr><td><code>ALIS_KDV_KODU</code></td><td>Purchase VAT rate</td><td>TDBKDVORAN (5)</td></tr>
+<tr><td><code>ALIS_FIAT1</code></td><td>Purchase price 1</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ALIS_FIAT2</code></td><td>Purchase price 2</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ALIS_FIAT3</code></td><td>Purchase price 3</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ALIS_FIAT4</code></td><td>Purchase price 4</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>LOT_SIZE</code></td><td>Lot size</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>MIN_SIP_MIKTAR</code></td><td>Minimum order quantity</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SABIT_SIP_ARALIK</code></td><td>Fixed order interval</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>SIP_POLITIKASI</code></td><td>Order policy</td><td>char (1)</td></tr>
+<tr><td><code>OZELLIK_KODU1</code></td><td>Feature code 1</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>OZELLIK_KODU2</code></td><td>Feature code 2</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>OZELLIK_KODU3</code></td><td>Feature code 3</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>OZELLIK_KODU4</code></td><td>Feature code 4</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>OZELLIK_KODU5</code></td><td>Feature code 5</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>OPSIYON_KODU1</code></td><td>Option code 1</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>OPSIYON_KODU2</code></td><td>Option code 2</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>OPSIYON_KODU3</code></td><td>Option code 3</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>OPSIYON_KODU4</code></td><td>Option code 4</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>OPSIYON_KODU5</code></td><td>Option code 5</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>BILESEN_OP_KODU</code></td><td>Component option code</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>SIP_VER_MAL</code></td><td>Not used</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ELDE_BUL_MAL</code></td><td>Not used</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YIL_TAH_KUL_MIK</code></td><td>Not used</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>EKON_SIP_MIKTAR</code></td><td>Not used</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ESKI_RECETE</code></td><td>Not used</td><td>char (1)</td></tr>
+<tr><td><code>OTOMATIK_URETIM</code></td><td>Automatic BOM for semi-finished products (E yes, H no)</td><td>char (1)</td></tr>
+<tr><td><code>ALFKOD</code></td><td>Net price code for purchases (pharmaceutical wholesaler)</td><td>char (1)</td></tr>
+<tr><td><code>SAFKOD</code></td><td>Net price code for sales (pharmaceutical wholesaler)</td><td>char (1)</td></tr>
+<tr><td><code>KODTURU</code></td><td>Type of code</td><td>char (1)</td></tr>
+<tr><td><code>GIRIS_SERI</code></td><td>Serial tracking on receipt</td><td>char (1)</td></tr>
+<tr><td><code>CIKIS_SERI</code></td><td>Serial tracking on issue</td><td>char (1)</td></tr>
+<tr><td><code>SERI_BAK</code></td><td>Serial balance check</td><td>char (1)</td></tr>
+<tr><td><code>SERI_MIK</code></td><td>Ask for as many serials as the quantity</td><td>char (1)</td></tr>
+<tr><td><code>SERI_GIR_OT</code></td><td>Automatic serial on receipt</td><td>char (1)</td></tr>
+<tr><td><code>SERI_CIK_OT</code></td><td>Automatic serial on issue</td><td>char (1)</td></tr>
+<tr><td><code>SERI_BASLANGIC</code></td><td>Automatic serial start</td><td>varchar (35)</td></tr>
+<tr><td><code>FIYATKODU</code></td><td>Price code</td><td>TDBGRUPKOD (8)</td></tr>
+<tr><td><code>FIYATSIRASI</code></td><td>Price sequence</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>PLANLANACAK</code></td><td>Whether it is planned in MRP</td><td>char (1)</td></tr>
+<tr><td><code>LOT_SIZECUSTOMER</code></td><td>Not used</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>MIN_SIP_MIKTARCUSTOMER</code></td><td>Not used</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>GUMRUKTARIFEKODU</code></td><td>Customs tariff code</td><td>varchar (35)</td></tr>
+<tr><td><code>ABCKODU</code></td><td>ABC code</td><td>varchar (8)</td></tr>
+<tr><td><code>PERFORMANSKODU</code></td><td>Performance code</td><td>varchar (4)</td></tr>
+<tr><td><code>SATICISIPKILIT</code></td><td>Closed to purchase orders</td><td>char (1)</td></tr>
+<tr><td><code>MUSTERISIPKILIT</code></td><td>Closed to sales orders</td><td>char (1)</td></tr>
+<tr><td><code>SATINALMAKILIT</code></td><td>Closed to purchasing</td><td>char (1)</td></tr>
+<tr><td><code>SATISKILIT</code></td><td>Closed to sales</td><td>char (1)</td></tr>
+<tr><td><code>EN</code></td><td>Width</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>BOY</code></td><td>Length</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>GENISLIK</code></td><td>Breadth</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SIPLIMITVAR</code></td><td>Whether there is an order limit</td><td>char (1)</td></tr>
+<tr><td><code>SONSTOKKODU</code></td><td>Last valid stock code</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>ONAYTIPI</code></td><td>Approval status</td><td>char (1)</td></tr>
+<tr><td><code>ONAYNUM</code></td><td>Approval number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>FIKTIF_MAM</code></td><td>Whether it is a phantom product</td><td>char (1)</td></tr>
+<tr><td><code>YAPILANDIR</code></td><td>Whether flexible configuration is used</td><td>char (1)</td></tr>
+<tr><td><code>SBOMVARMI</code></td><td>Whether there is a super BOM</td><td>char (1)</td></tr>
+<tr><td><code>BAGLISTOKKOD</code></td><td>Linked stock code</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>YAPKOD</code></td><td>Flexible configuration code</td><td>varchar (15)</td></tr>
+<tr><td><code>S_YEDEK1</code></td><td>Reserved field</td><td>varchar (15)</td></tr>
+<tr><td><code>S_YEDEK2</code></td><td>Reserved field</td><td>TDBGRUPKOD (8)</td></tr>
+<tr><td><code>F_YEDEK3</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK4</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>C_YEDEK5</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK6</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>B_YEDEK7</code></td><td>Reserved field</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>I_YEDEK8</code></td><td>Reserved field</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>L_YEDEK9</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>D_YEDEK10</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
+<tr><td><code>TBLSTSABIT_IND_BARKD1</code></td><td>ISLETME_KODU, SUBE_KODU, BARKOD1</td></tr>
+<tr><td><code>TBLSTSABIT_IND_BARKD2</code></td><td>ISLETME_KODU, SUBE_KODU, BARKOD2</td></tr>
+<tr><td><code>TBLSTSABIT_IND_BARKD3</code></td><td>ISLETME_KODU, SUBE_KODU, BARKOD3</td></tr>
+<tr><td><code>TBLSTSABIT_IND_GRPKOD</code></td><td>ISLETME_KODU, SUBE_KODU, GRUP_KODU, STOK_KODU (unique)</td></tr>
+<tr><td><code>TBLSTSABIT_IND_KOD</code></td><td>ISLETME_KODU, SUBE_KODU, STOK_KODU (unique)</td></tr>
+<tr><td><code>TBLSTSABIT_IND_KOD1</code></td><td>ISLETME_KODU, SUBE_KODU, STOK_KODU, KOD_1 (unique)</td></tr>
+<tr><td><code>TBLSTSABIT_IND_KOD2</code></td><td>ISLETME_KODU, SUBE_KODU, STOK_KODU, KOD_2 (unique)</td></tr>
+<tr><td><code>TBLSTSABIT_IND_KOD3</code></td><td>ISLETME_KODU, SUBE_KODU, STOK_KODU, KOD_3 (unique)</td></tr>
+<tr><td><code>TBLSTSABIT_IND_KOD4</code></td><td>ISLETME_KODU, SUBE_KODU, STOK_KODU, KOD_4 (unique)</td></tr>
+<tr><td><code>TBLSTSABIT_IND_KOD5</code></td><td>ISLETME_KODU, SUBE_KODU, STOK_KODU, KOD_5 (unique)</td></tr>
+<tr><td><code>TBLSTSABIT_IND_ONCKOD</code></td><td>ISLETME_KODU, SUBE_KODU, ONCEKI_KOD</td></tr>
+<tr><td><code>TBLSTSABIT_IND_SATKOD</code></td><td>ISLETME_KODU, SUBE_KODU, SATICI_KODU</td></tr>
+<tr><td><code>TBLSTSABIT_IND_SNRKOD</code></td><td>ISLETME_KODU, SUBE_KODU, SONRAKI_KOD</td></tr>
+<tr><td><code>TBLSTSABIT_IND_STKADI</code></td><td>ISLETME_KODU, SUBE_KODU, STOK_ADI</td></tr>
+<tr><td><code>TBLSTSABIT_IND_UPDKOD</code></td><td>ISLETME_KODU, SUBE_KODU, STOK_KODU, UPDATE_KODU (unique)</td></tr>
+<tr><td><code>TBLSTSABIT_IND_WKRTIP</code></td><td>ISLETME_KODU, SUBE_KODU, ONAYTIPI</td></tr>
+<tr><td><code>TBLSTSABIT_IND_WRKON</code></td><td>ISLETME_KODU, SUBE_KODU, ONAYNUM</td></tr>
+<tr><td><code>TBLSTSABIT_PKEY</code></td><td>STOK_KODU (unique)</td></tr>
+<tr><td><code>TBLSTSAIBT_IND_HACIM</code></td><td>ISLETME_KODU, SUBE_KODU, S_YEDEK2</td></tr>
+<tr><td><code>TBLSTSAIBT_IND_URTKOD</code></td><td>ISLETME_KODU, SUBE_KODU, URETICI_KODU</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/03-stok.md#tblstsabit">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLSTSABIT.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

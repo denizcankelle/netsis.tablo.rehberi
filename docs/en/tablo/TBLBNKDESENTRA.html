@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLBNKDESENTRA table: Bank file pattern details | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLBNKDESENTRA: Bank file pattern details. Descriptions and types of its 40 fields: INCKEYNO, MASINCKEYNO, KONUM, SIRA, DEGER_TIPI, SATIR.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLBNKDESENTRA.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLBNKDESENTRA.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLBNKDESENTRA.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLBNKDESENTRA", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLBNKDESENTRA.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m8">Bank</a></nav>
+<h1><code>TBLBNKDESENTRA</code> table</h1>
+<p>Bank file pattern details. Part of the Bank module in the Logo Netsis database.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>INCKEYNO</code></td><td>Auto-increment record number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>MASINCKEYNO</code></td><td>Number of the parent header record</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>KONUM</code></td><td>Position</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>SIRA</code></td><td>Sequence number</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>DEGER_TIPI</code></td><td>Value type: 0 blank, 1 other</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>SATIR</code></td><td>Row</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>SUTUN</code></td><td>Column</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>UZUNLUK</code></td><td>Code length</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>ONDALIKSAY</code></td><td>Number of decimals</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>ONDALIKAYRAC</code></td><td>Decimal separator</td><td>char (1)</td></tr>
+<tr><td><code>BINLIKAYRAC</code></td><td>Thousands separator</td><td>char (1)</td></tr>
+<tr><td><code>BAGLANTI_TIPI</code></td><td>Link type: 0 fixed, 1 database, 2 function</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>VARSAYILANDEGER</code></td><td>Default value †</td><td>varchar (30)</td></tr>
+<tr><td><code>DEGER</code></td><td>Value</td><td>varchar (30)</td></tr>
+<tr><td><code>TABLO_ADI</code></td><td>Table name</td><td>varchar (30)</td></tr>
+<tr><td><code>SAHA_ADI</code></td><td>Field name</td><td>varchar (50)</td></tr>
+<tr><td><code>SAHA_TIPI</code></td><td>Field type †</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>FONKSIYON</code></td><td>Function</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>SCRIPT</code></td><td>Script †</td><td>varchar (4000)</td></tr>
+<tr><td><code>DURUMGOSTERGE</code></td><td>Status indicator †</td><td>char (1)</td></tr>
+<tr><td><code>DURUMDATA</code></td><td>Status data †</td><td>varchar (500)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>User who created the record</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Record creation date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Last modified by</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Last modification date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>SCRIPTKULLANIM</code></td><td>Script usage</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK1</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK2</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>I_YEDEK1</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>I_YEDEK2</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>I_YEDEK3</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>I_YEDEK4</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>F_YEDEK1</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK2</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK3</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK4</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>D_YEDEK1</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK2</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK3</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK4</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/09-banka.md#tblbnkdesentra">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLBNKDESENTRA.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

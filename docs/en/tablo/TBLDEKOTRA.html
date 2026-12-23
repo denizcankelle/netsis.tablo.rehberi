@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLDEKOTRA table: Voucher lines | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLDEKOTRA: Voucher lines. Descriptions and types of its 49 fields: SUBE_KODU, INCKEYNO, SERI_NO, DEKONT_NO, SIRA_NO, FISNO.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLDEKOTRA.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLDEKOTRA.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLDEKOTRA.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLDEKOTRA", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLDEKOTRA.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m12">Vouchers</a></nav>
+<h1><code>TBLDEKOTRA</code> table</h1>
+<p>Voucher lines. Part of the Vouchers module in the Logo Netsis database.</p>
+<p>Primary key: <code>SUBE_KODU, SERI_NO, DEKONT_NO, SIRA_NO</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>INCKEYNO</code></td><td>Auto-increment record number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>SERI_NO</code></td><td>Serial number</td><td>varchar (2)</td></tr>
+<tr><td><code>DEKONT_NO</code></td><td>Voucher number; starts at 1 for each series and increments automatically</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>SIRA_NO</code></td><td>Sequence number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>FISNO</code></td><td>Slip / document number</td><td>TDBBELGENO (15)</td></tr>
+<tr><td><code>TARIH</code></td><td>Transaction date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>VALORTRH</code></td><td>Value date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>VALORGUN</code></td><td>Value day</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>C_M</code></td><td>Account type (C customer/vendor, M accounting)</td><td>char (1)</td></tr>
+<tr><td><code>KOD</code></td><td>Code</td><td>varchar (35)</td></tr>
+<tr><td><code>REFERANS</code></td><td>Reference</td><td>varchar (15)</td></tr>
+<tr><td><code>CRAPKOD</code></td><td>Ask for the report code on account transactions</td><td>char (1)</td></tr>
+<tr><td><code>PLASIYER</code></td><td>Salesperson</td><td>TDBPLASIYER (8)</td></tr>
+<tr><td><code>ACIKLAMA1</code></td><td>Description 1</td><td>varchar (50)</td></tr>
+<tr><td><code>ACIKLAMA2</code></td><td>Description 2</td><td>varchar (50)</td></tr>
+<tr><td><code>ACIKLAMA3</code></td><td>Description 3</td><td>varchar (50)</td></tr>
+<tr><td><code>ACIKLAMA4</code></td><td>Description 4</td><td>varchar (50)</td></tr>
+<tr><td><code>B_A</code></td><td>Debit/credit (B debit, A credit)</td><td>char (1)</td></tr>
+<tr><td><code>TUTAR</code></td><td>Amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KDV_ORAN</code></td><td>VAT rate</td><td>TDBKDVORAN (5)</td></tr>
+<tr><td><code>KDV_DAHIL</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>GENEL_KDV</code></td><td>Transaction type: G expense, C customer/vendor, K VAT, S income tax withholding, F SSDF</td><td>char (1)</td></tr>
+<tr><td><code>MIKTAR</code></td><td>Quantity</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>DOVTL</code></td><td>Entry type (foreign currency/TL)</td><td>char (1)</td></tr>
+<tr><td><code>DOVTIP</code></td><td>Currency type</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>DOVTUT</code></td><td>Foreign currency amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ENTEGREFKEY</code></td><td>Integration reference key</td><td>TDBENTKEY (50)</td></tr>
+<tr><td><code>PROJE_KODU</code></td><td>Project code</td><td>TDBPROJEKOD (15)</td></tr>
+<tr><td><code>EXPORTREFNO</code></td><td>Export reference number</td><td>varchar (20)</td></tr>
+<tr><td><code>EXEXPENSETYPE</code></td><td>Foreign trade expense type</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>CMISLENECEK</code></td><td>Post to account totals</td><td>char (1)</td></tr>
+<tr><td><code>SUBEGIRILECEK</code></td><td>Branch is entered</td><td>char (1)</td></tr>
+<tr><td><code>KDVDOVIZ</code></td><td>Foreign currency VAT amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>RAPOR_KODU2</code></td><td>Report code 2</td><td>varchar (15)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>User who created the record</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Record creation date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Last modified by</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Last modification date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>YEDEK1</code></td><td>Reserved field</td><td>varchar (8)</td></tr>
+<tr><td><code>YEDEK2</code></td><td>Reserved field</td><td>varchar (8)</td></tr>
+<tr><td><code>YEDEK3</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YEDEK4</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YEDEK5</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YEDEK6</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>YEDEK7</code></td><td>Reserved field</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>YEDEK8</code></td><td>Reserved field</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>YEDEK9</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>YEDEK10</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
+<tr><td><code>TBLDEKOTRA_IND_1</code></td><td>INCKEYNO (unique)</td></tr>
+<tr><td><code>TBLDEKOTRA_PK</code></td><td>SUBE_KODU, SERI_NO, DEKONT_NO, SIRA_NO (unique)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/13-dekont.md#tbldekotra">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLDEKOTRA.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

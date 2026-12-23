@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLBILDEG table: Planned component changes | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLBILDEG: Planned component changes. Descriptions and types of its 31 fields: ISLETME_KODU, REVNO, MAMUL_KODU, ESKIBIL, OPNO, YENIBIL.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLBILDEG.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLBILDEG.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLBILDEG.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLBILDEG", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLBILDEG.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m9">Production</a></nav>
+<h1><code>TBLBILDEG</code> table</h1>
+<p>Planned component changes. Part of the Production module in the Logo Netsis database.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ISLETME_KODU</code></td><td>Enterprise code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>REVNO</code></td><td>Revision number</td><td>varchar (8)</td></tr>
+<tr><td><code>MAMUL_KODU</code></td><td>Stock code of the finished product</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>ESKIBIL</code></td><td>Old component</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>OPNO</code></td><td>Operation number</td><td>varchar (8)</td></tr>
+<tr><td><code>YENIBIL</code></td><td>New component</td><td>TDBSTOKKOD (35)</td></tr>
+<tr><td><code>OPR_BIL</code></td><td>Operation/component distinction (O operation, B component)</td><td>char (1)</td></tr>
+<tr><td><code>YENIDURUM</code></td><td>New status: E itself, A catalog, I cancel, K new record</td><td>char (1)</td></tr>
+<tr><td><code>YENIMIKTAR</code></td><td>New quantity</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YENISTOK_MALIYET</code></td><td>New stock/cost distinction (S stock, M cost)</td><td>char (1)</td></tr>
+<tr><td><code>YENIMIKTARSABITLE</code></td><td>Fix the quantity on the new component</td><td>char (1)</td></tr>
+<tr><td><code>YENIACIKLAMA</code></td><td>New description</td><td>TDBMEMO (16)</td></tr>
+<tr><td><code>YENIISTKODU</code></td><td>New work center code</td><td>varchar (5)</td></tr>
+<tr><td><code>YENISETUPSURE</code></td><td>New setup time</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YENIURETSURE</code></td><td>New production time</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YENIGECISSURE</code></td><td>New move time</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YENIOVERLAPMIK</code></td><td>New move quantity</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YENIISCILIKMAL</code></td><td>New labor cost</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YENIDIGERMAL</code></td><td>New other cost</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YENIGENELMAL</code></td><td>New overhead cost</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YENIOPMIK</code></td><td>New operation quantity</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ISLENDI</code></td><td>Whether it was processed</td><td>char (1)</td></tr>
+<tr><td><code>YENIONCELIK</code></td><td>New priority</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>YENIPLANLAMA_ORANI</code></td><td>New planning rate</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>YENIALTERNATIF_POLITIKASI_DAT</code></td><td>New alternative policy for warehouse transfers</td><td>char (1)</td></tr>
+<tr><td><code>YENIALTERNATIF_POLITIKASI_ACF</code></td><td>New alternative policy for storeroom issue slips</td><td>char (1)</td></tr>
+<tr><td><code>YENIALTERNATIF_POLITIKASI_USK</code></td><td>New alternative policy for production completion records</td><td>char (1)</td></tr>
+<tr><td><code>YENIALTERNATIF_POLITIKASI_MRP</code></td><td>New MRP alternative policy</td><td>char (1)</td></tr>
+<tr><td><code>MAMYAPKOD</code></td><td>Configuration code of the finished product</td><td>varchar (15)</td></tr>
+<tr><td><code>ESKIBILYAPKOD</code></td><td>Configuration code of the old component</td><td>varchar (15)</td></tr>
+<tr><td><code>YENIBILYAPKOD</code></td><td>Configuration code of the new component</td><td>varchar (15)</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
+<tr><td><code>TBLBILDEG_IDX_YAPKOD1</code></td><td>MAMYAPKOD, MAMUL_KODU</td></tr>
+<tr><td><code>TBLBILDEG_IND_4</code></td><td>ISLETME_KODU</td></tr>
+<tr><td><code>TBLBILDEG_IND1</code></td><td>REVNO, MAMUL_KODU, MAMYAPKOD, ESKIBIL, ESKIBILYAPKOD, OPNO (unique)</td></tr>
+<tr><td><code>TBLBILDEG_IND2</code></td><td>MAMUL_KODU</td></tr>
+<tr><td><code>TBLBILDEG_IND3</code></td><td>ESKIBIL</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/10-uretim.md#tblbildeg">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLBILDEG.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>
