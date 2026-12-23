@@ -31,49 +31,49 @@ Kasa hareketleri
 
 **Birincil anahtar:** `SIRA`
 
-> Bu tablonun alan tipleri doğrulanamadığı için boş bırakıldı.
+> Alan tipleri [paylaşılmış bir Netsis tablo yapısına](https://www.delphican.com/archive/index.php/thread-7716.html) ve aynı adlı alanların diğer tablolardaki tiplerine göre yazıldı. Sürüme göre değişebilir.
 
 **Alanlar**
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `KSMAS_KOD` |  |  | hayır | FK | Kasa kodu |
-| `TARIH` |  |  | evet |  | İşlem tarihi |
-| `FISNO` |  |  | evet |  | Fiş / belge numarası |
-| `IO` |  |  | evet |  | Yön (G gelir, C gider) |
-| `TIP` |  |  | evet |  | Tip |
-| `ACIKLAMA` |  |  | evet |  | Açıklama |
-| `TUTAR` |  |  | evet |  | Tutar |
-| `CARI_MUH` |  |  | evet |  | Karşı hesap türü (C cari, M muhasebe, B banka) |
-| `KOD` |  |  | evet |  | Kod |
-| `DOVIZTUT` |  |  | evet |  | Döviz tutarı |
-| `KUR` |  |  | evet |  | Döviz kuru |
-| `PLASIYER_KODU` |  |  | evet |  | Plasiyer kodu |
-| `ODEMETURU` |  |  | evet |  | Yedek alan |
-| `UPDATE_KODU` |  |  | evet |  | Güncelleme kodu |
-| `ZAMAN` |  |  | evet |  | Zaman |
-| `KULL_ID` |  |  | evet |  | Kaydı yapan kullanıcı |
-| `SIRA` |  |  | evet | PK | Sıra numarası |
-| `SUBE_KODU` |  |  | evet | FK | Şube kodu |
-| `KREDI_KART_NO` |  |  | hayır |  | Kredi kart numarası † |
-| `KDV_ORAN` |  |  | evet |  | KDV oranı † |
-| `KDV_DAHIL` |  |  | evet |  | Yedek alan |
-| `PROJE_KODU` |  |  | evet | FK | Proje kodu |
-| `KAYITYAPANKUL` |  |  | evet |  | Kaydı oluşturan kullanıcı |
-| `KAYITTARIHI` |  |  | evet |  | Kaydın oluşturulma tarihi |
-| `DUZELTMEYAPANKUL` |  |  | evet |  | Son düzelten kullanıcı |
-| `DUZELTMETARIHI` |  |  | evet |  | Son düzeltme tarihi |
-| `ONAYTIPI` |  |  | hayır |  | Onay durumu |
-| `ONAYNUM` |  |  | evet |  | Onay numarası |
-| `KAYNAK` |  |  | evet |  | Kayıt kaynağı |
-| `ENTEGREFKEY` |  |  | evet |  | Entegrasyon referans anahtarı |
-| `KRTSOZMASINCKEYNO` |  |  | evet |  | Kart sözleşmesi kayıt numarası |
-| `TAKSIT` |  |  | evet |  | Taksit bilgisi |
-| `GECERLI` |  |  | evet |  | Geçerlilik bilgisi |
-| `BFORMCARIKODU` |  |  | evet |  | B formu cari kodu |
-| `REFKOD` |  |  | evet |  | Belgede referans kodu sorulsun |
+| `KSMAS_KOD` | varchar | 8 | hayır | FK | Kasa kodu |
+| `TARIH` | TDBDATETIME | 8 | hayır |  | İşlem tarihi |
+| `FISNO` | varchar | 17 | evet |  | Fiş / belge numarası |
+| `IO` | char | 1 | hayır |  | Yön (G gelir, C gider) |
+| `TIP` | char | 1 | hayır |  | Tip |
+| `ACIKLAMA` | varchar | 100 | evet |  | Açıklama |
+| `TUTAR` | TDBFLOAT | 13 |  |  | Tutar |
+| `CARI_MUH` | char | 1 | evet |  | Karşı hesap türü (C cari, M muhasebe, B banka) |
+| `KOD` | varchar | 35 | evet |  | Kod |
+| `DOVIZTUT` | TDBFLOAT | 13 | evet |  | Döviz tutarı |
+| `KUR` | TDBFLOAT | 13 | evet |  | Döviz kuru |
+| `PLASIYER_KODU` | TDBPLASIYER | 8 | evet |  | Plasiyer kodu |
+| `ODEMETURU` | TDBINTEGER | 4 | evet |  | Yedek alan |
+| `UPDATE_KODU` | char | 1 | evet |  | Güncelleme kodu |
+| `ZAMAN` | varchar | 8 | evet |  | Zaman |
+| `KULL_ID` | TDBSMALLINT | 2 | evet |  | Kaydı yapan kullanıcı |
+| `SIRA` | TDBINTEGER | 4 | hayır | PK | Sıra numarası |
+| `SUBE_KODU` | TDBSMALLINT | 2 |  | FK | Şube kodu |
+| `KREDI_KART_NO` | varchar | 50 | evet |  | Kredi kart numarası † |
+| `KDV_ORAN` | TDBKDVORAN | 5 | evet |  | KDV oranı † |
+| `KDV_DAHIL` | char | 1 | evet |  | Yedek alan |
+| `PROJE_KODU` | TDBPROJEKOD | 15 | evet | FK | Proje kodu |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
+| `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
+| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
+| `ONAYTIPI` | char | 1 |  |  | Onay durumu |
+| `ONAYNUM` | TDBINTEGER | 4 | hayır |  | Onay numarası |
+| `KAYNAK` | TDBBYTE | 1 | evet |  | Kayıt kaynağı |
+| `ENTEGREFKEY` | TDBENTKEY | 50 | evet |  | Entegrasyon referans anahtarı |
+| `KRTSOZMASINCKEYNO` | TDBINTEGER | 4 | evet |  | Kart sözleşmesi kayıt numarası |
+| `TAKSIT` | TDBSMALLINT | 2 | evet |  | Taksit bilgisi |
+| `GECERLI` | char | 1 | evet |  | Geçerlilik bilgisi |
+| `BFORMCARIKODU` | TDBCARIKOD | 15 | evet |  | B formu cari kodu |
+| `REFKOD` | TDBREFKOD | 15 | evet |  | Belgede referans kodu sorulsun |
 
-Yedek alanlar: `YEDEK1`, `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`, `YEDEK7`, `YEDEK8`, `YEDEK9`, `YEDEK10`
+Yedek alanlar: `YEDEK1` (varchar 8), `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YEDEK6`, `YEDEK7`, `YEDEK8` (TDBSMALLINT 2), `YEDEK9` (TDBINTEGER 4), `YEDEK10` (TDBDATETIME 8)
 
 
 ## TBLKASAMAS
