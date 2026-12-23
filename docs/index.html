@@ -116,7 +116,7 @@ function ara(){
   // TBLFATUIRS.TIPI veya "tblfatuirs tip": tablo adı ve o tablodaki alan.
   const kisa=t.ad.replace(/^tbl/,''),tam=k.length>1&&(k.includes(t.ad)||k.includes(kisa)),w1=tam?k.filter(w=>w!==t.ad&&w!==kisa):k,w2=w1.map(kars);
   const a=t.a.filter(x=>var_(w2,x.s));
-  let p=tekil===t.t||t.ad===k.join('')||kisa===k.join('')?0:tam?(a.length?.5:1.2):w1.every(w=>t.ad.includes(w))?1:w1.every(w=>t.s.includes(w))?1.5:var_(w2,t.s)?2:a.length?3:var_(w2,t.s+' '+t.h)?4:-1;
+  let p=tekil===t.t||t.ad===k.join('')||kisa===k.join('')?0:tam?(a.length?.5:1.2):w1.every(w=>t.ad.includes(w))?1:w1.every(w=>(' '+t.s).includes(' '+w))?1.5:var_(w2,t.s)?2:w1.every(w=>t.s.includes(w))?2.5:a.length?3:var_(w2,t.s+' '+t.h)?4:-1;
   // Ana tablo açıklamasıyla eşleşiyorsa öne, alan listesi olmayan tablo arkaya.
   if(p>.9&&ANA.has(t.t)&&var_(w2,t.s))p=.9;if(p>=1&&!t.a.length)p+=2.5;
   if(p>=0)r.push([tekil===t.t?-1:p,t,a]);
