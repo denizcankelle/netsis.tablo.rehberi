@@ -54,6 +54,8 @@ Alan listesi olmayan 90 tablo: [liste](moduller/99-alan-bilgisi-olmayanlar.md)
 - [Örnek veritabanı](ornek-veritabani/kurulum.sql) (SQL Server, uydurma veri)
 - [Kendi veritabanınızla doğrulama](dogrulama/README.md)
 
+Logo Tiger kullanıyorsanız: [Tiger Tablo Rehberi](https://github.com/denizcankelle/tiger.tablo.rehberi)
+
 ## Okuma notları
 
 - Açıklamasının sonunda `*` olan tablolar yalnızca adına bakılarak yorumlandı.
