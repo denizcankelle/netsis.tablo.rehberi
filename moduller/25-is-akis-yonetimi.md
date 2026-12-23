@@ -22,7 +22,7 @@
 | `PATHKODU` | varchar | 8 | hayır | PK | İş akışı kodu |
 | `ACIKLAMA` | varchar | 50 | evet |  | Açıklama |
 | `MODULNO` | TDBINTEGER | 4 | evet |  | Modül numarası |
-| `PROGRAMNO` | TDBSMALLINT | 2 | evet |  | Program numarası † |
+| `PROGRAMNO` | TDBSMALLINT | 2 | evet |  | İş kodunun ait olduğu program |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | Şube kodu |
 | `PATHTIPI` | char | 1 | evet |  | İş akışı tipi |
 | `KAYITYAPANKUL` | varchar | 12 | evet |  | Kaydı oluşturan kullanıcı |
@@ -61,10 +61,10 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `PATHKODU` | varchar | 8 | hayır | PK/FK | İş akışı kodu |
-| `KULLANICINO` | TDBSMALLINT | 2 | hayır | PK | Kullanıcı numarası † |
+| `KULLANICINO` | TDBSMALLINT | 2 | hayır | PK | Kullanıcı numarası |
 | `SIRA` | TDBBYTE | 1 | evet |  | Sıra numarası |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | Şube kodu |
-| `SURE` | TDBFLOAT | 13 | evet |  | Süre † |
+| `SURE` | TDBFLOAT | 13 | evet |  | Onay için tanınan süre (dakika) |
 | `TAKVIMEBAKILSIN` | char | 1 | evet |  | Takvime bakılsın |
 | `OVERDUETIPI` | char | 1 | evet |  | Gecikme durumunda yapılacak işlem |
 | `KAYITYAPANKUL` | varchar | 12 | evet |  | Kaydı oluşturan kullanıcı |
@@ -103,19 +103,19 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 |---|---|---|---|---|---|
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `PATHKODU` | varchar | 8 | hayır | FK | İş akışı kodu |
-| `ONAYNUMARASI` | TDBINTEGER | 4 | evet |  | Onay numarası † |
+| `ONAYNUMARASI` | TDBINTEGER | 4 | evet |  | Onay numarası; kaydın ilk INCKEYNO değeri |
 | `MODULNO` | TDBINTEGER | 4 | evet |  | Modül numarası |
-| `PROGRAMNO` | TDBSMALLINT | 2 | evet |  | Program numarası † |
+| `PROGRAMNO` | TDBSMALLINT | 2 | evet |  | İş kodunun ait olduğu program |
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
 | `DURUMU` | char | 1 | evet |  | Durum |
-| `GIRISZAMANI` | TDBDATETIME | 8 | evet |  | Giriş zamanı † |
-| `CIKISZAMANI` | TDBDATETIME | 8 | evet |  | Çıkış zamanı † |
+| `GIRISZAMANI` | TDBDATETIME | 8 | evet |  | Evrakın kullanıcıya ulaştığı zaman |
+| `CIKISZAMANI` | TDBDATETIME | 8 | evet |  | Evrakın kullanıcı tarafından onaylandığı zaman |
 | `ACIKLAMA` | varchar | 100 | evet |  | Açıklama |
-| `KULLANICINO` | TDBSMALLINT | 2 | hayır | FK | Kullanıcı numarası † |
+| `KULLANICINO` | TDBSMALLINT | 2 | hayır | FK | Kullanıcı numarası |
 | `KAPKULLANICINO` | TDBSMALLINT | 2 | evet |  | İşi kapatan kullanıcı |
 | `DBOPTYPE` | char | 1 | evet |  | Veritabanı işlem tipi † |
-| `ILKACIKLAMA` | varchar | 50 | evet |  | İlk açıklama † |
-| `ONCEKIINCKEYNO` | TDBINTEGER | 4 | evet |  | Önceki kayıt numarası † |
+| `ILKACIKLAMA` | varchar | 50 | evet |  | Onaya gönderilen kaydın açıklaması (belge numarası, kart kodu gibi) |
+| `ONCEKIINCKEYNO` | TDBINTEGER | 4 | evet |  | İş reddedildiğinde dönülecek önceki kayıt numarası |
 | `WFONTABLES` | varchar | 255 | evet |  | İş akışına bağlı tablolar |
 | `KAYITYAPANKUL` | varchar | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |

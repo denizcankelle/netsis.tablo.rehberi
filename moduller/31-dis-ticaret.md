@@ -49,7 +49,7 @@ Dış ticaret ödeme tipleri
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `INCKEYNO` | TDBINTEGER | 4 | hayır |  | Otomatik artan kayıt numarası |
-| `ODEMETIP` | varchar | 25 | hayır |  | Ödeme tipi † |
+| `ODEMETIP` | varchar | 25 | hayır |  | Ödeme tipi |
 | `ACIKLAMA` | varchar | 255 | evet |  | Açıklama |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
@@ -69,7 +69,7 @@ Dış ticaret ödeme açıklamaları
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `INCKEYNO` | TDBINTEGER | 4 | hayır |  | Otomatik artan kayıt numarası |
-| `ODEMETIP` | TDBINTEGER | 4 | evet |  | Ödeme tipi † |
+| `ODEMETIP` | TDBINTEGER | 4 | evet |  | Ödeme tipi (TBLIHRODEMETIP.ODEMETIP) |
 | `ACIKTR` | varchar | 255 | evet |  | Açıklama (Türkçe) |
 | `ACIKEN` | varchar | 255 | evet |  | Açıklama (İngilizce) |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
@@ -90,7 +90,7 @@ Gümrük ofisleri
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `GUMRUK_KODU` | varchar | 15 | hayır |  | Gümrük kodu |
-| `GUMRUK_ADI` | varchar | 50 | evet |  | Gümrük adı † |
+| `GUMRUK_ADI` | varchar | 50 | evet |  | Gümrük adı |
 | `YURTDISI` | varchar | 1 | evet |  | Yurt dışı bankası mı |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
@@ -133,9 +133,9 @@ Konteyner tipleri
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `TIP_KODU` | varchar | 10 | hayır |  | Tip kodu † |
+| `TIP_KODU` | varchar | 10 | hayır |  | Tip kodu |
 | `ACIKLAMA` | varchar | 50 | evet |  | Açıklama |
-| `HACIM` | TDBFLOAT | 13 | evet |  | Hacim † |
+| `HACIM` | TDBFLOAT | 13 | evet |  | Hacim |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
@@ -155,7 +155,7 @@ Cari kaşe bilgileri
 |---|---|---|---|---|---|
 | `DOVTIP` | TDBSMALLINT | 2 | hayır |  | Döviz tipi |
 | `CARI_KOD` | TDBCARIKOD | 15 | hayır |  | Cari kodu |
-| `KASE` | varchar | 4000 | evet |  | Kaşe † |
+| `KASE` | varchar | 4000 | evet |  | Kaşe |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
@@ -229,12 +229,12 @@ DİİB ve yatırım teşvik belgeleri
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `DIIB_NO` | varchar | 35 | hayır |  | DİİB numarası † |
-| `GTIP_NO` | varchar | 35 | hayır |  | GTİP numarası † |
-| `BELGE_TARIH` | TDBDATETIME | 8 | evet |  | Belge tarihi † |
-| `BAS_TAR` | smalldatetime | 4 | evet |  | Başlangıç tarihi † |
-| `BIT_TAR` | smalldatetime | 4 | evet |  | Bitiş tarihi † |
-| `ADET` | TDBINTEGER | 4 | evet |  | Adet † |
+| `DIIB_NO` | varchar | 35 | hayır |  | DİİB numarası |
+| `GTIP_NO` | varchar | 35 | hayır |  | GTİP numarası |
+| `BELGE_TARIH` | TDBDATETIME | 8 | evet |  | Belge tarihi |
+| `BAS_TAR` | smalldatetime | 4 | evet |  | Başlangıç tarihi |
+| `BIT_TAR` | smalldatetime | 4 | evet |  | Bitiş tarihi |
+| `ADET` | TDBINTEGER | 4 | evet |  | Miktar |
 | `ACIKLAMA` | varchar | 250 | evet |  | Açıklama |
 | `GRUP1` | varchar | 10 | evet |  | 1. grup |
 | `GRUP2` | varchar | 10 | evet |  | 2. grup |
@@ -259,7 +259,7 @@ Dış ticaret masraf tipleri
 | `GRUP` | varchar | 50 | evet |  | Grup |
 | `ACIKLAMA` | varchar | 50 | evet |  | Açıklama |
 | `MUH_KOD` | TDBMUHKOD | 35 | evet |  | Muhasebe hesap kodu |
-| `KDVORAN` | TDBINTEGER | 4 | evet |  | KDV oranı † |
+| `KDVORAN` | TDBINTEGER | 4 | evet |  | KDV oranı |
 | `INDKDV` | char | 1 | evet |  | İndirilecek KDV'de kullanılsın |
 | `MALBEDELHESABI` | char | 1 | evet |  | Mal bedeli hesabı mı |
 | `ITHIHRTIP` | TDBSMALLINT | 2 | evet |  | İthalat/ihracat kullanımı |
@@ -302,7 +302,7 @@ Dış ticaret parametreleri
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `DIS_TIC_TIPI` | TDBINTEGER | 4 | hayır |  | Dış ticaret tipi (0 ihracat, 1 ithalat) |
-| `MASRAF_DEKONT_SERI` | varchar | 2 | evet |  | Masraf dekont serisi † |
+| `MASRAF_DEKONT_SERI` | varchar | 2 | evet |  | Masraf dekont serisi |
 | `FAK_DEKONT_SERI` | varchar | 2 | evet |  | Faktoring dekont serisi |
 | `DOSYANO_PREFIX` | varchar | 10 | evet |  | Dosya numarası ön eki |
 | `EK_MALIYET` | varchar | 1 | evet |  | Ek maliyet † |
@@ -311,19 +311,19 @@ Dış ticaret parametreleri
 | `CIFTOFOB_ALGORITHM` | TDBINTEGER | 4 | evet |  | CIF'ten FOB'a hesap yöntemi † |
 | `CIFTOFOB_TIPI` | TDBINTEGER | 4 | evet |  | CIF'ten FOB'a hesap tipi † |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
-| `FAKTORINGVARMI` | varchar | 1 | evet |  | Faktoring var mı † |
+| `FAKTORINGVARMI` | varchar | 1 | evet |  | Faktoring kullanılsın mı (E: evet) |
 | `NAVMUH` | TDBMUHKOD | 35 | evet |  | Navlun hesap kodu |
 | `SIGMUH` | TDBMUHKOD | 35 | evet |  | Sigorta hesap kodu |
 | `IHRBASLANGICMODUL` | char | 1 | evet |  | İhracatın başlangıç belgesi |
 | `PRINTFOLDER` | varchar | 50 | evet |  | Çıktı dizini † |
 | `CEKITOIRS` | char | 1 | evet |  | Çeki listesinden irsaliye oluşturulsun |
 | `IPTALOG` | char | 1 | evet |  | İptal belgeleri loglansın |
-| `SEVKNOKONTROL` | char | 1 | evet |  | Sevk no kontrolü † |
+| `SEVKNOKONTROL` | char | 1 | evet |  | İrsaliyeler sevk kontrol numarasına göre oluşturulsun mu (E: evet) |
 | `HACIMKALEMTIP` | TDBSMALLINT | 2 | evet |  | Hacim kontrolünün alanı |
 | `CEKILISTHACIMKONTROL` | char | 1 | evet |  | Çeki listesinde hacim kontrolü yapılsın |
 | `SIPCEKILIST` | char | 1 | evet |  | Siparişten ön çeki listesi oluşturulsun |
 | `DOVIZ_TAKIP_HANGISI` | TDBSMALLINT | 2 | evet |  | Takip edilen döviz türü |
-| `DIIBBAKIYEKONT` | char | 1 | evet |  | DİİB bakiye kontrolü † |
+| `DIIBBAKIYEKONT` | char | 1 | evet |  | DİİB bakiye kontrolü yapılsın mı (E: evet) |
 | `CEKILIST2IRSIPMAKEKUMULE` | char | 1 | evet |  | Çeki listesinden belge kümüle oluşturulsun |
 | `MASRAFKUMULE` | char | 1 | evet |  | Masraf dekontları kümüle edilsin |
 
@@ -342,12 +342,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C
 | `FATIRS_NO` | TDBBELGENO | 15 | hayır |  | Belge numarası |
 | `CARI_KOD` | TDBCARIKOD | 15 | hayır |  | Cari kodu |
 | `FTIRSIP` | varchar | 1 | hayır |  | Belge tipi (1 satış fat., 2 alış fat., 3 satış irs., 4 alış irs., 6 müşteri sip., 7 satıcı sip.) |
-| `AKREDETIFNO` | TDBBELGENO | 15 | evet |  | Akreditif numarası † |
+| `AKREDETIFNO` | TDBBELGENO | 15 | evet |  | Akreditif numarası |
 | `MUHABIR_BANKA` | varchar | 50 | evet |  | Muhabir banka |
 | `REFERANS` | varchar | 50 | evet |  | Referans |
-| `BAS_TARIH` | TDBDATETIME | 8 | evet |  | Başlangıç tarihi † |
-| `BIT_TARIH` | TDBDATETIME | 8 | evet |  | Bitiş tarihi † |
-| `SONYUKLEMETARIH` | TDBDATETIME | 8 | evet |  | Son yükleme tarihi † |
+| `BAS_TARIH` | TDBDATETIME | 8 | evet |  | Açılış tarihi |
+| `BIT_TARIH` | TDBDATETIME | 8 | evet |  | Bitiş tarihi |
+| `SONYUKLEMETARIH` | TDBDATETIME | 8 | evet |  | Son yükleme tarihi |
 | `ALICI` | TDBCARIKOD | 15 | evet |  | Alıcı (consignee) |
 | `ADINA` | TDBCARIKOD | 15 | evet |  | İhbar edilecek taraf (notify) |
 | `ODEME_SEKLI` | TDBINTEGER | 4 | evet |  | Ödeme şekli |
@@ -378,7 +378,7 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `S_YEDEK1` (varchar 50)
 | `BANKAKODU` | varchar | 50 | evet |  | Banka kodu |
 | `HESAP_KODU` | varchar | 50 | hayır |  | Muhasebe hesap kodu |
 | `SWIFT` | varchar | 50 | evet |  | SWIFT kodu † |
-| `KREDINOTU` | varchar | 255 | evet |  | Kredi notu † |
+| `KREDINOTU` | varchar | 255 | evet |  | Kredi notu |
 | `GONDERIMNOTU` | varchar | 255 | evet |  | Gönderim notu |
 | `INCKEYNO` | TDBINTEGER | 4 | hayır |  | Otomatik artan kayıt numarası |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
@@ -401,8 +401,8 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `S_YEDEK1` (varchar 50)
 | `DOSYANO` | TDBBELGENO | 15 | hayır |  | Dosya numarası |
 | `GB_NUMARA` | varchar | 50 | hayır |  | Gümrük beyannamesi numarası |
 | `MENSEI` | varchar | 4 | evet |  | Menşei |
-| `GTIP` | varchar | 35 | evet |  | GTİP † |
-| `REJIMKODU` | varchar | 15 | evet |  | Rejim kodu † |
+| `GTIP` | varchar | 35 | evet |  | GTİP |
+| `REJIMKODU` | varchar | 15 | evet |  | Rejim kodu |
 | `KIYMETBEDELI` | TDBFLOAT | 13 | evet |  | İstatistiki kıymet |
 | `NETKG` | TDBFLOAT | 13 | evet |  | Net kg |
 | `BRTKG` | TDBFLOAT | 13 | evet |  | Brüt kg |
@@ -459,22 +459,22 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (TDBDATETIME
 | `GB_NUMARA` | varchar | 50 | hayır |  | Gümrük beyannamesi numarası |
 | `GUMRUK_KODU` | TDBCARIKOD | 15 | evet |  | Gümrük kodu |
 | `GUMRUKCU_KODU` | varchar | 15 | evet |  | Gümrükçü kodu |
-| `GB_TARIHI` | TDBDATETIME | 8 | evet |  | Gümrük beyannamesi tarihi † |
+| `GB_TARIHI` | TDBDATETIME | 8 | evet |  | Gümrük beyannamesi tarihi |
 | `GB_INTAC_TARIHI` | TDBDATETIME | 8 | evet |  | Beyanname intaç tarihi |
 | `GB_GELIS_TARIHI` | TDBDATETIME | 8 | evet |  | Beyanname geliş tarihi |
 | `ATR_NO` | varchar | 50 | evet |  | ATR belgesi numarası |
 | `EUR1_NO` | varchar | 50 | evet |  | EUR.1 belgesi numarası |
 | `FORM_A_NO` | varchar | 50 | evet |  | Form A numarası |
 | `MENSE_SERT_NO` | varchar | 50 | evet |  | Menşe şahadetnamesi numarası |
-| `IMALATCI` | varchar | 50 | evet |  | İmalatçı † |
-| `IHRACATCI` | varchar | 50 | evet |  | İhracatçı † |
-| `ETIKETTIP` | varchar | 50 | evet |  | Etiket tipi † |
+| `IMALATCI` | varchar | 50 | evet |  | İmalatçı |
+| `IHRACATCI` | varchar | 50 | evet |  | İhracatçı |
+| `ETIKETTIP` | varchar | 50 | evet |  | Etiket tipi |
 | `ETIKETVAR` | char | 1 | evet |  | Etiket var mı |
 | `TEV_TARIHI` | TDBDATETIME | 8 | evet |  | Telafi edici vergi tarihi |
 | `TEVODENDI` | char | 1 | evet |  | Telafi edici vergi ödendi mi |
-| `TESLIMSEKLI` | TDBSMALLINT | 2 | evet |  | Teslim şekli † |
-| `GB_KUR` | TDBFLOAT | 13 | evet |  | Gümrük beyannamesi kuru † |
-| `GB_ODEMETIP` | varchar | 25 | evet |  | Gümrük beyannamesi ödeme tipi † |
+| `TESLIMSEKLI` | TDBSMALLINT | 2 | evet |  | Teslim şekli |
+| `GB_KUR` | TDBFLOAT | 13 | evet |  | Gümrük beyannamesi kuru |
+| `GB_ODEMETIP` | varchar | 25 | evet |  | Gümrük beyannamesi ödeme tipi |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
@@ -496,8 +496,8 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `S_YEDEK1` (varchar 50)
 | `FATIRS_NO` | TDBBELGENO | 15 | hayır |  | Belge numarası |
 | `FTIRSIP` | char | 1 | hayır |  | Belge tipi (1 satış fat., 2 alış fat., 3 satış irs., 4 alış irs., 6 müşteri sip., 7 satıcı sip.) |
 | `CARI_KOD` | TDBCARIKOD | 15 | hayır |  | Cari kodu |
-| `KONSIMENTONO` | varchar | 50 | evet |  | Konşimento numarası † |
-| `MAL_CINSI` | varchar | 50 | evet |  | Mal cinsi † |
+| `KONSIMENTONO` | varchar | 50 | evet |  | Konşimento numarası |
+| `MAL_CINSI` | varchar | 50 | evet |  | Mal cinsi |
 | `TARIH` | TDBDATETIME | 8 | evet |  | İşlem tarihi |
 | `ACIKLAMA` | varchar | 255 | evet |  | Açıklama |
 | `ACIKLAMA2` | varchar | 50 | evet |  | Açıklama 2 |
@@ -546,17 +546,17 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (TDBDATETIME
 |---|---|---|---|---|---|
 | `INCKEYNO` | TDBINTEGER | 4 | hayır |  | Otomatik artan kayıt numarası |
 | `SERI_NO` | varchar | 2 | hayır |  | Seri numarası |
-| `DEKONT_NO` | TDBINTEGER | 4 | hayır |  | Dekont numarası † |
+| `DEKONT_NO` | TDBINTEGER | 4 | hayır |  | Dekont numarası |
 | `CARI_KODU` | TDBCARIKOD | 15 | hayır |  | Cari kodu |
-| `MASRAFKOD` | varchar | 50 | hayır |  | Masraf kodu † |
+| `MASRAFKOD` | varchar | 50 | hayır |  | Masraf kodu |
 | `TARIH` | TDBDATETIME | 8 | evet |  | İşlem tarihi |
 | `VADE_TARIHI` | TDBDATETIME | 8 | evet |  | Vade tarihi |
-| `DOV_TIP` | TDBINTEGER | 4 | evet |  | Döviz tipi † |
-| `DOV_TUT` | TDBFLOAT | 13 | evet |  | Döviz tutarı † |
+| `DOV_TIP` | TDBINTEGER | 4 | evet |  | Döviz tipi |
+| `DOV_TUT` | TDBFLOAT | 13 | evet |  | Döviz tutarı |
 | `TUTAR` | TDBFLOAT | 13 | evet |  | Tutar |
 | `KDV` | TDBINTEGER | 4 | evet |  | KDV |
 | `FATIRSNO` | varchar | 16 | evet |  | Belge numarası |
-| `MAKBUZNO` | varchar | 16 | evet |  | Makbuz numarası † |
+| `MAKBUZNO` | varchar | 16 | evet |  | Masraf faturası numarası |
 | `ACIKLAMA2` | varchar | 50 | evet |  | Açıklama 2 |
 | `BFORMCARI_KODU` | TDBCARIKOD | 15 | evet |  | B formu cari kodu |
 | `ACIKLAMA` | varchar | 250 | evet |  | Açıklama |
@@ -568,7 +568,7 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (TDBDATETIME
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
-| `BELGE_TIPI` | varchar | 15 | evet |  | Belge tipi † |
+| `BELGE_TIPI` | varchar | 15 | evet |  | Belge tipi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
@@ -591,39 +591,39 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (TDBDATETIME
 | `SIGORTACI_KODU` | TDBCARIKOD | 15 | evet |  | Sigortacı kodu |
 | `GOZLEMCI_KODU` | TDBCARIKOD | 15 | evet |  | Gözlemci kodu |
 | `SEVK_YERI` | varchar | 50 | evet |  | Sevk yeri |
-| `SEVK_TARIHI` | TDBDATETIME | 8 | evet |  | Sevk tarihi † |
+| `SEVK_TARIHI` | TDBDATETIME | 8 | evet |  | Sevk tarihi |
 | `YUKLEME_YERI` | varchar | 50 | evet |  | Yükleme yeri |
-| `YUKLEME_TARIHI` | TDBDATETIME | 8 | evet |  | Yükleme tarihi † |
+| `YUKLEME_TARIHI` | TDBDATETIME | 8 | evet |  | Yükleme tarihi |
 | `TRANSFER_YERI` | varchar | 50 | evet |  | Aktarma yeri |
-| `TRANSFER_TARIHI` | TDBDATETIME | 8 | evet |  | Transfer tarihi † |
-| `VARIS_TARIHI` | TDBDATETIME | 8 | evet |  | Varış tarihi † |
-| `BOSLATMA_TARIHI` | TDBDATETIME | 8 | evet |  | Boşaltma tarihi † |
-| `ARAC_ISMI` | varchar | 50 | evet |  | Araç adı † |
-| `BAYRAK` | varchar | 50 | evet |  | Bayrak † |
-| `SEFERNO` | varchar | 50 | evet |  | Sefer numarası † |
+| `TRANSFER_TARIHI` | TDBDATETIME | 8 | evet |  | Transfer tarihi |
+| `VARIS_TARIHI` | TDBDATETIME | 8 | evet |  | Varış tarihi |
+| `BOSLATMA_TARIHI` | TDBDATETIME | 8 | evet |  | Boşaltma tarihi |
+| `ARAC_ISMI` | varchar | 50 | evet |  | Araç adı |
+| `BAYRAK` | varchar | 50 | evet |  | Bayrak |
+| `SEFERNO` | varchar | 50 | evet |  | Sefer numarası |
 | `NAKLIYETIPI` | varchar | 50 | evet |  | Nakliye tipi |
 | `VARIS_YERI` | varchar | 50 | evet |  | Varış yeri |
-| `VARIS_LIMAN` | varchar | 50 | evet |  | Varış limanı † |
+| `VARIS_LIMAN` | varchar | 50 | evet |  | Varış limanı |
 | `TARIH` | TDBDATETIME | 8 | evet |  | İşlem tarihi |
 | `DOVIZ_TIPI` | TDBSMALLINT | 2 | evet |  | Döviz tipi |
-| `DOV_TUT` | TDBFLOAT | 13 | evet |  | Döviz tutarı † |
+| `DOV_TUT` | TDBFLOAT | 13 | evet |  | Döviz tutarı |
 | `TUTAR` | TDBFLOAT | 13 | evet |  | Tutar |
-| `BEYAN_DOVIZ_TIPI` | TDBSMALLINT | 2 | evet |  | Beyan döviz tipi † |
-| `BEYAN_DOV_TUT` | TDBFLOAT | 13 | evet |  | Beyan döviz tutarı † |
-| `BEYAN_TUTAR` | TDBFLOAT | 13 | evet |  | Beyan tutarı † |
+| `BEYAN_DOVIZ_TIPI` | TDBSMALLINT | 2 | evet |  | Beyan döviz tipi |
+| `BEYAN_DOV_TUT` | TDBFLOAT | 13 | evet |  | Beyan döviz tutarı |
+| `BEYAN_TUTAR` | TDBFLOAT | 13 | evet |  | Beyan tutarı |
 | `GOZLEMNO` | varchar | 50 | evet |  | Gözlem numarası |
 | `GUMRUK_KODU` | varchar | 15 | evet |  | Gümrük kodu |
 | `ACIKLAMA` | varchar | 255 | evet |  | Açıklama |
-| `KONTEYNERTIP1` | varchar | 50 | evet |  | 1. konteyner tipi † |
-| `KONTEYNERTIP2` | varchar | 50 | evet |  | 2. konteyner tipi † |
-| `KONTEYNERTIP3` | varchar | 50 | evet |  | 3. konteyner tipi † |
-| `KONTEYNERTIP4` | varchar | 50 | evet |  | 4. konteyner tipi † |
-| `KONTEYNERTIP5` | varchar | 50 | evet |  | 5. konteyner tipi † |
-| `KONTEYNERADET1` | TDBINTEGER | 4 | evet |  | 1. konteyner adedi † |
-| `KONTEYNERADET2` | TDBINTEGER | 4 | evet |  | 2. konteyner adedi † |
-| `KONTEYNERADET3` | TDBINTEGER | 4 | evet |  | 3. konteyner adedi † |
-| `KONTEYNERADET4` | TDBINTEGER | 4 | evet |  | 4. konteyner adedi † |
-| `KONTEYNERADET5` | TDBINTEGER | 4 | evet |  | 5. konteyner adedi † |
+| `KONTEYNERTIP1` | varchar | 50 | evet |  | 1. konteyner tipi |
+| `KONTEYNERTIP2` | varchar | 50 | evet |  | 2. konteyner tipi |
+| `KONTEYNERTIP3` | varchar | 50 | evet |  | 3. konteyner tipi |
+| `KONTEYNERTIP4` | varchar | 50 | evet |  | 4. konteyner tipi |
+| `KONTEYNERTIP5` | varchar | 50 | evet |  | 5. konteyner tipi |
+| `KONTEYNERADET1` | TDBINTEGER | 4 | evet |  | 1. konteyner adedi |
+| `KONTEYNERADET2` | TDBINTEGER | 4 | evet |  | 2. konteyner adedi |
+| `KONTEYNERADET3` | TDBINTEGER | 4 | evet |  | 3. konteyner adedi |
+| `KONTEYNERADET4` | TDBINTEGER | 4 | evet |  | 4. konteyner adedi |
+| `KONTEYNERADET5` | TDBINTEGER | 4 | evet |  | 5. konteyner adedi |
 | `INCKEYNO` | TDBINTEGER | 4 | hayır |  | Otomatik artan kayıt numarası |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
@@ -648,10 +648,10 @@ Yedek alanlar: `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `F_YEDEK1
 | `FTIRSIP` | varchar | 1 | hayır |  | Belge tipi (1 satış fat., 2 alış fat., 3 satış irs., 4 alış irs., 6 müşteri sip., 7 satıcı sip.) |
 | `TARIH` | TDBDATETIME | 8 | evet |  | İşlem tarihi |
 | `DOVIZ_TIPI` | TDBSMALLINT | 2 | evet |  | Döviz tipi |
-| `DOV_TUT` | TDBFLOAT | 13 | evet |  | Döviz tutarı † |
+| `DOV_TUT` | TDBFLOAT | 13 | evet |  | Döviz tutarı |
 | `TUTAR` | TDBFLOAT | 13 | evet |  | Tutar |
-| `BEYAN_DOV_TUT` | TDBFLOAT | 13 | evet |  | Beyan döviz tutarı † |
-| `BEYAN_TUTAR` | TDBFLOAT | 13 | evet |  | Beyan tutarı † |
+| `BEYAN_DOV_TUT` | TDBFLOAT | 13 | evet |  | Beyan döviz tutarı |
+| `BEYAN_TUTAR` | TDBFLOAT | 13 | evet |  | Beyan tutarı |
 | `INCKEYNO` | TDBINTEGER | 4 | hayır |  | Otomatik artan kayıt numarası |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
@@ -673,8 +673,8 @@ Yedek alanlar: `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `F_YEDEK1
 | `DOSYANO` | TDBBELGENO | 15 | hayır |  | Dosya numarası |
 | `GB_NUMARA` | varchar | 50 | hayır |  | Gümrük beyannamesi numarası |
 | `MENSEI` | varchar | 4 | evet |  | Menşei |
-| `GTIP` | varchar | 35 | evet |  | GTİP † |
-| `REJIMKODU` | varchar | 15 | evet |  | Rejim kodu † |
+| `GTIP` | varchar | 35 | evet |  | GTİP |
+| `REJIMKODU` | varchar | 15 | evet |  | Rejim kodu |
 | `KIYMETBEDELI` | TDBFLOAT | 13 | evet |  | İstatistiki kıymet |
 | `TUTAR` | TDBFLOAT | 13 | evet |  | Tutar |
 | `NETKG` | TDBFLOAT | 13 | evet |  | Net kg |
@@ -704,12 +704,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `S_YEDEK1` (varchar 50)
 | `INCKEYNO` | TDBINTEGER | 4 | hayır |  | Otomatik artan kayıt numarası |
 | `DOSYANO` | TDBBELGENO | 15 | hayır |  | Dosya numarası |
 | `TIP` | char | 1 | evet |  | Tip |
-| `DUZENLEYEN` | varchar | 15 | evet |  | Düzenleyen † |
+| `DUZENLEYEN` | varchar | 15 | evet |  | Düzenleyen |
 | `DEBITNOTE` | varchar | 15 | evet |  | Debit/credit note numarası |
 | `DOVTIP` | TDBSMALLINT | 2 | evet |  | Döviz tipi |
 | `TUTAR` | TDBFLOAT | 13 | evet |  | Tutar |
 | `DOVTUT` | TDBFLOAT | 13 | evet |  | Döviz tutarı |
-| `ODEMETARIH` | TDBDATETIME | 8 | evet |  | Ödeme tarihi † |
+| `ODEMETARIH` | TDBDATETIME | 8 | evet |  | Ödeme tarihi |
 | `TARIH` | TDBDATETIME | 8 | evet |  | İşlem tarihi |
 | `ACIKLAMA1` | varchar | 255 | evet |  | Açıklama 1 |
 | `ACIKLAMA2` | varchar | 255 | evet |  | Açıklama 2 |
@@ -737,7 +737,7 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (TDBDATETIME
 | `FTIRSIP` | char | 1 | evet |  | Belge tipi (1 satış fat., 2 alış fat., 3 satış irs., 4 alış irs., 6 müşteri sip., 7 satıcı sip.) |
 | `TARIH` | TDBDATETIME | 8 | evet |  | İşlem tarihi |
 | `TIP` | TDBSMALLINT | 2 | hayır |  | Tip |
-| `TESLIMSEKLI` | TDBSMALLINT | 2 | evet |  | Teslim şekli † |
+| `TESLIMSEKLI` | TDBSMALLINT | 2 | evet |  | Teslim şekli |
 | `ODENDI` | char | 1 | evet |  | Ödendi mi |
 | `KAPALI` | char | 1 | evet |  | Kapalı mı |
 | `REF_DOSYANO` | TDBBELGENO | 15 | evet |  | Referans dosya numarası † |
@@ -790,14 +790,14 @@ Yedek alanlar: `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `F_YEDEK1
 | `GB_NUMARA` | varchar | 50 | hayır |  | Gümrük beyannamesi numarası |
 | `GUMRUK_KODU` | TDBCARIKOD | 15 | evet |  | Gümrük kodu |
 | `GUMRUKCU_KODU` | varchar | 15 | evet |  | Gümrükçü kodu |
-| `GB_TARIHI` | TDBDATETIME | 8 | evet |  | Gümrük beyannamesi tarihi † |
+| `GB_TARIHI` | TDBDATETIME | 8 | evet |  | Gümrük beyannamesi tarihi |
 | `GB_INTAC_TARIHI` | TDBDATETIME | 8 | evet |  | Beyanname intaç tarihi |
 | `GB_GELIS_TARIHI` | TDBDATETIME | 8 | evet |  | Beyanname geliş tarihi |
 | `GB_FIILI_TARIH` | TDBDATETIME | 8 | evet |  | Beyanname fiili tarihi |
-| `GB_ODEMETIP` | varchar | 25 | evet |  | Gümrük beyannamesi ödeme tipi † |
-| `GB_KUR` | TDBFLOAT | 13 | evet |  | Gümrük beyannamesi kuru † |
+| `GB_ODEMETIP` | varchar | 25 | evet |  | Gümrük beyannamesi ödeme tipi |
+| `GB_KUR` | TDBFLOAT | 13 | evet |  | Gümrük beyannamesi kuru |
 | `ULKE_KODU` | varchar | 4 | evet |  | Ülke kodu |
-| `TESLIMSEKLI` | TDBSMALLINT | 2 | evet |  | Teslim şekli † |
+| `TESLIMSEKLI` | TDBSMALLINT | 2 | evet |  | Teslim şekli |
 | `RAPOR_KODU` | varchar | 50 | evet |  | Rapor kodu |
 | `ATR_NO` | varchar | 50 | evet |  | ATR belgesi numarası |
 | `EUR1_NO` | varchar | 50 | evet |  | EUR.1 belgesi numarası |
@@ -805,8 +805,8 @@ Yedek alanlar: `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `F_YEDEK1
 | `MENSE_SERT_NO` | varchar | 50 | evet |  | Menşe şahadetnamesi numarası |
 | `IMALATCI` | varchar | 50 | evet |  | İmalatçı † |
 | `IHRACATCI` | varchar | 50 | evet |  | İhracatçı † |
-| `ANTREPO_BEYANNAME_TARIH` | TDBDATETIME | 8 | evet |  | Antrepo beyanname tarihi † |
-| `ANTREPO_BEYANNAMENO` | varchar | 20 | evet |  | Antrepo beyanname numarası † |
+| `ANTREPO_BEYANNAME_TARIH` | TDBDATETIME | 8 | evet |  | Antrepo beyanname tarihi |
+| `ANTREPO_BEYANNAMENO` | varchar | 20 | evet |  | Antrepo beyanname numarası |
 | `KATI_GB_NO` | varchar | 50 | evet |  | Kati beyanname numarası |
 | `KATI_GB_TARIH` | TDBDATETIME | 8 | evet |  | Kati beyanname tarihi |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
@@ -814,7 +814,7 @@ Yedek alanlar: `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `F_YEDEK1
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
-| `PARCALI_DOSYANO` | varchar | 50 | evet |  | Parçalı dosya numarası † |
+| `PARCALI_DOSYANO` | varchar | 50 | evet |  | Parçalı ithalatta dosya numaraları |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `S_YEDEK3` (varchar 50), `S_YEDEK4` (varchar 50), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8)
 
@@ -831,19 +831,19 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `S_YEDEK1` (varchar 50)
 | `FATIRS_NO` | TDBBELGENO | 15 | hayır |  | Belge numarası |
 | `FTIRSIP` | char | 1 | hayır |  | Belge tipi (1 satış fat., 2 alış fat., 3 satış irs., 4 alış irs., 6 müşteri sip., 7 satıcı sip.) |
 | `CARI_KOD` | TDBCARIKOD | 15 | hayır |  | Cari kodu |
-| `KONSIMENTONO` | varchar | 50 | hayır |  | Konşimento numarası † |
-| `MAL_CINSI` | varchar | 50 | evet |  | Mal cinsi † |
+| `KONSIMENTONO` | varchar | 50 | hayır |  | Konşimento numarası |
+| `MAL_CINSI` | varchar | 50 | evet |  | Mal cinsi |
 | `TARIH` | TDBDATETIME | 8 | evet |  | İşlem tarihi |
 | `ACIKLAMA` | varchar | 255 | evet |  | Açıklama |
 | `ACIKLAMA2` | varchar | 50 | evet |  | Açıklama 2 |
 | `SAYFA_ASIL` | TDBINTEGER | 4 | evet |  | Asıl nüsha sayısı |
 | `SAYFA_NUSA` | TDBINTEGER | 4 | evet |  | Kopya sayısı |
-| `KONSIMENTOTIP` | varchar | 1 | evet |  | Konşimento tipi † |
+| `KONSIMENTOTIP` | varchar | 1 | evet |  | Konşimento tipi |
 | `SUPALAN` | varchar | 1 | evet |  | Supalan mı |
 | `GECICIKABUL` | varchar | 1 | evet |  | Geçici kabul mü |
-| `BAYRAK` | varchar | 10 | evet |  | Bayrak † |
-| `SEFERNO` | varchar | 10 | evet |  | Sefer numarası † |
-| `ARAC_ISMI` | varchar | 25 | evet |  | Araç adı † |
+| `BAYRAK` | varchar | 10 | evet |  | Bayrak |
+| `SEFERNO` | varchar | 10 | evet |  | Sefer numarası |
+| `ARAC_ISMI` | varchar | 25 | evet |  | Araç adı |
 | `LINEROUT` | char | 1 | evet |  | Liner out mu |
 | `FREEOUT` | char | 1 | evet |  | Free out mu |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
@@ -873,42 +873,42 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `S_YEDEK1` (varchar 50)
 | `TEMSILCI_KODU` | TDBCARIKOD | 15 | evet |  | Temsilci kodu |
 | `SIGORTACI_KODU` | TDBCARIKOD | 15 | evet |  | Sigortacı kodu |
 | `SEVK_YERI` | varchar | 50 | evet |  | Sevk yeri |
-| `SEVK_TARIHI` | TDBDATETIME | 8 | evet |  | Sevk tarihi † |
+| `SEVK_TARIHI` | TDBDATETIME | 8 | evet |  | Sevk tarihi |
 | `YUKLEME_YERI` | varchar | 50 | evet |  | Yükleme yeri |
-| `YUKLEME_TARIHI` | TDBDATETIME | 8 | evet |  | Yükleme tarihi † |
+| `YUKLEME_TARIHI` | TDBDATETIME | 8 | evet |  | Yükleme tarihi |
 | `TRANSFER_YERI` | varchar | 50 | evet |  | Aktarma yeri |
-| `TRANSFER_TARIHI` | TDBDATETIME | 8 | evet |  | Transfer tarihi † |
-| `VARIS_TARIHI` | TDBDATETIME | 8 | evet |  | Varış tarihi † |
-| `BOSLATMA_TARIHI` | TDBDATETIME | 8 | evet |  | Boşaltma tarihi † |
+| `TRANSFER_TARIHI` | TDBDATETIME | 8 | evet |  | Transfer tarihi |
+| `VARIS_TARIHI` | TDBDATETIME | 8 | evet |  | Varış tarihi |
+| `BOSLATMA_TARIHI` | TDBDATETIME | 8 | evet |  | Boşaltma tarihi |
 | `ARAC_ISMI` | varchar | 50 | evet |  | Araç adı † |
 | `BAYRAK` | varchar | 50 | evet |  | Bayrak † |
 | `SEFERNO` | varchar | 50 | evet |  | Sefer numarası † |
 | `NAKLIYETIPI` | varchar | 50 | evet |  | Nakliye tipi |
 | `VARIS_YERI` | varchar | 50 | evet |  | Varış yeri |
-| `VARIS_LIMAN` | varchar | 50 | evet |  | Varış limanı † |
+| `VARIS_LIMAN` | varchar | 50 | evet |  | Varış limanı |
 | `TARIH` | smalldatetime | 4 | evet |  | İşlem tarihi |
 | `DOVIZ_TIPI` | smallint | 2 | evet |  | Döviz tipi |
-| `DOV_TUT` | TDBFLOAT | 13 | evet |  | Döviz tutarı † |
+| `DOV_TUT` | TDBFLOAT | 13 | evet |  | Döviz tutarı |
 | `TUTAR` | TDBFLOAT | 13 | evet |  | Tutar |
 | `BEYAN_DOVIZ_TIPI` | smallint | 2 | evet |  | Beyan döviz tipi † |
-| `BEYAN_DOV_TUT` | TDBFLOAT | 13 | evet |  | Beyan döviz tutarı † |
+| `BEYAN_DOV_TUT` | TDBFLOAT | 13 | evet |  | Beyan döviz tutarı |
 | `BEYAN_TUTAR` | TDBFLOAT | 13 | evet |  | Beyan tutarı † |
 | `GOZLEMCI_KODU` | TDBCARIKOD | 15 | evet |  | Gözlemci kodu |
 | `GOZLEMNO` | varchar | 50 | evet |  | Gözlem numarası |
 | `GUMRUK_KODU` | TDBCARIKOD | 15 | evet |  | Gümrük kodu |
 | `ACIKLAMA` | varchar | 255 | evet |  | Açıklama |
-| `GOZETIMMIK` | TDBFLOAT | 13 | evet |  | Gözetim miktarı † |
-| `GUMRUKMIK` | TDBFLOAT | 13 | evet |  | Gümrük miktarı † |
-| `GOZETIMFARK` | TDBFLOAT | 13 | evet |  | Gözetim farkı † |
+| `GOZETIMMIK` | TDBFLOAT | 13 | evet |  | Gözetim miktarı (kg/lb) |
+| `GUMRUKMIK` | TDBFLOAT | 13 | evet |  | Gümrük miktarı (kg) |
+| `GOZETIMFARK` | TDBFLOAT | 13 | evet |  | Gözetim farkı |
 | `LINEROUT` | char | 1 | evet |  | Liner out mu |
 | `FREEOUT` | char | 1 | evet |  | Free out mu |
-| `GOZETIMACIK` | varchar | 50 | evet |  | Gözetim açıklaması † |
+| `GOZETIMACIK` | varchar | 50 | evet |  | Gözetim açıklaması |
 | `ICNAKLIYE_ACENTA` | TDBCARIKOD | 15 | evet |  | Dahili nakliye acentesi |
 | `ICNAKLIYE_TUTAR` | TDBFLOAT | 13 | evet |  | Dahili nakliye tutarı |
 | `ICNAKLIYE_TIRADET` | TDBINTEGER | 4 | evet |  | Dahili nakliye tır adedi |
 | `ICNAKLIYE_KAMYONADET` | TDBINTEGER | 4 | evet |  | Dahili nakliye kamyon adedi |
-| `TAHMINI_VARISTARIH` | TDBDATETIME | 8 | evet |  | Tahmini varış tarihi † |
-| `GOZETIMBIRIM` | varchar | 3 | evet |  | Gözetim birimi † |
+| `TAHMINI_VARISTARIH` | TDBDATETIME | 8 | evet |  | Gümrüğe varış tarihi |
+| `GOZETIMBIRIM` | varchar | 3 | evet |  | Gözetim birimi |
 | `SUBE_KODU` | smallint | 2 | hayır |  | Şube kodu |
 | `INCKEYNO` | int | 4 | hayır |  | Otomatik artan kayıt numarası |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
@@ -928,11 +928,11 @@ Yedek alanlar: `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `F_YEDEK1
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `INCKEYNO` | TDBINTEGER | 4 | hayır |  | Otomatik artan kayıt numarası |
-| `KONSIMENTONO` | varchar | 50 | hayır |  | Konşimento numarası † |
-| `ADET` | TDBINTEGER | 4 | evet |  | Adet † |
+| `KONSIMENTONO` | varchar | 50 | hayır |  | Konşimento numarası |
+| `ADET` | TDBINTEGER | 4 | evet |  | Adet |
 | `TIP` | varchar | 50 | evet |  | Tip |
-| `PLAKA1` | varchar | 15 | evet |  | 1. plaka † |
-| `PLAKA2` | varchar | 15 | evet |  | 2. plaka † |
+| `PLAKA1` | varchar | 15 | evet |  | 1. plaka |
+| `PLAKA2` | varchar | 15 | evet |  | 2. plaka |
 | `KONTROLNO` | varchar | 15 | evet |  | Konteyner numarası |
 | `ACIK1` | varchar | 255 | evet |  | Açıklama 1 |
 | `ACIK2` | varchar | 255 | evet |  | Açıklama 2 |
@@ -955,25 +955,25 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `S_YEDEK1` (varchar 50)
 |---|---|---|---|---|---|
 | `INCKEYNO` | TDBINTEGER | 4 | hayır |  | Otomatik artan kayıt numarası |
 | `DOSYANO` | TDBBELGENO | 15 | hayır |  | Dosya numarası |
-| `ODEMETIP` | varchar | 20 | evet |  | Ödeme tipi † |
-| `ODEME_ACIKLAMA` | varchar | 255 | evet |  | Ödeme açıklaması † |
-| `ODEME_TARIH` | TDBDATETIME | 8 | evet |  | Ödeme tarihi † |
+| `ODEMETIP` | varchar | 20 | evet |  | Ödeme tipi |
+| `ODEME_ACIKLAMA` | varchar | 255 | evet |  | Ödeme açıklaması |
+| `ODEME_TARIH` | TDBDATETIME | 8 | evet |  | Ödeme tarihi |
 | `TRASFER_TARIH` | TDBDATETIME | 8 | evet |  | Transfer tarihi † |
 | `DOVTIP` | TDBSMALLINT | 2 | evet |  | Döviz tipi |
 | `TUTAR` | TDBFLOAT | 13 | evet |  | Tutar |
 | `MUH_BANKA` | varchar | 50 | evet |  | Muhabir banka |
 | `BANKA_KODU` | varchar | 15 | evet |  | Banka hesap kodu |
 | `HESAP_KODU` | varchar | 50 | evet |  | Muhasebe hesap kodu |
-| `REFERANS_NO` | varchar | 50 | evet |  | Referans numarası † |
-| `AKREDETIF_NO` | varchar | 50 | evet |  | Akreditif numarası † |
-| `ACILIS_TUTAR` | TDBFLOAT | 13 | evet |  | Açılış tutarı † |
-| `AMIR_BANKA` | varchar | 50 | evet |  | Amir bankası † |
-| `TEYIT_BANKA` | varchar | 50 | evet |  | Teyit bankası † |
-| `ISKONTO_BANKA` | varchar | 50 | evet |  | İskonto bankası † |
-| `BAS_TARIH` | TDBDATETIME | 8 | evet |  | Başlangıç tarihi † |
-| `BIT_TARIH` | TDBDATETIME | 8 | evet |  | Bitiş tarihi † |
-| `SONYUKLEMETARIH` | TDBDATETIME | 8 | evet |  | Son yükleme tarihi † |
-| `TEYITLI` | char | 1 | evet |  | Teyitli mi † |
+| `REFERANS_NO` | varchar | 50 | evet |  | Referans numarası |
+| `AKREDETIF_NO` | varchar | 50 | evet |  | Akreditif numarası |
+| `ACILIS_TUTAR` | TDBFLOAT | 13 | evet |  | Açılış tutarı |
+| `AMIR_BANKA` | varchar | 50 | evet |  | Amir bankası |
+| `TEYIT_BANKA` | varchar | 50 | evet |  | Teyit bankası |
+| `ISKONTO_BANKA` | varchar | 50 | evet |  | İskonto bankası |
+| `BAS_TARIH` | TDBDATETIME | 8 | evet |  | Açılış tarihi |
+| `BIT_TARIH` | TDBDATETIME | 8 | evet |  | Bitiş tarihi |
+| `SONYUKLEMETARIH` | TDBDATETIME | 8 | evet |  | Son yükleme tarihi |
+| `TEYITLI` | char | 1 | evet |  | Teyitli mi (E: evet) |
 | `KIRDIRMALI` | char | 1 | evet |  | Kırdırmalı mı |
 | `ACIKLAMA1` | varchar | 255 | evet |  | Açıklama 1 |
 | `ACIKLAMA2` | varchar | 255 | evet |  | Açıklama 2 |
@@ -1091,7 +1091,7 @@ Proforma fatura kalemleri
 | `STHAR_IAF` | TDBFLOAT | 13 | evet |  | İade fiyatı |
 | `STHAR_KDV` | TDBKDVORAN | 5 | evet |  | KDV oranı |
 | `DEPO_KODU` | TDBSMALLINT | 2 | evet |  | Depo kodu |
-| `STHAR_ACIKLAMA` | varchar | 35 | evet |  | Açıklama |
+| `STHAR_ACIKLAMA` | varchar | 35 | evet |  | Belgenin cari kodu |
 | `STHAR_SATISK` | TDBFLOAT | 13 | evet |  | 1. satır iskontosu |
 | `STHAR_MALFISK` | decimal | 9 | evet |  | Mal fazlası iskontosu |
 | `STHAR_FTIRSIP` | char | 1 | hayır |  | Belge tipi (FTIRSIP ile aynı kodlar) |
@@ -1175,18 +1175,18 @@ Yedek alanlar: `S_YEDEK1` (TDBREFKOD 15), `S_YEDEK2` (varchar 8), `F_YEDEK3` (TD
 | `IRSALIYENO` | TDBBELGENO | 15 | evet |  | İrsaliye numarası |
 | `STOK_KODU` | TDBSTOKKOD | 35 | hayır |  | Stok kodu |
 | `SIRA` | TDBINTEGER | 4 | evet |  | Sıra numarası |
-| `GTIP` | TDBSTOKKOD | 35 | evet |  | GTİP † |
-| `ADET` | TDBFLOAT | 13 | evet |  | Adet † |
+| `GTIP` | TDBSTOKKOD | 35 | evet |  | GTİP |
+| `ADET` | TDBFLOAT | 13 | evet |  | Adet |
 | `BRT_AGIRLIK` | TDBFLOAT | 13 | evet |  | Brüt ağırlık |
-| `NET_AGIRLIK` | TDBFLOAT | 13 | evet |  | Net ağırlık † |
-| `PAKET_KODU` | varchar | 35 | evet |  | Paket kodu † |
-| `PAKET_NO` | varchar | 30 | evet |  | Paket numarası † |
-| `KONTEYNER_KODU` | varchar | 30 | evet |  | Konteyner kodu † |
-| `KONTEYNER_NO` | varchar | 30 | evet |  | Konteyner numarası † |
-| `PAKET_AGIRLIK` | TDBFLOAT | 13 | evet |  | Paket ağırlığı † |
+| `NET_AGIRLIK` | TDBFLOAT | 13 | evet |  | Net ağırlık |
+| `PAKET_KODU` | varchar | 35 | evet |  | Paket kodu |
+| `PAKET_NO` | varchar | 30 | evet |  | Paket numarası |
+| `KONTEYNER_KODU` | varchar | 30 | evet |  | Konteyner kodu |
+| `KONTEYNER_NO` | varchar | 30 | evet |  | Konteyner numarası |
+| `PAKET_AGIRLIK` | TDBFLOAT | 13 | evet |  | Paket ağırlığı |
 | `MIKTAR2` | TDBFLOAT | 13 | evet |  | 2. miktar sınırı |
-| `MUHURNO` | varchar | 20 | evet |  | Mühür numarası † |
-| `SEVKNO` | varchar | 15 | evet |  | Sevk numarası † |
+| `MUHURNO` | varchar | 20 | evet |  | Mühür numarası |
+| `SEVKNO` | varchar | 15 | evet |  | Sevk numarası |
 | `INCKEYNO` | TDBINTEGER | 4 | hayır |  | Otomatik artan kayıt numarası |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
@@ -1194,7 +1194,7 @@ Yedek alanlar: `S_YEDEK1` (TDBREFKOD 15), `S_YEDEK2` (varchar 8), `F_YEDEK3` (TD
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 | `BRT_AGIRLIK2` | TDBFLOAT | 13 | evet |  | 2. brüt ağırlık |
-| `NET_AGIRLIK2` | TDBFLOAT | 13 | evet |  | 2. net ağırlık † |
+| `NET_AGIRLIK2` | TDBFLOAT | 13 | evet |  | 2. net ağırlık |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 

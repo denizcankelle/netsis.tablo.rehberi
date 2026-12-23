@@ -61,7 +61,7 @@ Talep/teklif parametreleri
 | `AMBARCIKISTAKODDEGIS` | char | 1 | evet |  | Ambar çıkışında hesap kodu değiştirilebilsin |
 | `FIAT_DEGISIM` | char | 1 | evet |  | Fiyat değiştirilebilsin |
 | `SIPHERTES` | char | 1 | evet |  | Siparişte satır bazı teslim tarihi sorulsun |
-| `ALISTAEK` | char | 1 | evet |  | Alış ek sorgu ayarı † |
+| `ALISTAEK` | char | 1 | evet |  | Bu tabloda kullanılmıyor (Alış ek sorgu ayarı) |
 | `SATISTAEK` | char | 1 | evet |  | Belgede ek sorgular açık mı |
 | `ALTIN` | char | 1 | evet |  | Has altın KDV hesabı |
 | `BENZIN` | char | 1 | evet |  | Tutardan miktar hesaplansın |
@@ -69,25 +69,25 @@ Talep/teklif parametreleri
 | `KDVDEGIS` | char | 1 | evet |  | Her satırda KDV sorulsun |
 | `SIPKN` | char | 1 | evet |  | Siparişte tekrar eden stok davranışı |
 | `SABISKMALBAZ` | char | 1 | evet |  | Carideki iskonto mal bazında uygulansın |
-| `KULLANICI_ADEDI` | TDBSMALLINT | 2 | evet |  | Kullanıcı sayısı † |
+| `KULLANICI_ADEDI` | TDBSMALLINT | 2 | evet |  | Bu tabloda kullanılmıyor (Kullanıcı sayısı) |
 | `URET_RECETE` | char | 1 | evet |  | Üretim reçetesi getirilsin |
 | `FARKLI_BIRIMDEN_GIRI` | char | 1 | evet |  | Farklı ölçü biriminden giriş |
 | `DEP_TRANS_CARIYE` | char | 1 | evet |  | Depo transferi cariye işlensin |
 | `MALIYET_TIPI` | char | 1 | evet |  | Transfer maliyet tipi |
 | `IRS_ODEME_GUN_TAKIBI` | char | 1 | evet |  | Toplu faturalamada gün takibi |
-| `ISK_MAL_KODU_OKUMAUZ` | TDBSMALLINT | 2 | evet |  | İskontoda mal kodu okuma uzunluğu † |
+| `ISK_MAL_KODU_OKUMAUZ` | TDBSMALLINT | 2 | evet |  | Bu tabloda kullanılmıyor (İskontoda mal kodu okuma uzunluğu) |
 | `FAT_SIPARIS_TAKIBI` | char | 1 | evet |  | Sipariş takibi yapılsın |
 | `FON_BRUT_NET` | char | 1 | evet |  | Sigorta/fon brüt mü net mi |
 | `SIRALAMA_TURU` | char | 1 | evet |  | Belge sıralama seçeneği |
 | `KDV_SORULSUN` | char | 1 | evet |  | KDV dahil/hariç her belgede sorulsun |
 | `KDV_DH` | char | 1 | evet |  | Genellikle KDV hariç mi |
-| `SON_KESILEN_FATURAMI` | char | 1 | evet |  | Son kesilen fatura mı † |
+| `SON_KESILEN_FATURAMI` | char | 1 | evet |  | Bu tabloda kullanılmıyor (Son kesilen fatura mı) |
 | `GETIRME_SIRASI` | char | 1 | evet |  | Tekrar eden stokların getirilme şekli |
 | `EK_ALAN` | char | 1 | evet |  | Ek alan kullanılsın |
 | `STOK_AYIR` | char | 1 | evet |  | Siparişte stoktan ayırma yapılsın |
-| `EXTRE` | char | 1 | evet |  | Ekstre ayarı † |
+| `EXTRE` | char | 1 | evet |  | Bu tabloda kullanılmıyor (Ekstre ayarı) |
 | `EBAT_GIRILECEK` | char | 1 | evet |  | Ebat bilgisi girilsin |
-| `ALIS_FIATI` | char | 1 | evet |  | Alış fiyatı ayarı † |
+| `ALIS_FIATI` | char | 1 | evet |  | Bu tabloda kullanılmıyor (Alış fiyatı ayarı) |
 | `ALISLAR_BASILSIN` | char | 1 | evet |  | Sipariş onayı açılsın |
 | `ISKONTO3_ORANLANSIN` | char | 1 | evet |  | Şubeler arası transfer ayarı |
 | `EBATLAR_KACA_BOLUNSU` | char | 1 | evet |  | Ebat çarpımının böleni |
@@ -98,23 +98,23 @@ Talep/teklif parametreleri
 | `KOD2_ZORLANSIN` | char | 1 | evet |  | Özel kod 2 zorunlu |
 | `ACIK_ZORLANSIN` | char | 1 | evet |  | Açıklama zorunlu |
 | `YUZDE_SORULSUN` | char | 1 | evet |  | İskontoda yüzde/tutar sorulsun |
-| `DESTEKLEME_FONU` | char | 1 | evet |  | Destekleme fonu † |
+| `DESTEKLEME_FONU` | char | 1 | evet |  | Bu tabloda kullanılmıyor (Destekleme fonu) |
 | `BRUT_GECSIN` | char | 1 | evet |  | Fiyatlar brüt işlensin |
-| `ECZA_DEPOSU` | char | 1 | evet |  | Ecza deposu uygulaması † |
+| `ECZA_DEPOSU` | char | 1 | evet |  | Bu tabloda kullanılmıyor (Ecza deposu uygulaması) |
 | `GECICI_KDV_SIFIRLAMA` | char | 1 | evet |  | Geçici KDV sıfırlama |
 | `KOD2_SKOD` | char | 1 | evet |  | KDV sıfırlamada kullanılan özel kod |
 | `IRS_CARI` | char | 1 | evet |  | İrsaliye cariye işlensin |
-| `FON_SADECE_ALISTA` | char | 1 | evet |  | Fon yalnızca alışta † |
+| `FON_SADECE_ALISTA` | char | 1 | evet |  | Bu tabloda kullanılmıyor (Fon yalnızca alışta) |
 | `ADET_ISKONTOSU` | char | 1 | evet |  | 2. ölçü birimine göre tutar iskontosu |
 | `BOLGF_HERSATIR` | char | 1 | evet |  | Bölge farkı her satırda sorulsun |
-| `KOLAY` | char | 1 | evet |  | Kolay giriş ayarı † |
+| `KOLAY` | char | 1 | evet |  | Bu tabloda kullanılmıyor (Kolay giriş ayarı) |
 | `BAZTSOR` | char | 1 | evet |  | Vade baz tarihi sorulsun |
 | `SATIR_BAZI_FIAT` | char | 1 | evet |  | Satır bazı fiyat seçimi |
-| `TRANSIT_IRS` | char | 1 | evet |  | Transit irsaliye † |
+| `TRANSIT_IRS` | char | 1 | evet |  | Bu tabloda kullanılmıyor (Transit irsaliye) |
 | `IRS_TARIHI_KALSIN` | char | 1 | evet |  | Faturalamada stokta irsaliye tarihi kalsın |
 | `KDV_AYRILSIN` | char | 1 | evet |  | KDV cariye ayrı işlensin |
 | `KDV_OZEL_KODU` | char | 1 | evet |  | KDV ayırmada kullanılan özel kod |
-| `FIAT_HANESI_MILYAR` | char | 1 | evet |  | Fiyat hanesi milyar † |
+| `FIAT_HANESI_MILYAR` | char | 1 | evet |  | Bu tabloda kullanılmıyor (Fiyat hanesi milyar) |
 | `KDVDAHILONCEKDVDUSUL` | char | 1 | evet |  | KDV dahil faturada önce KDV düşülsün |
 | `FARKLI_TESLIM_YERI` | char | 1 | evet |  | Farklı teslim yeri kullanılsın |
 | `FIAT_KONTROLU` | char | 1 | evet |  | Fiyat kontrolü var mı |
@@ -122,28 +122,28 @@ Talep/teklif parametreleri
 | `FIAT_ORANI_DUSUK` | TDBBYTE | 1 | evet |  | Fiyat kontrolü alt limiti |
 | `SIPARISFIFO` | char | 1 | evet |  | Sipariş sistemi FIFO çalışsın |
 | `DOVIZ_TAKIP` | char | 1 | evet |  | Döviz takibi yapılsın |
-| `ASIPMAZ` | char | 1 | evet |  | Alışta sipariş no değiştirilemesin † |
+| `ASIPMAZ` | char | 1 | evet |  | Bu tabloda kullanılmıyor (Alışta sipariş no değiştirilemesin) |
 | `SSIPMAZ` | char | 1 | evet |  | Belgede sipariş no değiştirilemesin |
 | `EKSIDE_CIKMA` | char | 1 | evet |  | Eksi bakiyede çıkış davranışı |
 | `DOVIZ_TAKIP_HANGISI` | TDBBYTE | 1 | evet |  | Takip edilen döviz türü |
 | `KADEMELI` | char | 1 | evet |  | Sorulacak kademeli iskonto sayısı |
 | `VADE_GUN` | char | 1 | evet |  | Her satırda vade günü sorulsun |
-| `STANDART_BASIM` | char | 1 | evet |  | Standart basım † |
+| `STANDART_BASIM` | char | 1 | evet |  | Bu tabloda kullanılmıyor (Standart basım) |
 | `SIP_IRS_MUDAHALE_ETM` | char | 1 | evet |  | Siparişe bağlı belgede fiyat değişmesin |
 | `SAT_FIATA_MUD_ETME` | char | 1 | evet |  | Belgede fiyat değiştirilemesin |
 | `KDV_VADE_TAR` | char | 1 | evet |  | KDV vadesi sonraki aya alınsın |
-| `SATIR_ONLINE` | char | 1 | evet |  | Satır anında kaydedilsin † |
+| `SATIR_ONLINE` | char | 1 | evet |  | Bu tabloda kullanılmıyor (Satır anında kaydedilsin) |
 | `DEP_TRANS_ONAYLI` | char | 1 | evet |  | Şubeler arası transfer onaylı mı |
 | `SATISFIAT_DOVFIAT` | char | 1 | evet |  | Satış fiyatı döviz fiyatı sayılsın |
-| `BARKODSYS` | char | 1 | evet |  | Barkod sistemi † |
-| `YEDEKP` | char | 1 | evet |  | Yedek parametre † |
+| `BARKODSYS` | char | 1 | evet |  | Bu tabloda kullanılmıyor (Barkod sistemi) |
+| `YEDEKP` | char | 1 | evet |  | Bu tabloda kullanılmıyor (Yedek parametre) |
 | `TOPLU_DEPO` | char | 1 | evet |  | Siparişten irsaliyelemede toplu depo |
 | `DEPODA_ISKONTO` | char | 1 | evet |  | Depo transferinde iskonto |
-| `SONRABAS` | char | 1 | evet |  | Sonradan basım † |
+| `SONRABAS` | char | 1 | evet |  | Bu tabloda kullanılmıyor (Sonradan basım) |
 | `ACIK_TEKRAR` | char | 1 | evet |  | Açıklama satırlarda tekrarlansın |
-| `BAGLANTI_TAKIBI` | char | 1 | evet |  | Bağlantı takibi † |
+| `BAGLANTI_TAKIBI` | char | 1 | evet |  | Bu tabloda kullanılmıyor (Bağlantı takibi) |
 | `BARKODDOSYADANMI` | char | 1 | evet |  | Barkod/üretici kodu dosyadan okunsun |
-| `FIYAT_LISTESI` | char | 1 | evet |  | Fiyat listesi ayarı † |
+| `FIYAT_LISTESI` | char | 1 | evet |  | Bu tabloda kullanılmıyor (Fiyat listesi ayarı) |
 | `ISK_VADE_MUDAHALE` | char | 1 | evet |  | İskonto ve vade değiştirilebilsin |
 | `SIPKURGUNCELLE` | char | 1 | evet |  | Sipariş kuru faturada güncellensin |
 | `LOKAL_MUH` | char | 1 | evet |  | Depo bazında muhasebeleştirme |
@@ -151,11 +151,11 @@ Talep/teklif parametreleri
 | `STOK_LOKAL_DEPO` | char | 1 | evet |  | Stok kartındaki depo gelsin |
 | `MIKTAR_BIR_GELSIN` | char | 1 | evet |  | Miktar 1 gelsin |
 | `SATIS_DEPO_KODU` | char | 1 | evet |  | Belgede toplu depo kodu |
-| `ITHMUHYAZMA` | char | 1 | evet |  | İthalatta muhasebe kaydı yazılmasın † |
-| `NUMUNE_TAKIBI_VARMI` | char | 1 | evet |  | Numune takibi var mı † |
-| `YURT_DISI_GIDER` | varchar | 35 | evet |  | Yurt dışı gider † |
-| `YURT_ICI_GIDER` | varchar | 35 | evet |  | Yurt içi gider † |
-| `SATIS_KODU` | char | 1 | evet |  | Satış kodu † |
+| `ITHMUHYAZMA` | char | 1 | evet |  | Bu tabloda kullanılmıyor (İthalatta muhasebe kaydı yazılmasın) |
+| `NUMUNE_TAKIBI_VARMI` | char | 1 | evet |  | Bu tabloda kullanılmıyor (Numune takibi var mı) |
+| `YURT_DISI_GIDER` | varchar | 35 | evet |  | Bu tabloda kullanılmıyor (Yurt dışı gider) |
+| `YURT_ICI_GIDER` | varchar | 35 | evet |  | Bu tabloda kullanılmıyor (Yurt içi gider) |
+| `SATIS_KODU` | char | 1 | evet |  | Bu tabloda kullanılmıyor (Satış kodu) |
 | `OZEL_NAKLIYE` | char | 1 | evet |  | Özel nakliye sistemi |
 | `SIPTE_STOK_KONT` | char | 1 | evet |  | Siparişte stok kontrolü |
 | `CARIYE_ISK_YAZILSIN` | char | 1 | evet |  | Cari açıklamaya ilk iskonto yazılsın |
@@ -165,8 +165,8 @@ Talep/teklif parametreleri
 | `KERESTE` | char | 1 | evet |  | Kereste uygulaması |
 | `MIKKONT` | char | 1 | evet |  | Miktar 0 geçilebilsin |
 | `KDVEKLENSIN` | char | 1 | evet |  | KDV maliyete eklensin |
-| `CEVRIMDE_FIYAT_DEG` | char | 1 | evet |  | Birim çevriminde fiyat değişsin † |
-| `AF_FIAT0` | char | 1 | evet |  | Alışta fiyat 0 geçilebilsin † |
+| `CEVRIMDE_FIYAT_DEG` | char | 1 | evet |  | Bu tabloda kullanılmıyor (Birim çevriminde fiyat değişsin) |
+| `AF_FIAT0` | char | 1 | evet |  | Bu tabloda kullanılmıyor (Alışta fiyat 0 geçilebilsin) |
 | `ACIKLAR1` | varchar | 25 | evet |  | 1. ek sorgu alanının adı |
 | `ACIKLAR2` | varchar | 25 | evet |  | 2. ek sorgu alanının adı |
 | `ACIKLAR3` | varchar | 25 | evet |  | 3. ek sorgu alanının adı |
@@ -199,7 +199,7 @@ Talep/teklif parametreleri
 | `OTV_SIFIR_KOD2` | char | 1 | evet |  | ÖTV sıfırlamada kullanılan özel kod |
 | `TEVKIFATORANIPAY` | TDBSMALLINT | 2 | evet |  | Tevkifat oranı payı |
 | `TEVKIFATORANIPAYDA` | TDBSMALLINT | 2 | evet |  | Tevkifat oranı paydası |
-| `MIKTARNETLESTIRILSIN` | char | 1 | evet |  | Miktar netleştirilsin † |
+| `MIKTARNETLESTIRILSIN` | char | 1 | evet |  | Bu tabloda kullanılmıyor (Miktar netleştirilsin) |
 | `ISKFARKLIHESAP` | char | 1 | evet |  | İskontolar brüt fiyattan hesaplansın |
 | `SATIRBAZIKOSUL` | char | 1 | evet |  | Satır bazı koşul kodu sorulsun |
 | `KOSULKODUFATSERI` | char | 1 | evet |  | Koşul koduna bağlı fatura serisi |
@@ -212,7 +212,7 @@ Talep/teklif parametreleri
 | `OLCUBIRIMKODU` | char | 1 | evet |  | Varsayılan ölçü birimi |
 | `FIYATBIRIMISOR` | char | 1 | evet |  | Fiyat birimi sorulsun |
 | `BAKIYEKADARGETIR` | char | 1 | evet |  | Reçeteler bakiye kadar getirilsin |
-| `TUTARONDALIK` | TDBBYTE | 1 | evet |  | Tutar ondalık hanesi † |
+| `TUTARONDALIK` | TDBBYTE | 1 | evet |  | Bu tabloda kullanılmıyor (Tutar ondalık hanesi) |
 | `TECTEROTVKODU` | varchar | 35 | evet |  | Tecil-terkin ÖTV hesabı |
 | `BORCLUOTVKODU` | varchar | 35 | evet |  | İhraç kayıtlı fatura ÖTV borç hesabı |
 
@@ -367,7 +367,7 @@ Talep/teklif satırları
 | `STHAR_IAF` | TDBFLOAT | 13 | evet |  | İade fiyatı |
 | `STHAR_KDV` | TDBKDVORAN | 5 | evet |  | KDV oranı |
 | `DEPO_KODU` | TDBSMALLINT | 2 | evet |  | Depo kodu |
-| `STHAR_ACIKLAMA` | varchar | 35 | evet |  | Açıklama |
+| `STHAR_ACIKLAMA` | varchar | 35 | evet |  | Belgenin cari kodu |
 | `STHAR_SATISK` | TDBFLOAT | 13 | evet |  | 1. satır iskontosu |
 | `STHAR_MALFISK` | decimal | 9 | evet |  | Mal fazlası iskontosu |
 | `STHAR_FTIRSIP` | char | 1 | hayır |  | Belge tipi (FTIRSIP ile aynı kodlar) |
@@ -386,7 +386,7 @@ Talep/teklif satırları
 | `STHAR_KOD1` | char | 1 | evet |  | Özel kod 1 |
 | `STHAR_KOD2` | char | 1 | evet |  | Özel kod 2 |
 | `STHAR_SIPNUM` | TDBBELGENO | 15 | evet |  | Bağlı sipariş numarası |
-| `STHAR_CARIKOD` | TDBCARIKOD | 15 | evet |  | Cari kodu |
+| `STHAR_CARIKOD` | TDBCARIKOD | 15 | evet |  | Teslim cari kodu |
 | `STHAR_SIP_TURU` | char | 1 | evet |  | Bağlı sipariş türü |
 | `PLASIYER_KODU` | TDBPLASIYER | 8 | evet |  | Plasiyer kodu |
 | `EKALAN_NEDEN` | char | 1 | evet |  | Ek alan nedeni |

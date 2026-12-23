@@ -7,12 +7,13 @@
 | [Vadesi geçen alacaklar](01-vadesi-gecen-alacaklar.sql) | Vadesi geçmiş bakiyesi olan cariler |
 | [Cari yaşlandırma](02-cari-yaslandirma.sql) | Açık alacağın 30/60/90 gün dağılımı |
 | [Stok devir hızı](03-stok-devir-hizi.sql) | Satışın ortalama stoka oranı |
-| [Aylık satış](04-aylik-satis.sql) | Ay bazında fatura sayısı ve ciro |
+| [Aylık satış](04-aylik-satis.sql) | Ay bazında satış, iade ve net ciro |
 | [Açık siparişler](05-acik-siparisler.sql) | Teslim edilmemiş müşteri siparişleri |
-| [En çok satan ürünler](06-en-cok-satan-urunler.sql) | Ciroya göre ilk 20 ürün |
+| [En çok satan ürünler](06-en-cok-satan-urunler.sql) | Net ciroya göre ilk 20 ürün |
 | [Hareketsiz stoklar](07-hareketsiz-stoklar.sql) | Uzun süredir çıkışı olmayan stoklar |
-| [Müşteri ciro payı](08-musteri-ciro-payi.sql) | Müşterilerin cirodaki payı ve ABC sınıfı |
+| [Müşteri ciro payı](08-musteri-ciro-payi.sql) | Müşterilerin net cirodaki payı ve ABC sınıfı |
 
 - Tarihleri her dosyanın başındaki `DECLARE` satırlarından değiştirin.
+- Satış raporlarında satıştan iadeler düşülür. İadeleri farklı kaydediyorsanız (örneğin gider pusulası veya dekontla) koşulu kendi kullanımınıza göre değiştirin.
 - Sorgular yalnızca okuma yapar. Birden fazla şubeniz varsa `SUBE_KODU` filtresi ekleyin.
 - Sorgular uydurma örnek veriyle, SQL Server dışında bir veritabanına çevrilerek sınandı. Sonuçları kendi Netsis raporlarınızla karşılaştırmadan kullanmayın.

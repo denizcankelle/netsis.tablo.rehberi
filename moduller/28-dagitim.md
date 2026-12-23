@@ -55,7 +55,7 @@ Dispatching geçici sipariş verileri
 | `STHAR_IAF` | TDBFLOAT | 13 | evet |  | İade fiyatı |
 | `STHAR_KDV` | TDBKDVORAN | 5 | evet |  | KDV oranı |
 | `DEPO_KODU` | TDBSMALLINT | 2 | evet |  | Depo kodu |
-| `STHAR_ACIKLAMA` | varchar | 35 | evet |  | Açıklama |
+| `STHAR_ACIKLAMA` | varchar | 35 | evet |  | Belgenin cari kodu |
 | `STHAR_SATISK` | TDBFLOAT | 13 | evet |  | 1. satır iskontosu |
 | `STHAR_MALFISK` | decimal | 9 | evet |  | Mal fazlası iskontosu |
 | `STHAR_FTIRSIP` | char | 1 | evet |  | Belge tipi (FTIRSIP ile aynı kodlar) |
@@ -73,7 +73,7 @@ Dispatching geçici sipariş verileri
 | `STHAR_KOD1` | char | 1 | evet |  | Özel kod 1 |
 | `STHAR_KOD2` | char | 1 | evet |  | Özel kod 2 |
 | `STHAR_SIPNUM` | TDBBELGENO | 15 | evet |  | Bağlı sipariş numarası |
-| `STHAR_CARIKOD` | TDBCARIKOD | 15 | evet |  | Cari kodu |
+| `STHAR_CARIKOD` | TDBCARIKOD | 15 | evet |  | Teslim cari kodu |
 | `STHAR_SIP_TURU` | char | 1 | evet |  | Bağlı sipariş türü |
 | `PLASIYER_KODU` | TDBPLASIYER | 8 | evet |  | Plasiyer kodu |
 | `EKALAN_NEDEN` | char | 1 | evet |  | Ek alan nedeni |
@@ -169,17 +169,17 @@ Carinin dağıtım bilgileri
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `CARIKOD` | TDBCARIKOD | 15 | hayır | PK | Cari kodu |
-| `DAGITIMAD` | varchar | 20 | evet |  | Dağıtım adı † |
-| `MERKEZCARIKOD` | TDBCARIKOD | 15 | evet |  | Merkez cari kodu † |
-| `DAGITIMGRUPKOD` | TDBGRUPKOD | 8 | evet |  | Dağıtım grup kodu † |
-| `BOLGEKOD` | varchar | 8 | evet |  | Bölge kodu † |
-| `DAGITIMSIRA` | TDBINTEGER | 4 | evet |  | Dağıtım sırası † |
-| `CARINOT` | varchar | 100 | evet |  | Cari notu † |
-| `ODEMETIP` | TDBINTEGER | 4 | evet |  | Ödeme tipi † |
-| `VASITAKOD` | varchar | 15 | evet |  | Araç kodu † |
-| `ZIYARETSIRA` | TDBINTEGER | 4 | evet |  | Ziyaret sırası † |
-| `KREDIKARTINO` | varchar | 25 | evet |  | Kredi kartı numarası † |
-| `BANKAADI` | varchar | 80 | evet |  | Banka adı † |
+| `DAGITIMAD` | varchar | 20 | evet |  | Dağıtım adı |
+| `MERKEZCARIKOD` | TDBCARIKOD | 15 | evet |  | Merkez cari kodu |
+| `DAGITIMGRUPKOD` | TDBGRUPKOD | 8 | evet |  | Dağıtım grup kodu |
+| `BOLGEKOD` | varchar | 8 | evet |  | Bölge kodu |
+| `DAGITIMSIRA` | TDBINTEGER | 4 | evet |  | Dağıtım sırası |
+| `CARINOT` | varchar | 100 | evet |  | Açıklama |
+| `ODEMETIP` | TDBINTEGER | 4 | evet |  | Ödeme tipi |
+| `VASITAKOD` | varchar | 15 | evet |  | Araç kodu |
+| `ZIYARETSIRA` | TDBINTEGER | 4 | evet |  | Ziyaret sırası |
+| `KREDIKARTINO` | varchar | 25 | evet |  | Kredi kartı numarası |
+| `BANKAADI` | varchar | 80 | evet |  | Banka adı |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -212,9 +212,9 @@ Dağıtım araçları
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `PLAKANO` | varchar | 15 | hayır | PK | Plaka |
 | `DEPOKOD` | TDBINTEGER | 4 | evet |  | Depo kodu |
-| `HACIM` | TDBFLOAT | 13 | evet |  | Hacim † |
-| `PLASIYERKOD` | TDBPLASIYER | 8 | evet |  | Plasiyer kodu † |
-| `AGIRLIK` | TDBFLOAT | 13 | evet |  | Ağırlık † |
+| `HACIM` | TDBFLOAT | 13 | evet |  | Aracın toplam hacmi |
+| `PLASIYERKOD` | TDBPLASIYER | 8 | evet |  | Plasiyer kodu |
+| `AGIRLIK` | TDBFLOAT | 13 | evet |  | Ağırlık |
 | `ISIM1` | varchar | 50 | evet |  | 1. açıklama |
 | `ISIM2` | varchar | 50 | evet |  | 2. açıklama |
 | `BIRIMLITREFIYAT` | TDBFLOAT | 13 | evet |  | Birim yakıt (litre/fiyat) bilgisi |
@@ -286,7 +286,7 @@ Yükleme grupları
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
-| `YUKKOD` | varchar | 15 | hayır | PK | Yükleme kodu † |
+| `YUKKOD` | varchar | 15 | hayır | PK | Yükleme kodu |
 | `ACIKLAMA` | varchar | 50 | evet |  | Açıklama |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
@@ -320,7 +320,7 @@ Dağıtım grupları
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
-| `GRPKOD` | varchar | 50 | hayır | PK | Grup kodu † |
+| `GRPKOD` | varchar | 50 | hayır | PK | Grup kodu |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -352,15 +352,15 @@ Stokların dağıtım bilgileri
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `STOKKOD` | TDBSTOKKOD | 35 | hayır | PK | Stok kodu † |
-| `DAGITIMAD` | varchar | 35 | evet |  | Dağıtım adı † |
-| `EKRANSIRA` | TDBSMALLINT | 2 | evet |  | Ekran sırası † |
-| `RAKIPURUNMU` | char | 1 | evet |  | Rakip ürün mu † |
+| `STOKKOD` | TDBSTOKKOD | 35 | hayır | PK | Stok kodu |
+| `DAGITIMAD` | varchar | 35 | evet |  | Kısa ad |
+| `EKRANSIRA` | TDBSMALLINT | 2 | evet |  | Ekran sırası |
+| `RAKIPURUNMU` | char | 1 | evet |  | Rakip ürün mü (1: evet) |
 | `RAFTAKIBIYAPILICAKMI` | char | 1 | evet |  | Raf takibi yapılsın mı |
-| `MUADILURUNKOD` | TDBSTOKKOD | 35 | evet |  | Muadil ürün kodu † |
-| `DAGITIMGRPKOD` | TDBSTOKKOD | 35 | evet |  | Dağıtım grup kodu † |
-| `MERKEZSTOKKOD` | TDBSTOKKOD | 35 | evet |  | Merkez stok kodu † |
-| `YUKKOD` | varchar | 15 | evet |  | Yükleme kodu † |
+| `MUADILURUNKOD` | TDBSTOKKOD | 35 | evet |  | Muadil ürün kodu |
+| `DAGITIMGRPKOD` | TDBSTOKKOD | 35 | evet |  | Dağıtım grup kodu |
+| `MERKEZSTOKKOD` | TDBSTOKKOD | 35 | evet |  | Üretici firmanın bu stoğa verdiği kod |
+| `YUKKOD` | varchar | 15 | evet |  | Yükleme kodu |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -385,8 +385,8 @@ Plasiyer ile stok grubu eşleşmeleri
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `PLASIYERKOD` | TDBPLASIYER | 8 | hayır |  | Plasiyer kodu † |
-| `STOKBAGLANTIKOD` | TDBSTOKKOD | 35 | hayır |  | Stok bağlantı kodu † |
+| `PLASIYERKOD` | TDBPLASIYER | 8 | hayır |  | Plasiyer kodu |
+| `STOKBAGLANTIKOD` | TDBSTOKKOD | 35 | hayır |  | Stok bağlantı kodu |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -411,7 +411,7 @@ Araç ile yükleme grubu eşleşmeleri
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `VASITAKOD` | varchar | 15 | hayır | PK | Araç kodu † |
+| `VASITAKOD` | varchar | 15 | hayır | PK | Araç plaka numarası |
 | `STKYUKKOD` | varchar | 15 | hayır | PK | Stok yükleme grubu kodu |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
@@ -439,7 +439,7 @@ Cari ziyaret sıklıkları
 |---|---|---|---|---|---|
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
 | `CARIKOD` | TDBCARIKOD | 15 | hayır | PK | Cari kodu |
-| `PLASIYERKOD` | TDBPLASIYER | 8 | hayır | PK | Plasiyer kodu † |
+| `PLASIYERKOD` | TDBPLASIYER | 8 | hayır | PK | Plasiyer kodu |
 | `HAFTA1` | char | 1 | evet |  | 1. hafta |
 | `HAFTA2` | char | 1 | evet |  | 2. hafta |
 | `HAFTA3` | char | 1 | evet |  | 3. hafta |
@@ -451,25 +451,25 @@ Cari ziyaret sıklıkları
 | `GUN5` | char | 1 | evet |  | 5. gün (hafta içi sırası) |
 | `GUN6` | char | 1 | evet |  | 6. gün (hafta içi sırası) |
 | `GUN7` | char | 1 | evet |  | 7. gün (hafta içi sırası) |
-| `ZIYARETSIRA` | TDBINTEGER | 4 | evet |  | Ziyaret sırası † |
+| `ZIYARETSIRA` | TDBINTEGER | 4 | evet |  | Ziyaret sırası |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
-| `ZIYARETSIRA1` | TDBINTEGER | 4 | hayır |  | 1. ziyaret sırası † |
-| `ZIYARETSIRA2` | TDBINTEGER | 4 | hayır |  | 2. ziyaret sırası † |
-| `ZIYARETSIRA3` | TDBINTEGER | 4 | hayır |  | 3. ziyaret sırası † |
-| `ZIYARETSIRA4` | TDBINTEGER | 4 | hayır |  | 4. ziyaret sırası † |
-| `ZIYARETSIRA5` | TDBINTEGER | 4 | hayır |  | 5. ziyaret sırası † |
-| `ZIYARETSIRA6` | TDBINTEGER | 4 | hayır |  | 6. ziyaret sırası † |
-| `ZIYARETSIRA7` | TDBINTEGER | 4 | hayır |  | 7. ziyaret sırası † |
-| `DAGITIMSIRA1` | TDBINTEGER | 4 | hayır |  | 1. dağıtım sırası † |
-| `DAGITIMSIRA2` | TDBINTEGER | 4 | hayır |  | 2. dağıtım sırası † |
-| `DAGITIMSIRA3` | TDBINTEGER | 4 | hayır |  | 3. dağıtım sırası † |
-| `DAGITIMSIRA4` | TDBINTEGER | 4 | hayır |  | 4. dağıtım sırası † |
-| `DAGITIMSIRA5` | TDBINTEGER | 4 | hayır |  | 5. dağıtım sırası † |
-| `DAGITIMSIRA6` | TDBINTEGER | 4 | hayır |  | 6. dağıtım sırası † |
-| `DAGITIMSIRA7` | TDBINTEGER | 4 | hayır |  | 7. dağıtım sırası † |
+| `ZIYARETSIRA1` | TDBINTEGER | 4 | hayır |  | 1. ziyaret sırası |
+| `ZIYARETSIRA2` | TDBINTEGER | 4 | hayır |  | 2. ziyaret sırası |
+| `ZIYARETSIRA3` | TDBINTEGER | 4 | hayır |  | 3. ziyaret sırası |
+| `ZIYARETSIRA4` | TDBINTEGER | 4 | hayır |  | 4. ziyaret sırası |
+| `ZIYARETSIRA5` | TDBINTEGER | 4 | hayır |  | 5. ziyaret sırası |
+| `ZIYARETSIRA6` | TDBINTEGER | 4 | hayır |  | 6. ziyaret sırası |
+| `ZIYARETSIRA7` | TDBINTEGER | 4 | hayır |  | 7. ziyaret sırası |
+| `DAGITIMSIRA1` | TDBINTEGER | 4 | hayır |  | 1. dağıtım sırası |
+| `DAGITIMSIRA2` | TDBINTEGER | 4 | hayır |  | 2. dağıtım sırası |
+| `DAGITIMSIRA3` | TDBINTEGER | 4 | hayır |  | 3. dağıtım sırası |
+| `DAGITIMSIRA4` | TDBINTEGER | 4 | hayır |  | 4. dağıtım sırası |
+| `DAGITIMSIRA5` | TDBINTEGER | 4 | hayır |  | 5. dağıtım sırası |
+| `DAGITIMSIRA6` | TDBINTEGER | 4 | hayır |  | 6. dağıtım sırası |
+| `DAGITIMSIRA7` | TDBINTEGER | 4 | hayır |  | 7. dağıtım sırası |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 4), `L_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
@@ -502,10 +502,10 @@ Cari bazında stok filtreleri
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | FK | Otomatik artan kayıt numarası |
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | PK | İşletme kodu |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
-| `CARIKODTIPI` | TDBBYTE | 1 | hayır |  | Cari kod tipi † |
-| `CARIDEGER` | TDBCARIKOD | 15 | hayır |  | Cari değeri † |
-| `STOKKODTIPI` | TDBBYTE | 1 | hayır |  | Stok kod tipi † |
-| `STOKDEGER` | TDBSTOKKOD | 35 | hayır |  | Stok değeri † |
+| `CARIKODTIPI` | TDBBYTE | 1 | hayır |  | Cari kod tipi |
+| `CARIDEGER` | TDBCARIKOD | 15 | hayır |  | Cari değeri |
+| `STOKKODTIPI` | TDBBYTE | 1 | hayır |  | Stok kod tipi |
+| `STOKDEGER` | TDBSTOKKOD | 35 | hayır |  | Stok değeri |
 | `KAYITYAPANKUL` | varchar | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | smalldatetime | 4 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | varchar | 12 | evet |  | Son düzelten kullanıcı |
@@ -578,29 +578,29 @@ Dağıtım modülü parametreleri
 |---|---|---|---|---|---|
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | Şube kodu |
 | `DEPOKOD` | TDBINTEGER | 4 | evet |  | Depo kodu |
-| `KASAKODSORULACAKMI` | char | 1 | evet |  | Kasa kod sorulsun mu † |
-| `KASAKOD` | varchar | 8 | evet |  | Kasa kodu † |
-| `DOSYADIZIN` | varchar | 200 | evet |  | Dosya dizini † |
+| `KASAKODSORULACAKMI` | char | 1 | evet |  | Plasiyer bazında kasa kullanılsın mı (1/0) |
+| `KASAKOD` | varchar | 8 | evet |  | Kasa kodu |
+| `DOSYADIZIN` | varchar | 200 | evet |  | Dosya dizini |
 | `KDVDAHILMI` | char | 1 | evet |  | KDV dahil mi |
 | `BELGEACIKOLSUNMU` | char | 1 | evet |  | Belge tipi açık olsun |
 | `TARTILIMALUYGULANSINMI` | char | 1 | evet |  | Tartılı mal uygulansın mı |
-| `AGIRLIKBASLANGICYER` | TDBINTEGER | 4 | evet |  | Ağırlık başlangıç yeri † |
-| `AGIRLIKBASLANGICUZUNLUK` | TDBINTEGER | 4 | evet |  | Ağırlık başlangıç uzunluğu † |
+| `AGIRLIKBASLANGICYER` | TDBINTEGER | 4 | evet |  | Ağırlık başlangıç yeri |
+| `AGIRLIKBASLANGICUZUNLUK` | TDBINTEGER | 4 | evet |  | Ağırlık başlangıç uzunluğu |
 | `RAFTKBMIKSORULSUNMU` | char | 1 | evet |  | Raf takibinde miktar sorulsun † |
 | `STOKGORSIRA` | varchar | 20 | evet |  | Stok görüntüleme sırası † |
 | `CARIGORSIRA` | varchar | 20 | evet |  | Cari görüntüleme sırası † |
-| `DISTKOD` | varchar | 5 | evet |  | Distribütör kodu † |
-| `DISTBOLGE` | varchar | 15 | evet |  | Distribütör bölge † |
-| `DISTUNVAN` | varchar | 20 | evet |  | Distribütör unvanı † |
-| `DISTADRES` | varchar | 150 | evet |  | Distribütör adresi † |
-| `DISTVERGIDAIRE` | varchar | 15 | evet |  | Distribütör vergi dairesi † |
-| `DISTVERGINO` | varchar | 15 | evet |  | Distribütör vergi numarası † |
-| `DISTTEL` | varchar | 15 | evet |  | Distribütör telefonu † |
-| `DISTFAX` | varchar | 15 | evet |  | Distribütör faks † |
-| `DISTPOSTAKOD` | varchar | 6 | evet |  | Distribütör posta kodu † |
-| `DISTEPOSTA` | varchar | 255 | evet |  | Distribütör e-postası † |
-| `DISTHTTPADRES` | varchar | 255 | evet |  | Distribütör web adresi † |
-| `STOKBAGLANTI` | TDBINTEGER | 4 | evet |  | Stok bağlantı † |
+| `DISTKOD` | varchar | 5 | evet |  | Distribütör kodu |
+| `DISTBOLGE` | varchar | 15 | evet |  | Distribütör bölge |
+| `DISTUNVAN` | varchar | 20 | evet |  | Distribütör unvanı |
+| `DISTADRES` | varchar | 150 | evet |  | Distribütör adresi |
+| `DISTVERGIDAIRE` | varchar | 15 | evet |  | Distribütör vergi dairesi |
+| `DISTVERGINO` | varchar | 15 | evet |  | Distribütör vergi numarası |
+| `DISTTEL` | varchar | 15 | evet |  | Distribütör telefonu |
+| `DISTFAX` | varchar | 15 | evet |  | Distribütör faks |
+| `DISTPOSTAKOD` | varchar | 6 | evet |  | Distribütör posta kodu |
+| `DISTEPOSTA` | varchar | 255 | evet |  | Distribütör e-postası |
+| `DISTHTTPADRES` | varchar | 255 | evet |  | Distribütör web adresi |
+| `STOKBAGLANTI` | TDBINTEGER | 4 | evet |  | Stok bağlantı |
 | `SIPILEIRSSORULSUNMU` | char | 1 | evet |  | Siparişle birlikte irsaliye sorulsun mu |
 | `KOSULKODU` | varchar | 8 | evet |  | Koşul kodu |
 | `MALFAZSOR` | char | 1 | evet |  | Mal fazlası sorulsun |
@@ -615,8 +615,8 @@ Dağıtım modülü parametreleri
 | `GENELISK1MUDAHALE` | char | 1 | evet |  | 1. genel iskonto değiştirilebilsin |
 | `GENELISK2SOR` | char | 1 | evet |  | 2. genel iskonto sorulsun |
 | `GENELISK3SOR` | char | 1 | evet |  | 3. genel iskonto sorulsun |
-| `VADESOR` | char | 1 | evet |  | Vade sorulsun † |
-| `VADEMUDAHALE` | char | 1 | evet |  | Vade değiştirilebilsin † |
+| `VADESOR` | char | 1 | evet |  | Vade sorulsun mu (1/0) |
+| `VADEMUDAHALE` | char | 1 | evet |  | Vade değiştirilebilsin mi (1/0) |
 | `UZAKERISIM` | char | 1 | evet |  | Uzaktan erişim desteklensin |
 | `SERVERIP` | varchar | 200 | evet |  | Sunucu adresi |
 | `XMLPATH` | varchar | 200 | evet |  | XML dosya yolu |
@@ -624,13 +624,13 @@ Dağıtım modülü parametreleri
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
-| `FISNOSERI` | char | 1 | evet |  | Fiş no serisi † |
+| `FISNOSERI` | char | 1 | evet |  | Satış irsaliyesi ve faturasında fiş no serisi |
 | `BASFATDUZELTME` | char | 1 | evet |  | Basılan faturalar düzeltilebilsin |
 | `MIKKONT` | char | 1 | evet |  | Miktar 0 geçilebilsin |
 | `PPCYAZILIM` | int | 4 | hayır |  | El terminali yazılımı |
 | `WEBSRVADRES` | varchar | 100 | evet |  | Web servis adresi |
 | `FIRMAKODU` | int | 4 | evet |  | Firma kodu |
-| `COKLUOLCUBIRIM` | char | 1 | evet |  | Çoklu ölçü birimi † |
+| `COKLUOLCUBIRIM` | char | 1 | evet |  | Hacim ve ağırlık ölçü biriminden alınsın mı (E/H) |
 | `ROUTEGUNSAYISI` | int | 4 | evet |  | Rota gün sayısı |
 | `KOSULFIYATGUNCELLE` | char | 1 | evet |  | Koşul fiyatı güncellensin |
 | `ISK4SOR` | char | 1 | evet |  | 4. iskonto sorulsun |
@@ -641,13 +641,13 @@ Dağıtım modülü parametreleri
 | `ISK6MUDAHALE` | char | 1 | evet |  | 6. iskonto değiştirilebilsin |
 | `GENELISK2MUDAHALE` | char | 1 | evet |  | 2. genel iskonto değiştirilebilsin |
 | `GENELISK3MUDAHALE` | char | 1 | evet |  | 3. genel iskonto değiştirilebilsin |
-| `DISPFATURAYUKLE` | char | 1 | evet |  | Dispatching fatura yüklensin † |
+| `DISPFATURAYUKLE` | char | 1 | evet |  | Dağıtımda faturalar yüklensin mi (E/H) |
 | `KOSULMUDAHALE` | char | 1 | evet |  | Koşul değiştirilebilsin |
-| `OLCUBRMUDAHALE` | char | 1 | evet |  | Ölçü birim değiştirilebilsin † |
+| `OLCUBRMUDAHALE` | char | 1 | evet |  | Ölçü birimi değiştirilebilsin mi (1/0) |
 | `KREDIKASAKOD` | varchar | 8 | evet |  | Kredi kartı tahsilat kasası |
 | `OZHESAPBILAKTAR` | char | 1 | evet |  | Özel hesap bilgileri aktarılsın |
 | `SIFIRGUNSIPAKTAR` | char | 1 | evet |  | Vadesi sıfır siparişler aktarılsın |
-| `DISPYUKSERITAKIP` | char | 1 | evet |  | Dispatching yükleme seri takibi † |
+| `DISPYUKSERITAKIP` | char | 1 | evet |  | Dağıtımda yükleme numarası seri takibi var mı (E/H) |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C_YEDEK4` (char 1), `L_YEDEK1` (TDBINTEGER 4), `L_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
@@ -751,19 +751,19 @@ Plasiyer ziyaretleri
 |---|---|---|---|---|---|
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
 | `ZAMAN` | TDBDATETIME | 8 | hayır | PK | Zaman |
-| `PLASIYERKOD` | TDBPLASIYER | 8 | hayır | PK | Plasiyer kodu † |
+| `PLASIYERKOD` | TDBPLASIYER | 8 | hayır | PK | Plasiyer kodu |
 | `CARIKOD` | TDBCARIKOD | 15 | hayır | PK | Cari kodu |
-| `BARKODOKUTTUMU` | char | 1 | evet |  | Barkod okuttu mu † |
-| `NEDENKOD` | TDBINTEGER | 4 | evet |  | Neden kodu † |
+| `BARKODOKUTTUMU` | char | 1 | evet |  | Barkod okuttu mu (1/0) |
+| `NEDENKOD` | TDBINTEGER | 4 | evet |  | Sipariş alınamadıysa nedeninin kodu |
 | `MNOT` | TDBMEMO | 16 | evet |  | Müşteri notu |
-| `ZIYARETEDILDIMI` | char | 1 | evet |  | Ziyaret edildi mi † |
-| `SAAT` | TDBDATETIME | 8 | evet |  | Saat † |
+| `ZIYARETEDILDIMI` | char | 1 | evet |  | Ziyaret edildi mi (1/0) |
+| `SAAT` | TDBDATETIME | 8 | evet |  | Saat |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
-| `ZIYARETSIRA` | TDBINTEGER | 4 | hayır |  | Ziyaret sırası † |
-| `DAGITIMSIRA` | TDBINTEGER | 4 | hayır |  | Dağıtım sırası † |
+| `ZIYARETSIRA` | TDBINTEGER | 4 | hayır |  | Ziyaret sırası |
+| `DAGITIMSIRA` | TDBINTEGER | 4 | hayır |  | Dağıtım sırası |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 4), `L_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
@@ -797,7 +797,7 @@ Detaylı ziyaret raporu verileri
 | `ZTARIH` | TDBDATETIME | 8 | hayır | PK | Ziyaret tarihi |
 | `PLSKOD` | TDBPLASIYER | 8 | hayır | PK | Plasiyer kodu |
 | `CARIKOD` | TDBCARIKOD | 15 | hayır | PK | Cari kodu |
-| `ISLEMKOD` | TDBINTEGER | 4 | hayır | PK | İşlem kodu † |
+| `ISLEMKOD` | TDBINTEGER | 4 | hayır | PK | İşlem kodu |
 | `BELGENO` | varchar | 50 | hayır | PK | Belge numarası |
 | `TUTAR` | TDBFLOAT | 13 | evet |  | Tutar |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
@@ -832,10 +832,10 @@ Araç kilometre takibi
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `PLSKOD` | TDBPLASIYER | 8 | hayır | PK | Plasiyer kodu |
-| `ACILISZAMAN` | TDBDATETIME | 8 | hayır | PK | Açılış zamanı † |
-| `KAPANISZAMAN` | TDBDATETIME | 8 | evet |  | Kapanış zamanı † |
-| `ACILISKM` | TDBFLOAT | 13 | evet |  | Açılış km † |
-| `KAPANISKM` | TDBFLOAT | 13 | evet |  | Kapanış km † |
+| `ACILISZAMAN` | TDBDATETIME | 8 | hayır | PK | Açılış zamanı |
+| `KAPANISZAMAN` | TDBDATETIME | 8 | evet |  | Kapanış zamanı |
+| `ACILISKM` | TDBFLOAT | 13 | evet |  | Açılış km |
+| `KAPANISKM` | TDBFLOAT | 13 | evet |  | Kapanış km |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -940,9 +940,9 @@ Dağıtım penetrasyon kayıtları *
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `STOKKOD` | TDBSTOKKOD | 35 | hayır | PK | Stok kodu † |
+| `STOKKOD` | TDBSTOKKOD | 35 | hayır | PK | Stok kodu |
 | `CARIKOD` | TDBCARIKOD | 15 | hayır | PK | Cari kodu |
-| `PLASIYERKOD` | TDBPLASIYER | 8 | hayır | PK | Plasiyer kodu † |
+| `PLASIYERKOD` | TDBPLASIYER | 8 | hayır | PK | Plasiyer kodu |
 | `TARIH` | datetime | 8 | hayır | PK | İşlem tarihi |
 | `VARMI` | char | 1 | hayır | PK | Var mı † |
 | `MIKTAR` | int | 4 | hayır | PK | Miktar |
@@ -1007,9 +1007,9 @@ Dağıtım aktarım logları
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `TARIH` | TDBDATETIME | 8 | hayır |  | İşlem tarihi |
-| `SAAT` | TDBDATETIME | 8 | hayır |  | Saat † |
-| `PLASIYERKOD` | TDBPLASIYER | 8 | hayır |  | Plasiyer kodu † |
-| `AKTARILDI` | char | 1 | evet |  | Aktarıldı mı † |
+| `SAAT` | TDBDATETIME | 8 | hayır |  | Saat |
+| `PLASIYERKOD` | TDBPLASIYER | 8 | hayır |  | Plasiyer kodu |
+| `AKTARILDI` | char | 1 | evet |  | Aktarıldı mı |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -1046,18 +1046,18 @@ Dağıtım kayıtları *
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
-| `ISLEMSIRANO` | TDBINTEGER | 4 | hayır | PK | İşlem sıra numarası † |
-| `KAYNAKKODU` | varchar | 35 | evet | FK | Kaynak kodu † |
-| `KAYNAKREFKOD` | varchar | 15 | evet |  | Kaynak referans kodu † |
-| `KAYNAKPROJE` | varchar | 15 | evet |  | Kaynak projesi † |
+| `ISLEMSIRANO` | TDBINTEGER | 4 | hayır | PK | İşlem sıra numarası |
+| `KAYNAKKODU` | varchar | 35 | evet | FK | Kaynak kodu |
+| `KAYNAKREFKOD` | varchar | 15 | evet |  | Kaynak referans kodu |
+| `KAYNAKPROJE` | varchar | 15 | evet |  | Kaynak projesi |
 | `ORAN` | TDBFLOAT | 13 | evet |  | Oran |
 | `MIKTAR` | TDBFLOAT | 13 | evet |  | Miktar |
-| `DAGITIMKODU` | varchar | 35 | evet | FK | Dağıtım kodu † |
-| `DAGITIMREFKOD` | varchar | 15 | evet |  | Dağıtım referans kodu † |
-| `DAGITIMPROJE` | varchar | 15 | evet |  | Dağıtım projesi † |
-| `ALACAKKODU` | varchar | 35 | evet | FK | Alacak kodu † |
-| `ALACAKREFKOD` | varchar | 15 | evet |  | Alacak referans kodu † |
-| `ALACAKPROJE` | varchar | 15 | evet |  | Alacak projesi † |
+| `DAGITIMKODU` | varchar | 35 | evet | FK | Dağıtım kodu |
+| `DAGITIMREFKOD` | varchar | 15 | evet |  | Dağıtım referans kodu |
+| `DAGITIMPROJE` | varchar | 15 | evet |  | Dağıtım projesi |
+| `ALACAKKODU` | varchar | 35 | evet | FK | Alacak kodu |
+| `ALACAKREFKOD` | varchar | 15 | evet |  | Alacak referans kodu |
+| `ALACAKPROJE` | varchar | 15 | evet |  | Alacak projesi |
 | `FISNO` | varchar | 15 | evet |  | Fiş / belge numarası |
 | `ACIKLAMA` | varchar | 35 | evet |  | Açıklama |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
@@ -1097,8 +1097,8 @@ Rota grupları *
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `ROTAGRUPKODU` | TDBGRUPKOD | 8 | hayır | PK | Rota grup kodu † |
-| `ROTAGRUPKODUACIKLAMA` | varchar | 100 | evet |  | Rota grup kodu açıklaması † |
+| `ROTAGRUPKODU` | TDBGRUPKOD | 8 | hayır | PK | Rota grup kodu |
+| `ROTAGRUPKODUACIKLAMA` | varchar | 100 | evet |  | Rota grup kodu açıklaması |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
@@ -1132,14 +1132,14 @@ Rota tanımları *
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `ROTAKODU` | varchar | 15 | hayır | PK | Rota kodu † |
+| `ROTAKODU` | varchar | 15 | hayır | PK | Rota kodu |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
-| `ROTAACIKLAMA` | varchar | 100 | evet |  | Rota açıklaması † |
-| `ROTAGRUPKODU` | TDBGRUPKOD | 8 | evet | FK | Rota grup kodu † |
-| `ROTABOLGEKODU` | varchar | 15 | evet | FK | Rota bölge kodu † |
-| `PLASIYERKODU` | TDBPLASIYER | 8 | hayır | FK | Plasiyer kodu † |
-| `DAGITIMGRUPKODU` | varchar | 50 | evet | FK | Dağıtım grup kodu † |
+| `ROTAACIKLAMA` | varchar | 100 | evet |  | Rota açıklaması |
+| `ROTAGRUPKODU` | TDBGRUPKOD | 8 | evet | FK | Rota grup kodu |
+| `ROTABOLGEKODU` | varchar | 15 | evet | FK | Rota bölge kodu |
+| `PLASIYERKODU` | TDBPLASIYER | 8 | hayır | FK | Plasiyer kodu |
+| `DAGITIMGRUPKODU` | varchar | 50 | evet | FK | Dağıtım grup kodu |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -1182,7 +1182,7 @@ Rotaların ziyaret sıklıkları *
 |---|---|---|---|---|---|
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
 | `CARIKOD` | TDBCARIKOD | 15 | hayır | PK | Cari kodu |
-| `ROTAKODU` | varchar | 15 | hayır | PK/FK | Rota kodu † |
+| `ROTAKODU` | varchar | 15 | hayır | PK/FK | Rota kodu |
 | `HAFTA1` | char | 1 | evet |  | 1. hafta |
 | `HAFTA2` | char | 1 | evet |  | 2. hafta |
 | `HAFTA3` | char | 1 | evet |  | 3. hafta |
@@ -1194,21 +1194,21 @@ Rotaların ziyaret sıklıkları *
 | `GUN5` | char | 1 | evet |  | 5. gün (hafta içi sırası) |
 | `GUN6` | char | 1 | evet |  | 6. gün (hafta içi sırası) |
 | `GUN7` | char | 1 | evet |  | 7. gün (hafta içi sırası) |
-| `ZIYARETSIRA` | TDBINTEGER | 4 | evet |  | Ziyaret sırası † |
-| `ZIYARETSIRA1` | TDBINTEGER | 4 | hayır |  | 1. ziyaret sırası † |
-| `ZIYARETSIRA2` | TDBINTEGER | 4 | hayır |  | 2. ziyaret sırası † |
-| `ZIYARETSIRA3` | TDBINTEGER | 4 | hayır |  | 3. ziyaret sırası † |
-| `ZIYARETSIRA4` | TDBINTEGER | 4 | hayır |  | 4. ziyaret sırası † |
-| `ZIYARETSIRA5` | TDBINTEGER | 4 | hayır |  | 5. ziyaret sırası † |
-| `ZIYARETSIRA6` | TDBINTEGER | 4 | hayır |  | 6. ziyaret sırası † |
-| `ZIYARETSIRA7` | TDBINTEGER | 4 | hayır |  | 7. ziyaret sırası † |
-| `DAGITIMSIRA1` | TDBINTEGER | 4 | hayır |  | 1. dağıtım sırası † |
-| `DAGITIMSIRA2` | TDBINTEGER | 4 | hayır |  | 2. dağıtım sırası † |
-| `DAGITIMSIRA3` | TDBINTEGER | 4 | hayır |  | 3. dağıtım sırası † |
-| `DAGITIMSIRA4` | TDBINTEGER | 4 | hayır |  | 4. dağıtım sırası † |
-| `DAGITIMSIRA5` | TDBINTEGER | 4 | hayır |  | 5. dağıtım sırası † |
-| `DAGITIMSIRA6` | TDBINTEGER | 4 | hayır |  | 6. dağıtım sırası † |
-| `DAGITIMSIRA7` | TDBINTEGER | 4 | hayır |  | 7. dağıtım sırası † |
+| `ZIYARETSIRA` | TDBINTEGER | 4 | evet |  | Ziyaret sırası |
+| `ZIYARETSIRA1` | TDBINTEGER | 4 | hayır |  | 1. ziyaret sırası |
+| `ZIYARETSIRA2` | TDBINTEGER | 4 | hayır |  | 2. ziyaret sırası |
+| `ZIYARETSIRA3` | TDBINTEGER | 4 | hayır |  | 3. ziyaret sırası |
+| `ZIYARETSIRA4` | TDBINTEGER | 4 | hayır |  | 4. ziyaret sırası |
+| `ZIYARETSIRA5` | TDBINTEGER | 4 | hayır |  | 5. ziyaret sırası |
+| `ZIYARETSIRA6` | TDBINTEGER | 4 | hayır |  | 6. ziyaret sırası |
+| `ZIYARETSIRA7` | TDBINTEGER | 4 | hayır |  | 7. ziyaret sırası |
+| `DAGITIMSIRA1` | TDBINTEGER | 4 | hayır |  | 1. dağıtım sırası |
+| `DAGITIMSIRA2` | TDBINTEGER | 4 | hayır |  | 2. dağıtım sırası |
+| `DAGITIMSIRA3` | TDBINTEGER | 4 | hayır |  | 3. dağıtım sırası |
+| `DAGITIMSIRA4` | TDBINTEGER | 4 | hayır |  | 4. dağıtım sırası |
+| `DAGITIMSIRA5` | TDBINTEGER | 4 | hayır |  | 5. dağıtım sırası |
+| `DAGITIMSIRA6` | TDBINTEGER | 4 | hayır |  | 6. dağıtım sırası |
+| `DAGITIMSIRA7` | TDBINTEGER | 4 | hayır |  | 7. dağıtım sırası |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |

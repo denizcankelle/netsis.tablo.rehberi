@@ -8,7 +8,7 @@ Birçok tabloda `SUBE_KODU` vardır. Filtre koymazsanız bütün şubeler toplan
 
 ## 2. Alışta yalnızca belge numarasıyla bağlamak
 
-İki satıcı aynı fatura numarasını kullanabilir. `TBLFATUIRS` anahtarında bu yüzden cari kodu da vardır. Alış belgelerinde kalemi yalnızca numarayla bağlarsanız satırlar çoğalır. Kalemdeki cari kodunun hangi alanda dolu olduğunu (`STHAR_CARIKOD` veya `STHAR_ACIKLAMA`) kendi veritabanınızda kontrol edin.
+İki satıcı aynı fatura numarasını kullanabilir. `TBLFATUIRS` anahtarında bu yüzden cari kodu da vardır. Alış belgelerinde kalemi yalnızca numarayla bağlarsanız satırlar çoğalır. Kalemde belgenin cari kodu `STHAR_ACIKLAMA` alanındadır; `STHAR_CARIKOD` teslim carisidir.
 
 ## 3. Belge tipini yazmamak
 
@@ -25,7 +25,7 @@ FROM TBLFATUIRS f
 JOIN TBLSTHAR h ON h.FISNO = f.FATIRS_NO AND h.STHAR_FTIRSIP = f.FTIRSIP;
 
 -- Doğru: başlık toplamını başlıktan alın
-SELECT SUM(GENELTOPLAM) FROM TBLFATUIRS WHERE FTIRSIP = '1';
+SELECT SUM(GENELTOPLAM) FROM TBLFATUIRS WHERE FTIRSIP = '1'; -- iadeler için 9. maddeye bakın
 ```
 
 ## 5. Tarihi saatle birlikte düşünmemek
@@ -56,9 +56,27 @@ Fonksiyonu `WHERE` içinde kullanmak sorguyu yavaşlatır.
 
 `TBLSIPATRA.FIRMA_DOVTUT` sipariş kaleminde teslim edilen miktarı tutar. Kalan miktar: `STHAR_GCMIK - FIRMA_DOVTUT`.
 
-## 9. İadeleri ayırmamak
+## 9. İadeleri ayırmamak veya ters yorumlamak
 
-Satış iadeleri satış faturasından ayrı izlenir. Net ciro isterken iadeleri ayrıca düşün ve hangi tip/kodla kaydedildiğini [kod listelerinden](kod-listeleri.md) kontrol edin.
+İade ayrı bir belge tipi değildir; faturanın `TIPI` alanında tutulur (`4` iade, `5` zayi iade).
+
+| Belge | `FTIRSIP` | `TIPI` | Kalemde `STHAR_GCKOD` | Anlamı |
+|---|---|---|---|---|
+| İade tipli **alış** faturası | 2 | 4, 5 | `G` giriş | Satıştan iade: müşteri malı geri verdi, cirodan düşün |
+| İade tipli **satış** faturası | 1 | 4, 5 | `C` çıkış | Alıştan iade: siz satıcıya geri verdiniz, ciroya katmayın |
+
+Yalnızca `FTIRSIP = '1'` yazarsanız satıcıya iadeler satış gibi toplanır, müşteri iadeleri de düşülmez. Kalemlerde karşılığı `STHAR_HTUR` alanıdır (`L` iade, `M` zayi iade); iki yön de aynı kodu taşır, girişe veya çıkışa bakarak ayırın. Hazır örnek: [aylık satış](raporlar/04-aylik-satis.sql).
+
+Kendi verinizde denetleyin:
+
+```sql
+SELECT f.FTIRSIP, f.TIPI, h.STHAR_GCKOD, h.STHAR_HTUR, COUNT(*) AS KALEM
+FROM TBLFATUIRS f
+JOIN TBLSTHAR h ON h.FISNO = f.FATIRS_NO AND h.STHAR_FTIRSIP = f.FTIRSIP
+               AND h.SUBE_KODU = f.SUBE_KODU AND h.STHAR_ACIKLAMA = f.CARI_KODU
+WHERE f.FTIRSIP IN ('1', '2') AND f.TIPI IN (4, 5)
+GROUP BY f.FTIRSIP, f.TIPI, h.STHAR_GCKOD, h.STHAR_HTUR;
+```
 
 ## 10. Tablolara doğrudan kayıt yazmak
 

@@ -20,8 +20,8 @@
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
-| `AKTIVITEKODU` | varchar | 8 | hayır | PK | Aktivite kodu † |
-| `AKTIVITETIPI` | TDBSMALLINT | 2 | evet |  | Aktivite tipi † |
+| `AKTIVITEKODU` | varchar | 8 | hayır | PK | Aktivite kodu |
+| `AKTIVITETIPI` | TDBSMALLINT | 2 | evet |  | Aktivite tipi: 0 hazırlık, 1 işlem, 2 durma-arıza, 3 transfer |
 | `AKTIF` | char | 1 | evet |  | Aktiflik bilgisi |
 | `ACIKLAMA` | varchar | 100 | evet |  | Açıklama |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
@@ -58,7 +58,7 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
-| `ARIZAKODU` | varchar | 8 | hayır | PK | Arıza kodu † |
+| `ARIZAKODU` | varchar | 8 | hayır | PK | Arıza/durma aktivitesinin ayrıntı kodu |
 | `AKTIF` | char | 1 | evet |  | Aktiflik bilgisi |
 | `ACIKLAMA` | varchar | 200 | evet |  | Açıklama |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
@@ -98,12 +98,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
-| `EKACIKLAMA` | varchar | 1 | evet |  | Ek açıklama † |
+| `EKACIKLAMA` | varchar | 1 | evet |  | Ek açıklama sorulsun mu |
 | `MAKKUL` | varchar | 1 | evet |  | Makine sorulsun |
 | `PERBIL` | varchar | 1 | evet |  | Personel sorulsun |
 | `UAKSURETIPI` | TDBSMALLINT | 2 | evet |  | Üretim akış süre birimi |
-| `ARIZABAKIM` | char | 1 | hayır |  | Arıza bakım † |
-| `ZAMAN_KONTROL` | char | 1 | evet |  | Zaman kontrolü † |
+| `ARIZABAKIM` | char | 1 | hayır |  | Arıza bakım; varsayılan değeri H |
+| `ZAMAN_KONTROL` | char | 1 | evet |  | Makine bazında zaman çakışması denetlensin mi (E: evet) |
 | `UAKTA_KKONT_YAPILSIN` | char | 1 | evet |  | Üretim akışında kalite kontrol yapılsın |
 
 Yedek alanlar: `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `D_YEDEK5` (TDBDATETIME 8), `D_YEDEK6` (TDBDATETIME 8), `V_YEDEK7` (varchar 50), `V_YEDEK8` (varchar 50)
@@ -136,24 +136,24 @@ Yedek alanlar: `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK3` 
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | FK | Otomatik artan kayıt numarası |
 | `STOKKODU` | TDBSTOKKOD | 35 | evet |  | Stok kodu |
 | `OPKODU` | varchar | 35 | evet |  | Operasyon kodu |
-| `OPSIRANO` | varchar | 8 | evet |  | Operasyon sıra numarası † |
-| `ISTASYONKODU` | varchar | 5 | evet |  | İstasyon kodu † |
+| `OPSIRANO` | varchar | 8 | evet |  | Operasyon sıra numarası |
+| `ISTASYONKODU` | varchar | 5 | evet |  | İstasyon kodu |
 | `SIMULTANEOPR` | TDBFLOAT | 13 | evet |  | Simültane operasyon |
 | `MRPMAKINENO` | TDBINTEGER | 4 | evet |  | Makine numarası |
 | `MRPISCINO` | TDBINTEGER | 4 | evet |  | Operatör numarası |
-| `BASLANGICTARIH` | TDBDATETIME | 8 | hayır |  | Başlangıç tarihi † |
-| `BASLANGICVARDIYA` | TDBBYTE | 1 | evet |  | Başlangıç vardiya † |
-| `SURE` | TDBFLOAT | 13 | hayır |  | Süre † |
+| `BASLANGICTARIH` | TDBDATETIME | 8 | hayır |  | Başlangıç tarihi |
+| `BASLANGICVARDIYA` | TDBBYTE | 1 | evet |  | Başlangıç vardiya |
+| `SURE` | TDBFLOAT | 13 | hayır |  | Süre |
 | `SURETIPI` | TDBBYTE | 1 | evet |  | Süre tipi |
-| `BITISTARIHSAAT` | TDBDATETIME | 8 | evet |  | Bitiş tarih saati † |
-| `AKTIVITEKODU` | varchar | 8 | evet | FK | Aktivite kodu † |
-| `ARIZAKODU` | varchar | 8 | evet | FK | Arıza kodu † |
+| `BITISTARIHSAAT` | TDBDATETIME | 8 | evet |  | Bitiş tarih saati |
+| `AKTIVITEKODU` | varchar | 8 | evet | FK | Aktivite kodu |
+| `ARIZAKODU` | varchar | 8 | evet | FK | Arıza kodu |
 | `ISLENDI` | char | 1 | evet |  | İşlendi mi |
-| `URETILENMIKTAR` | TDBFLOAT | 13 | evet |  | Üretilen miktar † |
-| `FIREMIKTAR` | TDBFLOAT | 13 | evet |  | Fire miktarı † |
+| `URETILENMIKTAR` | TDBFLOAT | 13 | evet |  | Üretilen miktar |
+| `FIREMIKTAR` | TDBFLOAT | 13 | evet |  | Fire miktarı |
 | `PROJEKODU` | TDBPROJEKOD | 15 | evet |  | Proje kodu |
 | `REVNO` | varchar | 25 | evet |  | Revizyon numarası |
-| `SERILOTNO` | varchar | 50 | evet |  | Seri lot numarası † |
+| `SERILOTNO` | varchar | 50 | evet |  | Seri lot numarası |
 | `USKDEPOKODU` | TDBSMALLINT | 2 | evet |  | Üretim sonu deposu |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
@@ -164,7 +164,7 @@ Yedek alanlar: `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK3` 
 | `ACIK2` | varchar | 30 | evet |  | Açıklama 2 |
 | `ACIK3` | varchar | 45 | evet |  | Açıklama 3 |
 | `ACIK4` | varchar | 45 | evet |  | Açıklama 4 |
-| `STOKURS_INCKEYNO` | varchar | 8 | evet |  | Üretim sonu kayıt numarası † |
+| `STOKURS_INCKEYNO` | varchar | 8 | evet |  | Yedek alan (ileride kullanılmak üzere) |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `D_YEDEK7` (TDBDATETIME 8), `D_YEDEK8` (TDBDATETIME 8), `V_YEDEK10` (varchar 50), `V_YEDEK11` (varchar 50)
 

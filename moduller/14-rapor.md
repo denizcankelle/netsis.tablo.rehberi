@@ -185,7 +185,7 @@ Satıcı 12 aylık analizinin genel toplamları
 |---|---|---|---|---|---|
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | İşletme kodu |
 | `DUMY` | char | 1 | hayır | PK | Toplam tablosuyla bağlantı alanı (1) |
-| `GENELTOPMIK` | TDBFLOAT | 13 | evet |  | Genel toplam miktar † |
+| `GENELTOPMIK` | TDBFLOAT | 13 | evet |  | Genel toplam miktar |
 | `GENELTOPNET` | TDBFLOAT | 13 | evet |  | Genel toplam tutar |
 
 **İndeksler**
@@ -546,8 +546,8 @@ Serili üretim analizi verileri
 |---|---|---|---|---|---|
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
-| `MAMUL_INCKEY` | TDBINTEGER | 4 | evet |  | Mamul kayıt numarası † |
-| `HAM_INCKEY` | TDBINTEGER | 4 | evet |  | Hammadde kayıt numarası † |
+| `MAMUL_INCKEY` | TDBINTEGER | 4 | evet |  | Mamulün TBLSERITRA kaydındaki sıra numarası |
+| `HAM_INCKEY` | TDBINTEGER | 4 | evet |  | Hammaddenin TBLSERITRA kaydındaki sıra numarası |
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
 
 **Otomatik artan:** `INCKEYNO`
@@ -582,19 +582,19 @@ Sevkiyat planlama analizi (detay)
 | `STOK_KODU` | TDBSTOKKOD | 35 | evet | PK | Stok kodu |
 | `SIPNO` | TDBBELGENO | 15 | evet |  | Sipariş numarası |
 | `CARI_KODU` | TDBCARIKOD | 15 | evet |  | Cari kodu |
-| `SIPTAR` | TDBDATETIME | 8 | evet |  | Sipariş tarihi † |
+| `SIPTAR` | TDBDATETIME | 8 | evet |  | Sipariş tarihi |
 | `TESTAR` | TDBDATETIME | 8 | evet |  | Teslim tarihi |
-| `MUSTERI_SIP_BAK` | TDBFLOAT | 13 | evet |  | Müşteri sipariş bakiyesi † |
+| `MUSTERI_SIP_BAK` | TDBFLOAT | 13 | evet |  | Müşteri sipariş bakiyesi |
 | `TESLIM_ET` | TDBFLOAT | 13 | evet |  | Teslim edilen miktar |
 | `SONRA_BAK` | TDBFLOAT | 13 | evet |  | Teslimden sonraki bakiye |
 | `SONRA_TESLIM_ET` | TDBFLOAT | 13 | evet |  | Sonra teslim edilecek miktar |
-| `KALAN_MUSSIP_BAK` | TDBFLOAT | 13 | evet |  | Kalan müşteri sipariş bakiyesi † |
-| `KALAN_STOK_BAK` | TDBFLOAT | 13 | evet |  | Kalan stok bakiyesi † |
+| `KALAN_MUSSIP_BAK` | TDBFLOAT | 13 | evet |  | Kalan müşteri sipariş bakiyesi |
+| `KALAN_STOK_BAK` | TDBFLOAT | 13 | evet |  | Kalan stok bakiyesi |
 | `URET_SATIN_AL` | TDBFLOAT | 13 | evet |  | Üretilmesi/satın alınması gereken miktar |
 | `INCKEYNO` | TDBINTEGER | 4 | evet |  | Otomatik artan kayıt numarası |
-| `MUS_SIP_MIK` | TDBFLOAT | 13 | evet |  | Müşteri sipariş miktarı † |
+| `MUS_SIP_MIK` | TDBFLOAT | 13 | evet |  | Müşteri sipariş miktarı |
 | `MUS_TES_MIK` | TDBFLOAT | 13 | evet |  | Müşteriye teslim edilen miktar |
-| `SEVK_MIK` | TDBFLOAT | 13 | evet |  | Sevk miktarı † |
+| `SEVK_MIK` | TDBFLOAT | 13 | evet |  | Sevk miktarı |
 | `YUKLE_MIK` | TDBFLOAT | 13 | evet |  | Yükleme miktarı |
 | `YAPKOD` | varchar | 15 | evet |  | Esnek yapılandırma kodu |
 
@@ -629,21 +629,21 @@ Sevkiyat planlama analizi (icmal)
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `STOK_KODU` | TDBSTOKKOD | 35 | evet | PK | Stok kodu |
-| `MUSTERI_SIP_BAK` | TDBFLOAT | 13 | evet |  | Müşteri sipariş bakiyesi † |
-| `STOK_BAK` | TDBFLOAT | 13 | evet |  | Stok bakiyesi † |
-| `SATICI_SIP_BAK` | TDBFLOAT | 13 | evet |  | Satıcı sipariş bakiyesi † |
-| `ISEMRI_BAK` | TDBFLOAT | 13 | evet |  | İş emri bakiyesi † |
+| `MUSTERI_SIP_BAK` | TDBFLOAT | 13 | evet |  | Müşteri sipariş bakiyesi |
+| `STOK_BAK` | TDBFLOAT | 13 | evet |  | Stok bakiyesi |
+| `SATICI_SIP_BAK` | TDBFLOAT | 13 | evet |  | Satıcı sipariş bakiyesi |
+| `ISEMRI_BAK` | TDBFLOAT | 13 | evet |  | İş emri bakiyesi |
 | `SONRA_GIRIS` | TDBFLOAT | 13 | evet |  | Sonraki satıcı siparişi girişi |
 | `TESLIM_ET` | TDBFLOAT | 13 | evet |  | Teslim edilen miktar |
 | `SONRA_BAK` | TDBFLOAT | 13 | evet |  | Teslimden sonraki bakiye |
 | `SONRA_TESLIM_ET` | TDBFLOAT | 13 | evet |  | Sonra teslim edilecek miktar |
-| `KALAN_MUSSIP_BAK` | TDBFLOAT | 13 | evet |  | Kalan müşteri sipariş bakiyesi † |
-| `KALAN_STOK_BAK` | TDBFLOAT | 13 | evet |  | Kalan stok bakiyesi † |
+| `KALAN_MUSSIP_BAK` | TDBFLOAT | 13 | evet |  | Kalan müşteri sipariş bakiyesi |
+| `KALAN_STOK_BAK` | TDBFLOAT | 13 | evet |  | Kalan stok bakiyesi |
 | `URET_SATIN_AL` | TDBFLOAT | 13 | evet |  | Üretilmesi/satın alınması gereken miktar |
 | `SIPARIS_AL` | TDBFLOAT | 13 | evet |  | Alınması gereken sipariş miktarı |
-| `MUS_SIP_MIK` | TDBFLOAT | 13 | evet |  | Müşteri sipariş miktarı † |
+| `MUS_SIP_MIK` | TDBFLOAT | 13 | evet |  | Müşteri sipariş miktarı |
 | `MUS_TES_MIK` | TDBFLOAT | 13 | evet |  | Müşteriye teslim edilen miktar |
-| `SEVK_MIK` | TDBFLOAT | 13 | evet |  | Sevk miktarı † |
+| `SEVK_MIK` | TDBFLOAT | 13 | evet |  | Sevk miktarı |
 | `YUKLE_MIK` | TDBFLOAT | 13 | evet |  | Yükleme miktarı |
 | `SEVKSON_MUSTERI_SIP_BAK` | TDBFLOAT | 13 | evet |  | Sevk sonrası müşteri sipariş bakiyesi |
 | `SEVKSON_STOK_BAK` | TDBFLOAT | 13 | evet |  | Sevk sonrası stok bakiyesi |
@@ -681,8 +681,8 @@ Müşteri ve mal bazında sipariş analizi
 | `CARI_KOD` | TDBCARIKOD | 15 | evet |  | Cari kodu |
 | `BAGSIPMIK` | TDBFLOAT | 13 | evet |  | Bağlı sipariş miktarı |
 | `STAYSIPMIK` | TDBFLOAT | 13 | evet |  | Stoktan ayrılan sipariş miktarı |
-| `TOPSIPMIK` | TDBFLOAT | 13 | evet |  | Toplam sipariş miktarı † |
-| `TOPSIPTUT` | TDBFLOAT | 13 | evet |  | Toplam sipariş tutarı † |
+| `TOPSIPMIK` | TDBFLOAT | 13 | evet |  | Toplam sipariş miktarı |
+| `TOPSIPTUT` | TDBFLOAT | 13 | evet |  | Toplam sipariş tutarı |
 | `BAGTESMIK` | TDBFLOAT | 13 | evet |  | Teslim edilen sipariş miktarı |
 | `STAYTESMIK` | TDBFLOAT | 13 | evet |  | Stoktan ayrılıp teslim edilen miktar |
 | `TOPTESMIK` | TDBFLOAT | 13 | evet |  | Toplam teslim miktarı |
@@ -722,10 +722,10 @@ Açık reçete analizinin sonuçları
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
-| `ANAMAMUL_KODU` | TDBSTOKKOD | 35 | hayır |  | Ana mamul kodu † |
-| `SEVIYE` | TDBSMALLINT | 2 | evet |  | Seviye † |
+| `ANAMAMUL_KODU` | TDBSTOKKOD | 35 | hayır |  | Ana mamul kodu |
+| `SEVIYE` | TDBSMALLINT | 2 | evet |  | Seviye |
 | `SIRA` | TDBSMALLINT | 2 | hayır |  | Sıra numarası |
-| `RECETEMIKTAR` | TDBFLOAT | 13 | evet |  | Reçete miktarı † |
+| `RECETEMIKTAR` | TDBFLOAT | 13 | evet |  | Reçete miktarı |
 | `MAMUL_KODU` | TDBSTOKKOD | 35 | hayır |  | Mamul stok kodu |
 | `HAM_KODU` | TDBSTOKKOD | 35 | hayır |  | Hammadde stok kodu |
 | `KAYIT_TARIHI` | TDBDATETIME | 8 | evet |  | Kayıt tarihi |
@@ -733,7 +733,7 @@ Açık reçete analizinin sonuçları
 | `SETNO` | varchar | 25 | evet |  | Revizyon numarası |
 | `OPNO` | varchar | 8 | hayır |  | Operasyon numarası |
 | `ANAMAMULYAPKOD` | varchar | 15 | evet |  | Ana mamul yapılandırma kodu † |
-| `MAMULYAPKOD` | varchar | 15 | evet |  | Mamul yapılandırma kodu † |
+| `MAMULYAPKOD` | varchar | 15 | evet |  | Mamul yapılandırma kodu |
 | `HAMYAPKOD` | varchar | 15 | evet |  | Hammaddenin yapılandırma kodu |
 
 **İndeksler**
@@ -824,7 +824,7 @@ Yedek alanlar: `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (T
 |---|---|---|---|---|---|
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | İşletme kodu |
 | `DUMY` | char | 1 | hayır | FK | Toplam tablosuyla bağlantı alanı (1) |
-| `GENELTOPMIK` | TDBFLOAT | 13 | evet |  | Genel toplam miktar † |
+| `GENELTOPMIK` | TDBFLOAT | 13 | evet |  | Genel toplam miktar |
 | `GENELTOPNET` | TDBFLOAT | 13 | evet |  | Genel toplam tutar |
 
 **İndeksler**
@@ -988,8 +988,8 @@ Detaylı maliyet analizi
 | `CURNAKDIG5ORT` | TDBFLOAT | 13 | evet |  | Dövizli nakil 5. diğer gider ortalaması |
 | `DEVDUZORT` | TDBFLOAT | 13 | evet |  | Devir düzeltme ortalaması |
 | `CURDEVDUZORT` | TDBFLOAT | 13 | evet |  | Dövizli devir düzeltme ortalaması |
-| `DEVIRBAK` | TDBFLOAT | 13 | evet |  | Devir bakiyesi † |
-| `URETMIK` | TDBFLOAT | 13 | evet |  | Üretim miktarı † |
+| `DEVIRBAK` | TDBFLOAT | 13 | evet |  | Stok bakiyesi (bilgi amaçlı) |
+| `URETMIK` | TDBFLOAT | 13 | evet |  | Üretim miktarı |
 | `OAYNAKISCORT` | TDBFLOAT | 13 | evet |  | Ayın nakil işçilik ortalaması |
 | `OAYNAKHAMORT` | TDBFLOAT | 13 | evet |  | Ayın nakil hammadde ortalaması |
 | `OAYNAKENERJIORT` | TDBFLOAT | 13 | evet |  | Ayın nakil enerji ortalaması |
@@ -1170,9 +1170,9 @@ Yedek alanlar: `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (T
 |---|---|---|---|---|---|
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | İşletme kodu |
 | `DUMY` | char | 1 | hayır | PK | Toplam tablosuyla bağlantı alanı (1) |
-| `TOPGIRMIK` | TDBFLOAT | 13 | evet |  | Toplam giriş miktarı † |
+| `TOPGIRMIK` | TDBFLOAT | 13 | evet |  | Toplam giriş miktarı |
 | `TOPGIRNET` | TDBFLOAT | 13 | evet |  | Toplam net giriş tutarı |
-| `TOPCIKMIK` | TDBFLOAT | 13 | evet |  | Toplam çıkış miktarı † |
+| `TOPCIKMIK` | TDBFLOAT | 13 | evet |  | Toplam çıkış miktarı |
 | `TOPCIKNET` | TDBFLOAT | 13 | evet |  | Toplam net çıkış tutarı |
 
 Yedek alanlar: `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `S_YEDEK1` (varchar 15), `S_YEDEK2` (varchar 25)
@@ -1280,13 +1280,13 @@ Hammadde imalat defteri verileri
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `FLAG` | char | 1 | evet |  | Tür (1 alış, 2 satış, 3 sarf, 4 üretim) |
 | `STOK_KODU` | TDBSTOKKOD | 35 | evet |  | Stok kodu |
-| `FATURA_NO` | TDBBELGENO | 15 | evet |  | Fatura numarası † |
-| `FATURA_TARIHI` | TDBDATETIME | 8 | evet |  | Fatura tarihi † |
+| `FATURA_NO` | TDBBELGENO | 15 | evet |  | Fatura numarası |
+| `FATURA_TARIHI` | TDBDATETIME | 8 | evet |  | Fatura tarihi |
 | `CARI_KODU` | TDBCARIKOD | 15 | evet |  | Cari kodu |
 | `MIKTAR` | TDBFLOAT | 13 | evet |  | Miktar |
-| `CIKIS_MAMUL_KODU` | TDBSTOKKOD | 35 | evet |  | Çıkış mamul kodu † |
-| `URETIM_TARIHI` | TDBDATETIME | 8 | evet |  | Üretim tarihi † |
-| `CIKIS_MAMUL_ISMI` | varchar | 50 | evet |  | Çıkış mamul adı † |
+| `CIKIS_MAMUL_KODU` | TDBSTOKKOD | 35 | evet |  | Sarf hareketinde çıkış mamul kodu |
+| `URETIM_TARIHI` | TDBDATETIME | 8 | evet |  | Üretim tarihi; üretim dışı hareketlerde 01.01.1900 |
+| `CIKIS_MAMUL_ISMI` | varchar | 50 | evet |  | Sarf hareketinde çıkış mamul adı |
 | `ACIKLAMA` | varchar | 40 | evet |  | Açıklama |
 
 Yedek alanlar: `YEDEK1` (varchar 25), `YEDEK2` (varchar 25), `YEDEK3` (TDBFLOAT 13), `YEDEK4` (TDBFLOAT 13), `YEDEK5` (TDBFLOAT 13), `YEDEK6` (TDBFLOAT 13), `YEDEK7` (TDBFLOAT 13), `YEDEK8` (TDBFLOAT 13), `YEDEK9` (char 1), `YEDEK10` (char 1), `YEDEK11` (TDBSMALLINT 2), `YEDEK12` (TDBSMALLINT 2)

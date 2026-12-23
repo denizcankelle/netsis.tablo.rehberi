@@ -30,7 +30,7 @@ Entegrasyonda bekleyen muhasebe kayıtları
 | `TUTAR` | TDBFLOAT | 13 | evet |  | Tutar |
 | `KULL_ID` | TDBSMALLINT | 2 | evet |  | Kaydı yapan kullanıcı |
 | `EVRAKTARIHI` | TDBDATETIME | 8 | evet |  | Evrak tarihi |
-| `MUHREFKOD` | TDBREFKOD | 15 | evet |  | Muhasebe referans kodu † |
+| `MUHREFKOD` | TDBREFKOD | 15 | evet |  | Muhasebe referans kodu |
 | `REFKOD` | varchar | 8 | evet |  | Belgede referans kodu sorulsun |
 | `ENTEGREFKEY` | TDBENTKEY | 50 | evet |  | Entegrasyon referans anahtarı |
 | `KAYITTIPI` | TDBBYTE | 1 | evet |  | Kayıt tipi |
@@ -184,9 +184,9 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 |---|---|---|---|---|---|
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | PK | İşletme kodu |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK | Şube kodu |
-| `KAYNAKHESKOD` | TDBMUHKOD | 35 | hayır | PK | Kaynak hesap kodu † |
+| `KAYNAKHESKOD` | TDBMUHKOD | 35 | hayır | PK | Kaynak hesap kodu |
 | `ISLEMTIPI` | varchar | 8 | hayır | PK | İşlem tipi |
-| `HEDEFHESKOD` | TDBMUHKOD | 35 | evet |  | Hedef hesap kodu † |
+| `HEDEFHESKOD` | TDBMUHKOD | 35 | evet |  | Hedef hesap kodu |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |

@@ -33,7 +33,7 @@ Kurumsal karne modelleri
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
-| `MODELKOD` | varchar | 15 | hayır | FK | Model kodu † |
+| `MODELKOD` | varchar | 15 | hayır | FK | Model kodu |
 | `ACIKLAMA` | varchar | 255 | evet |  | Açıklama |
 | `ISPORTLET` | TDBSMALLINT | 2 | evet |  | Portlete eklensin |
 | `ISGRAFIK` | TDBSMALLINT | 2 | evet |  | Rapor türü (1 grafik, 0 tablo) |
@@ -74,8 +74,8 @@ Kurumsal karne vizyonları
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
-| `MODELINCKEYNO` | TDBINTEGER | 4 | hayır | FK | Model kayıt numarası † |
-| `VIZYONKOD` | varchar | 15 | hayır | FK | Vizyon kodu † |
+| `MODELINCKEYNO` | TDBINTEGER | 4 | hayır | FK | Model kayıt numarası |
+| `VIZYONKOD` | varchar | 15 | hayır | FK | Vizyon kodu |
 | `ACIKLAMA` | varchar | 255 | evet |  | Açıklama |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
@@ -113,8 +113,8 @@ Kurumsal karne misyonları
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
-| `VIZYONINCKEYNO` | TDBINTEGER | 4 | hayır | FK | Vizyon kayıt numarası † |
-| `MISYONKOD` | varchar | 15 | hayır | FK | Misyon kodu † |
+| `VIZYONINCKEYNO` | TDBINTEGER | 4 | hayır | FK | Vizyon kayıt numarası |
+| `MISYONKOD` | varchar | 15 | hayır | FK | Misyon kodu |
 | `ACIKLAMA` | varchar | 255 | evet |  | Açıklama |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
@@ -152,8 +152,8 @@ Kurumsal karne stratejileri
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
-| `MODELINCKEYNO` | TDBINTEGER | 4 | hayır | FK | Model kayıt numarası † |
-| `STRATEJIKOD` | varchar | 15 | hayır | FK | Strateji kodu † |
+| `MODELINCKEYNO` | TDBINTEGER | 4 | hayır | FK | Model kayıt numarası |
+| `STRATEJIKOD` | varchar | 15 | hayır | FK | Strateji kodu |
 | `ACIKLAMA` | varchar | 255 | evet |  | Açıklama |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
@@ -191,9 +191,9 @@ Kurumsal karne perspektifleri
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
-| `MODELINCKEYNO` | TDBINTEGER | 4 | hayır | FK | Model kayıt numarası † |
-| `PERSPEKTIFKOD` | varchar | 15 | hayır | FK | Perspektif kodu † |
-| `ARALIK` | TDBBYTE | 1 | evet |  | Aralık † |
+| `MODELINCKEYNO` | TDBINTEGER | 4 | hayır | FK | Model kayıt numarası |
+| `PERSPEKTIFKOD` | varchar | 15 | hayır | FK | Perspektif kodu |
+| `ARALIK` | TDBBYTE | 1 | evet |  | Aralık |
 | `ACIKLAMA` | varchar | 255 | evet |  | Açıklama |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
@@ -231,12 +231,12 @@ Perspektif detayları
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
-| `PERSPEKTIFINCKEYNO` | TDBINTEGER | 4 | hayır | FK | Perspektif kayıt numarası † |
+| `PERSPEKTIFINCKEYNO` | TDBINTEGER | 4 | hayır | FK | Perspektif kayıt numarası |
 | `HEDEFID` | varchar | 12 | evet | FK | Hedef numarası † |
 | `ACIKLAMA` | varchar | 255 | evet |  | Açıklama |
 | `WINPATH` | varchar | 200 | evet |  | Resim dizini |
 | `WEBPATH` | varchar | 200 | evet |  | Resim web adresi |
-| `HEDEFRENK` | TDBMEMO | 16 | evet |  | Hedef rengi † |
+| `HEDEFRENK` | TDBMEMO | 16 | evet |  | Hedef rengi |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -273,10 +273,10 @@ Kurumsal karne amaçları
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
-| `AMACKOD` | varchar | 15 | hayır | FK | Amaç kodu † |
+| `AMACKOD` | varchar | 15 | hayır | FK | Amaç kodu |
 | `ACIKLAMA` | varchar | 255 | evet |  | Açıklama |
-| `MISYONINCKEYNO` | TDBINTEGER | 4 | hayır | FK | Misyon kayıt numarası † |
-| `STRATEJIINCKEYNO` | TDBINTEGER | 4 | hayır | FK | Strateji kayıt numarası † |
+| `MISYONINCKEYNO` | TDBINTEGER | 4 | hayır | FK | Amacın bağlı olduğu misyon kaydı |
+| `STRATEJIINCKEYNO` | TDBINTEGER | 4 | hayır | FK | Amacın bağlı olduğu strateji kaydı |
 | `PERSPEKTIFMASINCKEYNO` | TDBINTEGER | 4 | hayır | FK | Perspektif kayıt numarası |
 | `GRUPKODU` | varchar | 15 | evet |  | Grup kodu |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
@@ -318,15 +318,15 @@ Kurumsal karne ölçümleri
 |---|---|---|---|---|---|
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
 | `OLCUMKOD` | varchar | 15 | hayır | FK | Ölçüm kodu |
-| `AMACINCKEYNO` | TDBINTEGER | 4 | evet | FK | Amaç kayıt numarası † |
+| `AMACINCKEYNO` | TDBINTEGER | 4 | evet | FK | Amaç kayıt numarası |
 | `ACIKLAMA` | varchar | 255 | evet |  | Açıklama |
-| `ONCEKIDEGERTARIH` | TDBDATETIME | 8 | evet |  | Önceki değer tarihi † |
-| `ONCEKIDEGER` | TDBFLOAT | 13 | evet |  | Önceki değer † |
-| `SONCALISMATARIHI` | TDBDATETIME | 8 | evet |  | Son çalışma tarihi † |
-| `SIMDIKIDEGER` | TDBFLOAT | 13 | evet |  | Şimdiki değer † |
-| `BIRIM` | varchar | 2 | evet |  | Birim † |
-| `PERIYODTIPI` | TDBBYTE | 1 | evet |  | Dönem tipi † |
-| `BAZTARIHI` | TDBDATETIME | 8 | evet |  | Baz tarihi † |
+| `ONCEKIDEGERTARIH` | TDBDATETIME | 8 | evet |  | Bir önceki ölçümün tarihi |
+| `ONCEKIDEGER` | TDBFLOAT | 13 | evet |  | Önceki değer |
+| `SONCALISMATARIHI` | TDBDATETIME | 8 | evet |  | Son çalışma tarihi |
+| `SIMDIKIDEGER` | TDBFLOAT | 13 | evet |  | Şimdiki değer |
+| `BIRIM` | varchar | 2 | evet |  | Birim |
+| `PERIYODTIPI` | TDBBYTE | 1 | evet |  | Dönem tipi |
+| `BAZTARIHI` | TDBDATETIME | 8 | evet |  | Baz tarihi |
 | `SIMDIKIDEGERSCRIPT` | TDBMEMO | 16 | evet |  | Şimdiki değer betiği † |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
@@ -365,9 +365,9 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 |---|---|---|---|---|---|
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
 | `PERSPEKTIFTRAINCKEYNO` | TDBINTEGER | 4 | hayır | FK | Perspektif detayı kayıt numarası |
-| `ALT` | TDBFLOAT | 13 | evet |  | Alt † |
-| `UST` | TDBFLOAT | 13 | evet |  | Üst † |
-| `OLCUMINCKEYNO` | TDBINTEGER | 4 | hayır | FK | Ölçüm kayıt numarası † |
+| `ALT` | TDBFLOAT | 13 | evet |  | Alt |
+| `UST` | TDBFLOAT | 13 | evet |  | Üst |
+| `OLCUMINCKEYNO` | TDBINTEGER | 4 | hayır | FK | Ölçüm kayıt numarası |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |

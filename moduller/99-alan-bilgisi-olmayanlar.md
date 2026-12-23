@@ -2,7 +2,7 @@
 
 [← Ana sayfa](../README.md)
 
-Bu tabloların adı biliniyor, alan listesi henüz eklenmedi. Katkı bekliyoruz.
+Bu tabloların adı biliniyor ama alan listesi hiçbir açık kaynakta bulunamadı; tahminle doldurulmadı. Netsis veritabanına erişiminiz varsa [şema listeleme sorgusunu](../dogrulama/semayi-listele.sql) çalıştırıp ilgili tabloların satırlarını [formla](https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml) gönderebilirsiniz. Sorgu yalnızca alan adlarını ve tiplerini okur, kayıt içeriğini okumaz.
 
 ## Diğer
 

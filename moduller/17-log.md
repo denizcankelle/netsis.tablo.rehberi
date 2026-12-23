@@ -27,7 +27,7 @@ Netsis işlem logları
 | `TABLENAME` | varchar | 30 | evet |  | Tablo adı |
 | `LOGINNAME` | varchar | 30 | evet |  | Oturum adı |
 | `NETSISUSERID` | TDBSMALLINT | 2 | evet |  | Netsis kullanıcı numarası |
-| `ISLEMTURU` | char | 1 | evet |  | İşlem türü † |
+| `ISLEMTURU` | char | 1 | evet |  | İşlem türü |
 | `MENUBASLIK` | varchar | 80 | evet |  | Menü başlığı |
 | `LOGBUFFERNEW` | text | 16 | evet |  | Yeni kayıt içeriği |
 | `LOGBUFFEROLD` | text | 16 | evet |  | Eski kayıt içeriği † |
@@ -64,7 +64,7 @@ Log modülü parametreleri
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | Şube kodu |
-| `LOGTUTULSUN` | char | 1 | evet |  | Log tutulsun † |
+| `LOGTUTULSUN` | char | 1 | evet |  | Log tutulsun mu (1: evet) |
 | `RAPLOGAYAZILSIN` | char | 1 | evet |  | Raporlar loglansın |
 | `DUZELTESKITUT` | char | 1 | evet |  | Düzeltmede eski kayıt saklansın |
 | `OTOMATIKLOGSILINSIN` | char | 1 | evet |  | Eski loglar otomatik silinsin † |

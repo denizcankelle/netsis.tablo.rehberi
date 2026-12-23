@@ -22,7 +22,7 @@ POS parametreleri
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `POS_TIPI` | TDBBYTE | 1 | hayır | PK | POS tipi † |
+| `POS_TIPI` | TDBBYTE | 1 | hayır | PK | Kullanılan POS tipi |
 | `ST_FILE_NAME` | varchar | 12 | evet |  | POS'a gidecek stok dosyası |
 | `POS_PATH_GID` | varchar | 60 | evet |  | Giden dosya dizini |
 | `POS_PATH_GEL` | varchar | 60 | evet |  | Gelen dosya dizini |
@@ -31,7 +31,7 @@ POS parametreleri
 | `SAT_FIY_TUR` | char | 1 | evet |  | Gönderilecek satış fiyatı |
 | `DOV_FIY_GON` | char | 1 | evet |  | Döviz fiyatı gönderilsin |
 | `STKOD_BARKOD` | char | 1 | evet |  | Stok kodu/barkod seçimi |
-| `DEPARTMAN` | char | 1 | evet |  | Departman † |
+| `DEPARTMAN` | char | 1 | evet |  | Departman |
 | `KDV1` | TDBKDVORAN | 5 | evet |  | 1. KDV tutarı / oranı |
 | `KDV2` | TDBKDVORAN | 5 | evet |  | 2. KDV tutarı / oranı |
 | `KDV3` | TDBKDVORAN | 5 | evet |  | 3. KDV tutarı / oranı |
@@ -44,7 +44,7 @@ POS parametreleri
 | `KDV10` | TDBKDVORAN | 5 | evet |  | 10. KDV tutarı / oranı |
 | `ENTEGRASYON` | char | 1 | evet |  | Entegrasyon yapılsın |
 | `KUMULASYON` | char | 1 | evet |  | Toplulaştırma yapılsın |
-| `CARI_AKTARIM` | char | 1 | evet |  | Cari aktarım † |
+| `CARI_AKTARIM` | char | 1 | evet |  | POS’a cari aktarılsın mı |
 | `CR_PATH_GIDEN` | varchar | 25 | evet |  | Giden cari dosya dizini |
 | `CR_PATH_GELEN` | varchar | 25 | evet |  | Gelen cari dosya dizini |
 | `ODEME_TIP1` | varchar | 2 | evet |  | 1. ödeme tipi |
@@ -107,7 +107,7 @@ POS parametreleri
 | `ODEME_TIP20` | varchar | 2 | evet |  | 20. ödeme tipi |
 | `ODEME_CRKS20` | char | 1 | evet |  | 20. ödeme tipinin cari/kasa türü |
 | `ODEME_KOD20` | TDBMUHKOD | 35 | evet |  | 20. ödeme tipinin hesap kodu |
-| `KASA_KOD` | varchar | 8 | evet |  | Kasa kodu † |
+| `KASA_KOD` | varchar | 8 | evet |  | POS’a cari aktarımında kullanılan kasa |
 | `YUVARLAMA` | char | 1 | evet |  | Yuvarlama tutarı |
 | `STATU` | char | 1 | evet |  | Durum |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | Şube kodu |
@@ -126,8 +126,8 @@ POS parametreleri
 | `ONLVTKULISIM` | varchar | 30 | evet |  | Kullanılmıyor |
 | `ONLVTSIFRE` | varchar | 30 | evet |  | Kullanılmıyor |
 | `VERESIYE` | varchar | 8 | evet |  | Veresiye ayarı |
-| `ONLINEAKTARIM` | char | 1 | evet |  | Online aktarım † |
-| `PUANUYGULAMASI` | char | 1 | evet |  | Puan uygulaması † |
+| `ONLINEAKTARIM` | char | 1 | evet |  | Online aktarım |
+| `PUANUYGULAMASI` | char | 1 | evet |  | Puan uygulaması |
 | `ZRAPORU` | char | 1 | evet |  | Z raporu entegre edilsin |
 
 Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4` (char 1), `YEDEK5` (char 1), `YEDEK6` (char 1), `YEDEK7` (char 1), `YEDEK8` (char 1), `YEDEK9` (char 1), `YEDEK10` (char 1)
@@ -182,14 +182,14 @@ Terazi parametreleri
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `TERAZITIPI` | TDBBYTE | 1 | hayır | PK | Terazi tipi † |
+| `TERAZITIPI` | TDBBYTE | 1 | hayır | PK | Terazi tipi |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | Şube kodu |
 | `STFILENAME` | varchar | 30 | evet |  | Stok dosyası adı |
 | `TERAZIPATHGID` | varchar | 60 | evet |  | Teraziye giden dosya dizini |
 | `TERAZIPATHGEL` | varchar | 60 | evet |  | Kullanılmıyor |
 | `UPTDBDATETIMEKODU` | char | 1 | evet |  | Kullanılmıyor |
 | `SATFIYTUR` | char | 1 | evet |  | Gönderilecek satış fiyatı |
-| `DEPARTMAN` | char | 1 | evet |  | Departman † |
+| `DEPARTMAN` | char | 1 | evet |  | Reyon numarasının stok kartında tutulduğu alan |
 | `STKODBARKOD` | char | 1 | evet |  | Stok kodu/barkod seçimi |
 
 Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4` (char 1), `YEDEK5` (char 1), `YEDEK6` (varchar 100), `YEDEK7` (varchar 100), `YEDEK8` (varchar 100), `YEDEK9` (varchar 100), `YEDEK10` (varchar 100), `YEDEK11` (TDBBYTE 1), `YEDEK12` (TDBBYTE 1), `YEDEK13` (TDBBYTE 1), `YEDEK14` (TDBBYTE 1), `YEDEK15` (TDBBYTE 1), `YEDEK16` (TDBFLOAT 13), `YEDEK17` (TDBFLOAT 13), `YEDEK18` (TDBFLOAT 13), `YEDEK19` (TDBFLOAT 13), `YEDEK20` (TDBFLOAT 13)
@@ -219,9 +219,9 @@ POS ödeme tipleri
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `POS_TIPI` | TDBBYTE | 1 | hayır | PK/FK | POS tipi † |
+| `POS_TIPI` | TDBBYTE | 1 | hayır | PK/FK | Kullanılan POS tipi |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | Şube kodu |
-| `ODEME_TIP` | varchar | 2 | hayır | PK | Ödeme tipi † |
+| `ODEME_TIP` | varchar | 2 | hayır | PK | Ödeme tipi (peşin, kredi kartı, taksit gibi) |
 | `ODEME_CRKS` | char | 1 | evet |  | Ödeme tipinin cari/kasa türü |
 | `ODEME_KOD` | TDBMUHKOD | 35 | evet |  | Ödeme tipinin hesap kodu |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
@@ -258,12 +258,12 @@ POS cihazından aktarılan kayıtlar
 |---|---|---|---|---|---|
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | Şube kodu |
 | `DEPO_KODU` | TDBSMALLINT | 2 | hayır | PK | Depo kodu |
-| `MAGAZANO` | varchar | 6 | hayır | PK | Mağaza numarası † |
-| `POSNO` | varchar | 6 | hayır | PK | POS numarası † |
-| `KASIYERNO` | varchar | 8 | hayır | PK | Kasiyer numarası † |
+| `MAGAZANO` | varchar | 6 | hayır | PK | Mağaza numarası |
+| `POSNO` | varchar | 6 | hayır | PK | POS numarası |
+| `KASIYERNO` | varchar | 8 | hayır | PK | POS cihazını kullanan kasiyer |
 | `TARIH` | TDBDATETIME | 8 | hayır | PK | İşlem tarihi |
-| `SAAT` | varchar | 12 | hayır | PK | Saat † |
-| `AKTARILDI` | TDBBYTE | 1 | evet |  | Aktarıldı mı † |
+| `SAAT` | varchar | 12 | hayır | PK | Saat |
+| `AKTARILDI` | TDBBYTE | 1 | evet |  | Aktarıldı mı |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -299,10 +299,10 @@ Mağaza tanımları
 | `SUBEKODU` | TDBSMALLINT | 2 | hayır | PK/FK | Banka şube kodu |
 | `ISIM` | varchar | 50 | evet |  | Ad |
 | `CARIKOD` | TDBCARIKOD | 15 | evet | FK | Cari kodu |
-| `CARIKOD2` | TDBCARIKOD | 15 | evet | FK | 2. cari kodu † |
-| `DEPOKODU` | TDBSMALLINT | 2 | evet |  | Depo kodu † |
+| `CARIKOD2` | TDBCARIKOD | 15 | evet | FK | 2. cari kodu |
+| `DEPOKODU` | TDBSMALLINT | 2 | evet |  | Depo kodu |
 | `MUHKOD` | TDBMUHKOD | 35 | evet | FK | Muhasebe hesap kodu |
-| `MUHKOD2` | TDBMUHKOD | 35 | evet |  | 2. muhasebe kodu † |
+| `MUHKOD2` | TDBMUHKOD | 35 | evet |  | 2. muhasebe kodu |
 
 **İndeksler**
 
@@ -338,7 +338,7 @@ Micros stok hareketleri *
 | `MIKTAR` | TDBFLOAT | 13 | evet |  | Miktar |
 | `FIYAT` | TDBFLOAT | 13 | evet |  | Fiyat |
 | `FLAG` | char | 1 | evet |  | Durum işareti (varsayılan H) |
-| `SUBE` | TDBSMALLINT | 2 | evet |  | Şube † |
+| `SUBE` | TDBSMALLINT | 2 | evet |  | Şube |
 | `KDV` | decimal | 5 | evet |  | KDV |
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
 

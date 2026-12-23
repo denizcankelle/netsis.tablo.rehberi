@@ -236,7 +236,7 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4`
 | `TARIH` | TDBDATETIME | 8 | evet |  | İşlem tarihi |
 | `KOD` | varchar | 35 | evet |  | Kod |
 | `INCKEYNO` | TDBINTEGER | 4 | hayır |  | Otomatik artan kayıt numarası |
-| `ISLEM` | TDBBYTE | 1 | evet |  | İşlem † |
+| `ISLEM` | TDBBYTE | 1 | evet |  | İşlem |
 | `SC_ALB_NO` | varchar | 15 | evet |  | Alındı bordro numarası |
 | `SC_VERB_NO` | varchar | 15 | evet |  | Verildi bordro numarası |
 
@@ -420,8 +420,8 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4`
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK | Şube kodu |
-| `BORDROTIP` | char | 1 | hayır | PK | Bordro tipi † |
-| `BORDRONO` | TDBBELGENO | 15 | hayır | PK | Bordro numarası † |
+| `BORDROTIP` | char | 1 | hayır | PK | Bordro tipi |
+| `BORDRONO` | TDBBELGENO | 15 | hayır | PK | Bordro numarası |
 | `ACIKLAMA1` | varchar | 100 | evet |  | Açıklama 1 |
 | `ACIKLAMA2` | varchar | 100 | evet |  | Açıklama 2 |
 | `ACIKLAMA3` | varchar | 100 | evet |  | Açıklama 3 |
@@ -459,18 +459,18 @@ Dekonttan işlenen çek/senet kayıtları
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
 | `SERI_NO` | varchar | 2 | hayır |  | Seri numarası |
-| `DEKONT_NO` | TDBINTEGER | 4 | hayır |  | Dekont numarası † |
+| `DEKONT_NO` | TDBINTEGER | 4 | hayır |  | Dekont numarası |
 | `DEKONT_PRGNO` | TDBSMALLINT | 2 | hayır |  | Dekont işlem numarası |
 | `CEKSENTIP` | TDBBYTE | 1 | hayır |  | Çek/senet türü |
 | `FISNO` | TDBBELGENO | 15 | evet |  | Fiş / belge numarası |
-| `ISLEM_TARIHI` | TDBDATETIME | 8 | evet |  | İşlem tarihi † |
+| `ISLEM_TARIHI` | TDBDATETIME | 8 | evet |  | İşlem tarihi |
 | `DEKTUTAR` | TDBFLOAT | 13 | evet |  | Dekont tutarı |
 | `DEKDOVTIPI` | TDBBYTE | 1 | evet |  | Dekont döviz tipi |
 | `DEKDOVTUT` | TDBFLOAT | 13 | evet |  | Dekont döviz tutarı |
 | `DEKDOVKUR` | TDBFLOAT | 13 | evet |  | Dekont döviz kuru |
 | `DEKKURFARKI` | TDBFLOAT | 13 | evet |  | Dekont kur farkı |
 | `TAHTEMHES_KOD` | varchar | 35 | evet |  | Tahsil/teminat hesap kodu |
-| `GIDERHES_KOD` | varchar | 35 | evet |  | Gider hesap kodu † |
+| `GIDERHES_KOD` | varchar | 35 | evet |  | Gider hesap kodu |
 | `VIRMANHES_KOD` | varchar | 35 | evet |  | Virman hesap kodu |
 | `ALACAKCARI_KODU` | varchar | 35 | evet |  | Alacaklı cari kodu |
 | `BORCCARI_KODU` | varchar | 35 | evet |  | Borçlu cari kodu |
@@ -478,8 +478,8 @@ Dekonttan işlenen çek/senet kayıtları
 | `BANKABORCBEDELI` | TDBFLOAT | 13 | evet |  | Masraf sonrası bankaya geçen tutar |
 | `PROTMASRAFTUT` | TDBFLOAT | 13 | evet |  | Protesto masrafı |
 | `GENGIDMASRAFTUT` | TDBFLOAT | 13 | evet |  | Genel gider masrafı |
-| `DEKONTACIK` | varchar | 50 | evet |  | Dekont açıklaması † |
-| `CARIACIK` | varchar | 50 | evet |  | Cari açıklaması † |
+| `DEKONTACIK` | varchar | 50 | evet |  | Dekont açıklaması |
+| `CARIACIK` | varchar | 50 | evet |  | Cari açıklaması |
 | `YEVMIYEACIK` | varchar | 50 | evet |  | Yevmiye açıklaması |
 | `DEKPLASKODU` | TDBPLASIYER | 8 | evet |  | Dekont plasiyer kodu |
 | `DEKREFKODU` | TDBREFKOD | 15 | evet |  | Dekont referans kodu |
@@ -660,12 +660,12 @@ Taksitli satış parametreleri
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | İşletme kodu |
-| `ODEMEPLAN` | char | 1 | evet |  | Ödeme planı † |
+| `ODEMEPLAN` | char | 1 | evet |  | Ödeme planı |
 | `GECIKMEFAIZ` | char | 1 | evet |  | Gecikme faizi hesaplansın |
-| `TOLERANSGUN` | TDBBYTE | 1 | evet |  | Tolerans günü † |
+| `TOLERANSGUN` | TDBBYTE | 1 | evet |  | Tolerans günü |
 | `FAIZORAN` | TDBFLOAT | 13 | evet |  | Faiz oranı |
 | `TAKSITSAY` | TDBBYTE | 1 | evet |  | Taksit sayısı |
-| `TAKSITTIP` | char | 1 | evet |  | Taksit tipi † |
+| `TAKSITTIP` | char | 1 | evet |  | Taksit tipi |
 | `YETSATKOD` | TDBCARIKOD | 15 | evet |  | Yetkili satıcı kodu |
 | `YETSATUNV` | varchar | 30 | evet |  | Yetkili satıcı unvanı |
 | `KOCFINANS` | char | 1 | evet |  | Kullanılmıyor |
@@ -681,10 +681,10 @@ Taksitli satış parametreleri
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 | `FARKLI_PORTFOY` | char | 1 | evet |  | Rapor koduna göre ayrı portföy hesabı |
 | `AKOD` | TDBMUHKOD | 35 | evet |  | Asorti kodu |
-| `BKOD` | TDBMUHKOD | 35 | evet |  | B kodu † |
+| `BKOD` | TDBMUHKOD | 35 | evet |  | B kodu |
 | `CKOD` | TDBMUHKOD | 35 | evet |  | Cari kodu |
-| `KKOD` | TDBMUHKOD | 35 | evet |  | K kodu † |
-| `NKOD` | TDBMUHKOD | 35 | evet |  | N kodu † |
+| `KKOD` | TDBMUHKOD | 35 | evet |  | K kodu |
+| `NKOD` | TDBMUHKOD | 35 | evet |  | N kodu |
 
 Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4` (char 1), `YEDEK5` (char 1), `YEDEK6` (char 1), `YEDEK7` (char 1), `YEDEK8` (TDBBYTE 1), `YEDEK9` (TDBFLOAT 13), `YEDEK10` (varchar 10)
 
@@ -905,7 +905,7 @@ Müşteri çekleri kara listesi
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `ISIM` | varchar | 100 | evet |  | Ad |
-| `SEHIR` | varchar | 15 | evet |  | Şehir † |
+| `SEHIR` | varchar | 15 | evet |  | Şehir |
 | `ACIKLAMA` | varchar | 50 | evet |  | Açıklama |
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
 
@@ -1050,7 +1050,7 @@ Müşteri senedi parça bilgileri *
 | `OTOSIRANO` | TDBINTEGER | 4 | hayır | PK | Otomatik sıra numarası |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `A_V` | char | 1 | hayır |  | Alınan/verilen bilgisi |
-| `BORDRO_NO` | TDBBELGENO | 15 | hayır |  | Bordro numarası † |
+| `BORDRO_NO` | TDBBELGENO | 15 | hayır |  | Bordro numarası |
 | `CARI_KODU` | TDBCARIKOD | 15 | hayır |  | Cari kodu |
 | `ACIKLAMA` | varchar | 50 | evet |  | Açıklama |
 | `TLDOVIZ` | char | 1 | evet |  | TL/döviz bilgisi |
@@ -1066,7 +1066,7 @@ Müşteri senedi parça bilgileri *
 | `ONAYNUM` | TDBINTEGER | 4 | hayır |  | Onay numarası |
 | `VONAYNUM` | TDBINTEGER | 4 | hayır |  | Çıkış onay numarası |
 | `VONAYTIPI` | char | 1 | hayır |  | Çıkış onay durumu |
-| `CARI_ACIKLAMA` | varchar | 50 | evet |  | Cari açıklaması † |
+| `CARI_ACIKLAMA` | varchar | 50 | evet |  | Cari açıklaması |
 | `SC_NO` | TDBBELGENO | 15 | evet |  | Çek/senet numarası |
 | `VADETRH` | TDBDATETIME | 8 | evet |  | Vade tarihi |
 | `PLASIYER_KODU` | TDBPLASIYER | 8 | evet |  | Plasiyer kodu |
@@ -1105,7 +1105,7 @@ Müşteri çeki parça bilgileri *
 | `OTOSIRANO` | TDBINTEGER | 4 | hayır | PK | Otomatik sıra numarası |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `A_V` | char | 1 | hayır |  | Alınan/verilen bilgisi |
-| `BORDRO_NO` | TDBBELGENO | 15 | hayır |  | Bordro numarası † |
+| `BORDRO_NO` | TDBBELGENO | 15 | hayır |  | Bordro numarası |
 | `CARI_KODU` | TDBCARIKOD | 15 | hayır |  | Cari kodu |
 | `ACIKLAMA` | varchar | 50 | evet |  | Açıklama |
 | `TLDOVIZ` | char | 1 | evet |  | TL/döviz bilgisi |
@@ -1121,7 +1121,7 @@ Müşteri çeki parça bilgileri *
 | `ONAYNUM` | TDBINTEGER | 4 | hayır |  | Onay numarası |
 | `VONAYNUM` | TDBINTEGER | 4 | hayır |  | Çıkış onay numarası |
 | `VONAYTIPI` | char | 1 | hayır |  | Çıkış onay durumu |
-| `CARI_ACIKLAMA` | varchar | 50 | evet |  | Cari açıklaması † |
+| `CARI_ACIKLAMA` | varchar | 50 | evet |  | Cari açıklaması |
 | `SC_NO` | TDBBELGENO | 15 | evet |  | Çek/senet numarası |
 | `VADETRH` | TDBDATETIME | 8 | evet |  | Vade tarihi |
 | `PLASIYER_KODU` | TDBPLASIYER | 8 | evet |  | Plasiyer kodu |
@@ -1160,7 +1160,7 @@ Borç çeki parça bilgileri *
 | `OTOSIRANO` | TDBINTEGER | 4 | hayır | PK | Otomatik sıra numarası |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `A_V` | char | 1 | hayır |  | Alınan/verilen bilgisi |
-| `BORDRO_NO` | TDBBELGENO | 15 | hayır |  | Bordro numarası † |
+| `BORDRO_NO` | TDBBELGENO | 15 | hayır |  | Bordro numarası |
 | `CARI_KODU` | TDBCARIKOD | 15 | hayır |  | Cari kodu |
 | `ACIKLAMA` | varchar | 50 | evet |  | Açıklama |
 | `TLDOVIZ` | char | 1 | evet |  | TL/döviz bilgisi |
@@ -1176,7 +1176,7 @@ Borç çeki parça bilgileri *
 | `ONAYNUM` | TDBINTEGER | 4 | hayır |  | Onay numarası |
 | `VONAYNUM` | TDBINTEGER | 4 | hayır |  | Çıkış onay numarası |
 | `VONAYTIPI` | char | 1 | hayır |  | Çıkış onay durumu |
-| `CARI_ACIKLAMA` | varchar | 50 | evet |  | Cari açıklaması † |
+| `CARI_ACIKLAMA` | varchar | 50 | evet |  | Cari açıklaması |
 | `SC_NO` | TDBBELGENO | 15 | evet |  | Çek/senet numarası |
 | `VADETRH` | TDBDATETIME | 8 | evet |  | Vade tarihi |
 | `PLASIYER_KODU` | TDBPLASIYER | 8 | evet |  | Plasiyer kodu |
@@ -1215,7 +1215,7 @@ Borç senedi parça bilgileri *
 | `OTOSIRANO` | TDBINTEGER | 4 | hayır | PK | Otomatik sıra numarası |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `A_V` | char | 1 | hayır |  | Alınan/verilen bilgisi |
-| `BORDRO_NO` | TDBBELGENO | 15 | hayır |  | Bordro numarası † |
+| `BORDRO_NO` | TDBBELGENO | 15 | hayır |  | Bordro numarası |
 | `CARI_KODU` | TDBCARIKOD | 15 | hayır |  | Cari kodu |
 | `ACIKLAMA` | varchar | 50 | evet |  | Açıklama |
 | `TLDOVIZ` | char | 1 | evet |  | TL/döviz bilgisi |
@@ -1231,7 +1231,7 @@ Borç senedi parça bilgileri *
 | `ONAYNUM` | TDBINTEGER | 4 | hayır |  | Onay numarası |
 | `VONAYNUM` | TDBINTEGER | 4 | hayır |  | Çıkış onay numarası |
 | `VONAYTIPI` | char | 1 | hayır |  | Çıkış onay durumu |
-| `CARI_ACIKLAMA` | varchar | 50 | evet |  | Cari açıklaması † |
+| `CARI_ACIKLAMA` | varchar | 50 | evet |  | Cari açıklaması |
 | `SC_NO` | TDBBELGENO | 15 | evet |  | Çek/senet numarası |
 | `VADETRH` | TDBDATETIME | 8 | evet |  | Vade tarihi |
 | `PLASIYER_KODU` | TDBPLASIYER | 8 | evet |  | Plasiyer kodu |
@@ -1265,6 +1265,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `ISLEMTURU` | TDBBYTE | 1 | hayır |  | İşlem türü † |
-| `ISLEMACIK` | smallint | 2 | hayır |  | İşlem açıklaması † |
+| `ISLEMTURU` | TDBBYTE | 1 | hayır |  | İşlem türü |
+| `ISLEMACIK` | smallint | 2 | hayır |  | İşlem açıklaması |
 

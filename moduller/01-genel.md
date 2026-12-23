@@ -298,7 +298,7 @@ Cari ve stok kartına eklenen dosyalar
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `KAYITNO` | TDBINTEGER | 4 | hayır | PK | Kayıt numarası † |
+| `KAYITNO` | TDBINTEGER | 4 | hayır | PK | Kayıt numarası; otomatik artar |
 | `TABLOTIPI` | TDBBYTE | 1 | hayır |  | Bağlı tablo tipi |
 | `KOD` | varchar | 50 | hayır |  | Kod |
 | `EVRAKTIPI` | TDBBYTE | 1 | evet |  | Evrak (dosya) tipi |
@@ -341,8 +341,8 @@ Dosya imzalama logları
 | `ACIKLAMA` | varchar | 255 | evet |  | Açıklama |
 | `MODULNO` | TDBINTEGER | 4 | evet |  | Modül numarası |
 | `PROGNO` | TDBINTEGER | 4 | evet |  | Program numarası |
-| `IMZAVERSION` | TDBBYTE | 1 | hayır |  | İmza sürümü † |
-| `IMZA` | image | 16 | hayır |  | İmza † |
+| `IMZAVERSION` | TDBBYTE | 1 | hayır |  | İmza sürümü |
+| `IMZA` | image | 16 | hayır |  | İmza |
 
 **Otomatik artan:** `INCKEYNO`
 
@@ -430,7 +430,7 @@ Kod yapısı detayları *
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
 | `PKOD` | varchar | 50 | evet | FK | Üst kod † |
 | `SIRANO` | TDBINTEGER | 4 | evet |  | Sıra numarası |
-| `BASLIK` | varchar | 35 | evet |  | Başlık † |
+| `BASLIK` | varchar | 35 | evet |  | Başlık |
 | `ACIKLAMA` | varchar | 35 | evet |  | Açıklama |
 | `TUR` | varchar | 2 | evet |  | Tür |
 | `KISIT` | TDBMEMO | 16 | evet |  | Kısıt |

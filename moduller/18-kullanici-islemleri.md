@@ -118,9 +118,9 @@ Kullanıcılar
 |---|---|---|---|---|---|
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | Şube kodu |
 | `KULLANICI_NO` | TDBSMALLINT | 2 | hayır | PK | Kullanıcı numarası |
-| `KULLANICI_ISIM` | TDBNETSISKUL | 12 | hayır |  | Kullanıcı adı † |
-| `ISIM_SOYAD` | varchar | 30 | evet |  | Ad soyadı † |
-| `SICIL_NO` | varchar | 45 | evet |  | Sicil numarası † |
+| `KULLANICI_ISIM` | TDBNETSISKUL | 12 | hayır |  | Kullanıcı adı |
+| `ISIM_SOYAD` | varchar | 30 | evet |  | Ad soyadı |
+| `SICIL_NO` | varchar | 45 | evet |  | Sicil numarası |
 | `SIFRE` | varchar | 20 | evet |  | Kullanılmıyor |
 | `SIFRE1` | varchar | 20 | evet |  | 1. şifre (geçmiş) |
 | `SIFRE2` | varchar | 20 | evet |  | 2. şifre (geçmiş) |
@@ -140,8 +140,8 @@ Kullanıcılar
 | `GSIZ_LOGIN_SAYISI` | TDBBYTE | 1 | evet |  | Geçersiz giriş sayısı |
 | `GSIZ_LOGIN_TARIHI` | TDBDATETIME | 8 | evet |  | Geçersiz giriş tarihi |
 | `GSIZ_LOGIN_SAATI` | TDBDATETIME | 8 | evet |  | Geçersiz giriş saati |
-| `KILIT_TARIHI` | TDBDATETIME | 8 | evet |  | Kilit tarihi † |
-| `KILIT_ZAMANI` | TDBDATETIME | 8 | evet |  | Kilit zamanı † |
+| `KILIT_TARIHI` | TDBDATETIME | 8 | evet |  | Kilitlendiği tarih |
+| `KILIT_ZAMANI` | TDBDATETIME | 8 | evet |  | Kilitlendiği saat |
 | `TRH_KILIT_BAS` | TDBDATETIME | 8 | evet |  | Açık tarih aralığı başlangıcı |
 | `TRH_KILIT_BIT` | TDBDATETIME | 8 | evet |  | Açık tarih aralığı bitişi |
 | `SIFRE_DEGIS` | char | 1 | evet |  | Şifre değiştirme zorunluluğu |
@@ -190,7 +190,7 @@ Kullanıcı program yetkileri
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | Şube kodu |
 | `KULLANICI_NO` | TDBSMALLINT | 2 | hayır | PK/FK | Kullanıcı numarası |
 | `MODUL_NO` | TDBINTEGER | 4 | hayır | PK/FK | Modül numarası |
-| `PROGRAM_NO` | TDBSMALLINT | 2 | hayır | PK | Program numarası † |
+| `PROGRAM_NO` | TDBSMALLINT | 2 | hayır | PK | Program numarası |
 | `SORGU` | char | 1 | evet |  | İzleme yetkisi (E/H) |
 | `KAYIT` | char | 1 | evet |  | Kaydetme yetkisi (E/H) |
 | `DUZELTME` | char | 1 | evet |  | Düzeltme yetkisi (E/H) |

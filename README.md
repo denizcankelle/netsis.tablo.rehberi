@@ -68,7 +68,7 @@ Logo Tiger kullanıyorsanız: [Tiger Tablo Rehberi](https://github.com/denizcank
 
 ## Katkı
 
-Eksik veya hatalı bir açıklama görürseniz Issue ya da Pull Request açabilirsiniz. Gerçek müşteri verisi, şifre veya bağlantı bilgisi paylaşmayın. Modül sayfalarını değiştirdikten sonra `python arac/veri_uret.py` komutuyla arama verisini yenileyin.
+Eksik veya hatalı bir açıklama görürseniz [düzeltme formunu](https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml) doldurun ya da Pull Request açın. Gerçek müşteri verisi, şifre veya bağlantı bilgisi paylaşmayın. Modül sayfalarını değiştirdikten sonra `python arac/veri_uret.py` komutuyla arama verisini yenileyin.
 
 ## Lisans
 

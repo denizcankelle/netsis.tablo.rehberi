@@ -1,4 +1,5 @@
 -- Stok devir hızı (miktar bazında)
+-- Satış miktarından satıştan iadeler (iade tipli alış faturası girişleri) düşülür.
 -- Devir hızı = satış miktarı / ortalama stok
 -- Ortalama stok = (dönem başı + dönem sonu) / 2
 DECLARE @BASLANGIC DATE = '20260101';
@@ -10,8 +11,12 @@ WITH STOK AS (
                     THEN CASE STHAR_GCKOD WHEN 'G' THEN STHAR_GCMIK ELSE -STHAR_GCMIK END
                     ELSE 0 END) AS DONEM_BASI,
            SUM(CASE STHAR_GCKOD WHEN 'G' THEN STHAR_GCMIK ELSE -STHAR_GCMIK END) AS DONEM_SONU,
-           SUM(CASE WHEN STHAR_TARIH >= @BASLANGIC AND STHAR_GCKOD = 'C' AND STHAR_FTIRSIP = '1'
-                    THEN STHAR_GCMIK ELSE 0 END) AS SATIS
+           SUM(CASE WHEN STHAR_TARIH < @BASLANGIC THEN 0
+                    WHEN STHAR_FTIRSIP = '1' AND STHAR_GCKOD = 'C'
+                         AND ISNULL(STHAR_HTUR, '') NOT IN ('L', 'M') THEN STHAR_GCMIK
+                    WHEN STHAR_FTIRSIP = '2' AND STHAR_GCKOD = 'G'
+                         AND STHAR_HTUR IN ('L', 'M') THEN -STHAR_GCMIK
+                    ELSE 0 END) AS SATIS
     FROM TBLSTHAR
     WHERE STHAR_TARIH < @BITIS
     GROUP BY STOK_KODU

@@ -67,8 +67,8 @@ Kasa hareketleri
 | `KULL_ID` | TDBSMALLINT | 2 | evet |  | Kaydı yapan kullanıcı |
 | `SIRA` | TDBINTEGER | 4 | hayır | PK | Sıra numarası |
 | `SUBE_KODU` | TDBSMALLINT | 2 |  | FK | Şube kodu |
-| `KREDI_KART_NO` | varchar | 50 | evet |  | Kredi kart numarası † |
-| `KDV_ORAN` | TDBKDVORAN | 5 | evet |  | KDV oranı † |
+| `KREDI_KART_NO` | varchar | 50 | evet |  | Kredi kartı numarası; çek/senet tahsilatında çek veya senet numarası |
+| `KDV_ORAN` | TDBKDVORAN | 5 | evet |  | KDV oranı |
 | `KDV_DAHIL` | char | 1 | evet |  | Yedek alan |
 | `PROJE_KODU` | TDBPROJEKOD | 15 | evet | FK | Proje kodu |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
