@@ -16,10 +16,16 @@ Kodlar sürüme göre değişebilir. `†` işaretli listeler genel kullanım bi
 | 4 | Alış irsaliyesi |
 | 6 | Müşteri siparişi |
 | 7 | Satıcı siparişi |
+| 8 | Depolar arası transfer, ambar çıkış |
+| 9 | Ambar giriş |
+| A | Faturalaşmış satış irsaliyesi |
+| B | Faturalaşmış alış irsaliyesi |
+| E | Parçalı satış irsaliyesi |
+| F | Parçalı alış irsaliyesi |
 
 `TBLTEKLIFMAS.FTIRSIP`: `G` satış talebi, `H` satış teklifi, `C` satın alma talebi, `D` satın alma teklifi.
 
-## Fatura tipi †
+## Fatura tipi
 
 `TBLFATUIRS.TIPI`
 
@@ -31,6 +37,8 @@ Kodlar sürüme göre değişebilir. `†` işaretli listeler genel kullanım bi
 | 4 | İade faturası |
 | 5 | Zayi iade faturası |
 | 6 | Yurt dışı (ihracat/ithalat) |
+
+İade tipli alış faturası satıştan iade, iade tipli satış faturası alıştan iadedir ([ayrıntı, 9. madde](sik-yapilan-hatalar.md)).
 
 Siparişte (`TBLSIPAMAS.TIPI`): `2` yurt içi, `6` yurt dışı, `1` kapatılmış.
 

@@ -1472,7 +1472,7 @@ Stok hareketleri; fatura ve irsaliye kalemleri
 | `STHAR_IAF` | TDBFLOAT | 13 | evet |  | İade fiyatı |
 | `STHAR_KDV` | TDBKDVORAN | 5 | evet |  | KDV oranı |
 | `DEPO_KODU` | TDBSMALLINT | 2 | evet |  | Depo kodu |
-| `STHAR_ACIKLAMA` | varchar | 35 | evet |  | Açıklama |
+| `STHAR_ACIKLAMA` | varchar | 35 | evet |  | Belgenin cari kodu |
 | `STHAR_SATISK` | TDBFLOAT | 13 | evet |  | 1. satır iskontosu |
 | `STHAR_MALFISK` | TDBFLOAT | 13 | evet |  | Mal fazlası iskontosu |
 | `STHAR_FTIRSIP` | char | 1 | evet |  | Belge tipi (FTIRSIP ile aynı kodlar) |
@@ -1491,7 +1491,7 @@ Stok hareketleri; fatura ve irsaliye kalemleri
 | `STHAR_KOD1` | char | 1 | evet |  | Özel kod 1 |
 | `STHAR_KOD2` | char | 1 | evet |  | Özel kod 2 |
 | `STHAR_SIPNUM` | TDBBELGENO | 15 | evet |  | Bağlı sipariş numarası |
-| `STHAR_CARIKOD` | TDBCARIKOD | 15 | evet |  | Cari kodu |
+| `STHAR_CARIKOD` | TDBCARIKOD | 15 | evet |  | Teslim cari kodu |
 | `STHAR_SIP_TURU` | char | 1 | evet |  | Bağlı sipariş türü |
 | `PLASIYER_KODU` | TDBPLASIYER | 8 | evet |  | Plasiyer kodu |
 | `EKALAN_NEDEN` | char | 1 | evet |  | Ek alan nedeni |

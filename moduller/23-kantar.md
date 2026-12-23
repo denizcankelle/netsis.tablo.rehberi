@@ -20,13 +20,13 @@ Kantar tartım kayıtları
 | `TARTIM_NO` | TDBINTEGER | 4 | hayır | PK | Tartım numarası |
 | `PLAKA` | varchar | 15 | evet |  | Plaka |
 | `KANTARKOD` | varchar | 8 | hayır |  | Kantar kodu |
-| `GEL_TARIH` | TDBDATETIME | 8 | evet |  | Geliş tarihi † |
-| `GIT_TARIH` | TDBDATETIME | 8 | evet |  | Gidiş tarihi † |
+| `GEL_TARIH` | TDBDATETIME | 8 | evet |  | Geliş tarihi |
+| `GIT_TARIH` | TDBDATETIME | 8 | evet |  | Aracın tartımdan çıkış tarihi ve saati |
 | `ILK` | TDBFLOAT | 13 | evet |  | İlk tartım |
 | `SON` | TDBFLOAT | 13 | evet |  | Son tartım |
-| `URUN_KODU` | TDBSTOKKOD | 35 | evet |  | Ürün kodu † |
+| `URUN_KODU` | TDBSTOKKOD | 35 | evet |  | Tartımın aktarılacağı irsaliyedeki stok kodu |
 | `CARI_KODU` | TDBCARIKOD | 15 | evet |  | Cari kodu |
-| `IRSALIYE_KESILDI` | char | 1 | evet |  | İrsaliye kesildi mi † |
+| `IRSALIYE_KESILDI` | char | 1 | evet |  | İrsaliye kesildi mi |
 | `IRSALIYE_NO` | TDBBELGENO | 15 | evet |  | İrsaliye numarası |
 | `KAPATMA` | char | 1 | evet |  | Kapatma † |
 | `KAPATMA_ACIKLAMA` | varchar | 50 | evet |  | Kapatma açıklaması † |
@@ -38,8 +38,8 @@ Kantar tartım kayıtları
 | `ACIKLAMA1` | varchar | 50 | evet |  | Açıklama 1 |
 | `ACIKLAMA2` | varchar | 50 | evet |  | Açıklama 2 |
 | `ACIKLAMA3` | varchar | 50 | evet |  | Açıklama 3 |
-| `SONKANTARKOD` | varchar | 8 | evet |  | Son kantar kodu † |
-| `SONOPERATOR` | varchar | 30 | evet |  | Son operatör † |
+| `SONKANTARKOD` | varchar | 8 | evet |  | Son kantar kodu |
+| `SONOPERATOR` | varchar | 30 | evet |  | Son operatör |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `S_YEDEK1` (varchar 20), `S_YEDEK2` (varchar 20), `S_YEDEK3` (varchar 20), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13)
 

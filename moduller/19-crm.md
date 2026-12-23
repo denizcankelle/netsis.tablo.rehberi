@@ -55,7 +55,7 @@ Adayın ilgilendiği ürünler
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `ADAYKOD` | TDBADAYKOD | 15 | hayır | PK/FK | Aday kodu † |
+| `ADAYKOD` | TDBADAYKOD | 15 | hayır | PK/FK | Aday kodu |
 | `STOK_KODU` | TDBSTOKKOD | 35 | hayır | PK/FK | Stok kodu |
 | `MIKTAR` | TDBFLOAT | 13 | evet |  | Miktar |
 | `FIYAT` | TDBFLOAT | 13 | evet |  | Fiyat |
@@ -94,23 +94,23 @@ Aday müşteriler
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `ADAYKOD` | TDBADAYKOD | 15 | hayır | PK | Aday kodu † |
+| `ADAYKOD` | TDBADAYKOD | 15 | hayır | PK | Aday kodu |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
 | `CARI_KOD` | TDBCARIKOD | 15 | hayır |  | Cari kodu |
-| `PAZAKTKOD` | TDBAKTIVITEKOD | 35 | evet |  | Pazarlama aktivitesi kodu † |
+| `PAZAKTKOD` | TDBAKTIVITEKOD | 35 | evet |  | Pazarlama aktivitesi kodu |
 | `CRMKULKOD` | TDBCRMKULKOD | 35 | evet |  | Kayıt sahibi kullanıcı |
-| `SATASAMAKOD` | TDBSMALLINT | 2 | evet |  | Satış aşaması kodu † |
-| `KAYIPNEDENKOD` | TDBGRUPKOD | 8 | evet |  | Kayıp neden kodu † |
+| `SATASAMAKOD` | TDBSMALLINT | 2 | evet |  | Satış aşaması kodu |
+| `KAYIPNEDENKOD` | TDBGRUPKOD | 8 | evet |  | Kayıp neden kodu |
 | `ACIKLAMA` | varchar | 200 | evet |  | Açıklama |
-| `OLASILIK` | TDBFLOAT | 13 | evet | FK | Olasılık † |
-| `SATISDEGER` | TDBFLOAT | 13 | evet |  | Satış değeri † |
+| `OLASILIK` | TDBFLOAT | 13 | evet | FK | Olasılık |
+| `SATISDEGER` | TDBFLOAT | 13 | evet |  | Satış değeri |
 | `DOVIZTIPI` | TDBBYTE | 1 | evet | FK | Döviz tipi |
-| `DOVSATISDEGER` | TDBFLOAT | 13 | evet |  | Döviz satış değeri † |
-| `KAPANISTARIHI` | TDBDATETIME | 8 | evet |  | Kapanış tarihi † |
-| `GIZLI` | char | 1 | evet | FK | Gizli mi † |
+| `DOVSATISDEGER` | TDBFLOAT | 13 | evet |  | Döviz satış değeri |
+| `KAPANISTARIHI` | TDBDATETIME | 8 | evet |  | Adaya yapılması beklenen satışın tarihi |
+| `GIZLI` | char | 1 | evet | FK | Gizli mi (E/H) |
 | `KAYITDEGTIP` | char | 1 | evet | FK | Kayıt düzeltme tipi |
 | `DURUM` | char | 1 | evet | FK | Durum |
-| `DURUMTARIHI` | TDBDATETIME | 8 | evet |  | Durum tarihi † |
+| `DURUMTARIHI` | TDBDATETIME | 8 | evet |  | Durum tarihi |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -161,8 +161,8 @@ CRM modülü parametreleri
 | `MALIYILBASTAR` | TDBDATETIME | 8 | evet |  | Mali yıl başlangıç tarihi |
 | `MALIYILBITTAR` | TDBDATETIME | 8 | evet |  | Mali yıl bitiş tarihi |
 | `MALIYILBASMI` | char | 1 | evet |  | Mali yıl adı başlangıç yılından alınsın |
-| `DOVIZTAKIBI` | char | 1 | evet |  | Döviz takibi † |
-| `IADEKONTROL` | char | 1 | evet |  | İade kontrolü † |
+| `DOVIZTAKIBI` | char | 1 | evet |  | Döviz takibi |
+| `IADEKONTROL` | char | 1 | evet |  | İade irsaliye ve faturaları hesaba katılsın mı |
 | `HARSATORGTAK` | char | 1 | evet |  | Harici satış organizasyonu takibi |
 | `KOTASISTEMI` | char | 1 | evet |  | Kota sistemi uygulansın |
 | `FATUEKSAHA` | varchar | 45 | evet |  | Fatura bağlantısının tutulduğu ek alan |
@@ -183,13 +183,13 @@ CRM modülü parametreleri
 | `FIRSATOTOFIYAT` | char | 1 | evet |  | Fırsatta otomatik fiyat getirilsin |
 | `SIPOTOFIYAT` | char | 1 | evet |  | Siparişte otomatik fiyat getirilsin |
 | `TEKSEVHEDEF` | char | 1 | evet |  | Tek seviyeli hedef girişi |
-| `ADAYKAPATMAGUN` | TDBSMALLINT | 2 | evet |  | Aday kapatma günü † |
-| `ADAYSATASAMAKOD` | TDBSMALLINT | 2 | evet |  | Aday satış aşaması kodu † |
-| `ADAYOLASILIK` | TDBFLOAT | 13 | evet |  | Aday olasılık † |
-| `FIRSATKAPATMAGUN` | TDBSMALLINT | 2 | evet |  | Fırsat kapatma günü † |
-| `FIRSATSATASAMAKOD` | TDBSMALLINT | 2 | evet |  | Fırsat satış aşaması kodu † |
-| `FIRSATOLASILIK` | TDBFLOAT | 13 | evet |  | Fırsat olasılık † |
-| `AKTKAPATMAGUN` | TDBSMALLINT | 2 | evet |  | Aktivite kapatma günü † |
+| `ADAYKAPATMAGUN` | TDBSMALLINT | 2 | evet |  | Aday kapatma günü |
+| `ADAYSATASAMAKOD` | TDBSMALLINT | 2 | evet |  | Yeni aday kaydında varsayılan satış aşaması |
+| `ADAYOLASILIK` | TDBFLOAT | 13 | evet |  | Aday olasılık |
+| `FIRSATKAPATMAGUN` | TDBSMALLINT | 2 | evet |  | Fırsat kapatma günü |
+| `FIRSATSATASAMAKOD` | TDBSMALLINT | 2 | evet |  | Yeni fırsat kaydında varsayılan satış aşaması |
+| `FIRSATOLASILIK` | TDBFLOAT | 13 | evet |  | Fırsat olasılık |
+| `AKTKAPATMAGUN` | TDBSMALLINT | 2 | evet |  | Aktivite notunda başlangıç ile bitiş arasındaki varsayılan gün sayısı |
 | `OTOFIRSAT` | char | 1 | evet |  | Adaylar otomatik fırsata dönüşsün |
 | `ADAYFIRSATAYRIEKIP` | char | 1 | evet |  | Aday fırsata dönüşünce ayrı ekip |
 | `HEDEFORAN1` | TDBFLOAT | 13 | evet |  | 1. ay hedef oranı |
@@ -208,7 +208,7 @@ CRM modülü parametreleri
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
-| `STOKKISIT` | text | 16 | evet |  | Stok kısıtı † |
+| `STOKKISIT` | text | 16 | evet |  | Stok kısıtı |
 | `ADAYINC` | varchar | 15 | evet |  | Aday seri başlangıcı |
 | `FIRSINC` | varchar | 15 | evet |  | Fırsat seri başlangıcı |
 | `SATINC` | varchar | 15 | evet |  | Satış aktivitesi seri başlangıcı |
@@ -263,8 +263,8 @@ Anketler
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `ANKETKODU` | TDBANKETKODU | 15 | hayır | PK/FK | Anket kodu † |
-| `ICERIKKODU` | TDBANKETKODU | 15 | hayır | PK/FK | İçerik kodu † |
+| `ANKETKODU` | TDBANKETKODU | 15 | hayır | PK/FK | Anket kodu |
+| `ICERIKKODU` | TDBANKETKODU | 15 | hayır | PK/FK | İçerik kodu |
 | `SIRANO` | varchar | 8 | evet |  | Sıra numarası |
 | `ONAYTIPI` | char | 1 | evet |  | Onay durumu |
 | `ONAYNUM` | TDBINTEGER | 4 | evet |  | Onay numarası |
@@ -376,18 +376,18 @@ Anket soruları ve içerikleri
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `ICERIKKODU` | TDBANKETKODU | 15 | hayır | PK | İçerik kodu † |
+| `ICERIKKODU` | TDBANKETKODU | 15 | hayır | PK | İçerik kodu |
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
-| `KONU` | varchar | 100 | evet |  | Konu † |
+| `KONU` | varchar | 100 | evet |  | İçerik adı |
 | `GRUPKODU` | TDBGRUPKOD | 8 | evet | FK | Grup kodu |
 | `BASTARIH` | TDBDATETIME | 8 | evet |  | Başlangıç tarihi |
 | `BITTARIH` | TDBDATETIME | 8 | evet |  | Bitiş tarihi |
 | `DURUM` | char | 1 | evet |  | Durum |
-| `CEVAPTIPI` | TDBBYTE | 1 | evet |  | Cevap tipi † |
-| `KATEGORITIPI` | TDBBYTE | 1 | evet |  | Kategori tipi † |
+| `CEVAPTIPI` | TDBBYTE | 1 | evet |  | Cevap tipi: 1 tek seçmeli, 2 çoktan seçmeli |
+| `KATEGORITIPI` | TDBBYTE | 1 | evet |  | Kategori tipi |
 | `KATEGORIALAN` | text | 16 | evet |  | Kategori alanı † |
-| `AGIRLIK` | TDBFLOAT | 13 | evet |  | Ağırlık † |
+| `AGIRLIK` | TDBFLOAT | 13 | evet |  | Ağırlık |
 | `ONAYTIPI` | char | 1 | evet |  | Onay durumu |
 | `ONAYNUM` | TDBINTEGER | 4 | evet |  | Onay numarası |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
@@ -430,10 +430,10 @@ Anket sorularının seçenekleri
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `ICERIKKODU` | TDBANKETKODU | 15 | hayır | PK/FK | İçerik kodu † |
-| `SECENEKKODU` | varchar | 8 | hayır | PK | Seçenek kodu † |
-| `SECENEK` | text | 16 | hayır |  | Seçenek † |
-| `AGIRLIK` | TDBFLOAT | 13 | evet |  | Ağırlık † |
+| `ICERIKKODU` | TDBANKETKODU | 15 | hayır | PK/FK | İçerik kodu |
+| `SECENEKKODU` | varchar | 8 | hayır | PK | Seçenek kodu |
+| `SECENEK` | text | 16 | hayır |  | Seçenek |
+| `AGIRLIK` | TDBFLOAT | 13 | evet |  | Ağırlık |
 | `ONAYTIPI` | char | 1 | evet |  | Onay durumu |
 | `ONAYNUM` | TDBINTEGER | 4 | evet |  | Onay numarası |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
@@ -470,10 +470,10 @@ Anket sabit bilgileri
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `ANKETKODU` | TDBANKETKODU | 15 | hayır | PK | Anket kodu † |
+| `ANKETKODU` | TDBANKETKODU | 15 | hayır | PK | Anket kodu |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
-| `KONU` | varchar | 100 | evet |  | Konu † |
+| `KONU` | varchar | 100 | evet |  | Konu |
 | `GRUPKODU` | TDBGRUPKOD | 8 | evet | FK | Grup kodu |
 | `BASTARIH` | TDBDATETIME | 8 | evet |  | Başlangıç tarihi |
 | `BITTARIH` | TDBDATETIME | 8 | evet |  | Bitiş tarihi |
@@ -526,7 +526,7 @@ CRM ek sabit bilgileri *
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `ANKETKOD` | TDBANKETKODU | 15 | hayır | PK/FK | Anket kodu † |
+| `ANKETKOD` | TDBANKETKODU | 15 | hayır | PK/FK | Anket kodu |
 
 **İndeksler**
 
@@ -551,7 +551,7 @@ Anket katılım kayıtları
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `ANKETKODU` | TDBANKETKODU | 15 | hayır | FK | Anket kodu † |
+| `ANKETKODU` | TDBANKETKODU | 15 | hayır | FK | Anket kodu |
 | `KATILIMCITIPI` | char | 1 | evet |  | Katılımcı tipi (M müşteri, K kullanıcı) |
 | `KATCARIKODU` | TDBCARIKOD | 15 | evet | FK | Katılımcı cari kodu |
 | `KATSUBE_KODU` | TDBSMALLINT | 2 | evet | FK | Katılımcının şube kodu |
@@ -596,10 +596,10 @@ Anket cevapları
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `ANKCEVMASINCKEYNO` | TDBINTEGER | 4 | hayır | FK | Anket katılım kaydı |
-| `ICERIKKODU` | TDBANKETKODU | 15 | hayır | FK | İçerik kodu † |
-| `SECENEKKODU` | varchar | 8 | evet | FK | Seçenek kodu † |
-| `CEVAP` | text | 16 | evet |  | Cevap † |
-| `AGIRLIK` | TDBFLOAT | 13 | evet |  | Ağırlık † |
+| `ICERIKKODU` | TDBANKETKODU | 15 | hayır | FK | İçerik kodu |
+| `SECENEKKODU` | varchar | 8 | evet | FK | Katılımcının seçtiği cevabın kodu |
+| `CEVAP` | text | 16 | evet |  | Seçenek tipi serbestse yazılan cevap |
+| `AGIRLIK` | TDBFLOAT | 13 | evet |  | Ağırlık |
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
@@ -659,24 +659,24 @@ Satış fırsatları
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `FIRSATKOD` | TDBADAYKOD | 15 | hayır | PK | Fırsat kodu † |
+| `FIRSATKOD` | TDBADAYKOD | 15 | hayır | PK | Fırsat kodu |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
-| `ADAYKOD` | TDBADAYKOD | 15 | evet | FK | Aday kodu † |
+| `ADAYKOD` | TDBADAYKOD | 15 | evet | FK | Fırsat bir adaydan oluşturulduysa aday kodu |
 | `CARI_KOD` | TDBCARIKOD | 15 | hayır |  | Cari kodu |
-| `PAZAKTKOD` | TDBAKTIVITEKOD | 35 | evet | FK | Pazarlama aktivitesi kodu † |
+| `PAZAKTKOD` | TDBAKTIVITEKOD | 35 | evet | FK | Pazarlama aktivitesi kodu |
 | `CRMKULKOD` | TDBCRMKULKOD | 35 | evet | FK | Kayıt sahibi kullanıcı |
-| `SATASAMAKOD` | TDBSMALLINT | 2 | evet | FK | Satış aşaması kodu † |
-| `KAYIPNEDENKOD` | TDBGRUPKOD | 8 | evet | FK | Kayıp neden kodu † |
+| `SATASAMAKOD` | TDBSMALLINT | 2 | evet | FK | Satış aşaması kodu |
+| `KAYIPNEDENKOD` | TDBGRUPKOD | 8 | evet | FK | Fırsat kaybedildiyse kayıp nedeninin kodu |
 | `ACIKLAMA` | varchar | 200 | evet |  | Açıklama |
-| `OLASILIK` | TDBFLOAT | 13 | evet |  | Olasılık † |
-| `SATISDEGER` | TDBFLOAT | 13 | evet |  | Satış değeri † |
+| `OLASILIK` | TDBFLOAT | 13 | evet |  | Olasılık |
+| `SATISDEGER` | TDBFLOAT | 13 | evet |  | Tahminî satış tutarı |
 | `DOVIZTIPI` | TDBBYTE | 1 | evet |  | Döviz tipi |
-| `DOVSATISDEGER` | TDBFLOAT | 13 | evet |  | Döviz satış değeri † |
-| `KAPANISTARIHI` | TDBDATETIME | 8 | evet |  | Kapanış tarihi † |
-| `GIZLI` | char | 1 | evet |  | Gizli mi † |
+| `DOVSATISDEGER` | TDBFLOAT | 13 | evet |  | Döviz satış değeri |
+| `KAPANISTARIHI` | TDBDATETIME | 8 | evet |  | Kapanış tarihi |
+| `GIZLI` | char | 1 | evet |  | Gizli mi: E gizli, H herkese açık |
 | `KAYITDEGTIP` | char | 1 | evet |  | Kayıt düzeltme tipi |
 | `DURUM` | char | 1 | evet |  | Durum |
-| `DURUMTARIHI` | TDBDATETIME | 8 | evet |  | Durum tarihi † |
+| `DURUMTARIHI` | TDBDATETIME | 8 | evet |  | Durum tarihi |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -761,7 +761,7 @@ Fırsattaki ürünler
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `FIRSATKOD` | TDBADAYKOD | 15 | hayır | PK/FK | Fırsat kodu † |
+| `FIRSATKOD` | TDBADAYKOD | 15 | hayır | PK/FK | Fırsat kodu |
 | `STOK_KODU` | TDBSTOKKOD | 35 | hayır | PK/FK | Stok kodu |
 | `MIKTAR` | TDBFLOAT | 13 | evet |  | Miktar |
 | `FIYAT` | TDBFLOAT | 13 | evet |  | Fiyat |
@@ -769,7 +769,7 @@ Fırsattaki ürünler
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
-| `DOVFIAT` | decimal | 13 | evet |  | Döviz fiyatı † |
+| `DOVFIAT` | decimal | 13 | evet |  | Dövizli üründe birim döviz fiyatı |
 | `DOVIZTIPI` | TDBBYTE | 1 | evet |  | Döviz tipi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `I_YEDEK5` (TDBINTEGER 4), `I_YEDEK6` (TDBINTEGER 4), `F_YEDEK7` (TDBFLOAT 13), `F_YEDEK8` (TDBFLOAT 13), `F_YEDEK9` (TDBFLOAT 13), `F_YEDEK10` (TDBFLOAT 13), `D_YEDEK11` (TDBDATETIME 8), `D_YEDEK12` (TDBDATETIME 8), `D_YEDEK13` (TDBDATETIME 8), `D_YEDEK14` (TDBDATETIME 8), `V_YEDEK15` (varchar 50), `V_YEDEK16` (varchar 50)
@@ -801,14 +801,14 @@ Satış tahminleri
 | `CRMKULKOD` | varchar | 35 | evet |  | Kayıt sahibi kullanıcı |
 | `ENKOTU` | TDBFLOAT | 13 | evet |  | En kötü tahmin |
 | `ENIYI` | TDBFLOAT | 13 | evet |  | En iyi tahmin |
-| `TAHMIN` | TDBFLOAT | 13 | evet |  | Tahmin † |
-| `HEDEF` | TDBFLOAT | 13 | evet |  | Hedef † |
-| `TOPLAM` | TDBFLOAT | 13 | evet |  | Toplam † |
+| `TAHMIN` | TDBFLOAT | 13 | evet |  | Tahmin |
+| `HEDEF` | TDBFLOAT | 13 | evet |  | Hedef |
+| `TOPLAM` | TDBFLOAT | 13 | evet |  | Toplam |
 | `AGIRTOPLAM` | TDBFLOAT | 13 | evet |  | Ağırlıklı toplam |
-| `GERCEKLESEN` | TDBFLOAT | 13 | evet |  | Gerçekleşen † |
-| `DONEMTIP` | char | 1 | evet |  | Dönem tipi † |
-| `DONEMBAS` | TDBDATETIME | 8 | evet |  | Dönem başlangıcı † |
-| `DONEMBIT` | TDBDATETIME | 8 | evet |  | Dönem bitişi † |
+| `GERCEKLESEN` | TDBFLOAT | 13 | evet |  | Gerçekleşen |
+| `DONEMTIP` | char | 1 | evet |  | Tahmin girilen dönem |
+| `DONEMBAS` | TDBDATETIME | 8 | evet |  | Dönem başlangıcı |
+| `DONEMBIT` | TDBDATETIME | 8 | evet |  | Dönem bitişi |
 | `GONTARIH` | TDBDATETIME | 8 | evet |  | Gönderim tarihi |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
@@ -838,8 +838,8 @@ Satış hedefleri
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `CRMKULKOD` | TDBCRMKULKOD | 35 | hayır | PK/FK | Kayıt sahibi kullanıcı |
-| `YIL` | TDBINTEGER | 4 | hayır | PK | Yıl † |
-| `HEDEF` | TDBFLOAT | 13 | evet |  | Hedef † |
+| `YIL` | TDBINTEGER | 4 | hayır | PK | Yıl |
+| `HEDEF` | TDBFLOAT | 13 | evet |  | Hedef |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -872,7 +872,7 @@ Fırsat kayıp nedenleri
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `KAYIPNEDENKOD` | TDBGRUPKOD | 8 | hayır | PK | Kayıp neden kodu † |
+| `KAYIPNEDENKOD` | TDBGRUPKOD | 8 | hayır | PK | Kayıp neden kodu |
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
 | `ACIKLAMA` | varchar | 100 | evet |  | Açıklama |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
@@ -931,10 +931,10 @@ CRM kullanıcı parametreleri
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `CRMKULKOD` | TDBCRMKULKOD | 35 | hayır | PK | Kayıt sahibi kullanıcı |
 | `KULLANICI_NO` | TDBSMALLINT | 2 | evet | FK | Kullanıcı numarası |
-| `KULLANICI_ISIM` | varchar | 100 | evet |  | Kullanıcı adı † |
-| `YONETICIKOD` | TDBCRMKULKOD | 35 | evet | FK | Yönetici kodu † |
+| `KULLANICI_ISIM` | varchar | 100 | evet |  | Kullanıcı adı |
+| `YONETICIKOD` | TDBCRMKULKOD | 35 | evet | FK | Yönetici kodu |
 | `HARSATORG` | char | 1 | evet |  | Harici satış organizasyonu |
-| `PLASIYERKODU` | TDBPLASIYER | 8 | evet |  | Plasiyer kodu † |
+| `PLASIYERKODU` | TDBPLASIYER | 8 | evet |  | Plasiyer kodu |
 | `FIRMAADI` | varchar | 100 | evet |  | Firma adı |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
@@ -976,26 +976,26 @@ Pazarlama aktiviteleri
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `PAZAKTKOD` | TDBAKTIVITEKOD | 35 | hayır | PK | Pazarlama aktivitesi kodu † |
+| `PAZAKTKOD` | TDBAKTIVITEKOD | 35 | hayır | PK | Pazarlama aktivitesi kodu |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
-| `PAZAKTTIPKOD` | TDBGRUPKOD | 8 | hayır | FK | Pazarlama aktivitesi tip kodu † |
+| `PAZAKTTIPKOD` | TDBGRUPKOD | 8 | hayır | FK | Pazarlama aktivitesi tip kodu |
 | `KULLANICI_NO` | TDBSMALLINT | 2 | evet | FK | Kullanıcı numarası |
 | `DURUM` | char | 1 | evet |  | Durum |
 | `BASTARIH` | TDBDATETIME | 8 | evet |  | Başlangıç tarihi |
 | `BITTARIH` | TDBDATETIME | 8 | evet |  | Bitiş tarihi |
-| `BEKLENENBUTCE` | TDBFLOAT | 13 | evet |  | Beklenen bütçe † |
-| `PLANBUTCE` | TDBFLOAT | 13 | evet |  | Plan bütçe † |
-| `GERCEKBUTCE` | TDBFLOAT | 13 | evet |  | Gerçekleşen bütçe † |
+| `BEKLENENBUTCE` | TDBFLOAT | 13 | evet |  | Elde edilmesi beklenen gelir |
+| `PLANBUTCE` | TDBFLOAT | 13 | evet |  | Plan bütçe |
+| `GERCEKBUTCE` | TDBFLOAT | 13 | evet |  | Aktivite için ödenen tutar |
 | `DOVIZTIPI` | TDBBYTE | 1 | evet |  | Döviz tipi |
-| `DOVBEKLENENBUTCE` | TDBFLOAT | 13 | evet |  | Döviz beklenen bütçe † |
-| `DOVPLANBUTCE` | TDBFLOAT | 13 | evet |  | Döviz plan bütçe † |
-| `DOVGERCEKBUTCE` | TDBFLOAT | 13 | evet |  | Döviz gerçekleşen bütçe † |
+| `DOVBEKLENENBUTCE` | TDBFLOAT | 13 | evet |  | Döviz beklenen bütçe |
+| `DOVPLANBUTCE` | TDBFLOAT | 13 | evet |  | Döviz plan bütçe |
+| `DOVGERCEKBUTCE` | TDBFLOAT | 13 | evet |  | Döviz gerçekleşen bütçe |
 | `ACIKLAMA` | varchar | 255 | evet |  | Açıklama |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
-| `PAZAKTISIM` | varchar | 100 | evet |  | Pazarlama aktivitesi adı † |
+| `PAZAKTISIM` | varchar | 100 | evet |  | Pazarlama aktivitesi adı |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 4), `L_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
@@ -1032,7 +1032,7 @@ Pazarlama aktivite türleri
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `PAZAKTTIPKOD` | TDBGRUPKOD | 8 | hayır | PK | Pazarlama aktivitesi tip kodu † |
+| `PAZAKTTIPKOD` | TDBGRUPKOD | 8 | hayır | PK | Pazarlama aktivitesi tip kodu |
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
 | `ACIKLAMA` | varchar | 100 | evet |  | Açıklama |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
@@ -1067,8 +1067,8 @@ Pazarlama aktivite notları
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `ALTAKTKOD` | TDBAKTIVITEKOD | 35 | hayır | PK | Alt aktivite kodu † |
-| `PAZAKTKOD` | TDBAKTIVITEKOD | 35 | hayır |  | Pazarlama aktivitesi kodu † |
+| `ALTAKTKOD` | TDBAKTIVITEKOD | 35 | hayır | PK | Pazarlama aktivitesi not kodu |
+| `PAZAKTKOD` | TDBAKTIVITEKOD | 35 | hayır |  | Pazarlama aktivitesi kodu |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `KULLANICI_NO` | TDBSMALLINT | 2 | evet | FK | Kullanıcı numarası |
 | `BASTARIH` | TDBDATETIME | 8 | evet |  | Başlangıç tarihi |
@@ -1111,14 +1111,14 @@ CRM şablonları
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
-| `SABLONKOD` | TDBGRUPKOD | 8 | hayır | PK | Şablon kodu † |
-| `SABLONISIM` | varchar | 100 | evet |  | Şablon adı † |
-| `SABLON_DATA` | TDBMEMO | 16 | evet |  | Şablon verisi † |
+| `SABLONKOD` | TDBGRUPKOD | 8 | hayır | PK | Şablon kodu |
+| `SABLONISIM` | varchar | 100 | evet |  | Şablon adı |
+| `SABLON_DATA` | TDBMEMO | 16 | evet |  | Şablon metni |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
-| `SABLON_TIPI` | TDBSMALLINT | 2 | evet |  | Şablon tipi † |
+| `SABLON_TIPI` | TDBSMALLINT | 2 | evet |  | Şablon tipi |
 
 **İndeksler**
 
@@ -1144,19 +1144,19 @@ Satış aktiviteleri
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `SATAKTKOD` | TDBAKTIVITEKOD | 35 | hayır | PK | Satış aktivitesi kodu † |
-| `SATAKTISIM` | varchar | 50 | evet |  | Satış aktivitesi adı † |
+| `SATAKTKOD` | TDBAKTIVITEKOD | 35 | hayır | PK | Satış aktivitesi kodu |
+| `SATAKTISIM` | varchar | 50 | evet |  | Satış aktivitesi adı |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `CARI_KOD` | TDBCARIKOD | 15 | hayır | FK | Cari kodu |
 | `SATAKTYAPILAN` | char | 1 | evet |  | Aktivitenin yapıldığı kayıt türü |
 | `SATAKTYAPILANKOD` | TDBADAYKOD | 15 | evet |  | Aktivitenin yapıldığı kayıt kodu |
 | `CRMKULKOD` | TDBCRMKULKOD | 35 | evet | FK | Kayıt sahibi kullanıcı |
-| `SATAKTTIPKOD` | TDBGRUPKOD | 8 | hayır | FK | Satış aktivitesi tip kodu † |
-| `KAYITTARIH` | TDBDATETIME | 8 | evet |  | Kayıt tarihi † |
-| `AKTTARIH` | TDBDATETIME | 8 | evet |  | Aktivite tarihi † |
+| `SATAKTTIPKOD` | TDBGRUPKOD | 8 | hayır | FK | Satış aktivitesi tip kodu |
+| `KAYITTARIH` | TDBDATETIME | 8 | evet |  | Kayıt tarihi |
+| `AKTTARIH` | TDBDATETIME | 8 | evet |  | Aktivite tarihi |
 | `DURUM` | char | 1 | evet |  | Durum |
 | `ACIKLAMA` | varchar | 255 | evet |  | Açıklama |
-| `GIZLI` | char | 1 | evet |  | Gizli mi † |
+| `GIZLI` | char | 1 | evet |  | Gizli mi: E gizli, H herkese açık |
 | `KAYITDEGTIP` | char | 1 | evet |  | Kayıt düzeltme tipi |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
@@ -1204,7 +1204,7 @@ Satış aktivite türleri
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `SATAKTTIPKOD` | TDBGRUPKOD | 8 | hayır | PK | Satış aktivitesi tip kodu † |
+| `SATAKTTIPKOD` | TDBGRUPKOD | 8 | hayır | PK | Satış aktivitesi tip kodu |
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
 | `ACIKLAMA` | varchar | 100 | evet |  | Açıklama |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
@@ -1240,7 +1240,7 @@ Satış aşamaları
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
-| `SATASAMAKOD` | TDBSMALLINT | 2 | hayır | PK | Satış aşaması kodu † |
+| `SATASAMAKOD` | TDBSMALLINT | 2 | hayır | PK | Satış aşaması kodu |
 | `ACIKLAMA` | varchar | 100 | evet |  | Açıklama |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
@@ -1274,18 +1274,18 @@ Müşteri şikâyetleri
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `SIKAYET_KODU` | TDBSIKAYETKOD | 35 | hayır | PK | Şikâyet kodu † |
+| `SIKAYET_KODU` | TDBSIKAYETKOD | 35 | hayır | PK | Şikâyet kodu |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `CARI_KOD` | TDBCARIKOD | 15 | hayır | FK | Cari kodu |
-| `SIKAYET_TARIHI` | TDBDATETIME | 8 | evet |  | Şikâyet tarihi † |
-| `KONU` | varchar | 100 | evet |  | Konu † |
+| `SIKAYET_TARIHI` | TDBDATETIME | 8 | evet |  | Şikâyet tarihi |
+| `KONU` | varchar | 100 | evet |  | Konu |
 | `ACIKLAMA` | text | 16 | evet |  | Açıklama |
 | `DURUMU` | char | 1 | evet |  | Durum |
-| `KAPANIS_TARIHI` | TDBDATETIME | 8 | evet |  | Kapanış tarihi † |
-| `KAPANIS_ACIKLAMA` | text | 16 | evet |  | Kapanış açıklaması † |
+| `KAPANIS_TARIHI` | TDBDATETIME | 8 | evet |  | Kapanış tarihi |
+| `KAPANIS_ACIKLAMA` | text | 16 | evet |  | Kapanış açıklaması |
 | `PROJE_KODU` | TDBPROJEKOD | 15 | evet | FK | Proje kodu |
 | `GRUP_KOD` | TDBSTOKKOD | 35 | evet | FK | Grup kodu |
-| `SIKAYET_SAHIBI` | TDBSMALLINT | 2 | hayır | FK | Şikâyet sahibi † |
+| `SIKAYET_SAHIBI` | TDBSMALLINT | 2 | hayır | FK | Şikâyeti kaydeden CRM kullanıcısı |
 | `ONAYTIPI` | char | 1 | evet |  | Onay durumu |
 | `ONAYNUM` | TDBINTEGER | 4 | evet |  | Onay numarası |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
@@ -1331,7 +1331,7 @@ Yedek alanlar: `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `F_YEDEK1` (TDB
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `SIKAYETKOD` | TDBSIKAYETKOD | 35 | hayır | PK/FK | Şikâyet kodu † |
+| `SIKAYETKOD` | TDBSIKAYETKOD | 35 | hayır | PK/FK | Şikâyet kodu |
 
 **İndeksler**
 
@@ -1358,7 +1358,7 @@ Cari ile müşteri temsilcisi eşleşmeleri
 |---|---|---|---|---|---|
 | `KODTURU` | TDBBYTE | 1 | hayır | PK | Kod türü |
 | `KOD` | TDBCARIKOD | 15 | hayır | PK | Kod |
-| `MUSTERITEMSILCISI` | TDBSMALLINT | 2 | hayır | FK | Müşteri temsilcisi † |
+| `MUSTERITEMSILCISI` | TDBSMALLINT | 2 | hayır | FK | Müşteri temsilcisi |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | Şube kodu |
 | `CARIILISKI` | text | 16 | evet |  | Geçerli cari kısıtı |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
@@ -1391,7 +1391,7 @@ Yedek alanlar: `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `F_YEDEK1` (TDB
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `AKTIVITETIPI` | TDBGRUPKOD | 8 | hayır | PK | Aktivite tipi † |
+| `AKTIVITETIPI` | TDBGRUPKOD | 8 | hayır | PK | Aktivite tipi |
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `ACIKLAMA` | varchar | 100 | evet |  | Açıklama |
@@ -1427,12 +1427,12 @@ Yedek alanlar: `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `F_YEDEK1` (TDB
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `SIKAYETKODU` | TDBSIKAYETKOD | 35 | hayır | PK/FK | Şikâyet kodu † |
+| `SIKAYETKODU` | TDBSIKAYETKOD | 35 | hayır | PK/FK | Şikâyet kodu |
 | `SIRANO` | TDBINTEGER | 4 | hayır | PK | Sıra numarası |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
 | `TARIH` | TDBDATETIME | 8 | evet |  | İşlem tarihi |
-| `MUSTERITEMSILCISI` | TDBSMALLINT | 2 | hayır |  | Müşteri temsilcisi † |
-| `DURUMKODU` | TDBGRUPKOD | 8 | evet | FK | Durum kodu † |
+| `MUSTERITEMSILCISI` | TDBSMALLINT | 2 | hayır |  | Müşteri temsilcisi |
+| `DURUMKODU` | TDBGRUPKOD | 8 | evet | FK | Durum kodu |
 | `ACIKLAMA` | text | 16 | evet |  | Açıklama |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
@@ -1469,17 +1469,17 @@ Yedek alanlar: `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `F_YEDEK1` (TDB
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `AKTIVITE_KODU` | TDBSKYAKTIVITEKOD | 35 | hayır | PK | Aktivite kodu † |
-| `SIKAYET_KODU` | TDBSIKAYETKOD | 35 | hayır | FK | Şikâyet kodu † |
+| `AKTIVITE_KODU` | TDBSKYAKTIVITEKOD | 35 | hayır | PK | Aktivite kodu |
+| `SIKAYET_KODU` | TDBSIKAYETKOD | 35 | hayır | FK | Şikâyet kodu |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
-| `KONU` | varchar | 100 | evet |  | Konu † |
+| `KONU` | varchar | 100 | evet |  | Konu |
 | `TARIH` | TDBDATETIME | 8 | evet |  | İşlem tarihi |
 | `ACIKLAMA` | text | 16 | evet |  | Açıklama |
 | `DURUMU` | char | 1 | evet |  | Durum |
-| `AKTIVITETIPI` | TDBGRUPKOD | 8 | evet | FK | Aktivite tipi † |
-| `MUSTERITEMSILCISI` | TDBSMALLINT | 2 | hayır | FK | Müşteri temsilcisi † |
+| `AKTIVITETIPI` | TDBGRUPKOD | 8 | evet | FK | Aktivite tipi |
+| `MUSTERITEMSILCISI` | TDBSMALLINT | 2 | hayır | FK | Müşteri temsilcisi |
 | `SURETIPI` | TDBBYTE | 1 | evet |  | Süre birimi (1 dakika, 2 saat, 3 gün) |
-| `SURE` | TDBINTEGER | 4 | evet |  | Süre † |
+| `SURE` | TDBINTEGER | 4 | evet |  | Süre |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -1520,7 +1520,7 @@ Yedek alanlar: `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `F_YEDEK1` (TDB
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `AKTIVITEKOD` | TDBSKYAKTIVITEKOD | 35 | hayır | PK/FK | Aktivite kodu † |
+| `AKTIVITEKOD` | TDBSKYAKTIVITEKOD | 35 | hayır | PK/FK | Aktivite kodu |
 
 **İndeksler**
 
@@ -1545,11 +1545,11 @@ Yedek alanlar: `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `F_YEDEK1` (TDB
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `DURUMKODU` | TDBGRUPKOD | 8 | hayır | PK | Durum kodu † |
+| `DURUMKODU` | TDBGRUPKOD | 8 | hayır | PK | Durum kodu |
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `ACIKLAMA` | varchar | 100 | evet |  | Açıklama |
-| `EPOSTA` | text | 16 | evet |  | E-posta † |
+| `EPOSTA` | text | 16 | evet |  | E-posta |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -1620,10 +1620,10 @@ CRM kullanıcı tanımlı alanları
 |---|---|---|---|---|---|
 | `ALANADI` | varchar | 30 | hayır | PK | Alan adı |
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
-| `ALANTIPI` | TDBSMALLINT | 2 | hayır |  | Alan tipi † |
-| `BASLIK` | varchar | 100 | evet |  | Başlık † |
+| `ALANTIPI` | TDBSMALLINT | 2 | hayır |  | Alan tipi: 0 karakter, 1 karakter dizisi, 2 tamsayı, 3 ondalık sayı, 4 bayt, 5 tarih |
+| `BASLIK` | varchar | 100 | evet |  | Başlık |
 | `COMPONENTTIP` | TDBINTEGER | 4 | hayır |  | Ekranda gösterim sırası/tipi |
-| `ONDEGER` | varchar | 200 | evet |  | Ön değeri † |
+| `ONDEGER` | varchar | 200 | evet |  | Ön değeri |
 | `UZUNLUK` | TDBINTEGER | 4 | evet |  | Kod uzunluğu |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
@@ -1695,7 +1695,7 @@ Kullanıcı tanımlı alanların tablo eşleşmeleri
 |---|---|---|---|---|---|
 | `TABLOADI` | varchar | 30 | hayır | PK | Tablo adı |
 | `ALANADI` | varchar | 30 | hayır | PK/FK | Alan adı |
-| `ZORUNLU` | char | 1 | evet |  | Zorunlu mu † |
+| `ZORUNLU` | char | 1 | evet |  | Zorunlu mu (E/H) |
 | `AKTIF` | char | 1 | evet |  | Aktiflik bilgisi |
 | `GOSTERSIRASI` | TDBINTEGER | 4 | hayır |  | Gösterim sırası |
 | `VTDEGISTI` | char | 1 | evet |  | Veritabanı değişti mi |

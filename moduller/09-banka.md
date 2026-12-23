@@ -61,7 +61,7 @@ TCMB banka kod listesi
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `BANKAKODU` | varchar | 10 | hayır | PK | Banka kodu |
-| `BANKAADI` | varchar | 50 | evet |  | Banka adı † |
+| `BANKAADI` | varchar | 50 | evet |  | Banka adı |
 | `YURTDISI` | char | 1 | evet |  | Yurt dışı bankası mı |
 | `ONLINEDESTEK` | char | 1 | evet |  | Online bankacılık desteği var mı |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
@@ -93,10 +93,10 @@ TCMB banka şube listesi
 |---|---|---|---|---|---|
 | `BANKAKODU` | varchar | 10 | hayır | PK/FK | Banka kodu |
 | `SUBEKODU` | varchar | 10 | hayır | PK | Banka şube kodu |
-| `SUBEADI` | varchar | 50 | evet |  | Şube adı † |
-| `ULKEKODU` | varchar | 4 | evet |  | Ülke kodu † |
-| `SEHIRKODU` | varchar | 5 | evet |  | Şehir kodu † |
-| `SWIFTCODE` | varchar | 50 | evet |  | SWIFT kodu † |
+| `SUBEADI` | varchar | 50 | evet |  | Şube adı |
+| `ULKEKODU` | varchar | 4 | evet |  | Ülke kodu |
+| `SEHIRKODU` | varchar | 5 | evet |  | Şubenin bulunduğu ilin kodu (Merkez Bankası) |
+| `SWIFTCODE` | varchar | 50 | evet |  | Yedek alan (ileride kullanılmak üzere) |
 | `DURUM` | TDBBYTE | 1 | hayır |  | Durum |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
@@ -136,7 +136,7 @@ Genel kredi sözleşmeleri
 | `NETBANKAKODU` | varchar | 10 | hayır | FK | Banka kodu |
 | `NETSUBEKODU` | varchar | 10 | hayır | FK | Banka şube kodu |
 | `ALIMTARIH` | TDBDATETIME | 8 | evet |  | Alım tarihi |
-| `BITISTARIH` | TDBDATETIME | 8 | evet |  | Bitiş tarihi † |
+| `BITISTARIH` | TDBDATETIME | 8 | evet |  | Bitiş tarihi |
 | `KAPTARIH` | TDBDATETIME | 8 | evet |  | Kapatma tarihi |
 | `TIPI` | TDBBYTE | 1 | evet |  | Tip |
 | `DOVTIP` | TDBBYTE | 1 | evet |  | Döviz tipi |
@@ -204,7 +204,7 @@ Banka hesap kartları
 | `HESBORCTOPDOV` | TDBFLOAT | 13 | evet |  | Toplam borç (döviz) |
 | `HESALACTOPDOV` | TDBFLOAT | 13 | evet |  | Toplam alacak (döviz) |
 | `FAIZDEGSAY` | TDBINTEGER | 4 | evet |  | Faiz değişiklik sayısı |
-| `BAGLIHESAPKODU` | varchar | 15 | evet |  | Bağlı hesap kodu † |
+| `BAGLIHESAPKODU` | varchar | 15 | evet |  | Bağlı hesap kodu; hesap tipi kredi kartıysa doludur |
 | `FARKALACAKMUHKODU` | TDBMUHKOD | 35 | evet |  | Fark alacak hesabı |
 | `FARKBORCMUHKODU` | TDBMUHKOD | 35 | evet |  | Fark borç hesabı |
 | `IBANNO` | varchar | 30 | evet |  | IBAN |
@@ -252,10 +252,10 @@ Banka ana kartları
 |---|---|---|---|---|---|
 | `NETBANKAKODU` | varchar | 10 | hayır | PK | Banka kodu |
 | `TCMBBANKAKODU` | varchar | 10 | evet | FK | TCMB banka kodu |
-| `BANKAADI` | varchar | 50 | evet |  | Banka adı † |
-| `WEBADRES` | varchar | 255 | evet |  | Web adresi † |
+| `BANKAADI` | varchar | 50 | evet |  | Banka adı |
+| `WEBADRES` | varchar | 255 | evet |  | Web adresi |
 | `DURUM` | TDBBYTE | 1 | evet |  | Durum |
-| `BANKAMUSTERINO` | varchar | 30 | evet |  | Banka müşteri numarası † |
+| `BANKAMUSTERINO` | varchar | 30 | evet |  | Banka müşteri numarası |
 | `KAYITYAPANKUL` | varchar | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -296,10 +296,10 @@ Banka şubeleri
 | `NETBANKAKODU` | varchar | 10 | hayır | PK/FK | Banka kodu |
 | `NETSUBEKODU` | varchar | 10 | hayır | PK | Banka şube kodu |
 | `TCMBSUBEKODU` | varchar | 10 | evet |  | TCMB şube kodu |
-| `SUBEADI` | varchar | 50 | evet |  | Şube adı † |
-| `ULKEKODU` | varchar | 4 | evet |  | Ülke kodu † |
+| `SUBEADI` | varchar | 50 | evet |  | Şube adı |
+| `ULKEKODU` | varchar | 4 | evet |  | Ülke kodu |
 | `ADRES` | varchar | 100 | evet |  | Adres |
-| `SEHIRKODU` | varchar | 5 | evet |  | Şehir kodu † |
+| `SEHIRKODU` | varchar | 5 | evet |  | Şehir kodu |
 | `ILCE` | varchar | 20 | evet |  | İlçe |
 | `POSTAKODU` | varchar | 8 | evet |  | Posta kodu |
 | `TEL` | TDBTELFAX | 20 | evet |  | Telefon |
@@ -311,13 +311,13 @@ Banka şubeleri
 | `DURUM` | TDBBYTE | 1 | evet |  | Durum |
 | `ILGILI` | varchar | 50 | evet |  | İlgili kişi † |
 | `GENKRDDOVIZTIPI` | TDBBYTE | 1 | evet |  | Kredi limiti döviz tipi |
-| `GENELKREDILIMIT` | TDBFLOAT | 13 | evet |  | Genel kredi limiti † |
+| `GENELKREDILIMIT` | TDBFLOAT | 13 | evet |  | Genel kredi limiti |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 | `BILGI` | TDBMEMO | 16 | evet |  | Stok notu |
-| `TAKVIMKODU` | TDBINTEGER | 4 | evet |  | Takvim kodu † |
+| `TAKVIMKODU` | TDBINTEGER | 4 | evet |  | Takvim kodu |
 
 Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `YEDEK4` (TDBINTEGER 4), `YEDEK5` (TDBFLOAT 13), `YEDEK6` (TDBFLOAT 13), `YEDEK7` (TDBDATETIME 8), `YEDEK8` (TDBDATETIME 8), `YEDEK9` (varchar 50), `YEDEK10` (varchar 50)
 
@@ -443,10 +443,10 @@ Banka kredi limitleri
 |---|---|---|---|---|---|
 | `NETBANKAKODU` | varchar | 10 | hayır | PK/FK | Banka kodu |
 | `NETSUBEKODU` | varchar | 10 | hayır | PK/FK | Banka şube kodu |
-| `KREDITURU` | TDBBYTE | 1 | hayır | PK | Kredi türü † |
+| `KREDITURU` | TDBBYTE | 1 | hayır | PK | Kredi türü |
 | `TEMTIPI` | TDBBYTE | 1 | hayır | PK/FK | Teminat tipi |
 | `DOVIZTIPI` | TDBBYTE | 1 | hayır | PK | Döviz tipi |
-| `KREDILIMIT` | TDBFLOAT | 13 | evet |  | Kredi limiti † |
+| `KREDILIMIT` | TDBFLOAT | 13 | evet |  | Kredi limiti |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -480,24 +480,24 @@ Banka yetkilileri
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `YETKILIKODU` | varchar | 15 | hayır | PK | Yetkili kodu † |
-| `YETKILIISMI` | varchar | 100 | evet |  | Yetkili adı † |
+| `YETKILIKODU` | varchar | 15 | hayır | PK | Yetkili kodu |
+| `YETKILIISMI` | varchar | 100 | evet |  | Yetkili adı |
 | `NETBANKAKODU` | varchar | 10 | hayır | FK | Banka kodu |
 | `NETSUBEKODU` | varchar | 10 | hayır | FK | Banka şube kodu |
-| `DEPARTMAN` | varchar | 100 | evet |  | Departman † |
+| `DEPARTMAN` | varchar | 100 | evet |  | Departman |
 | `UNVAN` | varchar | 100 | evet |  | Unvan |
-| `TEL1` | TDBTELFAX | 20 | evet |  | 1. telefon † |
-| `TEL2` | TDBTELFAX | 20 | evet |  | 2. telefon † |
-| `TEL3` | TDBTELFAX | 20 | evet |  | 3. telefon † |
+| `TEL1` | TDBTELFAX | 20 | evet |  | 1. telefon |
+| `TEL2` | TDBTELFAX | 20 | evet |  | 2. telefon |
+| `TEL3` | TDBTELFAX | 20 | evet |  | 3. telefon |
 | `DAHILI1` | varchar | 5 | evet |  | 1. dahili numara |
 | `DAHILI2` | varchar | 5 | evet |  | 2. dahili numara |
 | `DAHILI3` | varchar | 5 | evet |  | 3. dahili numara |
 | `FAX` | TDBTELFAX | 20 | evet |  | Faks |
 | `ADRES` | varchar | 100 | evet |  | Adres |
 | `ILCE` | varchar | 20 | evet |  | İlçe |
-| `SEHIRKODU` | varchar | 5 | evet |  | Şehir kodu † |
+| `SEHIRKODU` | varchar | 5 | evet |  | Şehir kodu |
 | `POSTAKODU` | varchar | 8 | evet |  | Posta kodu |
-| `ULKEKODU` | varchar | 4 | evet |  | Ülke kodu † |
+| `ULKEKODU` | varchar | 4 | evet |  | Ülke kodu |
 | `EMAIL` | varchar | 100 | evet |  | E-posta adresi |
 | `DUYURU_KOD` | varchar | 8 | evet |  | Duyuru kodu |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
@@ -531,7 +531,7 @@ Banka yetkililerinin e-posta adresleri
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `YETKILIKODU` | varchar | 15 | hayır | PK/FK | Yetkili kodu † |
+| `YETKILIKODU` | varchar | 15 | hayır | PK/FK | Yetkili kodu |
 | `FONKSIYONID` | TDBBYTE | 1 | hayır | PK | Banka işlemi numarası |
 | `EMAIL` | varchar | 255 | hayır |  | E-posta adresi |
 | `CCMAIL` | varchar | 255 | evet |  | CC e-posta adresi |
@@ -655,7 +655,7 @@ Banka hesap hareketleri
 | `EFFEKTIFTARIH` | TDBDATETIME | 8 | evet |  | Efektif tarih |
 | `FAIZORAN` | TDBFLOAT | 13 | evet |  | Faiz oranı |
 | `BA` | char | 1 | evet |  | Borç/alacak |
-| `PLASIYERKODU` | TDBPLASIYER | 8 | evet |  | Plasiyer kodu † |
+| `PLASIYERKODU` | TDBPLASIYER | 8 | evet |  | Plasiyer kodu |
 | `PROJEKODU` | TDBPROJEKOD | 15 | evet | FK | Proje kodu |
 | `ENTEGREFKEY` | TDBENTKEY | 50 | evet |  | Entegrasyon referans anahtarı |
 | `INCKEYNO` | TDBINTEGER | 4 | evet |  | Otomatik artan kayıt numarası |
@@ -731,8 +731,8 @@ Alınan ve verilen teminat mektupları
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `KAYITNO` | varchar | 15 | hayır | PK | Kayıt numarası † |
-| `SERINO` | varchar | 10 | evet |  | Seri numarası † |
+| `KAYITNO` | varchar | 15 | hayır | PK | Kayıt numarası |
+| `SERINO` | varchar | 10 | evet |  | Seri numarası |
 | `TEMMEKNO` | varchar | 15 | evet |  | Teminat mektubu numarası |
 | `TEMTURU` | TDBBYTE | 1 | evet |  | Teminat durumu (0 açık, 1 kapalı) |
 | `TEMTIPI` | TDBBYTE | 1 | evet |  | Teminat tipi |
@@ -742,7 +742,7 @@ Alınan ve verilen teminat mektupları
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `TARIH` | TDBDATETIME | 8 | evet |  | İşlem tarihi |
 | `VADETARIH` | TDBDATETIME | 8 | evet |  | Vade tarihi |
-| `KAPANISTARIH` | TDBDATETIME | 8 | evet |  | Kapanış tarihi † |
+| `KAPANISTARIH` | TDBDATETIME | 8 | evet |  | Kapanış tarihi |
 | `TUTAR` | TDBFLOAT | 13 | evet |  | Tutar |
 | `DOVIZTIPI` | TDBBYTE | 1 | evet |  | Döviz tipi |
 | `DOVIZTUTAR` | TDBFLOAT | 13 | evet |  | Döviz tutarı |
@@ -752,11 +752,11 @@ Alınan ve verilen teminat mektupları
 | `KARSIMUHKODU` | TDBMUHKOD | 35 | evet |  | Karşı muhasebe hesap kodu |
 | `ACIKLAMA` | varchar | 50 | evet |  | Açıklama |
 | `BANKASI` | varchar | 50 | evet |  | Banka |
-| `KOMISYONORAN` | TDBFLOAT | 13 | evet |  | Komisyon oranı † |
-| `KOMODEMEORAN` | TDBFLOAT | 13 | evet |  | Komisyon ödeme oranı † |
+| `KOMISYONORAN` | TDBFLOAT | 13 | evet |  | Komisyon oranı |
+| `KOMODEMEORAN` | TDBFLOAT | 13 | evet |  | Komisyon ödeme oranı |
 | `PROJEKODU` | TDBPROJEKOD | 15 | evet | FK | Proje kodu |
-| `PLASIYERKODU` | TDBPLASIYER | 8 | evet |  | Plasiyer kodu † |
-| `MUHREFKOD` | TDBREFKOD | 15 | evet |  | Muhasebe referans kodu † |
+| `PLASIYERKODU` | TDBPLASIYER | 8 | evet |  | Plasiyer kodu |
+| `MUHREFKOD` | TDBREFKOD | 15 | evet |  | Muhasebe referans kodu |
 | `RISKEDAHIL` | char | 1 | evet |  | Riske dahil mi |
 | `RISKDOVIZ` | char | 1 | evet |  | Risk döviz bilgisi |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
@@ -800,8 +800,8 @@ Banka bazında kurum bilgileri
 |---|---|---|---|---|---|
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `BANKAKODU` | varchar | 5 | hayır | PK | Banka kodu |
-| `KURUM` | varchar | 10 | hayır | PK | Kurum † |
-| `KURUMADI` | varchar | 100 | evet |  | Kurum adı † |
+| `KURUM` | varchar | 10 | hayır | PK | Kurum |
+| `KURUMADI` | varchar | 100 | evet |  | Kurum adı |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -835,21 +835,21 @@ Banka modülü işlem kayıtları (log)
 |---|---|---|---|---|---|
 | `BA` | char | 1 | evet |  | Borç/alacak |
 | `ISLEMTIPI` | TDBBYTE | 1 | evet |  | İşlem tipi |
-| `REFERANSNO` | varchar | 20 | hayır | PK | Referans numarası † |
+| `REFERANSNO` | varchar | 20 | hayır | PK | Referans numarası |
 | `YERTIPI` | TDBBYTE | 1 | evet |  | İşlemin yapıldığı yer tipi |
 | `TERSKAYIT` | char | 1 | evet |  | Ters kayıt mı |
-| `TERSREFERANSNO` | varchar | 20 | evet |  | Ters referans numarası † |
+| `TERSREFERANSNO` | varchar | 20 | evet |  | Ters referans numarası |
 | `NETHESKODU` | varchar | 15 | evet | FK | Banka hesap kodu |
 | `KARSIHESKOD` | varchar | 15 | evet |  | Karşı hesap kodu |
-| `KARSIBANKAKODU` | varchar | 10 | evet | FK | Karşı banka kodu † |
-| `KARSISUBEKODU` | varchar | 10 | evet | FK | Karşı şube kodu † |
-| `KARSIBANKAHESNO` | varchar | 30 | evet |  | Karşı banka hesap numarası † |
+| `KARSIBANKAKODU` | varchar | 10 | evet | FK | Karşı banka kodu |
+| `KARSISUBEKODU` | varchar | 10 | evet | FK | Karşı şube kodu |
+| `KARSIBANKAHESNO` | varchar | 30 | evet |  | Karşı banka hesap numarası |
 | `DEKONTNO` | varchar | 15 | evet |  | Dekont numarası |
 | `TUTAR` | TDBFLOAT | 13 | evet |  | Tutar |
 | `DOVIZTIPI` | TDBBYTE | 1 | evet |  | Döviz tipi |
 | `DOVIZTUTAR` | TDBFLOAT | 13 | evet |  | Döviz tutarı |
-| `KARSIDOVIZTIPI` | TDBBYTE | 1 | evet |  | Karşı döviz tipi † |
-| `KARSIDOVIZTUTAR` | TDBFLOAT | 13 | evet |  | Karşı döviz tutarı † |
+| `KARSIDOVIZTIPI` | TDBBYTE | 1 | evet |  | Gelen işlemde karşı tarafın gönderdiği dövizin tipi |
+| `KARSIDOVIZTUTAR` | TDBFLOAT | 13 | evet |  | Gelen işlemde karşı tarafın gönderdiği döviz tutarı |
 | `GELGIDBA` | char | 1 | evet |  | Masrafın borç/alacak yönü |
 | `GELGIDMUHKODU` | TDBMUHKOD | 35 | evet |  | Masraf hesabı |
 | `GELGIDTUTAR` | TDBFLOAT | 13 | evet |  | Masraf tutarı |
@@ -896,12 +896,12 @@ Banka modülü işlem kayıtları (log)
 | `EFFEKTIFTARIH` | TDBDATETIME | 8 | evet |  | Efektif tarih |
 | `FAIZORAN` | TDBFLOAT | 13 | evet |  | Faiz oranı |
 | `ACIKLAMA` | varchar | 50 | evet |  | Açıklama |
-| `KARSIACIKLAMA` | varchar | 50 | evet |  | Karşı açıklaması † |
+| `KARSIACIKLAMA` | varchar | 50 | evet |  | Karşı açıklaması |
 | `YEVACIKLAMA` | varchar | 50 | evet |  | Yevmiye açıklaması |
 | `ENTEGREFKEY` | TDBENTKEY | 50 | evet |  | Entegrasyon referans anahtarı |
 | `PROJEKODU` | TDBPROJEKOD | 15 | evet | FK | Proje kodu |
-| `PLASIYERKODU` | TDBPLASIYER | 8 | evet |  | Plasiyer kodu † |
-| `MUHREFKOD` | TDBPROJEKOD | 15 | evet |  | Muhasebe referans kodu † |
+| `PLASIYERKODU` | TDBPLASIYER | 8 | evet |  | Plasiyer kodu |
+| `MUHREFKOD` | TDBPROJEKOD | 15 | evet |  | Muhasebe referans kodu |
 | `HESAPTIPI` | TDBBYTE | 1 | evet |  | Hesap tipi (vadesiz, vadeli, kredi vb.) |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
@@ -950,8 +950,8 @@ Kredi tahsilatlarından doğan kesintiler
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
-| `REFERANSNO` | varchar | 20 | hayır |  | Referans numarası † |
-| `MUHREFKOD` | varchar | 15 | evet |  | Muhasebe referans kodu † |
+| `REFERANSNO` | varchar | 20 | hayır |  | Referans numarası |
+| `MUHREFKOD` | varchar | 15 | evet |  | Muhasebe referans kodu |
 | `MUHKODU` | TDBMUHKOD | 35 | evet | FK | Muhasebe hesap kodu |
 | `PROJEKODU` | TDBPROJEKOD | 15 | evet | FK | Proje kodu |
 | `BNKKSTINCKEYNO` | TDBINTEGER | 4 | hayır | FK | Banka kesintisi kayıt numarası |
@@ -1077,8 +1077,8 @@ Online otomatik ödeme kayıtları *
 |---|---|---|---|---|---|
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `BANKAKODU` | varchar | 5 | hayır | PK | Banka kodu |
-| `KURUM` | varchar | 10 | hayır | PK | Kurum † |
-| `ABONENO` | varchar | 20 | hayır | PK | Abone numarası † |
+| `KURUM` | varchar | 10 | hayır | PK | Kurum |
+| `ABONENO` | varchar | 20 | hayır | PK | Abone numarası |
 | `ACIKLAMA` | varchar | 2000 | evet |  | Açıklama |
 | `CARIMUHKODU` | varchar | 35 | hayır |  | Cari/muhasebe hesap kodu |
 | `C_M` | varchar | 1 | hayır |  | Hesap türü (C cari, M muhasebe) |
@@ -1087,9 +1087,9 @@ Online otomatik ödeme kayıtları *
 | `ONCARIMUHKODU` | varchar | 35 | evet |  | Ön ödeme cari/muhasebe kodu † |
 | `ONC_M` | varchar | 1 | evet |  | Önceki hesap türü † |
 | `ONPROJEKODU` | TDBPROJEKOD | 15 | evet |  | Ön ödeme proje kodu |
-| `GIDERHESKODU` | TDBMUHKOD | 35 | evet |  | Gider hesap kodu † |
-| `KDVHESKODU` | TDBMUHKOD | 35 | evet |  | KDV hesap kodu † |
-| `GIDERPROJEKOD` | TDBPROJEKOD | 15 | evet |  | Gider proje kodu † |
+| `GIDERHESKODU` | TDBMUHKOD | 35 | evet |  | Gider hesap kodu |
+| `KDVHESKODU` | TDBMUHKOD | 35 | evet |  | KDV hesap kodu |
+| `GIDERPROJEKOD` | TDBPROJEKOD | 15 | evet |  | Gider proje kodu |
 | `GIDERREFKOD` | TDBREFKOD | 15 | evet |  | Gider referans kodu † |
 | `OZILETHESKOD` | TDBMUHKOD | 35 | evet |  | Özel iletişim vergisi hesabı † |
 | `OZILETPROJEKOD` | TDBPROJEKOD | 15 | evet |  | Özel iletişim vergisi proje kodu † |
@@ -1135,11 +1135,11 @@ Online otomatik transfer kayıtları *
 |---|---|---|---|---|---|
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `BANKAKODU` | varchar | 5 | hayır | FK | Banka kodu |
-| `KURUM` | varchar | 10 | hayır | PK/FK | Kurum † |
-| `ABONENO` | varchar | 20 | hayır | PK/FK | Abone numarası † |
+| `KURUM` | varchar | 10 | hayır | PK/FK | Kurum |
+| `ABONENO` | varchar | 20 | hayır | PK/FK | Abone numarası |
 | `DURUM` | varchar | 1 | hayır |  | Durum |
 | `ODEMETARIHI` | smalldatetime | 4 | hayır | PK | Ödeme tarihi |
-| `FATURATARIHI` | smalldatetime | 4 | hayır | PK | Fatura tarihi † |
+| `FATURATARIHI` | smalldatetime | 4 | hayır | PK | Fatura tarihi |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -1172,27 +1172,27 @@ Teminat mektubu komisyon hareketleri
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `KAYITNO` | varchar | 15 | hayır | FK | Kayıt numarası † |
+| `KAYITNO` | varchar | 15 | hayır | FK | Kayıt numarası |
 | `DEKONTNO` | varchar | 15 | evet |  | Dekont numarası |
 | `BASTARIH` | TDBDATETIME | 8 | evet |  | Başlangıç tarihi |
 | `BITTARIH` | TDBDATETIME | 8 | evet |  | Bitiş tarihi |
 | `NETHESKODU` | varchar | 15 | evet | FK | Banka hesap kodu |
-| `KOMORAN` | TDBFLOAT | 13 | evet |  | Komisyon oranı † |
+| `KOMORAN` | TDBFLOAT | 13 | evet |  | Komisyon oranı |
 | `KOMMUHKODU` | TDBMUHKOD | 35 | evet |  | Komisyon hesap kodu |
-| `KOMTUTAR` | TDBFLOAT | 13 | evet |  | Komisyon tutarı † |
-| `KOMDOVIZTUTAR` | TDBFLOAT | 13 | evet |  | Komisyon döviz tutarı † |
-| `KOMPROJEKODU` | TDBPROJEKOD | 15 | evet | FK | Komisyon proje kodu † |
-| `KOMMUHREFKOD` | TDBREFKOD | 15 | evet |  | Komisyon muhasebe referans kodu † |
+| `KOMTUTAR` | TDBFLOAT | 13 | evet |  | Komisyon tutarı |
+| `KOMDOVIZTUTAR` | TDBFLOAT | 13 | evet |  | Komisyon döviz tutarı |
+| `KOMPROJEKODU` | TDBPROJEKOD | 15 | evet | FK | Komisyon proje kodu |
+| `KOMMUHREFKOD` | TDBREFKOD | 15 | evet |  | Komisyon muhasebe referans kodu |
 | `DAMGAMUHKODU` | TDBMUHKOD | 35 | evet |  | Damga vergisi hesabı |
-| `DAMGATUTAR` | TDBFLOAT | 13 | evet |  | Damga vergisi tutarı † |
-| `DAMGADOVIZTUTAR` | TDBFLOAT | 13 | evet |  | Damga vergisi döviz tutarı † |
-| `DAMGAPROJEKODU` | TDBPROJEKOD | 15 | evet | FK | Damga vergisi proje kodu † |
-| `DAMGAMUHREFKOD` | TDBREFKOD | 15 | evet |  | Damga vergisi muhasebe referans kodu † |
+| `DAMGATUTAR` | TDBFLOAT | 13 | evet |  | Damga vergisi tutarı |
+| `DAMGADOVIZTUTAR` | TDBFLOAT | 13 | evet |  | Damga vergisi döviz tutarı |
+| `DAMGAPROJEKODU` | TDBPROJEKOD | 15 | evet | FK | Damga vergisi proje kodu |
+| `DAMGAMUHREFKOD` | TDBREFKOD | 15 | evet |  | Damga vergisi muhasebe referans kodu |
 | `BSMVMUHKODU` | TDBMUHKOD | 35 | evet |  | BSMV hesabı |
-| `BSMVTUTAR` | TDBFLOAT | 13 | evet |  | BSMV tutarı † |
-| `BSMVDOVIZTUTAR` | TDBFLOAT | 13 | evet |  | BSMV döviz tutarı † |
-| `BSMVPROJEKODU` | TDBPROJEKOD | 15 | evet | FK | BSMV proje kodu † |
-| `BSMVMUHREFKOD` | TDBREFKOD | 15 | evet |  | BSMV muhasebe referans kodu † |
+| `BSMVTUTAR` | TDBFLOAT | 13 | evet |  | BSMV tutarı |
+| `BSMVDOVIZTUTAR` | TDBFLOAT | 13 | evet |  | BSMV döviz tutarı |
+| `BSMVPROJEKODU` | TDBPROJEKOD | 15 | evet | FK | BSMV proje kodu |
+| `BSMVMUHREFKOD` | TDBREFKOD | 15 | evet |  | BSMV muhasebe referans kodu |
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
 | `TERSKAYIT` | char | 1 | evet |  | Ters kayıt mı |
 | `TERSINCKEYNO` | TDBINTEGER | 4 | evet |  | Ters kaydın numarası |
@@ -1349,7 +1349,7 @@ Bankayla kart sözleşmeleri
 | `KILIT` | char | 1 | evet |  | Kilit bilgisi |
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
-| `BANKANETHESKODU` | varchar | 15 | hayır | FK | Banka hesap kodu † |
+| `BANKANETHESKODU` | varchar | 15 | hayır | FK | Banka hesap kodu |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -1394,12 +1394,12 @@ Kart sözleşmesi detayları
 | `KRTSOZMASINCKEYNO` | TDBINTEGER | 4 | hayır | FK | Kart sözleşmesi kayıt numarası |
 | `TAKSITBAS` | TDBSMALLINT | 2 | hayır |  | Başlangıç taksidi |
 | `TAKSITBIT` | TDBSMALLINT | 2 | hayır |  | Bitiş taksidi |
-| `TAHSILATSEKLI` | TDBBYTE | 1 | hayır |  | Tahsilat şekli † |
-| `VADEATLAMA` | TDBSMALLINT | 2 | hayır |  | Vade atlama † |
+| `TAHSILATSEKLI` | TDBBYTE | 1 | hayır |  | Tahsilat şekli: 0 vadeli, 1 tek seferde |
+| `VADEATLAMA` | TDBSMALLINT | 2 | hayır |  | Vade atlama |
 | `BLOKAJGUNILAVEGUN` | TDBBYTE | 1 | hayır |  | Blokaj şekli (0 sabit, 1 ilave gün) |
-| `BLOKAJGUN` | TDBSMALLINT | 2 | hayır |  | Blokaj günü † |
+| `BLOKAJGUN` | TDBSMALLINT | 2 | hayır |  | Blokaj günü |
 | `VADEGUNILAVEGUN` | TDBBYTE | 1 | hayır |  | Vade şekli (0 sabit, 1 ilave gün) |
-| `VADEGUN` | TDBSMALLINT | 2 | hayır |  | Vade günü † |
+| `VADEGUN` | TDBSMALLINT | 2 | hayır |  | Vade günü |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -1476,15 +1476,15 @@ Kredi kartı tahsilatları
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
 | `TARIH` | TDBDATETIME | 8 | hayır |  | İşlem tarihi |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
-| `ALACAKNETHESKODU` | varchar | 15 | hayır | FK | Alacak banka hesap kodu † |
-| `BORCNETHESKODU` | varchar | 15 | hayır | FK | Borç banka hesap kodu † |
+| `ALACAKNETHESKODU` | varchar | 15 | hayır | FK | Alacak banka hesap kodu |
+| `BORCNETHESKODU` | varchar | 15 | hayır | FK | Borç banka hesap kodu |
 | `BNKKSTINCKEYNO` | TDBINTEGER | 4 | evet |  | Banka kesintisi kayıt numarası |
 | `HARTURU` | TDBBYTE | 1 | hayır |  | Hareket türü |
 | `TUTAR` | TDBFLOAT | 13 | evet |  | Tutar |
-| `DUZELTILMISTUTAR` | TDBFLOAT | 13 | evet |  | Düzeltilmiş tutar † |
+| `DUZELTILMISTUTAR` | TDBFLOAT | 13 | evet |  | Tutar elle düzeltildiyse yeni tutar |
 | `DOVIZTIPI` | TDBBYTE | 1 | evet |  | Döviz tipi |
 | `DOVIZTUTARI` | TDBFLOAT | 13 | evet |  | Döviz tutarı † |
-| `DUZELTILMISDOVIZTUTAR` | TDBFLOAT | 13 | evet |  | Düzeltilmiş döviz tutarı † |
+| `DUZELTILMISDOVIZTUTAR` | TDBFLOAT | 13 | evet |  | Döviz tutarı elle düzeltildiyse yeni tutar |
 | `PROJE_KODU` | TDBPROJEKOD | 15 | evet | FK | Proje kodu |
 | `PLASIYERKODU` | TDBPLASIYER | 8 | evet |  | Plasiyer kodu † |
 | `ONAY` | char | 1 | evet |  | Onay bilgisi |
@@ -1524,7 +1524,7 @@ Kredi kartı tahsilatı ek bilgileri *
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `KRTTHSLTINCKEYNO` | TDBINTEGER | 4 | hayır | FK | Kart tahsilatı kayıt numarası |
-| `BNKHESTRAINCKEYNO` | TDBINTEGER | 4 | hayır |  | Banka hareketi kayıt numarası † |
+| `BNKHESTRAINCKEYNO` | TDBINTEGER | 4 | hayır |  | Banka hareketi kayıt numarası |
 
 Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `YEDEK4` (TDBINTEGER 4), `YEDEK5` (TDBINTEGER 4), `YEDEK6` (TDBINTEGER 4), `YEDEK7` (TDBFLOAT 13), `YEDEK8` (TDBFLOAT 13), `YEDEK9` (TDBFLOAT 13), `YEDEK10` (TDBFLOAT 13), `YEDEK11` (TDBDATETIME 8), `YEDEK12` (TDBDATETIME 8), `YEDEK13` (TDBDATETIME 8), `YEDEK14` (TDBDATETIME 8), `YEDEK15` (varchar 50), `YEDEK16` (varchar 50)
 
@@ -1559,7 +1559,7 @@ Banka ödeme planları *
 | `SIRANO` | varchar | 8 | hayır |  | Sıra numarası |
 | `STOKKODU` | TDBSTOKKOD | 35 | hayır | FK | Stok kodu |
 | `MIKTAR` | TDBFLOAT | 13 | hayır |  | Miktar |
-| `BIRIMFIYAT` | TDBFLOAT | 13 | hayır |  | Birim fiyat † |
+| `BIRIMFIYAT` | TDBFLOAT | 13 | hayır |  | Birim fiyat |
 | `HAREKETTIPI` | TDBSMALLINT | 2 | hayır |  | Hareket tipi † |
 | `DURUMU` | TDBBYTE | 1 | hayır |  | Durum |
 | `BELGENO` | TDBBELGENO | 15 | evet |  | Belge numarası |
@@ -1628,9 +1628,9 @@ Online bankacılık logları *
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
-| `SEND_XML` | image | 16 | evet |  | Gönderilen XML † |
-| `RESPONSE_XML` | image | 16 | evet |  | Yanıt XML † |
-| `HATATIPKOD` | varchar | 35 | evet |  | Hata tip kodu † |
+| `SEND_XML` | image | 16 | evet |  | Gönderilen XML |
+| `RESPONSE_XML` | image | 16 | evet |  | Yanıt XML |
+| `HATATIPKOD` | varchar | 35 | evet |  | Hata tip kodu |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -1664,17 +1664,17 @@ MT940 parametreleri
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `INCKEYNO` | TDBINTEGER | 4 | hayır |  | Otomatik artan kayıt numarası |
-| `ACIKLAMA_BELGE_AKTARILSIN` | char | 1 | evet |  | Açıklama belge aktarılsın † |
+| `ACIKLAMA_BELGE_AKTARILSIN` | char | 1 | evet |  | MT940 hareket açıklaması belge açıklamasına aktarılsın mı (E: evet) |
 | `WS_KULLANICI_AD` | varchar | 50 | evet |  | Web servis kullanıcı adı † |
 | `WS_KULLANICI_SIFRE` | varchar | 20 | evet |  | Web servis şifresi † |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
-| `AKTARIMYONTEMI` | TDBBYTE | 1 | evet |  | Aktarım yöntemi † |
+| `AKTARIMYONTEMI` | TDBBYTE | 1 | evet |  | Aktarım yöntemi: 0 dizin erişimi, 1 FTP |
 | `DOSYA_DIZIN` | varchar | 255 | evet |  | Dosya dizini † |
 | `FTP_DOSYA_DIZIN` | varchar | 255 | evet |  | FTP adresi |
-| `FTP_KULLANICI_AD` | varchar | 50 | evet |  | FTP kullanıcı adı † |
+| `FTP_KULLANICI_AD` | varchar | 50 | evet |  | FTP kullanıcı adı |
 | `FTP_KULLANICI_SIFRE` | varchar | 20 | evet |  | FTP şifresi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C_YEDEK4` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
@@ -1688,7 +1688,7 @@ MT940 işlem kodları
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `ISLEM_KODU` | TDBGRUPKOD | 8 | hayır |  | İşlem kodu † |
+| `ISLEM_KODU` | TDBGRUPKOD | 8 | hayır |  | İşlem kodu |
 | `ACIKLAMA` | varchar | 100 | evet |  | Açıklama |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
@@ -1706,12 +1706,12 @@ MT940 eşleştirme kuralları
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `KURAL_KODU` | varchar | 15 | hayır |  | Kural kodu † |
-| `KURAL_ADI` | varchar | 100 | evet |  | Kural adı † |
-| `BELGE_TIPI` | TDBBYTE | 1 | evet |  | Belge tipi † |
-| `ISLEM_TIPI` | char | 1 | evet |  | İşlem tipi † |
+| `KURAL_KODU` | varchar | 15 | hayır |  | Kural kodu |
+| `KURAL_ADI` | varchar | 100 | evet |  | Kural adı |
+| `BELGE_TIPI` | TDBBYTE | 1 | evet |  | Belge tipi |
+| `ISLEM_TIPI` | char | 1 | evet |  | İşlem tipi |
 | `KOD` | varchar | 35 | evet |  | Kod |
-| `METIN` | varchar | 500 | evet |  | Metin † |
+| `METIN` | varchar | 500 | evet |  | Metin |
 | `KURAL_TIPI` | tinyint | 1 | hayır |  | Kural tipi † |
 | `BAGLANTI_TIPI` | tinyint | 1 | evet |  | Bağlantı tipi † |
 | `TABLO_ADI` | varchar | 30 | evet |  | Tablo adı † |
@@ -1720,7 +1720,7 @@ MT940 eşleştirme kuralları
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
-| `KURAL_AMACI` | TDBBYTE | 1 | hayır |  | Kural amacı † |
+| `KURAL_AMACI` | TDBBYTE | 1 | hayır |  | Bilgi amaçlı mı (1: evet) |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
@@ -1734,9 +1734,9 @@ MT940 işlem kodu–kural eşleşmeleri
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `INCKEYNO` | TDBINTEGER | 4 | hayır |  | Otomatik artan kayıt numarası |
-| `ISLEM_KODU` | TDBGRUPKOD | 8 | hayır |  | İşlem kodu † |
+| `ISLEM_KODU` | TDBGRUPKOD | 8 | hayır |  | İşlem kodu |
 | `GOSTERGE` | char | 1 | hayır |  | Yön (D borç, C alacak) |
-| `KURAL_KODU` | varchar | 15 | hayır |  | Kural kodu † |
+| `KURAL_KODU` | varchar | 15 | hayır |  | Kural kodu |
 | `VARSAYILAN` | char | 1 | evet |  | Varsayılan mı |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
@@ -1757,15 +1757,15 @@ MT940 ekstre başlıkları
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır |  | İşletme kodu |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
 | `INCKEYNO` | TDBINTEGER | 4 | hayır |  | Otomatik artan kayıt numarası |
-| `ISLEM_REFERANS_NO` | varchar | 20 | hayır |  | İşlem referans numarası † |
+| `ISLEM_REFERANS_NO` | varchar | 20 | hayır |  | İşlem referans numarası |
 | `ILGILI_REFERANS_NO` | varchar | 20 | evet |  | İlgili referans numarası † |
-| `HESAP_NO` | varchar | 30 | hayır |  | Hesap numarası † |
+| `HESAP_NO` | varchar | 30 | hayır |  | Hesap numarası |
 | `SIRA_NO` | varchar | 8 | hayır |  | Sıra numarası |
-| `ACILIS_BAKIYE` | TDBFLOAT | 13 | evet |  | Açılış bakiyesi † |
-| `KAPANIS_BAKIYE` | TDBFLOAT | 13 | evet |  | Kapanış bakiyesi † |
+| `ACILIS_BAKIYE` | TDBFLOAT | 13 | evet |  | Açılış bakiyesi |
+| `KAPANIS_BAKIYE` | TDBFLOAT | 13 | evet |  | Kapanış bakiyesi |
 | `OLASI_BAKIYE` | TDBFLOAT | 13 | evet |  | Kullanılabilir bakiye |
-| `DOSYA_ADI` | varchar | 250 | evet |  | Dosya adı † |
-| `DOSYA_DIZIN` | varchar | 500 | evet |  | Dosya dizini † |
+| `DOSYA_ADI` | varchar | 250 | evet |  | Dosya adı |
+| `DOSYA_DIZIN` | varchar | 500 | evet |  | Dosya dizini |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -1783,23 +1783,23 @@ MT940 ekstre hareketleri
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `INCKEYNO` | TDBINTEGER | 4 | hayır |  | Otomatik artan kayıt numarası |
-| `DOSYA_ID` | TDBINTEGER | 4 | hayır |  | Dosya numarası † |
+| `DOSYA_ID` | TDBINTEGER | 4 | hayır |  | Bağlı dosya kaydı (TBLSWIFTDOCMAS.INCKEYNO) |
 | `SIRA_NO` | TDBINTEGER | 4 | hayır |  | Sıra numarası |
 | `VALOR_TARIHI` | TDBDATETIME | 8 | evet |  | Valör tarihi |
-| `GIRIS_TARIHI` | TDBDATETIME | 8 | evet |  | Giriş tarihi † |
+| `GIRIS_TARIHI` | TDBDATETIME | 8 | evet |  | Kayıt tarihi |
 | `GOSTERGE` | varchar | 1 | evet |  | Yön (D borç, C alacak) |
-| `PARA_BIRIM` | varchar | 1 | evet |  | Para birimi † |
+| `PARA_BIRIM` | varchar | 1 | evet |  | Para birimi |
 | `TUTAR` | TDBFLOAT | 13 | hayır |  | Tutar |
-| `HAREKET_KODU` | varchar | 5 | evet |  | Hareket kodu † |
+| `HAREKET_KODU` | varchar | 5 | evet |  | Hareket kodu |
 | `ACIKLAMA` | varchar | -1 | evet |  | Açıklama |
-| `AKTARILDI` | TDBBYTE | 1 | evet |  | Aktarıldı mı † |
-| `AKTARIM_TARIH` | TDBDATETIME | 8 | evet |  | Aktarım tarihi † |
-| `KURAL_KODU` | varchar | 15 | evet |  | Kural kodu † |
+| `AKTARILDI` | TDBBYTE | 1 | evet |  | Aktarıldı mı (1/0) |
+| `AKTARIM_TARIH` | TDBDATETIME | 8 | evet |  | Aktarım tarihi |
+| `KURAL_KODU` | varchar | 15 | evet |  | Kural kodu (TBLSWIFTKURAL.KURAL_KODU) |
 | `ALACAK_NETHESKODU` | varchar | 15 | evet |  | Alacak banka hesap kodu † |
 | `BORC_NETHESKODU` | varchar | 15 | evet |  | Borç banka hesap kodu † |
 | `ANALIZ_KODU` | varchar | 35 | evet |  | Analiz kodu † |
-| `BELGE_TIPI` | TDBBYTE | 1 | evet |  | Belge tipi † |
-| `ISLEM_TIPI` | char | 1 | evet |  | İşlem tipi † |
+| `BELGE_TIPI` | TDBBYTE | 1 | evet |  | Belge tipi |
+| `ISLEM_TIPI` | char | 1 | evet |  | İşlem tipi |
 | `KOD` | varchar | 35 | evet |  | Kod |
 | `METIN` | varchar | 500 | evet |  | Metin † |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
@@ -1807,7 +1807,7 @@ MT940 ekstre hareketleri
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 | `BELGENO` | varchar | 20 | evet |  | Belge numarası |
-| `KURAL_AMACI` | TDBBYTE | 1 | hayır |  | Kural amacı † |
+| `KURAL_AMACI` | TDBBYTE | 1 | hayır |  | Bilgi amaçlı mı (1: evet) |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBSMALLINT 2), `I_YEDEK2` (TDBSMALLINT 2), `I_YEDEK3` (TDBSMALLINT 2), `I_YEDEK4` (TDBSMALLINT 2), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `D_YEDEK3` (TDBDATETIME 8), `D_YEDEK4` (TDBDATETIME 8)
 
@@ -1821,11 +1821,11 @@ MT940 hareketlerinin ek açıklamaları
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `INCKEYNO` | TDBINTEGER | 4 | hayır |  | Otomatik artan kayıt numarası |
-| `EKACIKLAMA1` | varchar | 50 | evet |  | 1. ek açıklama † |
-| `EKACIKLAMA2` | varchar | 50 | evet |  | 2. ek açıklama † |
-| `EKACIKLAMA3` | varchar | 50 | evet |  | 3. ek açıklama † |
-| `EKACIKLAMA4` | varchar | 50 | evet |  | 4. ek açıklama † |
-| `REF_ID` | TDBINTEGER | 4 | hayır |  | Referans numarası † |
+| `EKACIKLAMA1` | varchar | 50 | evet |  | 1. ek açıklama |
+| `EKACIKLAMA2` | varchar | 50 | evet |  | 2. ek açıklama |
+| `EKACIKLAMA3` | varchar | 50 | evet |  | 3. ek açıklama |
+| `EKACIKLAMA4` | varchar | 50 | evet |  | 4. ek açıklama |
+| `REF_ID` | TDBINTEGER | 4 | hayır |  | Bağlı kayıt (TBLSWIFTDOCTRA.INCKEYNO) |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -1845,17 +1845,17 @@ Banka dosya deseni başlıkları
 | `INCKEYNO` | TDBINTEGER | 4 | hayır |  | Otomatik artan kayıt numarası |
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır |  | İşletme kodu |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
-| `DESEN_KODU` | varchar | 35 | evet |  | Desen kodu † |
-| `DESEN_ADI` | varchar | 100 | evet |  | Desen adı † |
+| `DESEN_KODU` | varchar | 35 | evet |  | Desen kodu |
+| `DESEN_ADI` | varchar | 100 | evet |  | Desen adı |
 | `TURU` | TDBBYTE | 1 | hayır |  | Tür |
-| `DESENTIPI` | TDBBYTE | 1 | hayır |  | Desen tipi † |
+| `DESENTIPI` | TDBBYTE | 1 | hayır |  | Desen tipi: 0 aktarım, 1 akıbet |
 | `DOSYATIPI` | TDBBYTE | 1 | hayır |  | Dosya tipi † |
-| `DOSYA_ADI` | varchar | 255 | evet |  | Dosya adı † |
+| `DOSYA_ADI` | varchar | 255 | evet |  | Dosya yolu |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
-| `DOSYA_ADI_OLUSTURULSUN` | TDBBYTE | 1 | evet |  | Dosya adı oluşturulsun † |
+| `DOSYA_ADI_OLUSTURULSUN` | TDBBYTE | 1 | evet |  | Dosya adı oluşturulsun |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
@@ -1870,22 +1870,22 @@ Banka dosya deseni detayları
 |---|---|---|---|---|---|
 | `INCKEYNO` | TDBINTEGER | 4 | hayır |  | Otomatik artan kayıt numarası |
 | `MASINCKEYNO` | TDBINTEGER | 4 | hayır |  | Bağlı başlık kaydının numarası |
-| `KONUM` | TDBBYTE | 1 | hayır |  | Konum † |
+| `KONUM` | TDBBYTE | 1 | hayır |  | Konum |
 | `SIRA` | TDBSMALLINT | 2 | hayır |  | Sıra numarası |
-| `DEGER_TIPI` | TDBBYTE | 1 | hayır |  | Değer tipi † |
-| `SATIR` | TDBBYTE | 1 | hayır |  | Satır † |
-| `SUTUN` | TDBBYTE | 1 | hayır |  | Sütun † |
+| `DEGER_TIPI` | TDBBYTE | 1 | hayır |  | Değer tipi: 0 boşluk, 1 diğer |
+| `SATIR` | TDBBYTE | 1 | hayır |  | Satır |
+| `SUTUN` | TDBBYTE | 1 | hayır |  | Sütun |
 | `UZUNLUK` | TDBINTEGER | 4 | evet |  | Kod uzunluğu |
-| `ONDALIKSAY` | TDBBYTE | 1 | evet |  | Ondalık sayısı † |
-| `ONDALIKAYRAC` | char | 1 | evet |  | Ondalık ayracı † |
-| `BINLIKAYRAC` | char | 1 | evet |  | Binlik ayracı † |
-| `BAGLANTI_TIPI` | TDBBYTE | 1 | hayır |  | Bağlantı tipi † |
+| `ONDALIKSAY` | TDBBYTE | 1 | evet |  | Ondalık sayısı |
+| `ONDALIKAYRAC` | char | 1 | evet |  | Ondalık ayracı |
+| `BINLIKAYRAC` | char | 1 | evet |  | Binlik ayracı |
+| `BAGLANTI_TIPI` | TDBBYTE | 1 | hayır |  | Bağlantı tipi: 0 sabit, 1 veritabanı, 2 fonksiyon |
 | `VARSAYILANDEGER` | varchar | 30 | evet |  | Varsayılan değer † |
 | `DEGER` | varchar | 30 | evet |  | Değer |
-| `TABLO_ADI` | varchar | 30 | evet |  | Tablo adı † |
-| `SAHA_ADI` | varchar | 50 | evet |  | Alan adı † |
+| `TABLO_ADI` | varchar | 30 | evet |  | Tablo adı |
+| `SAHA_ADI` | varchar | 50 | evet |  | Alan adı |
 | `SAHA_TIPI` | TDBBYTE | 1 | evet |  | Alan tipi † |
-| `FONKSIYON` | TDBBYTE | 1 | evet |  | Fonksiyon † |
+| `FONKSIYON` | TDBBYTE | 1 | evet |  | Fonksiyon |
 | `SCRIPT` | varchar | 4000 | evet |  | Betik † |
 | `DURUMGOSTERGE` | char | 1 | evet |  | Durum gösterge † |
 | `DURUMDATA` | varchar | 500 | evet |  | Durum verisi † |
@@ -1893,7 +1893,7 @@ Banka dosya deseni detayları
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
-| `SCRIPTKULLANIM` | char | 1 | evet |  | Betik kullanım † |
+| `SCRIPTKULLANIM` | char | 1 | evet |  | Betik kullanım |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `D_YEDEK3` (TDBDATETIME 8), `D_YEDEK4` (TDBDATETIME 8)
 

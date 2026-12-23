@@ -36,7 +36,7 @@ Ondalık hane ayarları
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | Şube kodu |
-| `KULLANICINO` | TDBSMALLINT | 2 | hayır | PK | Kullanıcı numarası † |
+| `KULLANICINO` | TDBSMALLINT | 2 | hayır | PK | -1 tüm kullanıcılar; yoksa kullanıcı numarası veya grup kodu |
 | `MODNO` | TDBINTEGER | 4 | hayır | PK | Modül numarası |
 | `PRGNO` | TDBINTEGER | 4 | hayır | PK | Program numarası |
 | `MIKTARDEC` | TDBSMALLINT | 2 | evet |  | Miktar ondalık hanesi |
@@ -83,12 +83,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 | `UNVAN` | varchar | 150 | evet |  | Unvan |
 | `ADRES` | varchar | 100 | evet |  | Adres |
 | `ILCE` | varchar | 15 | evet |  | İlçe |
-| `ULKEKODU` | varchar | 4 | evet |  | Ülke kodu † |
-| `SEHIRKODU` | varchar | 5 | evet |  | Şehir kodu † |
+| `ULKEKODU` | varchar | 4 | evet |  | Ülke kodu |
+| `SEHIRKODU` | varchar | 5 | evet |  | Şehir kodu |
 | `VDAIRE` | varchar | 30 | evet |  | Vergi dairesi |
 | `VNO` | varchar | 30 | evet |  | Vergi numarası |
-| `WEBADRESI` | varchar | 100 | evet |  | Web adresi † |
-| `MERKEZMI` | char | 1 | evet |  | Merkez mi † |
+| `WEBADRESI` | varchar | 100 | evet |  | Web adresi |
+| `MERKEZMI` | char | 1 | evet |  | Merkez mi |
 | `AKTIF` | char | 1 | hayır |  | Aktiflik bilgisi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `I_YEDEK1` (TDBBYTE 1), `I_YEDEK2` (TDBSMALLINT 2), `T_YEDEK1` (TDBDATETIME 8), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `S_YEDEK1` (varchar 15), `S_YEDEK2` (varchar 50)
@@ -259,7 +259,7 @@ Veri transfer şablonları
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
-| `SABLON_ADI` | varchar | 15 | evet |  | Şablon adı † |
+| `SABLON_ADI` | varchar | 15 | evet |  | Şablon adı |
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
 | `HAREKET_TURU` | char | 1 | evet |  | Hareket türü kodu |
 | `ISLEMKES` | char | 1 | evet |  | Hatada işlem kesilsin |
@@ -269,7 +269,7 @@ Veri transfer şablonları
 | `LOGNAME` | varchar | 70 | evet |  | Log dosyası |
 | `STARTROW` | TDBBYTE | 1 | evet |  | Başlangıç satırı |
 | `TFILENAME` | varchar | 70 | evet |  | Metin dosyası adı |
-| `LOGGOSTER` | char | 1 | evet |  | Log gösterilsin † |
+| `LOGGOSTER` | char | 1 | evet |  | Log gösterilsin |
 | `FULLTRAN` | char | 1 | evet |  | Tek transaction ile aktarılsın |
 | `SIFRE` | varchar | 15 | evet |  | Kullanılmıyor |
 | `IMPORT` | char | 1 | evet |  | Yön (yükle/sakla) |
@@ -350,11 +350,11 @@ Gönderilen SMS başlıkları
 | `INCKEYNO` | int | 4 | hayır | PK | Otomatik artan kayıt numarası |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `NETSESSIONID` | varchar | 35 | evet |  | Oturum kimliği |
-| `GONDEREN` | varchar | 20 | evet |  | Gönderen † |
-| `GONDERILECEKTARIH` | datetime | 8 | evet |  | Gönderilecek tarih † |
-| `SONTARIH` | datetime | 8 | evet |  | Son tarih † |
+| `GONDEREN` | varchar | 20 | evet |  | Gönderen |
+| `GONDERILECEKTARIH` | datetime | 8 | evet |  | Gönderilecek tarih |
+| `SONTARIH` | datetime | 8 | evet |  | SMS göndermenin deneneceği son tarih |
 | `DURUM` | tinyint | 1 | hayır |  | Durum |
-| `GONDERILDIGITARIH` | datetime | 8 | hayır |  | Gönderildiği tarih † |
+| `GONDERILDIGITARIH` | datetime | 8 | hayır |  | SMS’in gönderildiği tarih ve saat |
 | `REFERANS` | varchar | 200 | evet |  | Referans |
 | `KAYITYAPANKUL` | varchar | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | datetime | 8 | evet |  | Kaydın oluşturulma tarihi |
@@ -395,12 +395,12 @@ SMS gönderim satırları
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `SIRANO` | int | 4 | hayır |  | Sıra numarası |
 | `KOD` | varchar | 50 | evet |  | Kod |
-| `TELNO` | varchar | 50 | evet |  | Telefon † |
+| `TELNO` | varchar | 50 | evet |  | SMS gönderilecek telefon |
 | `ISIM` | varchar | 100 | evet |  | Ad |
-| `MESAJ` | varchar | 200 | evet |  | Mesaj † |
+| `MESAJ` | varchar | 200 | evet |  | SMS metni |
 | `DURUM` | int | 4 | evet |  | Durum |
-| `ILETILMETARIHI` | datetime | 8 | evet |  | İletilme tarihi † |
-| `HATAKODU` | varchar | 100 | evet |  | Hata kodu † |
+| `ILETILMETARIHI` | datetime | 8 | evet |  | İletilme tarihi |
+| `HATAKODU` | varchar | 100 | evet |  | SMS gönderilemediyse hata kodu |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 4), `L_YEDEK2` (TDBINTEGER 4), `L_YEDEK3` (TDBINTEGER 4), `L_YEDEK4` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `D_YEDEK3` (TDBDATETIME 8), `D_YEDEK4` (TDBDATETIME 8)
 
@@ -431,7 +431,7 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | PK | İşletme kodu |
-| `ADI` | varchar | 100 | evet |  | Adı † |
+| `ADI` | varchar | 100 | evet |  | Adı |
 | `AKTIF` | char | 1 | hayır |  | Aktiflik bilgisi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `S_YEDEK1` (varchar 15)
@@ -459,15 +459,15 @@ Gönderilmeyi bekleyen e-postalar
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
 | `SIRANO` | TDBINTEGER | 4 | hayır | PK | Sıra numarası |
 | `NETSISKUL` | TDBINTEGER | 4 | hayır |  | Netsis kullanıcısı |
-| `HATA` | varchar | 255 | evet |  | Hata † |
-| `HTMLDESTEK` | char | 1 | hayır |  | HTML destek † |
+| `HATA` | varchar | 255 | evet |  | Gönderilememe nedeni |
+| `HTMLDESTEK` | char | 1 | hayır |  | HTML desteği var mı |
 | `KIMDEN` | varchar | 100 | hayır |  | Gönderen |
 | `KIMDENADRES` | varchar | 100 | hayır |  | Gönderen e-posta adresi |
 | `KIME` | varchar | 255 | hayır |  | Alıcı |
-| `KOPYA` | varchar | 255 | hayır |  | Kopya † |
-| `KONU` | varchar | 100 | hayır |  | Konu † |
-| `DOSYALAR` | varchar | 255 | evet |  | Dosyalar † |
-| `MESAJ` | TDBMEMO | 16 | hayır |  | Mesaj † |
+| `KOPYA` | varchar | 255 | hayır |  | E-postanın kopya (CC) alıcıları |
+| `KONU` | varchar | 100 | hayır |  | Konu |
+| `DOSYALAR` | varchar | 255 | evet |  | Dosyalar |
+| `MESAJ` | TDBMEMO | 16 | hayır |  | E-posta içeriği |
 
 **Otomatik artan:** `SIRANO`
 
@@ -526,7 +526,7 @@ e-Netsis özel durum tanımları
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `TIP` | TDBBYTE | 1 | evet |  | Tip |
 | `SIRA` | TDBINTEGER | 4 | hayır | PK | Sıra numarası |
-| `ADI` | varchar | 50 | evet |  | Adı † |
+| `ADI` | varchar | 50 | evet |  | Kontrolün başlığı |
 | `KOSUL` | image | 16 | evet |  | Koşul |
 | `DURUM` | image | 16 | evet |  | Durum |
 | `KAYITYAPANKUL` | varchar | 12 | evet |  | Kaydı oluşturan kullanıcı |
@@ -561,7 +561,7 @@ e-Netsis portal tanımları
 |---|---|---|---|---|---|
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `PORTLETKODU` | varchar | 8 | hayır | PK | Portlet kodu |
-| `DOSYA_ADI` | varchar | 250 | evet |  | Dosya adı † |
+| `DOSYA_ADI` | varchar | 250 | evet |  | Portletin kullandığı DLL dosyasının yolu |
 | `KAYITYAPANKUL` | varchar | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | datetime | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | varchar | 12 | evet |  | Son düzelten kullanıcı |
@@ -710,8 +710,8 @@ e-Netsis sipariş şablonları *
 |---|---|---|---|---|---|
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `SIRA` | TDBINTEGER | 4 | hayır | PK | Sıra numarası |
-| `ADI` | varchar | 50 | evet |  | Adı † |
-| `SABLON` | image | 16 | evet |  | Şablon † |
+| `ADI` | varchar | 50 | evet |  | Adı |
+| `SABLON` | image | 16 | evet |  | Şablon |
 | `KAYITYAPANKUL` | varchar | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | datetime | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | varchar | 12 | evet |  | Son düzelten kullanıcı |

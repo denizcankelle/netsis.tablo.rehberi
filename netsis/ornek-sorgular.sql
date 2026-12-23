@@ -22,10 +22,11 @@ GROUP BY s.STOK_KODU, s.STOK_ADI, h.DEPO_KODU
 ORDER BY s.STOK_KODU, h.DEPO_KODU;
 
 -- 3) Tarih aralığındaki satış faturaları
+-- TIPI 4 ve 5 olan satış faturaları satıcıya iadedir, dışarıda bırakılır.
 SELECT f.FATIRS_NO, f.TARIH, f.CARI_KODU, c.CARI_ISIM, f.GENELTOPLAM
 FROM TBLFATUIRS f
 LEFT JOIN TBLCASABIT c ON c.CARI_KOD = f.CARI_KODU
-WHERE f.FTIRSIP = '1'
+WHERE f.FTIRSIP = '1' AND ISNULL(f.TIPI, 0) NOT IN (4, 5)
   AND f.TARIH >= '20260101' AND f.TARIH < '20270101'
 ORDER BY f.TARIH;
 

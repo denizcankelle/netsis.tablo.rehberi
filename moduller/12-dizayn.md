@@ -22,9 +22,9 @@ Modül dizaynları
 |---|---|---|---|---|---|
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | Şube kodu |
 | `MODULID` | TDBBYTE | 1 | hayır | FK | Modül numarası |
-| `DIZAYNADI` | varchar | 8 | hayır |  | Dizayn adı † |
+| `DIZAYNADI` | varchar | 8 | hayır |  | Dizayn adı |
 | `SORULSUN` | TDBBYTE | 1 | evet |  | Birden fazla koşulda kullanıcıya sorulsun |
-| `LOGTUTULSUN` | char | 1 | evet |  | Log tutulsun † |
+| `LOGTUTULSUN` | char | 1 | evet |  | Log tutulsun mu (E/H) |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -56,9 +56,9 @@ Belge dizaynı alanları
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `DIZAYNNO` | TDBINTEGER | 4 | hayır | PK | Dizayn numarası † |
+| `DIZAYNNO` | TDBINTEGER | 4 | hayır | PK | Dizayn numarası; otomatik artar |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
-| `DIZAYNTIPI` | TDBINTEGER | 4 | hayır |  | Dizayn tipi † |
+| `DIZAYNTIPI` | TDBINTEGER | 4 | hayır |  | Dizayn tipi |
 | `DZNADI` | varchar | 8 | hayır |  | Dizayn adı |
 | `DZNACIK` | varchar | 50 | evet |  | Dizayn açıklaması |
 
@@ -91,21 +91,21 @@ Dizayn basım logları
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `KAYITNO` | TDBINTEGER | 4 | hayır | PK | Kayıt numarası † |
+| `KAYITNO` | TDBINTEGER | 4 | hayır | PK | Kayıt numarası; otomatik artar |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `TARIH` | TDBDATETIME | 8 | evet |  | İşlem tarihi |
 | `MODULNO` | TDBSMALLINT | 2 | hayır |  | Modül numarası |
-| `PROGRAMNO` | TDBSMALLINT | 2 | hayır |  | Program numarası † |
-| `KULLANICINO` | TDBSMALLINT | 2 | hayır |  | Kullanıcı numarası † |
-| `ISTEMCIADI` | varchar | 100 | hayır |  | İstemci adı † |
-| `YAZICIADI` | varchar | 100 | evet |  | Yazıcı adı † |
-| `UYGULAMAADI` | varchar | 50 | hayır |  | Uygulama adı † |
-| `DIZAYNTIPI` | TDBINTEGER | 4 | hayır |  | Dizayn tipi † |
-| `DIZAYNNO` | TDBINTEGER | 4 | hayır |  | Dizayn numarası † |
+| `PROGRAMNO` | TDBSMALLINT | 2 | hayır |  | Dizaynın basıldığı program |
+| `KULLANICINO` | TDBSMALLINT | 2 | hayır |  | Basımı yapan kullanıcı |
+| `ISTEMCIADI` | varchar | 100 | hayır |  | İstemci adı |
+| `YAZICIADI` | varchar | 100 | evet |  | Yazıcı adı |
+| `UYGULAMAADI` | varchar | 50 | hayır |  | Uygulama adı |
+| `DIZAYNTIPI` | TDBINTEGER | 4 | hayır |  | Dizayn tipi |
+| `DIZAYNNO` | TDBINTEGER | 4 | hayır |  | Dizayn numarası |
 | `ANAHTAR` | varchar | 100 | hayır |  | Belge ve sıra numarası anahtarı |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
-| `HATA` | varchar | 255 | evet |  | Hata † |
+| `HATA` | varchar | 255 | evet |  | Hata |
 
 **Otomatik artan:** `KAYITNO`
 
@@ -148,12 +148,12 @@ Belge dizaynı genel bilgileri
 | `KDVDAHILMI` | char | 1 | evet |  | KDV dahil mi |
 | `PRINTERPORT` | TDBBYTE | 1 | evet |  | Yazıcı portu |
 | `BASMAMODU` | char | 1 | hayır |  | Basım modu |
-| `YAZICIKODU` | varchar | 2 | hayır |  | Yazıcı kodu † |
-| `NUMARAARTSIN` | char | 1 | evet |  | Numara artsın † |
+| `YAZICIKODU` | varchar | 2 | hayır |  | Dizaynın basıldığı yazıcı tipi |
+| `NUMARAARTSIN` | char | 1 | evet |  | Nakli yekûnlu faturada numara artırılsın mı |
 | `DBNAKYEKACIK` | varchar | 30 | evet |  | Nakli yekûn açıklaması |
 | `NORMALFONTBUYUKLUK` | TDBBYTE | 1 | evet |  | Normal yazı tipi büyüklüğü |
 | `CONDENSEFONTBUYUKLUK` | TDBBYTE | 1 | evet |  | Dar yazı tipi büyüklüğü |
-| `SATIRARALIK` | TDBFLOAT | 13 | evet |  | Satır aralık † |
+| `SATIRARALIK` | TDBFLOAT | 13 | evet |  | Satır aralık |
 | `BASKIONIZLEME` | char | 1 | evet |  | Baskı ön izleme yapılsın |
 | `SABLONDOSYAPATH` | varchar | 255 | evet |  | Şablon dosya yolu |
 | `BASVESAKLA` | TDBBYTE | 1 | evet |  | Basıp sakla |
@@ -191,11 +191,11 @@ Belge dizaynı kalem alanları
 | `GENELID` | TDBINTEGER | 4 | hayır | PK/FK | Genel bilgi kayıt numarası |
 | `KOSULHASH` | TDBFLOAT | 13 | hayır | PK | Koşul anahtarı |
 | `SAHAYERI` | char | 1 | hayır | PK | Alanın yeri (1 üst, 2 kalem, 3 alt) |
-| `SAHATIPI` | char | 1 | evet |  | Alan tipi † |
+| `SAHATIPI` | char | 1 | evet |  | Alan tipi: P program, B başlık, H hesap, A açıklama, I ileri hesaplama, C betik, S SQL, R resim, K kümüle, T toplam |
 | `BASLIKYAZ` | char | 1 | evet |  | Başlık yazılsın |
 | `ACIKLAMA` | varchar | 200 | evet |  | Açıklama |
-| `SATIR` | TDBBYTE | 1 | hayır | PK | Satır † |
-| `SUTUN` | TDBBYTE | 1 | hayır | PK | Sütun † |
+| `SATIR` | TDBBYTE | 1 | hayır | PK | Satır |
+| `SUTUN` | TDBBYTE | 1 | hayır | PK | Sütun |
 | `TOPLAMAL` | char | 1 | evet |  | Toplam alınsın |
 | `BASLANGIC` | TDBBYTE | 1 | evet |  | Seri başlangıcı |
 | `UZUNLUK` | TDBBYTE | 1 | evet |  | Kod uzunluğu |
@@ -261,8 +261,8 @@ Belge dizaynı kalem alanları
 | `GERCEKSATIR` | char | 1 | evet |  | Gerçek satır mı |
 | `ACIKALANNO` | TDBINTEGER | 4 | evet |  | Ek alan numarası |
 | `EKALANUZ` | TDBBYTE | 1 | evet |  | Ek alan uzunluğu |
-| `EKALANONDALIK` | TDBBYTE | 1 | evet |  | Ek alan ondalık † |
-| `SQLKISIT` | TDBMEMO | 16 | evet |  | Sorgu kısıtı † |
+| `EKALANONDALIK` | TDBBYTE | 1 | evet |  | Ek alan ondalık |
+| `SQLKISIT` | TDBMEMO | 16 | evet |  | Dizaynda kullanılan SQL cümlesi |
 | `WORDKEY` | varchar | 50 | evet |  | Şablondaki alan adı |
 
 Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4` (char 1), `YEDEK5` (char 1), `YEDEK6` (char 1), `YEDEK7` (TDBBYTE 1), `YEDEK8` (TDBBYTE 1), `YEDEK9` (TDBINTEGER 4), `YEDEK10` (TDBINTEGER 4), `YEDEK11` (TDBFLOAT 13), `YEDEK12` (varchar 10)

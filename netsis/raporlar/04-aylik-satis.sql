@@ -1,13 +1,18 @@
--- Aylık satış özeti (satış faturaları)
--- İadeler düşülmez; satış iadelerini ayrı raporlayın.
+-- Aylık net satış özeti (satış faturaları - satıştan iadeler), KDV hariç
+-- Satıştan iade: iade tipli (TIPI 4, 5) alış faturası.
+-- İade tipli satış faturası satıcıya iadedir, satışa katılmaz.
 DECLARE @YIL INT = 2026;
 
 SELECT MONTH(TARIH) AS AY,
-       COUNT(*) AS FATURA_SAYISI,
-       SUM(GENELTOPLAM - KDV) AS KDV_HARIC,
-       SUM(KDV) AS KDV,
-       SUM(GENELTOPLAM) AS KDV_DAHIL
+       SUM(CASE WHEN FTIRSIP = '1' THEN 1 ELSE 0 END) AS FATURA_SAYISI,
+       SUM(CASE WHEN FTIRSIP = '1' THEN GENELTOPLAM - KDV ELSE 0 END) AS SATIS,
+       SUM(CASE WHEN FTIRSIP = '2' THEN GENELTOPLAM - KDV ELSE 0 END) AS IADE,
+       SUM(CASE WHEN FTIRSIP = '1' THEN GENELTOPLAM - KDV ELSE KDV - GENELTOPLAM END) AS NET_SATIS,
+       SUM(CASE WHEN FTIRSIP = '1' THEN KDV ELSE -KDV END) AS NET_KDV,
+       SUM(CASE WHEN FTIRSIP = '1' THEN GENELTOPLAM ELSE -GENELTOPLAM END) AS NET_KDV_DAHIL
 FROM TBLFATUIRS
-WHERE FTIRSIP = '1' AND YEAR(TARIH) = @YIL
+WHERE YEAR(TARIH) = @YIL
+  AND ((FTIRSIP = '1' AND ISNULL(TIPI, 0) NOT IN (4, 5))
+    OR (FTIRSIP = '2' AND TIPI IN (4, 5)))
 GROUP BY MONTH(TARIH)
 ORDER BY AY;

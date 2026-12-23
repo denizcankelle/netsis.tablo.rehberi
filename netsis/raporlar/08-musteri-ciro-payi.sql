@@ -1,13 +1,18 @@
 -- Müşteri cirosu ve toplam içindeki payı (ABC analizi için)
+-- Satıştan iadeler (iade tipli alış faturaları) düşülür; net cirosu sıfır veya eksi olanlar listelenmez.
 -- A: birikimli payın ilk %80'i, B: %95'e kadar, C: kalanı
 DECLARE @BASLANGIC DATE = '20260101';
 DECLARE @BITIS DATE = '20270101'; -- bu gün dahil değildir
 
 WITH CIRO AS (
-    SELECT CARI_KODU, SUM(GENELTOPLAM - KDV) AS TUTAR
+    SELECT CARI_KODU,
+           SUM(CASE WHEN FTIRSIP = '1' THEN GENELTOPLAM - KDV ELSE KDV - GENELTOPLAM END) AS TUTAR
     FROM TBLFATUIRS
-    WHERE FTIRSIP = '1' AND TARIH >= @BASLANGIC AND TARIH < @BITIS
+    WHERE TARIH >= @BASLANGIC AND TARIH < @BITIS
+      AND ((FTIRSIP = '1' AND ISNULL(TIPI, 0) NOT IN (4, 5))
+        OR (FTIRSIP = '2' AND TIPI IN (4, 5)))
     GROUP BY CARI_KODU
+    HAVING SUM(CASE WHEN FTIRSIP = '1' THEN GENELTOPLAM - KDV ELSE KDV - GENELTOPLAM END) > 0
 ),
 PAY AS (
     SELECT CARI_KODU, TUTAR,

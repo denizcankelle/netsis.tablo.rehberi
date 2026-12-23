@@ -32,12 +32,12 @@ Kalite kontrol satırları
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `KKNO` | varchar | 8 | hayır |  | Kalite kontrol numarası † |
+| `KKNO` | varchar | 8 | hayır |  | Kalite kontrol numarası |
 | `ITEMSIRANO` | TDBINTEGER | 4 | hayır |  | Hareket sıra numarası |
 | `KKISCI` | TDBINTEGER | 4 | evet |  | Kontrolü yapan personel |
-| `KKTARIHI` | TDBDATETIME | 8 | evet |  | Kalite kontrol tarihi † |
-| `KONTROLMIKTAR` | TDBFLOAT | 13 | evet |  | Kontrol miktarı † |
-| `KABULREDMIKTAR` | TDBFLOAT | 13 | evet |  | Kabul ret miktarı † |
+| `KKTARIHI` | TDBDATETIME | 8 | evet |  | Kalite kontrol tarihi |
+| `KONTROLMIKTAR` | TDBFLOAT | 13 | evet |  | Kontrol miktarı |
+| `KABULREDMIKTAR` | TDBFLOAT | 13 | evet |  | Kabul ret miktarı |
 | `KABULRED` | char | 1 | evet |  | Kabul/ret durumu |
 | `ITEMSERILOTNO` | varchar | 50 | evet |  | Seri/lot numarası |
 | `ACIKLAMA` | varchar | 50 | evet |  | Açıklama |
@@ -50,11 +50,11 @@ Kalite kontrol satırları
 | `ACIK2` | varchar | 30 | evet |  | Açıklama 2 |
 | `ACIK3` | varchar | 45 | evet |  | Açıklama 3 |
 | `ACIK4` | varchar | 45 | evet |  | Açıklama 4 |
-| `HURDAMIK` | TDBFLOAT | 13 | evet |  | Hurda miktarı † |
+| `HURDAMIK` | TDBFLOAT | 13 | evet |  | Hurda miktarı |
 | `ITEMSERILOTNO_2` | varchar | 50 | evet |  | 2. seri/lot numarası |
 | `ITEMSERI_ACIK1` | varchar | 50 | evet |  | Seri açıklaması 1 |
 | `ITEMSERI_ACIK2` | varchar | 100 | evet |  | Seri açıklaması 2 |
-| `OLCU_BIRIMI` | TDBSMALLINT | 2 | hayır |  | Ölçü birimi † |
+| `OLCU_BIRIMI` | TDBSMALLINT | 2 | hayır |  | Kontrol edilen miktarın ölçü birimi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `I_YEDEK5` (TDBINTEGER 4), `I_YEDEK6` (TDBINTEGER 4), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `F_YEDEK7` (TDBFLOAT 13), `F_YEDEK8` (TDBFLOAT 13), `D_YEDEK7` (TDBDATETIME 8), `D_YEDEK8` (TDBDATETIME 8), `V_YEDEK10` (varchar 50), `V_YEDEK11` (varchar 50)
 
@@ -122,7 +122,7 @@ Kalite kontrol parametreleri
 | `OTODAT` | char | 1 | hayır |  | Kapanışta otomatik depo transferi |
 | `SPC_AMOUNT` | TDBINTEGER | 4 | hayır |  | Kontrol grafiği süre değeri |
 | `SPC_RANGE` | char | 1 | hayır |  | Kontrol grafiği süre birimi |
-| `ONDALIK_DEGER` | char | 1 | hayır |  | Ondalık değeri † |
+| `ONDALIK_DEGER` | char | 1 | hayır |  | Ölçüm tanımındaki ondalık değerler kullanılsın mı (E: evet) |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C_YEDEK4` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `D_YEDEK5` (TDBDATETIME 8), `D_YEDEK6` (TDBDATETIME 8), `V_YEDEK7` (varchar 50), `V_YEDEK8` (varchar 50)
 
@@ -182,7 +182,7 @@ Grup bazında ölçüm tanımları
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `KOD` | varchar | 8 | hayır | PK/FK | Kod |
-| `OLCUKODU` | varchar | 8 | hayır | PK | Ölçü kodu † |
+| `OLCUKODU` | varchar | 8 | hayır | PK | Ölçü kodu |
 | `SAYISALMIN` | TDBFLOAT | 13 | evet |  | En az değer (sayısal) |
 | `SAYISALMAX` | TDBFLOAT | 13 | evet |  | En çok değer (sayısal) |
 | `ALFASAYISALMIN` | varchar | 50 | evet |  | En az değer (metin) |
@@ -222,8 +222,8 @@ Muayene tipleri
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
-| `MYNKODU` | varchar | 8 | hayır | PK | Muayene kodu † |
-| `MYNADI` | varchar | 50 | evet |  | Muayene adı † |
+| `MYNKODU` | varchar | 8 | hayır | PK | Muayene kodu |
+| `MYNADI` | varchar | 50 | evet |  | Muayene adı |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -257,14 +257,14 @@ Kalite kontrol departmanları
 | `DEPARTMANTIPI` | varchar | 8 | hayır |  | Departman tipi † |
 | `SUBE_KODU` | TDBSMALLINT | 2 | evet |  | Şube kodu |
 | `SERIKARAKTER` | char | 1 | evet |  | Seri başlangıç karakteri |
-| `DEPOKODU` | TDBSMALLINT | 2 | evet |  | Depo kodu † |
-| `REDDEPOKODU` | TDBSMALLINT | 2 | evet |  | Ret depo kodu † |
-| `KABULDEPOKODU` | TDBSMALLINT | 2 | evet |  | Kabul depo kodu † |
+| `DEPOKODU` | TDBSMALLINT | 2 | evet |  | Depo kodu |
+| `REDDEPOKODU` | TDBSMALLINT | 2 | evet |  | Ret depo kodu |
+| `KABULDEPOKODU` | TDBSMALLINT | 2 | evet |  | Kabul depo kodu |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
-| `HURDADEPOKODU` | TDBSMALLINT | 2 | evet |  | Hurda depo kodu † |
+| `HURDADEPOKODU` | TDBSMALLINT | 2 | evet |  | Hurda depo kodu |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `D_YEDEK7` (TDBDATETIME 8), `D_YEDEK8` (TDBDATETIME 8), `V_YEDEK10` (varchar 50), `V_YEDEK11` (varchar 50)
 
@@ -289,8 +289,8 @@ Kalite arıza kayıtları
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `ARIZAKODU` | varchar | 8 | hayır | PK | Arıza kodu † |
-| `OLCUMTIPI` | varchar | 8 | evet |  | Ölçüm tipi † |
+| `ARIZAKODU` | varchar | 8 | hayır | PK | Arıza kodu |
+| `OLCUMTIPI` | varchar | 8 | evet |  | Ölçüm tipi |
 | `ACIKLAMA` | varchar | 50 | evet |  | Açıklama |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
@@ -369,9 +369,9 @@ Kalite grupları
 |---|---|---|---|---|---|
 | `KOD` | TDBINTEGER | 4 | hayır | PK | Kod |
 | `ACIKLAMA` | varchar | 8 | hayır |  | Açıklama |
-| `KKORAN` | varchar | 8 | hayır |  | Kalite kontrol oranı † |
-| `YENIORNEKLEMMIK` | TDBFLOAT | 13 | hayır |  | Yeni örneklem miktarı † |
-| `METOTACIKLAMA` | TDBFLOAT | 13 | hayır |  | Metot açıklaması † |
+| `KKORAN` | varchar | 8 | hayır |  | Kalite kontrol oranı (%) |
+| `YENIORNEKLEMMIK` | TDBFLOAT | 13 | hayır |  | Yeni örneklem miktarı |
+| `METOTACIKLAMA` | TDBFLOAT | 13 | hayır |  | Metot açıklaması |
 | `KAYITYAPANKUL` | TDBFLOAT | 13 | hayır |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBFLOAT | 13 | hayır |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -401,12 +401,12 @@ Kalite gruplarının muayene aralıkları
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
-| `GRPKOD` | varchar | 8 | hayır |  | Grup kodu † |
-| `MYNKOD` | varchar | 8 | hayır |  | Muayene kodu † |
+| `GRPKOD` | varchar | 8 | hayır |  | Grup kodu |
+| `MYNKOD` | varchar | 8 | hayır |  | Muayene kodu |
 | `MIKTAR` | TDBFLOAT | 13 | hayır |  | Miktar |
-| `KKORAN` | TDBFLOAT | 13 | hayır |  | Kalite kontrol oranı † |
-| `YENIORNEKLEMMIK` | TDBFLOAT | 13 | hayır |  | Yeni örneklem miktarı † |
-| `SABITMIKTAR` | TDBFLOAT | 13 | hayır |  | Sabit miktar † |
+| `KKORAN` | TDBFLOAT | 13 | hayır |  | Kalite kontrol oranı (%) |
+| `YENIORNEKLEMMIK` | TDBFLOAT | 13 | hayır |  | Yeni örneklem miktarı |
+| `SABITMIKTAR` | TDBFLOAT | 13 | hayır |  | Sabit miktar |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -443,7 +443,7 @@ Kalite kontrol başlıkları
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `KKNO` | varchar | 8 | hayır | PK | Kalite kontrol numarası † |
+| `KKNO` | varchar | 8 | hayır | PK | Kalite kontrol numarası |
 | `KKDEPKOD` | varchar | 8 | evet |  | Kalite departman kodu |
 | `KKISCI` | TDBINTEGER | 4 | evet |  | Kontrolü yapan personel |
 | `DATYAPILDI` | char | 1 | evet |  | Kabul depo transferi yapıldı mı |
@@ -454,7 +454,7 @@ Kalite kontrol başlıkları
 | `ISEMRINO` | TDBBELGENO | 15 | evet | FK | İş emri numarası |
 | `IRSALIYENO` | TDBBELGENO | 15 | evet |  | İrsaliye numarası |
 | `STOKKODU` | TDBSTOKKOD | 35 | evet |  | Stok kodu |
-| `STHAR_ACIKLAMA` | varchar | 15 | evet |  | Açıklama |
+| `STHAR_ACIKLAMA` | varchar | 15 | evet |  | Belgenin cari kodu |
 | `STHAR_TARIH` | TDBDATETIME | 8 | evet |  | Hareket tarihi |
 | `STHAR_DEPO` | TDBSMALLINT | 2 | evet |  | Depo kodu |
 | `STHAR_HTUR` | char | 1 | evet |  | Hareket türü |
@@ -464,11 +464,11 @@ Kalite kontrol başlıkları
 | `REVNO` | varchar | 25 | evet |  | Revizyon numarası |
 | `SUBE_KODU` | TDBSMALLINT | 2 | evet |  | Şube kodu |
 | `USKDEPOKODU` | TDBSMALLINT | 2 | evet |  | Üretim sonu deposu |
-| `KABULMIKTAR` | TDBFLOAT | 13 | evet |  | Kabul miktarı † |
-| `REDMIKTAR` | TDBFLOAT | 13 | evet |  | Ret miktarı † |
+| `KABULMIKTAR` | TDBFLOAT | 13 | evet |  | Kabul miktarı |
+| `REDMIKTAR` | TDBFLOAT | 13 | evet |  | Ret miktarı |
 | `TUM_PARTI_KABUL_RED` | char | 1 | evet |  | Tüm parti için kabul/ret |
-| `KABULREDKODU` | varchar | 2 | evet |  | Kabul ret kodu † |
-| `KKBITISTARIHI` | TDBDATETIME | 8 | evet |  | Kalite kontrol bitiş tarihi † |
+| `KABULREDKODU` | varchar | 2 | evet |  | Kabul ret kodu |
+| `KKBITISTARIHI` | TDBDATETIME | 8 | evet |  | Kalite kontrol bitiş tarihi |
 | `ACIKLAMA` | text | 16 | evet |  | Açıklama |
 | `SERIIRSTASINDI` | char | 1 | evet |  | Seri irsaliyeye taşındı mı |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
@@ -479,9 +479,9 @@ Kalite kontrol başlıkları
 | `ACIK2` | varchar | 30 | evet |  | Açıklama 2 |
 | `ACIK3` | varchar | 45 | evet |  | Açıklama 3 |
 | `ACIK4` | varchar | 45 | evet |  | Açıklama 4 |
-| `STOKURS_INCKEYNO` | TDBFLOAT | 13 | evet |  | Üretim sonu kayıt numarası † |
-| `HURDAMIK` | TDBFLOAT | 13 | evet |  | Hurda miktarı † |
-| `MYNKOD` | varchar | 8 | evet |  | Muayene kodu † |
+| `STOKURS_INCKEYNO` | TDBFLOAT | 13 | evet |  | Üretim sonu kaydı (TBLSTOKURS.INCKEYNO) |
+| `HURDAMIK` | TDBFLOAT | 13 | evet |  | Hurda miktarı |
+| `MYNKOD` | varchar | 8 | evet |  | Muayene kodu |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `D_YEDEK7` (TDBDATETIME 8), `D_YEDEK8` (TDBDATETIME 8), `V_YEDEK10` (varchar 50), `V_YEDEK11` (varchar 50), `F_YEDEK7` (TDBFLOAT 13), `F_YEDEK8` (TDBFLOAT 13)
 
@@ -523,16 +523,16 @@ Kaydedilen ölçüm sonuçları
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `KKNO` | varchar | 8 | hayır | PK/FK | Kalite kontrol numarası † |
+| `KKNO` | varchar | 8 | hayır | PK/FK | Kalite kontrol numarası |
 | `ITEMSIRANO` | TDBINTEGER | 4 | hayır | PK/FK | Hareket sıra numarası |
-| `OLCUMTIPI` | varchar | 8 | hayır | PK | Ölçüm tipi † |
-| `OLCUMSIRA` | TDBINTEGER | 4 | hayır | PK | Ölçüm sırası † |
+| `OLCUMTIPI` | varchar | 8 | hayır | PK | Ölçüm tipi |
+| `OLCUMSIRA` | TDBINTEGER | 4 | hayır | PK | Ölçüm sırası |
 | `KKISCI` | TDBINTEGER | 4 | evet |  | Kontrolü yapan personel |
 | `KABULRED` | char | 1 | evet |  | Kabul/ret durumu |
 | `ACIKLAMA` | text | 16 | evet |  | Açıklama |
 | `OLCUMDEGERINUM` | TDBFLOAT | 13 | evet |  | Ölçüm değeri (sayısal) |
 | `OLCUMDEGERIALF` | varchar | 50 | evet |  | Ölçüm değeri (metin) |
-| `ARIZAKODU` | varchar | 8 | evet | FK | Arıza kodu † |
+| `ARIZAKODU` | varchar | 8 | evet | FK | Arıza kodu |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -586,11 +586,11 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
-| `MAKINCKEYNO` | TDBINTEGER | 4 | evet |  | Makine kayıt numarası † |
-| `DEPARTMAN` | varchar | 15 | evet |  | Departman † |
+| `MAKINCKEYNO` | TDBINTEGER | 4 | evet |  | Makine kayıt numarası |
+| `DEPARTMAN` | varchar | 15 | evet |  | Departman |
 | `KATEGORI` | TDBBYTE | 1 | hayır |  | Kategori † |
 | `ONCELIK` | TDBBYTE | 1 | hayır |  | Öncelik |
-| `ARIZAKODU` | varchar | 8 | evet |  | Arıza kodu † |
+| `ARIZAKODU` | varchar | 8 | evet |  | Arıza kodu |
 
 Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (TDBINTEGER 4), `IYEDEK2` (TDBINTEGER 4), `FYEDEK1` (TDBFLOAT 13), `FYEDEK2` (TDBFLOAT 13), `DYEDEK1` (TDBDATETIME 8), `DYEDEK2` (TDBDATETIME 8), `STRYEDEK1` (varchar 50), `STRYEDEK2` (varchar 50)
 
@@ -625,8 +625,8 @@ Cari, stok ve muayene eşleşmeleri
 | `CARIKODU` | TDBCARIKOD | 15 | evet |  | Cari kodu |
 | `STOKKODU` | TDBSTOKKOD | 35 | evet |  | Stok kodu |
 | `DEPKODU` | varchar | 8 | hayır |  | Departman/depo kodu |
-| `MYNKODU` | varchar | 35 | evet |  | Muayene kodu † |
-| `GECERLILIKTARIHI` | TDBDATETIME | 8 | evet |  | Geçerlilik tarihi † |
+| `MYNKODU` | varchar | 35 | evet |  | Muayene kodu |
+| `GECERLILIKTARIHI` | TDBDATETIME | 8 | evet |  | Geçerlilik tarihi |
 | `AKTIF` | char | 1 | hayır |  | Aktiflik bilgisi |
 | `ACIKLAMA` | varchar | 50 | evet |  | Açıklama |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
@@ -649,8 +649,8 @@ Kalite kontrol hareketleri
 |---|---|---|---|---|---|
 | `INCKEYNO` | TDBINTEGER | 4 | hayır |  | Otomatik artan kayıt numarası |
 | `TIP` | TDBBYTE | 1 | hayır |  | Tip |
-| `BELGEID` | TDBINTEGER | 4 | evet |  | Belge numarası † |
-| `KKNO` | varchar | 8 | hayır |  | Kalite kontrol numarası † |
+| `BELGEID` | TDBINTEGER | 4 | evet |  | Üretim sonu kaydı (TBLSTOKURS.INCKEYNO), tip 6 için |
+| `KKNO` | varchar | 8 | hayır |  | Kalite kontrol numarası (TBLKKMAS.KKNO) |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -669,10 +669,10 @@ ISO 2859 miktar kodları
 |---|---|---|---|---|---|
 | `ISLETME_KODU` | TDBSMALLINT | 2 | evet |  | İşletme kodu |
 | `KOD` | TDBGRUPKOD | 8 | hayır |  | Kod |
-| `SEVIYE` | TDBGRUPKOD | 8 | hayır |  | Seviye † |
+| `SEVIYE` | TDBGRUPKOD | 8 | hayır |  | Seviye |
 | `ACIKLAMA` | varchar | 50 | evet |  | Açıklama |
-| `BASMIK` | TDBFLOAT | 13 | evet |  | Başlangıç miktarı † |
-| `BITMIK` | TDBFLOAT | 13 | evet |  | Bitiş miktarı † |
+| `BASMIK` | TDBFLOAT | 13 | evet |  | Başlangıç miktarı |
+| `BITMIK` | TDBFLOAT | 13 | evet |  | Bitiş miktarı |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -709,10 +709,10 @@ ISO 2859 örnekleme miktarları
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `INCKEYNO` | TDBINTEGER | 4 | hayır |  | Otomatik artan kayıt numarası |
-| `MIKTARKOD` | char | 1 | hayır |  | Miktar kodu † |
-| `ORNEKLEMMIK` | TDBFLOAT | 13 | hayır |  | Örneklem miktarı † |
-| `KABUL_KALITE_LIMITI` | TDBFLOAT | 13 | hayır |  | Kabul kalite limiti † |
-| `KABULMIK` | TDBFLOAT | 13 | hayır |  | Kabul miktarı † |
+| `MIKTARKOD` | char | 1 | hayır |  | Miktar kodu |
+| `ORNEKLEMMIK` | TDBFLOAT | 13 | hayır |  | Örneklem miktarı |
+| `KABUL_KALITE_LIMITI` | TDBFLOAT | 13 | hayır |  | Kabul kalite limiti |
+| `KABULMIK` | TDBFLOAT | 13 | hayır |  | Kabul miktarı |
 | `REDMIK` | TDBFLOAT | 13 | hayır |  | Ret miktarı / ÖTV bilgisi |
 | `ISO_STANDART` | TDBINTEGER | 4 | evet |  | ISO standardı |
 

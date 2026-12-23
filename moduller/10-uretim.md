@@ -57,10 +57,10 @@
 |---|---|---|---|---|---|
 | `ALANADI` | varchar | 30 | hayır | PK | Alan adı |
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
-| `ALANTIPI` | TDBSMALLINT | 2 | hayır |  | Alan tipi † |
-| `BASLIK` | varchar | 100 | evet |  | Başlık † |
+| `ALANTIPI` | TDBSMALLINT | 2 | hayır |  | Alan tipi |
+| `BASLIK` | varchar | 100 | evet |  | Alanın üretim sonu kaydı ekranında görünen başlığı |
 | `COMPONENTTIP` | TDBINTEGER | 4 | hayır |  | Ekranda gösterim sırası/tipi |
-| `ONDEGER` | varchar | 200 | evet |  | Ön değeri † |
+| `ONDEGER` | varchar | 200 | evet |  | Yeni kayıtta gelecek varsayılan değer |
 | `UZUNLUK` | TDBINTEGER | 4 | evet |  | Kod uzunluğu |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
@@ -98,7 +98,7 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 |---|---|---|---|---|---|
 | `TABLOADI` | varchar | 30 | hayır | PK | Tablo adı |
 | `ALANADI` | varchar | 30 | hayır | PK/FK | Alan adı |
-| `ZORUNLU` | char | 1 | evet |  | Zorunlu mu † |
+| `ZORUNLU` | char | 1 | evet |  | Zorunlu mu |
 | `AKTIF` | char | 1 | evet |  | Aktiflik bilgisi |
 | `GOSTERSIRASI` | TDBINTEGER | 4 | hayır |  | Gösterim sırası |
 | `VTDEGISTI` | char | 1 | evet |  | Veritabanı değişti mi |
@@ -172,7 +172,7 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | İşletme kodu |
-| `SUBEDEPO` | TDBBYTE | 1 | hayır | PK | Şube deposu † |
+| `SUBEDEPO` | TDBBYTE | 1 | hayır | PK | 0 şube, 1 depo |
 | `SDKOD` | TDBSMALLINT | 2 | hayır | PK | Üretim depo kodu |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
@@ -253,7 +253,7 @@ Bütçe planlama girişleri
 | `STOK_MALIYET` | char | 1 | evet |  | Stok/maliyet ayrımı (S/M) |
 | `MIKTARSABITLE` | char | 1 | evet |  | Miktar sabitlensin |
 | `KAYIT_TARIHI` | TDBDATETIME | 8 | evet |  | Kayıt tarihi |
-| `GECERLILIK_TARIHI` | TDBDATETIME | 8 | evet |  | Geçerlilik tarihi † |
+| `GECERLILIK_TARIHI` | TDBDATETIME | 8 | evet |  | Bileşenin başka malzemeyle değişeceği tarih |
 | `GEC_SON_BILESEN` | TDBSTOKKOD | 35 | evet |  | Geçerliliği biten bileşen |
 | `GEC_SON_MIKTAR` | TDBFLOAT | 13 | evet |  | Geçerliliği biten miktar |
 | `GEC_FLAG` | TDBBYTE | 1 | hayır |  | Geçerlilik işareti |
@@ -267,21 +267,21 @@ Bütçe planlama girişleri
 | `OPMIK` | TDBFLOAT | 13 | evet |  | Operasyon miktarı |
 | `ISTKODU` | varchar | 5 | evet |  | İş istasyonu kodu |
 | `SETUPSURE` | TDBFLOAT | 13 | evet |  | Hazırlık süresi |
-| `URETSURE` | TDBFLOAT | 13 | evet |  | Üretim süresi † |
-| `GECISSURE` | TDBFLOAT | 13 | evet |  | Geçiş süresi † |
+| `URETSURE` | TDBFLOAT | 13 | evet |  | Üretim süresi |
+| `GECISSURE` | TDBFLOAT | 13 | evet |  | Geçiş süresi |
 | `OVERLAPMIK` | TDBFLOAT | 13 | evet |  | Geçiş (örtüşme) miktarı |
 | `ISCILIKMAL` | TDBFLOAT | 13 | evet |  | İşçilik maliyeti |
 | `DIGERMAL` | TDBFLOAT | 13 | evet |  | Diğer maliyet |
 | `GENELMAL` | TDBFLOAT | 13 | evet |  | Genel maliyet |
 | `OPERASYON_UAK` | char | 1 | evet |  | Üretim akış kontrolünde izlenen operasyon mu |
-| `SON_OPERASYON` | char | 1 | evet |  | Son operasyon † |
+| `SON_OPERASYON` | char | 1 | evet |  | Operasyon, üretim akışına dahil edilsin mi |
 | `ONCELIK` | TDBINTEGER | 4 | evet |  | Öncelik |
-| `PLANLAMA_ORANI` | TDBFLOAT | 13 | evet |  | Planlama oranı † |
+| `PLANLAMA_ORANI` | TDBFLOAT | 13 | evet |  | Alternatif malzemeler arasında ihtiyacın karşılanma oranı |
 | `ALTERNATIF_POLITIKASI_DAT` | char | 1 | evet |  | Depo transferi alternatif politikası |
 | `ALTERNATIF_POLITIKASI_ACF` | char | 1 | evet |  | Ambar çıkış fişi alternatif politikası |
 | `ALTERNATIF_POLITIKASI_USK` | char | 1 | evet |  | Üretim sonu kaydı alternatif politikası |
 | `ALTERNATIF_POLITIKASI_MRP` | char | 1 | evet |  | MRP alternatif politikası |
-| `SARFEDILEN_MAMUL` | TDBSTOKKOD | 35 | evet |  | Sarf edilen mamul † |
+| `SARFEDILEN_MAMUL` | TDBSTOKKOD | 35 | evet |  | Sarf edilen mamul |
 | `OPKODU` | TDBSTOKKOD | 35 | evet |  | Operasyon kodu |
 | `MAMYAPKOD` | varchar | 15 | evet |  | Mamulün yapılandırma kodu |
 | `HAMYAPKOD` | varchar | 15 | evet |  | Hammaddenin yapılandırma kodu |
@@ -290,7 +290,7 @@ Bütçe planlama girişleri
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
-| `ISTASYON_KAPASITE` | TDBFLOAT | 13 | evet |  | İstasyon kapasitesi † |
+| `ISTASYON_KAPASITE` | TDBFLOAT | 13 | evet |  | İstasyon kapasitesi |
 | `REC_TOP_EKLE` | char | 1 | hayır |  | Reçete toplamına eklensin |
 | `MIK_TOLERANS_POZ` | TDBFLOAT | 13 | evet |  | Artı miktar toleransı |
 | `MIK_TOLERANS_NEG` | TDBFLOAT | 13 | evet |  | Eksi miktar toleransı |
@@ -321,7 +321,7 @@ Yedek alanlar: `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1
 | `INCKEYNO` | TDBINTEGER | 4 | hayır |  | Otomatik artan kayıt numarası |
 | `PROJE_KODU` | TDBPROJEKOD | 15 | evet |  | Proje kodu |
 | `ACIKLAMA` | varchar | 30 | evet |  | Açıklama |
-| `RECETE_TARIHI` | TDBDATETIME | 8 | evet |  | Reçete tarihi † |
+| `RECETE_TARIHI` | TDBDATETIME | 8 | evet |  | Reçete tarihi |
 | `SETNO` | varchar | 25 | evet |  | Revizyon numarası |
 | `ONCELIK` | TDBINTEGER | 4 | evet |  | Öncelik |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
@@ -329,15 +329,15 @@ Yedek alanlar: `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 | `YAPKOD` | varchar | 15 | evet |  | Esnek yapılandırma kodu |
-| `KAYIT_EDILSIN` | TDBBYTE | 1 | evet |  | Kayıt edilsin † |
-| `MALIYET_CARPILSIN` | TDBBYTE | 1 | evet |  | Maliyet çarpılsın † |
-| `MAMUL_OLCU_BIRIMI` | TDBBYTE | 1 | evet |  | Mamul ölçü birimi † |
-| `BAKIYE_DEPO` | TDBBYTE | 1 | evet |  | Bakiye deposu † |
+| `KAYIT_EDILSIN` | TDBBYTE | 1 | evet |  | Kayıtlara işlensin mi (1: evet) |
+| `MALIYET_CARPILSIN` | TDBBYTE | 1 | evet |  | Maliyetler çarpılarak hesaplansın mı (1: evet) |
+| `MAMUL_OLCU_BIRIMI` | TDBBYTE | 1 | evet |  | Mamul ölçü birimi |
+| `BAKIYE_DEPO` | TDBBYTE | 1 | evet |  | Bakiyenin alındığı depo |
 | `OTO_YMAM_STOK_KULLAN` | TDBBYTE | 1 | evet |  | Otomatik yarı mamulde stok kullanılsın |
 | `EKSIBAKIYE` | varchar | 1 | evet |  | Eksi bakiye kontrolü |
-| `MAMULPARCALA` | char | 1 | hayır |  | Mamul parçalansın † |
-| `HAT_KODU` | varchar | 35 | evet |  | Hat kodu † |
-| `BELGE_TIPI` | char | 1 | evet |  | Belge tipi † |
+| `MAMULPARCALA` | char | 1 | hayır |  | Mamul parçalansın mı (E: evet) |
+| `HAT_KODU` | varchar | 35 | evet |  | Hat kodu |
+| `BELGE_TIPI` | char | 1 | evet |  | Ters üretim sonu kaydını serbest kayıttan ayırır |
 
 Yedek alanlar: `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 35), `S_YEDEK2` (varchar 35), `S_YEDEK3` (varchar 8), `S_YEDEK4` (varchar 8), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `I_YEDEK1` (TDBSMALLINT 2), `I_YEDEK2` (TDBSMALLINT 2), `B_YEDEK1` (TDBBYTE 1), `B_YEDEK2` (TDBBYTE 1), `C_YEDEK1` (char 1), `C_YEDEK2` (char 1)
 
@@ -420,9 +420,9 @@ Planlanan bileşen değişikliği başlıkları
 |---|---|---|---|---|---|
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
 | `REVNO` | varchar | 8 | hayır | PK | Revizyon numarası |
-| `PLANLANAN_TARIH` | TDBDATETIME | 8 | evet |  | Planlanan tarih † |
+| `PLANLANAN_TARIH` | TDBDATETIME | 8 | evet |  | Değişikliğin yapılması beklenen tarih |
 | `KAYIT_TARIHI` | TDBDATETIME | 8 | evet |  | Kayıt tarihi |
-| `GERCEKLESEN_TARIH` | TDBDATETIME | 8 | evet |  | Gerçekleşen tarih † |
+| `GERCEKLESEN_TARIH` | TDBDATETIME | 8 | evet |  | Değişikliğin yapıldığı tarih |
 | `ACIKLAMA` | TDBMEMO | 16 | evet |  | Açıklama |
 
 **İndeksler**
@@ -451,7 +451,7 @@ Reçete değişikliği yansıtma kayıtları
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `YANSITMANO` | varchar | 25 | hayır | PK | Yansıtma numarası † |
+| `YANSITMANO` | varchar | 25 | hayır | PK | Yansıtma numarası |
 | `REVNO` | varchar | 8 | hayır | FK | Revizyon numarası |
 | `KULAMAC` | char | 1 | evet |  | Kullanım amacı |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
@@ -486,21 +486,21 @@ Alternatif malzemeler
 |---|---|---|---|---|---|
 | `OPR_BIL` | char | 1 | evet |  | Operasyon/bileşen ayrımı (O/B) |
 | `OPNO` | varchar | 8 | evet |  | Operasyon numarası |
-| `BILESENKODU` | TDBSTOKKOD | 35 | hayır |  | Bileşen kodu † |
+| `BILESENKODU` | TDBSTOKKOD | 35 | hayır |  | Bileşen kodu |
 | `ALTKODU` | TDBSTOKKOD | 35 | hayır |  | Alternatif stok kodu |
-| `MAMULKODU` | TDBSTOKKOD | 35 | evet |  | Mamul kodu † |
-| `PLANLAMA_ORANI` | TDBFLOAT | 13 | evet |  | Planlama oranı † |
+| `MAMULKODU` | TDBSTOKKOD | 35 | evet |  | Mamul kodu |
+| `PLANLAMA_ORANI` | TDBFLOAT | 13 | evet |  | Üretimde bu yarı mamulün kullanılma oranı |
 | `ONCELIK` | TDBINTEGER | 4 | evet |  | Öncelik |
 | `MIKTAR_KAT_SABIT` | char | 1 | evet |  | Miktar katsayı mı sabit mi |
 | `MIKTAR` | TDBFLOAT | 13 | evet |  | Miktar |
-| `FIREMIKTAR` | TDBFLOAT | 13 | evet |  | Fire miktarı † |
+| `FIREMIKTAR` | TDBFLOAT | 13 | evet |  | Fire miktarı |
 | `ACIKLAMA` | TDBMEMO | 16 | evet |  | Açıklama |
 | `OPMIK` | TDBFLOAT | 13 | evet |  | Operasyon miktarı |
 | `ISTKODU` | varchar | 5 | evet | FK | İş istasyonu kodu |
 | `SURE_KAT_SABIT` | char | 1 | evet |  | Süre katsayı mı sabit mi |
 | `SETUPSURE` | TDBFLOAT | 13 | evet |  | Hazırlık süresi |
-| `URETSURE` | TDBFLOAT | 13 | evet |  | Üretim süresi † |
-| `GECISSURE` | TDBFLOAT | 13 | evet |  | Geçiş süresi † |
+| `URETSURE` | TDBFLOAT | 13 | evet |  | Üretim süresi |
+| `GECISSURE` | TDBFLOAT | 13 | evet |  | Geçiş süresi |
 | `GECISMIK` | TDBFLOAT | 13 | evet |  | Geçiş miktarı |
 | `MALIYET_KAT_SABIT` | char | 1 | evet |  | Maliyet katsayı mı sabit mi |
 | `ISCILIKMAL` | TDBFLOAT | 13 | evet |  | İşçilik maliyeti |
@@ -552,12 +552,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 | `TARIH` | TDBDATETIME | 8 | evet |  | İşlem tarihi |
 | `ISEMRINO` | varchar | 15 | evet |  | İş emri numarası |
 | `STOK_KODU` | TDBSTOKKOD | 35 | evet |  | Stok kodu |
-| `STOK_ISMI` | varchar | 50 | evet |  | Stok adı † |
+| `STOK_ISMI` | varchar | 50 | evet |  | Stok adı |
 | `MAM_KODU` | TDBSTOKKOD | 35 | evet |  | Mamul kodu |
 | `MAM_ISMI` | varchar | 50 | evet |  | Mamul adı |
 | `MIKTAR` | TDBFLOAT | 13 | evet |  | Miktar |
 | `PROJE_KODU` | TDBPROJEKOD | 15 | evet | FK | Proje kodu |
-| `SARFEDILEN_MAMUL` | TDBSTOKKOD | 35 | evet |  | Sarf edilen mamul † |
+| `SARFEDILEN_MAMUL` | TDBSTOKKOD | 35 | evet |  | Sarf edilen mamul |
 
 **İndeksler**
 
@@ -646,8 +646,8 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 | `ISEMRINE_BAGLI_USK` | char | 1 | hayır |  | Üretim sonu kaydı olan iş emri ayarı |
 | `ISEMRI_MIKTARI_POLITIKASI` | char | 1 | hayır |  | İş emri miktarı güncelleme politikası |
 | `ISEMRI_TARIH_POLITIKASI` | char | 1 | hayır |  | İş emri tarihi güncelleme politikası |
-| `KILITLI_MAMUL` | char | 1 | hayır |  | Kilitli mamul † |
-| `KILITLI_BILESEN` | char | 1 | hayır |  | Kilitli bileşen † |
+| `KILITLI_MAMUL` | char | 1 | hayır |  | Kilitli mamul |
+| `KILITLI_BILESEN` | char | 1 | hayır |  | Kilitli bileşen kodu denetlensin mi (E: evet) |
 | `USTISEMRIKULLANIMI` | char | 1 | hayır |  | İş emri kalem uygulaması kullanılsın |
 | `ALTRECALAN` | char | 1 | hayır |  | Alternatif reçete bilgisinin alanı |
 | `ISFAZLASIPURYAP` | char | 1 | hayır |  | Siparişe bağlı iş emrinden fazla üretim yapılabilsin |
@@ -687,13 +687,13 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C
 | `STOK_KODU` | TDBSTOKKOD | 35 | hayır | FK | Stok kodu |
 | `MIKTAR` | TDBFLOAT | 13 | evet |  | Miktar |
 | `ACIKLAMA` | varchar | 35 | evet |  | Açıklama |
-| `TESLIM_TARIHI` | TDBDATETIME | 8 | hayır |  | Teslim tarihi † |
+| `TESLIM_TARIHI` | TDBDATETIME | 8 | hayır |  | Teslim tarihi |
 | `SIPARIS_NO` | TDBBELGENO | 15 | evet |  | Sipariş numarası |
 | `KAPALI` | char | 1 | evet |  | Kapalı mı |
 | `PROJE_KODU` | TDBPROJEKOD | 15 | evet | FK | Proje kodu |
 | `REVNO` | varchar | 8 | evet |  | Revizyon numarası |
 | `ONCELIK` | TDBINTEGER | 4 | evet |  | Öncelik |
-| `REFISEMRINO` | TDBBELGENO | 15 | evet |  | Referans iş emri numarası † |
+| `REFISEMRINO` | TDBBELGENO | 15 | evet |  | Referans iş emri numarası |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -711,18 +711,18 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C
 | `SUBEKODU` | TDBSMALLINT | 2 | evet |  | Banka şube kodu |
 | `REWORK` | char | 1 | evet |  | Yeniden işleme iş emri mi |
 | `DEPO_KODU` | smallint | 2 | evet |  | Depo kodu |
-| `SERINO` | varchar | 50 | evet |  | Seri numarası † |
-| `FASONCARI` | varchar | 15 | evet |  | Fason carisi † |
-| `CIKIS_DEPO_KODU` | smallint | 2 | evet |  | Çıkış depo kodu † |
+| `SERINO` | varchar | 50 | evet |  | Seri numarası |
+| `FASONCARI` | varchar | 15 | evet |  | Fason carisi |
+| `CIKIS_DEPO_KODU` | smallint | 2 | evet |  | Çıkış depo kodu |
 | `ASORTIKOD` | varchar | 15 | evet |  | Asorti kodu |
-| `ISEMRI_SIRA` | TDBINTEGER | 4 | evet |  | İş emri sırası † |
+| `ISEMRI_SIRA` | TDBINTEGER | 4 | evet |  | İş emri sırası |
 | `USK_STATUS` | char | 1 | hayır |  | Üretim sonu durumu |
 | `REZERVASYON_STATUS` | char | 1 | hayır |  | Rezervasyon durumu |
-| `SIRA_ONCELIK` | TDBINTEGER | 4 | evet |  | Sıra önceliği † |
-| `USTISEMRI_ID` | TDBINTEGER | 4 | evet |  | Üst iş emri numarası † |
+| `SIRA_ONCELIK` | TDBINTEGER | 4 | evet |  | Sıra önceliği |
+| `USTISEMRI_ID` | TDBINTEGER | 4 | evet |  | Üst iş emri numarası |
 | `BASLAYABILECEGI_TARIH` | TDBDATETIME | 8 | evet |  | En erken başlangıç tarihi |
-| `SERINO2` | varchar | 50 | evet |  | 2. seri numarası † |
-| `HAT_KODU` | varchar | 35 | evet |  | Hat kodu † |
+| `SERINO2` | varchar | 50 | evet |  | 2. seri numarası |
+| `HAT_KODU` | varchar | 35 | evet |  | Hat kodu |
 
 Yedek alanlar: `YEDEK1` (varchar 80), `YEDEK2` (varchar 80), `YEDEK3` (varchar 80), `YEDEK4` (varchar 10), `YEDEK5` (TDBFLOAT 13)
 
@@ -760,7 +760,7 @@ Yedek alanlar: `YEDEK1` (varchar 80), `YEDEK2` (varchar 80), `YEDEK3` (varchar 8
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `ISEMRI` | TDBBELGENO | 15 | hayır | PK | İş emri † |
+| `ISEMRI` | TDBBELGENO | 15 | hayır | PK | İş emri |
 
 **İndeksler**
 
@@ -819,41 +819,41 @@ Yedek alanlar: `YEDEK1` (varchar 80), `YEDEK2` (varchar 80), `YEDEK3` (varchar 8
 | `STOK_MALIYET` | char | 1 | evet |  | Stok/maliyet ayrımı (S/M) |
 | `MIKTARSABITLE` | char | 1 | evet |  | Miktar sabitlensin |
 | `KAYIT_TARIHI` | TDBDATETIME | 8 | evet |  | Kayıt tarihi |
-| `GECERLILIK_TARIHI` | TDBDATETIME | 8 | evet |  | Geçerlilik tarihi † |
+| `GECERLILIK_TARIHI` | TDBDATETIME | 8 | evet |  | Bileşenin başka malzemeyle değişeceği tarih |
 | `GEC_SON_BILESEN` | TDBSTOKKOD | 35 | evet |  | Geçerliliği biten bileşen |
 | `GEC_SON_MIKTAR` | TDBFLOAT | 13 | evet |  | Geçerliliği biten miktar |
 | `GEC_FLAG` | TDBBYTE | 1 | hayır |  | Geçerlilik işareti |
 | `BASLANGIC_TARIHI` | TDBDATETIME | 8 | evet |  | Başlangıç tarihi |
 | `PROJE_KODU` | TDBPROJEKOD | 15 | evet | FK | Proje kodu |
 | `OPERASYON_UAK` | char | 1 | evet |  | Üretim akış kontrolünde izlenen operasyon mu |
-| `SON_OPERASYON` | char | 1 | evet |  | Son operasyon † |
+| `SON_OPERASYON` | char | 1 | evet |  | Operasyon, üretim akışına dahil edilsin mi |
 | `OPR_BIL` | char | 1 | evet |  | Operasyon/bileşen ayrımı (O/B) |
 | `OPNO` | varchar | 8 | hayır |  | Operasyon numarası |
 | `ACIKLAMA` | TDBMEMO | 16 | evet |  | Açıklama |
 | `OPMIK` | TDBFLOAT | 13 | evet |  | Operasyon miktarı |
 | `ISTKODU` | varchar | 5 | evet | FK | İş istasyonu kodu |
 | `SETUPSURE` | TDBFLOAT | 13 | evet |  | Hazırlık süresi |
-| `URETSURE` | TDBFLOAT | 13 | evet |  | Üretim süresi † |
-| `GECISSURE` | TDBFLOAT | 13 | evet |  | Geçiş süresi † |
+| `URETSURE` | TDBFLOAT | 13 | evet |  | Üretim süresi |
+| `GECISSURE` | TDBFLOAT | 13 | evet |  | Geçiş süresi |
 | `OVERLAPMIK` | TDBFLOAT | 13 | evet |  | Geçiş (örtüşme) miktarı |
 | `ISCILIKMAL` | TDBFLOAT | 13 | evet |  | İşçilik maliyeti |
 | `DIGERMAL` | TDBFLOAT | 13 | evet |  | Diğer maliyet |
 | `GENELMAL` | TDBFLOAT | 13 | evet |  | Genel maliyet |
 | `ONCELIK` | TDBINTEGER | 4 | evet |  | Öncelik |
-| `PLANLAMA_ORANI` | TDBFLOAT | 13 | evet |  | Planlama oranı † |
+| `PLANLAMA_ORANI` | TDBFLOAT | 13 | evet |  | Alternatif malzemeler arasında ihtiyacın karşılanma oranı |
 | `ALTERNATIF_POLITIKASI_DAT` | char | 1 | evet |  | Depo transferi alternatif politikası |
 | `ALTERNATIF_POLITIKASI_ACF` | char | 1 | evet |  | Ambar çıkış fişi alternatif politikası |
 | `ALTERNATIF_POLITIKASI_USK` | char | 1 | evet |  | Üretim sonu kaydı alternatif politikası |
 | `ALTERNATIF_POLITIKASI_MRP` | char | 1 | evet |  | MRP alternatif politikası |
-| `SARFEDILEN_MAMUL` | varchar | 35 | evet |  | Sarf edilen mamul † |
+| `SARFEDILEN_MAMUL` | varchar | 35 | evet |  | Sarf edilen mamul |
 | `OPKODU` | TDBSTOKKOD | 35 | evet |  | Operasyon kodu |
 | `MAMYAPKOD` | varchar | 15 | evet | FK | Mamulün yapılandırma kodu |
 | `HAMYAPKOD` | varchar | 15 | evet | FK | Hammaddenin yapılandırma kodu |
 | `GECSONBILYAPKOD` | varchar | 15 | evet | FK | Geçerliliği biten bileşenin yapılandırma kodu |
-| `MAKINCKEYNO` | TDBINTEGER | 4 | evet | FK | Makine kayıt numarası † |
+| `MAKINCKEYNO` | TDBINTEGER | 4 | evet | FK | Makine kayıt numarası |
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
-| `UST_RECETE_ID` | TDBINTEGER | 4 | evet |  | Üst reçete numarası † |
-| `ISTASYON_KAPASITE` | TDBFLOAT | 13 | evet |  | İstasyon kapasitesi † |
+| `UST_RECETE_ID` | TDBINTEGER | 4 | evet |  | Bileşenin bağlı olduğu üst bileşen |
+| `ISTASYON_KAPASITE` | TDBFLOAT | 13 | evet |  | İstasyon kapasitesi |
 
 Yedek alanlar: `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 25), `S_YEDEK2` (varchar 25), `S_YEDEK3` (varchar 8), `S_YEDEK4` (varchar 8), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `I_YEDEK1` (TDBSMALLINT 2), `I_YEDEK2` (TDBSMALLINT 2), `B_YEDEK1` (TDBBYTE 1), `B_YEDEK2` (TDBBYTE 1), `C_YEDEK1` (char 1), `C_YEDEK2` (char 1)
 
@@ -897,7 +897,7 @@ Anlık üretim planlama verileri
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
 | `STOK_KODU` | TDBSTOKKOD | 35 | evet | FK | Stok kodu |
 | `MIKTAR` | TDBFLOAT | 13 | evet |  | Miktar |
-| `RECETE_TARIHI` | TDBDATETIME | 8 | evet |  | Reçete tarihi † |
+| `RECETE_TARIHI` | TDBDATETIME | 8 | evet |  | Üretimin yapıldığı tarih |
 | `SETNO` | varchar | 25 | evet |  | Revizyon numarası |
 | `YAPKOD` | varchar | 15 | evet | FK | Esnek yapılandırma kodu |
 
@@ -936,7 +936,7 @@ Süper reçete kayıtları
 | `STOK_MALIYET` | char | 1 | evet |  | Stok/maliyet ayrımı (S/M) |
 | `MIKTARSABITLE` | char | 1 | evet |  | Miktar sabitlensin |
 | `KAYIT_TARIHI` | TDBDATETIME | 8 | evet |  | Kayıt tarihi |
-| `GECERLILIK_TARIHI` | TDBDATETIME | 8 | evet |  | Geçerlilik tarihi † |
+| `GECERLILIK_TARIHI` | TDBDATETIME | 8 | evet |  | Bileşenin başka malzemeyle değişeceği tarih |
 | `GEC_SON_BILESEN` | TDBSTOKKOD | 35 | evet |  | Geçerliliği biten bileşen |
 | `GEC_SON_MIKTAR` | TDBFLOAT | 13 | evet |  | Geçerliliği biten miktar |
 | `GEC_FLAG` | TDBSMALLINT | 2 | hayır |  | Geçerlilik işareti |
@@ -950,21 +950,21 @@ Süper reçete kayıtları
 | `OPMIK` | TDBFLOAT | 13 | evet |  | Operasyon miktarı |
 | `ISTKODU` | varchar | 5 | evet | FK | İş istasyonu kodu |
 | `SETUPSURE` | TDBFLOAT | 13 | evet |  | Hazırlık süresi |
-| `URETSURE` | TDBFLOAT | 13 | evet |  | Üretim süresi † |
-| `GECISSURE` | TDBFLOAT | 13 | evet |  | Geçiş süresi † |
+| `URETSURE` | TDBFLOAT | 13 | evet |  | Üretim süresi |
+| `GECISSURE` | TDBFLOAT | 13 | evet |  | Geçiş süresi |
 | `OVERLAPMIK` | TDBFLOAT | 13 | evet |  | Geçiş (örtüşme) miktarı |
 | `ISCILIKMAL` | TDBFLOAT | 13 | evet |  | İşçilik maliyeti |
 | `DIGERMAL` | TDBFLOAT | 13 | evet |  | Diğer maliyet |
 | `GENELMAL` | TDBFLOAT | 13 | evet |  | Genel maliyet |
 | `OPERASYON_UAK` | char | 1 | evet |  | Üretim akış kontrolünde izlenen operasyon mu |
-| `SON_OPERASYON` | char | 1 | evet |  | Son operasyon † |
+| `SON_OPERASYON` | char | 1 | evet |  | Operasyon, üretim akışına dahil edilsin mi |
 | `ONCELIK` | TDBINTEGER | 4 | evet |  | Öncelik |
-| `PLANLAMA_ORANI` | TDBFLOAT | 13 | evet |  | Planlama oranı † |
+| `PLANLAMA_ORANI` | TDBFLOAT | 13 | evet |  | Alternatif malzemeler arasında ihtiyacın karşılanma oranı |
 | `ALTERNATIF_POLITIKASI_DAT` | char | 1 | evet |  | Depo transferi alternatif politikası |
 | `ALTERNATIF_POLITIKASI_ACF` | char | 1 | evet |  | Ambar çıkış fişi alternatif politikası |
 | `ALTERNATIF_POLITIKASI_USK` | char | 1 | evet |  | Üretim sonu kaydı alternatif politikası |
 | `ALTERNATIF_POLITIKASI_MRP` | char | 1 | evet |  | MRP alternatif politikası |
-| `SARFEDILEN_MAMUL` | TDBSTOKKOD | 35 | evet |  | Sarf edilen mamul † |
+| `SARFEDILEN_MAMUL` | TDBSTOKKOD | 35 | evet |  | Sarf edilen mamul |
 | `OPKODU` | TDBSTOKKOD | 35 | evet |  | Operasyon kodu |
 | `SBOMSCRIPT` | TDBMEMO | 16 | evet |  | Süper reçete betiği |
 | `MAMYAPKOD` | varchar | 15 | evet |  | Mamulün yapılandırma kodu |
@@ -1019,23 +1019,23 @@ Planlanan bileşen değişiklikleri
 | `OPNO` | varchar | 8 | evet |  | Operasyon numarası |
 | `YENIBIL` | TDBSTOKKOD | 35 | evet |  | Yeni bileşen |
 | `OPR_BIL` | char | 1 | evet |  | Operasyon/bileşen ayrımı (O/B) |
-| `YENIDURUM` | char | 1 | evet |  | Yeni durum † |
-| `YENIMIKTAR` | TDBFLOAT | 13 | evet |  | Yeni miktar † |
+| `YENIDURUM` | char | 1 | evet |  | Yeni durum: E kendisi, A katalog, I iptal, K yeni kayıt |
+| `YENIMIKTAR` | TDBFLOAT | 13 | evet |  | Yeni miktar |
 | `YENISTOK_MALIYET` | char | 1 | evet |  | Yeni stok/maliyet ayrımı (S/M) |
 | `YENIMIKTARSABITLE` | char | 1 | evet |  | Yeni bileşende miktar sabitlensin |
-| `YENIACIKLAMA` | TDBMEMO | 16 | evet |  | Yeni açıklama † |
+| `YENIACIKLAMA` | TDBMEMO | 16 | evet |  | Yeni açıklama |
 | `YENIISTKODU` | varchar | 5 | evet | FK | Yeni istasyon kodu |
 | `YENISETUPSURE` | TDBFLOAT | 13 | evet |  | Yeni hazırlık süresi |
-| `YENIURETSURE` | TDBFLOAT | 13 | evet |  | Yeni üretim süresi † |
-| `YENIGECISSURE` | TDBFLOAT | 13 | evet |  | Yeni geçiş süresi † |
+| `YENIURETSURE` | TDBFLOAT | 13 | evet |  | Yeni üretim süresi |
+| `YENIGECISSURE` | TDBFLOAT | 13 | evet |  | Yeni geçiş süresi |
 | `YENIOVERLAPMIK` | TDBFLOAT | 13 | evet |  | Yeni geçiş miktarı |
 | `YENIISCILIKMAL` | TDBFLOAT | 13 | evet |  | Yeni işçilik maliyeti |
 | `YENIDIGERMAL` | TDBFLOAT | 13 | evet |  | Yeni diğer maliyet |
 | `YENIGENELMAL` | TDBFLOAT | 13 | evet |  | Yeni genel maliyet |
 | `YENIOPMIK` | TDBFLOAT | 13 | evet |  | Yeni operasyon miktarı |
 | `ISLENDI` | char | 1 | evet |  | İşlendi mi |
-| `YENIONCELIK` | TDBINTEGER | 4 | evet |  | Yeni öncelik † |
-| `YENIPLANLAMA_ORANI` | TDBFLOAT | 13 | evet |  | Yeni planlama oranı † |
+| `YENIONCELIK` | TDBINTEGER | 4 | evet |  | Yeni öncelik |
+| `YENIPLANLAMA_ORANI` | TDBFLOAT | 13 | evet |  | Yeni planlama oranı |
 | `YENIALTERNATIF_POLITIKASI_DAT` | char | 1 | evet |  | Yeni depo transferi alternatif politikası |
 | `YENIALTERNATIF_POLITIKASI_ACF` | char | 1 | evet |  | Yeni ambar çıkış fişi alternatif politikası |
 | `YENIALTERNATIF_POLITIKASI_USK` | char | 1 | evet |  | Yeni üretim sonu kaydı alternatif politikası |
@@ -1081,7 +1081,7 @@ Planlanan bileşen değişiklikleri
 | `INCKEYNO` | TDBSMALLINT | 2 | hayır | PK | Otomatik artan kayıt numarası |
 | `ISLETME_KODU` | TDBINTEGER | 4 | hayır | FK | İşletme kodu |
 | `SUBE_KODU` | TDBINTEGER | 4 | hayır | FK | Şube kodu |
-| `CONFIGMAS_ID` | varchar | 5 | hayır | FK | Konfigürasyon numarası † |
+| `CONFIGMAS_ID` | varchar | 5 | hayır | FK | TBLCONFIGMAS kaydının numarası |
 | `ACIKLAMA` | varchar | 30 | evet |  | Açıklama |
 | `SYSTEM_MESSAGE` | TDBSTOKKOD | 35 | evet |  | Sistem mesajı mı |
 | `KAYITYAPANKUL` | varchar | 30 | evet |  | Kaydı oluşturan kullanıcı |
@@ -1126,8 +1126,8 @@ Konfigürasyon alternatif grupları *
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `GRUP_KODU` | varchar | 100 | hayır |  | Grup kodu |
-| `GRUP_ACIKLAMA` | varchar | 100 | evet |  | Grup açıklaması † |
-| `EKPARCA` | char | 1 | evet |  | Ek parça † |
+| `GRUP_ACIKLAMA` | varchar | 100 | evet |  | Grup açıklaması |
+| `EKPARCA` | char | 1 | evet |  | Alternatif grup ek parça mı |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -1169,9 +1169,9 @@ Konfigürasyon bağlantıları *
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `STOKKODU` | TDBSTOKKOD | 35 | hayır | FK | Stok kodu |
-| `ALTGRUP_ID` | TDBINTEGER | 4 | hayır | FK | Alt grup numarası † |
-| `OZELLIK_ID` | TDBINTEGER | 4 | evet | FK | Özellik numarası † |
-| `DEGER_ID` | TDBINTEGER | 4 | evet | FK | Değer numarası † |
+| `ALTGRUP_ID` | TDBINTEGER | 4 | hayır | FK | Alt grup numarası |
+| `OZELLIK_ID` | TDBINTEGER | 4 | evet | FK | Özellik numarası |
+| `DEGER_ID` | TDBINTEGER | 4 | evet | FK | Değer numarası |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -1214,13 +1214,13 @@ Konfigürasyona bağlı belgeler *
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
-| `CONFIGMAS_ID` | TDBINTEGER | 4 | hayır | FK | Konfigürasyon numarası † |
+| `CONFIGMAS_ID` | TDBINTEGER | 4 | hayır | FK | TBLCONFIGMAS kaydının numarası |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
-| `BELGE_ID` | TDBINTEGER | 4 | evet |  | Belge numarası † |
-| `BELGE_TIPI` | char | 1 | evet |  | Belge tipi † |
+| `BELGE_ID` | TDBINTEGER | 4 | evet |  | Belge numarası |
+| `BELGE_TIPI` | char | 1 | evet |  | Belge tipi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C_YEDEK4` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
@@ -1259,9 +1259,9 @@ Konfigürasyon özellik değerleri *
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
-| `OZELLIK_ID` | TDBINTEGER | 4 | hayır | FK | Özellik numarası † |
-| `DEGER_KODU` | varchar | 100 | hayır |  | Değer kodu † |
-| `DEGER_ACIKLAMA` | varchar | 100 | evet |  | Değer açıklaması † |
+| `OZELLIK_ID` | TDBINTEGER | 4 | hayır | FK | Özellik numarası |
+| `DEGER_KODU` | varchar | 100 | hayır |  | Değer kodu |
+| `DEGER_ACIKLAMA` | varchar | 100 | evet |  | Değer açıklaması |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -1303,13 +1303,13 @@ Konfigürasyon kuralları *
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
-| `MAMUL_TIPI` | TDBSMALLINT | 2 | hayır |  | Mamul tipi † |
-| `MAMUL_DEGER` | varchar | 100 | evet |  | Mamul değeri † |
-| `BILESEN_TIPI` | TDBSMALLINT | 2 | hayır |  | Bileşen tipi † |
-| `BILESEN_DEGER` | varchar | 100 | evet |  | Bileşen değeri † |
-| `KURAL_KODU` | TDBSMALLINT | 2 | hayır |  | Kural kodu † |
-| `KURAL_DEGER` | char | 1 | evet |  | Kural değeri † |
-| `UST_KURAL_ID` | TDBINTEGER | 4 | evet |  | Üst kural numarası † |
+| `MAMUL_TIPI` | TDBSMALLINT | 2 | hayır |  | Mamul kısıtının kapsamı: kod grubu veya tüm mamuller |
+| `MAMUL_DEGER` | varchar | 100 | evet |  | Seçilen mamul tipine göre kısıt değeri |
+| `BILESEN_TIPI` | TDBSMALLINT | 2 | hayır |  | Bileşen kısıtının neye göre verildiği: kod, grup kodu veya KOD1–KOD5 |
+| `BILESEN_DEGER` | varchar | 100 | evet |  | Bileşen değeri |
+| `KURAL_KODU` | TDBSMALLINT | 2 | hayır |  | Kural kodu |
+| `KURAL_DEGER` | char | 1 | evet |  | Kural değeri |
+| `UST_KURAL_ID` | TDBINTEGER | 4 | evet |  | Bağlı olduğu üst kuralın numarası |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -1348,25 +1348,25 @@ Konfigürasyon başlıkları *
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
-| `TASLAK_KODU` | TDBBELGENO | 15 | evet |  | Taslak kodu † |
+| `TASLAK_KODU` | TDBBELGENO | 15 | evet |  | Taslak kodu |
 | `DURUMU` | char | 1 | hayır |  | Durum |
-| `BAZ_MAMUL_KODU` | TDBSTOKKOD | 35 | hayır | FK | Baz mamul kodu † |
-| `YENI_STOK_KODU` | TDBSTOKKOD | 35 | evet |  | Yeni stok kodu † |
-| `YENI_STOK_ADI` | varchar | 100 | evet |  | Yeni stok adı † |
+| `BAZ_MAMUL_KODU` | TDBSTOKKOD | 35 | hayır | FK | Baz mamul kodu |
+| `YENI_STOK_KODU` | TDBSTOKKOD | 35 | evet |  | Yeni stok kodu |
+| `YENI_STOK_ADI` | varchar | 100 | evet |  | Yeni stok adı |
 | `ACIKLAMA` | varchar | 100 | evet |  | Açıklama |
 | `HAVE_INS_DEL_NODES` | char | 1 | evet |  | Eklenen/silinen bileşen var mı |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
-| `UST_FORMUL_TOPLAMI` | TDBFLOAT | 13 | evet |  | Üst formül toplamı † |
-| `UST_OLCU_BR` | TDBINTEGER | 4 | evet |  | Üst ölçü birimi † |
+| `UST_FORMUL_TOPLAMI` | TDBFLOAT | 13 | evet |  | Üst formül toplamı |
+| `UST_OLCU_BR` | TDBINTEGER | 4 | evet |  | Üst ölçü birimi |
 | `UST_OTOREC` | char | 1 | evet |  | Mamulde otomatik reçete |
 | `IS_INSERT_MODE` | char | 1 | evet |  | Ekleme modunda mı |
 | `FOUND_RECETE` | char | 1 | evet |  | Bulunan reçete mi |
 | `YENI_INSERT_NODE` | char | 1 | evet |  | Yeni eklenen bileşen mi |
-| `URUN_GRUBU_ID` | TDBINTEGER | 4 | evet | FK | Ürün grubu numarası † |
-| `URUN_GRUBU` | varchar | 100 | evet |  | Ürün grubu † |
+| `URUN_GRUBU_ID` | TDBINTEGER | 4 | evet | FK | Ürün grubu numarası |
+| `URUN_GRUBU` | varchar | 100 | evet |  | Ürün grubu |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
@@ -1405,8 +1405,8 @@ Konfigürasyon özellikleri *
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
-| `OZELLIK_KODU` | varchar | 100 | hayır |  | Özellik kodu † |
-| `OZELLIK_ACIKLAMA` | varchar | 100 | evet |  | Özellik açıklaması † |
+| `OZELLIK_KODU` | varchar | 100 | hayır |  | Özellik kodu |
+| `OZELLIK_ACIKLAMA` | varchar | 100 | evet |  | Özellik açıklaması |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -1445,15 +1445,15 @@ Konfigürasyon parametreleri *
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
-| `YONETICI_MAIL` | TDBMEMO | 16 | evet |  | Yönetici e-postası † |
+| `YONETICI_MAIL` | TDBMEMO | 16 | evet |  | Yönetici e-postası |
 | `ON_ONAY_SISTEMI` | char | 1 | evet |  | Ön onay sistemi kullanılsın |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
-| `TEKLIF_GUNCELLE` | char | 1 | evet |  | Teklif güncellensin † |
-| `TEKLIF_KONFIG` | char | 1 | evet |  | Teklif yapılandırılsın † |
-| `SIPARIS_KONFIG` | char | 1 | evet |  | Sipariş yapılandırılsın † |
+| `TEKLIF_GUNCELLE` | char | 1 | evet |  | Teklif güncellensin |
+| `TEKLIF_KONFIG` | char | 1 | evet |  | Teklif yapılandırılsın mı |
+| `SIPARIS_KONFIG` | char | 1 | evet |  | Sipariş yapılandırılsın mı |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C_YEDEK4` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
@@ -1488,23 +1488,23 @@ Konfigürasyon satırları *
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
-| `CONFIGMAS_ID` | TDBINTEGER | 4 | hayır | FK | Konfigürasyon numarası † |
+| `CONFIGMAS_ID` | TDBINTEGER | 4 | hayır | FK | TBLCONFIGMAS kaydının numarası |
 | `MAMUL_KODU` | TDBSTOKKOD | 35 | hayır | FK | Mamul stok kodu |
 | `HAM_KODU` | TDBSTOKKOD | 35 | hayır |  | Hammadde stok kodu |
 | `OPNO` | varchar | 8 | hayır |  | Operasyon numarası |
 | `MIKTAR` | TDBFLOAT | 13 | hayır |  | Miktar |
 | `TIP` | varchar | 10 | hayır |  | Tip |
 | `CONFIGURABLE` | char | 1 | hayır |  | Yapılandırılabilir mi |
-| `ALTERNATIFGRUP_ID` | TDBINTEGER | 4 | evet | FK | Alternatif grup numarası † |
-| `ALTERNATIFGRUP_KODU` | varchar | 100 | evet |  | Alternatif grup kodu † |
-| `YENI_HAM_KODU` | TDBSTOKKOD | 35 | evet |  | Yeni hammadde kodu † |
-| `YENI_HAM_ADI` | varchar | 100 | evet |  | Yeni hammadde adı † |
-| `YENI_MIKTAR` | TDBFLOAT | 13 | hayır |  | Yeni miktar † |
+| `ALTERNATIFGRUP_ID` | TDBINTEGER | 4 | evet | FK | Alternatif grup numarası |
+| `ALTERNATIFGRUP_KODU` | varchar | 100 | evet |  | Alternatif grup kodu |
+| `YENI_HAM_KODU` | TDBSTOKKOD | 35 | evet |  | Yeni hammadde kodu |
+| `YENI_HAM_ADI` | varchar | 100 | evet |  | Yeni hammadde adı |
+| `YENI_MIKTAR` | TDBFLOAT | 13 | hayır |  | Yeni miktar |
 | `YENI_INSERT_NODE` | char | 1 | evet |  | Yeni eklenen bileşen mi |
-| `RECETE_ID` | TDBINTEGER | 4 | hayır |  | Reçete numarası † |
-| `UST_RECETE_ID` | TDBINTEGER | 4 | hayır |  | Üst reçete numarası † |
+| `RECETE_ID` | TDBINTEGER | 4 | hayır |  | Reçete numarası |
+| `UST_RECETE_ID` | TDBINTEGER | 4 | hayır |  | Üst reçete numarası |
 | `ACIKLAMA` | varchar | 100 | evet |  | Açıklama |
-| `DEGISEBILIR` | char | 1 | evet |  | Değişebilir mi † |
+| `DEGISEBILIR` | char | 1 | evet |  | Değişebilir mi |
 | `HAVE_INS_DEL_NODES` | char | 1 | evet |  | Eklenen/silinen bileşen var mı |
 | `IS_NEW_NODE` | char | 1 | evet |  | Yeni bileşen mi † |
 | `ST_ACIKLAMA` | varchar | -1 | evet |  | Stok açıklaması |
@@ -1512,28 +1512,28 @@ Konfigürasyon satırları *
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
-| `UST_FORMUL_TOPLAMI` | TDBFLOAT | 13 | evet |  | Üst formül toplamı † |
-| `UST_OLCU_BR` | TDBINTEGER | 4 | evet |  | Üst ölçü birimi † |
+| `UST_FORMUL_TOPLAMI` | TDBFLOAT | 13 | evet |  | Üst formül toplamı |
+| `UST_OLCU_BR` | TDBINTEGER | 4 | evet |  | Üst ölçü birimi |
 | `UST_OTOREC` | char | 1 | evet |  | Mamulde otomatik reçete |
 | `URM_MIKTARSABITLE` | char | 1 | evet |  | Reçete miktarı sabitlensin |
 | `URM_STOK_MALIYET` | char | 1 | evet |  | Stok/maliyet ayrımı (S/M) |
-| `URM_OPKODU` | TDBSTOKKOD | 35 | evet |  | Reçete operasyon kodu † |
-| `URM_ONCELIK` | TDBINTEGER | 4 | evet |  | Reçete önceliği † |
-| `URM_PLANLAMA_ORANI` | TDBFLOAT | 13 | evet |  | Reçete planlama oranı † |
+| `URM_OPKODU` | TDBSTOKKOD | 35 | evet |  | Reçete operasyon kodu |
+| `URM_ONCELIK` | TDBINTEGER | 4 | evet |  | Reçete önceliği |
+| `URM_PLANLAMA_ORANI` | TDBFLOAT | 13 | evet |  | Reçete planlama oranı |
 | `URM_ALTERNATIF_POLITIKASI_DAT` | char | 1 | evet |  | Reçetede depo transferi alternatif politikası |
 | `URM_ALTERNATIF_POLITIKASI_ACF` | char | 1 | evet |  | Reçetede ambar çıkış fişi alternatif politikası |
 | `URM_ALTERNATIF_POLITIKASI_USK` | char | 1 | evet |  | Reçetede üretim sonu kaydı alternatif politikası |
 | `URM_ALTERNATIF_POLITIKASI_MRP` | char | 1 | evet |  | Reçetede MRP alternatif politikası |
-| `URM_GECERLILIK_TARIHI` | TDBDATETIME | 8 | evet |  | Reçete geçerlilik tarihi † |
+| `URM_GECERLILIK_TARIHI` | TDBDATETIME | 8 | evet |  | Reçete geçerlilik tarihi |
 | `URM_SETNO` | varchar | 25 | evet |  | Revizyon numarası |
 | `URM_GEC_SON_SETNO` | varchar | 25 | evet |  | Önceki revizyon numarası |
 | `URM_GEC_SON_BILESEN` | TDBSTOKKOD | 35 | evet |  | Geçerliliği biten bileşen |
 | `URM_GEC_SON_DURUM` | char | 1 | evet |  | Önceki durum |
 | `IS_INSERT_MODE` | char | 1 | evet |  | Ekleme modunda mı |
-| `STOKURM_INCKEYNO` | TDBINTEGER | 4 | evet |  | Reçete kayıt numarası † |
+| `STOKURM_INCKEYNO` | TDBINTEGER | 4 | evet |  | Reçete kayıt numarası |
 | `FOUND_RECETE` | char | 1 | evet |  | Bulunan reçete mi |
-| `URUN_GRUBU_ID` | TDBINTEGER | 4 | evet | FK | Ürün grubu numarası † |
-| `URUN_GRUBU` | varchar | 100 | evet |  | Ürün grubu † |
+| `URUN_GRUBU_ID` | TDBINTEGER | 4 | evet | FK | Ürün grubu numarası |
+| `URUN_GRUBU` | varchar | 100 | evet |  | Ürün grubu |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `D_YEDEK3` (TDBDATETIME 8), `D_YEDEK4` (TDBDATETIME 8), `URM_F_YEDEK1` (TDBFLOAT 13), `URM_F_YEDEK2` (TDBFLOAT 13), `URM_C_YEDEK2` (char 1), `URM_C_YEDEK1` (char 1)
 
@@ -1575,7 +1575,7 @@ Konfigürasyon ürün grupları *
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
 | `GRUP_KODU` | varchar | 100 | hayır |  | Grup kodu |
-| `GRUP_ACIKLAMA` | varchar | 100 | evet |  | Grup açıklaması † |
+| `GRUP_ACIKLAMA` | varchar | 100 | evet |  | Grup açıklaması |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -1615,7 +1615,7 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 | `YAPKOD` | varchar | 15 | evet |  | Esnek yapılandırma kodu |
 | `MIKTAR` | TDBFLOAT | 13 | evet |  | Miktar |
 | `TARIH` | TDBDATETIME | 8 | evet |  | İşlem tarihi |
-| `GIR_DEPO` | TDBSMALLINT | 2 | evet |  | Giriş deposu † |
+| `GIR_DEPO` | TDBSMALLINT | 2 | evet |  | Giriş deposu |
 | `REF_TYPE` | TDBBYTE | 1 | evet |  | Referans tipi † |
 | `REF_KEY` | varchar | 15 | evet |  | Referans anahtarı † |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -1656,9 +1656,9 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK2` (TDBINTEGER 
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
-| `URUNGRUBU_ID` | TDBINTEGER | 4 | hayır | FK | Ürün grubu numarası † |
-| `ALTERNATIFGRUBU_ID` | TDBINTEGER | 4 | hayır | FK | Alternatif grubu numarası † |
-| `EKPARCA` | char | 1 | evet |  | Ek parça † |
+| `URUNGRUBU_ID` | TDBINTEGER | 4 | hayır | FK | Ürün grubu numarası |
+| `ALTERNATIFGRUBU_ID` | TDBINTEGER | 4 | hayır | FK | Alternatif grubu numarası |
+| `EKPARCA` | char | 1 | evet |  | Alternatif grup ek parça mı |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -1701,7 +1701,7 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
-| `URUNGRUBU_ID` | TDBINTEGER | 4 | hayır | FK | Ürün grubu numarası † |
+| `URUNGRUBU_ID` | TDBINTEGER | 4 | hayır | FK | Ürün grubu numarası |
 | `STOKKODU` | TDBSTOKKOD | 35 | hayır | FK | Stok kodu |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
@@ -1745,10 +1745,10 @@ Sonradan eklenen özellik değerleri *
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | FK | İşletme kodu |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | FK | Şube kodu |
-| `CONFIGTRA_ID` | TDBINTEGER | 4 | hayır | FK | Konfigürasyon satırı numarası † |
-| `OZELLIK_ID` | TDBINTEGER | 4 | hayır | FK | Özellik numarası † |
-| `DEGER_ID` | TDBINTEGER | 4 | evet |  | Değer numarası † |
-| `YENI_DEGER` | varchar | 100 | evet |  | Yeni değer † |
+| `CONFIGTRA_ID` | TDBINTEGER | 4 | hayır | FK | Konfigürasyon satırı numarası |
+| `OZELLIK_ID` | TDBINTEGER | 4 | hayır | FK | Özellik numarası |
+| `DEGER_ID` | TDBINTEGER | 4 | evet |  | Değer numarası |
+| `YENI_DEGER` | varchar | 100 | evet |  | Yeni değer |
 | `YENI_INSERT_NODE` | char | 1 | evet |  | Yeni eklenen bileşen mi |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
@@ -1791,7 +1791,7 @@ Alternatif reçeteler
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
 | `ALTERNATIF_KODU` | TDBINTEGER | 4 | hayır |  | Alternatif kodu † |
 | `ALTERNATIF_ONCELIK` | TDBSMALLINT | 2 | hayır |  | Alternatif önceliği † |
-| `ALTERNATIF_ACIKLAMA` | varchar | 50 | evet |  | Alternatif açıklaması † |
+| `ALTERNATIF_ACIKLAMA` | varchar | 50 | evet |  | Alternatif reçetenin açıklaması; girilmemişse mamul koduyla aynıdır |
 | `REF_ALTRECNO` | int | 4 | hayır |  | Bağlı alternatif reçete numarası † |
 | `MAMUL_KODU` | TDBSTOKKOD | 35 | hayır |  | Mamul stok kodu |
 | `HAM_KODU` | TDBSTOKKOD | 35 | hayır |  | Hammadde stok kodu |
@@ -1813,14 +1813,14 @@ Alternatif reçeteler
 | `OPMIK` | TDBFLOAT | 13 | evet |  | Operasyon miktarı |
 | `ISTKODU` | varchar | 5 | evet |  | İş istasyonu kodu |
 | `SETUPSURE` | TDBFLOAT | 13 | evet |  | Hazırlık süresi |
-| `URETSURE` | TDBFLOAT | 13 | evet |  | Üretim süresi † |
-| `GECISSURE` | TDBFLOAT | 13 | evet |  | Geçiş süresi † |
+| `URETSURE` | TDBFLOAT | 13 | evet |  | Üretim süresi |
+| `GECISSURE` | TDBFLOAT | 13 | evet |  | Geçiş (transfer) süresi |
 | `OVERLAPMIK` | TDBFLOAT | 13 | evet |  | Geçiş (örtüşme) miktarı |
 | `ISCILIKMAL` | TDBFLOAT | 13 | evet |  | İşçilik maliyeti |
 | `DIGERMAL` | TDBFLOAT | 13 | evet |  | Diğer maliyet |
 | `GENELMAL` | TDBFLOAT | 13 | evet |  | Genel maliyet |
 | `OPERASYON_UAK` | char | 1 | evet |  | Üretim akış kontrolünde izlenen operasyon mu |
-| `SON_OPERASYON` | char | 1 | evet |  | Son operasyon † |
+| `SON_OPERASYON` | char | 1 | evet |  | Son operasyon |
 | `ONCELIK` | TDBINTEGER | 4 | evet |  | Öncelik |
 | `PLANLAMA_ORANI` | TDBFLOAT | 13 | evet |  | Planlama oranı † |
 | `ALTERNATIF_POLITIKASI_DAT` | char | 1 | evet |  | Depo transferi alternatif politikası |
@@ -1836,8 +1836,8 @@ Alternatif reçeteler
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
-| `ISTASYON_KAPASITE` | TDBFLOAT | 13 | evet |  | İstasyon kapasitesi † |
-| `BILESEN_ALTERNATIF_KODU` | TDBINTEGER | 4 | hayır |  | Bileşen alternatif kodu † |
+| `ISTASYON_KAPASITE` | TDBFLOAT | 13 | evet |  | İstasyon kapasitesi |
+| `BILESEN_ALTERNATIF_KODU` | TDBINTEGER | 4 | hayır |  | Bileşen alternatif kodu |
 
 Yedek alanlar: `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 25), `S_YEDEK2` (varchar 25), `S_YEDEK3` (varchar 8), `S_YEDEK4` (varchar 8), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `I_YEDEK1` (TDBSMALLINT 2), `I_YEDEK2` (TDBSMALLINT 2), `B_YEDEK1` (TDBBYTE 1), `B_YEDEK2` (TDBBYTE 1), `C_YEDEK1` (char 1), `C_YEDEK2` (char 1)
 
@@ -1853,7 +1853,7 @@ Yedek alanlar: `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1
 | `INCKEYNO` | TDBINTEGER | 4 | hayır |  | Otomatik artan kayıt numarası |
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır |  | İşletme kodu |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
-| `ROTA_KODU` | TDBSTOKKOD | 35 | hayır |  | Rota kodu † |
+| `ROTA_KODU` | TDBSTOKKOD | 35 | hayır |  | Rota kodu |
 | `ACIKLAMA` | varchar | 100 | evet |  | Açıklama |
 | `AKTIF` | char | 1 | evet |  | Aktiflik bilgisi |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
