@@ -54,7 +54,7 @@ Alan listesi olmayan 227 tablo: [liste](moduller/99-alan-bilgisi-olmayanlar.md)
 - [Örnek veritabanı](ornek-veritabani/kurulum.sql) (SQL Server, uydurma veri)
 - [Kendi veritabanınızla doğrulama](dogrulama/README.md)
 
-Logo Tiger kullanıyorsanız: [Tiger Tablo Rehberi](https://github.com/denizcankelle/tiger.tablo.rehberi)
+Diğer rehberler: [Logo Tiger](https://github.com/denizcankelle/tiger.tablo.rehberi), [SAP S/4HANA](https://github.com/denizcankelle/sap.hana.tablo.rehberi)
 
 ## Okuma notları
 
