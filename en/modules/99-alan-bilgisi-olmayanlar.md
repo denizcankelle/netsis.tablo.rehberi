@@ -1,12 +1,10 @@
 # No field information
 
-[← Home](../README.md) · [Türkçe](../../moduller/99-alan-bilgisi-olmayanlar.md) · 228 tables
+[← Home](../README.md) · [Türkçe](../../moduller/99-alan-bilgisi-olmayanlar.md) · 225 tables
 
 | Table | Description |
 |---|---|
 | [`TBLCRMANKSABITEK`](#tblcrmanksabitek) | User-defined fields of the survey |
-| [`TBLEFATOLCUBIRIM`](#tblefatolcubirim) | E-invoice unit of measure mappings * |
-| [`TBLEFATURALOG`](#tblefaturalog) | E-invoice logs * |
 | [`TBLHESTEMP`](#tblhestemp) | Temporary account data for carry-forward and cost operations |
 | [`TBLPOSTEMP`](#tblpostemp) | Temporary data for the POS sales transfer |
 | [`TBLIHREVRAKTAKIP`](#tblihrevraktakip) | Export document tracking * |
@@ -92,7 +90,6 @@
 | [`TBLKOSFATUSTANLZ`](#tblkosfatustanlz) | Conditional invoice header analysis * |
 | [`TBLMALIANAGHAT`](#tblmalianaghat) | Cost main group and production line mappings * |
 | [`TBLMALISARFDETAIL`](#tblmalisarfdetail) | Cost accounting consumption details * |
-| [`TBLMALIYETDETAIL`](#tblmaliyetdetail) | Cost details * |
 | [`TBLMPSMAS`](#tblmpsmas) | Master production schedule (MPS) headers * |
 | [`TBLMPSREZERVESTOK`](#tblmpsrezervestok) | Stock reserved in the master production schedule * |
 | [`TBLMPSTRA`](#tblmpstra) | Master production schedule (MPS) lines * |
@@ -236,14 +233,6 @@
 ## TBLCRMANKSABITEK
 
 User-defined fields of the survey
-
-## TBLEFATOLCUBIRIM
-
-E-invoice unit of measure mappings *
-
-## TBLEFATURALOG
-
-E-invoice logs *
 
 ## TBLHESTEMP
 
@@ -584,10 +573,6 @@ Cost main group and production line mappings *
 ## TBLMALISARFDETAIL
 
 Cost accounting consumption details *
-
-## TBLMALIYETDETAIL
-
-Cost details *
 
 ## TBLMPSMAS
 

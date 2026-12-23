@@ -1,6 +1,6 @@
 # Cost Accounting
 
-[← Home](../README.md) · [Türkçe](../../moduller/27-maliyet-muhasebesi.md) · 8 tables
+[← Home](../README.md) · [Türkçe](../../moduller/27-maliyet-muhasebesi.md) · 9 tables
 
 | Table | Description |
 |---|---|
@@ -12,6 +12,7 @@
 | [`TBLMALIYET`](#tblmaliyet) | Cost information entries |
 | [`TBLMALITEMP`](#tblmalitemp) | Temporary data for the cost calculation * |
 | [`TBLSTMGRUP`](#tblstmgrup) | Cost product groups of stock items |
+| [`TBLMALIYETDETAIL`](#tblmaliyetdetail) | Cost details |
 
 ## TBLMALIANAG
 
@@ -364,3 +365,87 @@ Cost product groups of stock items
 | `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+
+## TBLMALIYETDETAIL
+
+Cost details
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER |  | Auto-increment record number |
+| `ISLETME_KODU` | TDBSMALLINT |  | Enterprise code |
+| `TARIH` | TDBDATETIME |  | Transaction date |
+| `STOK_KODU` | TDBSTOKKOD |  | Stock code |
+| `GRUP_KODU` | TDBSTOKKOD |  | Group code |
+| `ANAKOD` | varchar |  | Main group code |
+| `HAT_KODU` | varchar |  | Production line code |
+| `SIPNO` | TDBBELGENO |  | Order number |
+| `SIPKONT` | TDBSMALLINT |  | Sequence number of the order line * |
+| `PROJE_KODU` | TDBPROJEKOD |  | Project code |
+| `URETMIK` | TDBFLOAT |  | Production quantity |
+| `HAMSTUT` | TDBFLOAT |  | Raw material consumption amount |
+| `ISCILIK` | TDBFLOAT |  | Labor |
+| `ISCILIK2` | TDBFLOAT |  | Labor 2 |
+| `ENERJI` | TDBFLOAT |  | Energy |
+| `AMORTISMAN` | TDBFLOAT |  | Depreciation |
+| `AMBALAJ` | TDBFLOAT |  | Packaging |
+| `YARDSER` | TDBFLOAT |  | Auxiliary service |
+| `YEDEKP` | TDBFLOAT |  | Spare part cost |
+| `MALGIDER1` | TDBFLOAT |  | Cost expense 1 |
+| `MALGIDER2` | TDBFLOAT |  | Cost expense 2 |
+| `MALGIDER3` | TDBFLOAT |  | Cost expense 3 |
+| `MALGIDER4` | TDBFLOAT |  | Cost expense 4 |
+| `MALGIDER5` | TDBFLOAT |  | Cost expense 5 |
+| `MALFIAT` | TDBFLOAT |  | Monthly cost price |
+| `SATIS_TUT` | TDBFLOAT |  | Sales amount |
+| `SATIS_MIK` | TDBFLOAT |  | Sales quantity |
+| `ORTSFIAT` | TDBFLOAT |  | Average sales price |
+| `ORTMAL` | TDBFLOAT |  | Average cost |
+| `IADETUT` | TDBFLOAT |  | Return amount |
+| `YARIMSARF` | TDBFLOAT |  | Semi-finished product consumption |
+| `IADEMIK` | TDBFLOAT |  | Return quantity |
+| `CURHAMSTUT` | TDBFLOAT |  | Foreign currency raw material consumption amount |
+| `CURISCILIK` | TDBFLOAT |  | Foreign currency labor |
+| `CURISCILIK2` | TDBFLOAT |  | Foreign currency labor 2 |
+| `CURENERJI` | TDBFLOAT |  | Foreign currency energy |
+| `CURAMORTISMAN` | TDBFLOAT |  | Foreign currency depreciation |
+| `CURAMBALAJ` | TDBFLOAT |  | Foreign currency packaging |
+| `CURYARDSER` | TDBFLOAT |  | Foreign currency auxiliary service |
+| `CURYEDEKP` | TDBFLOAT |  | Foreign currency spare part |
+| `CURMALGIDER1` | TDBFLOAT |  | Foreign currency cost expense 1 |
+| `CURMALGIDER2` | TDBFLOAT |  | Foreign currency cost expense 2 |
+| `CURMALGIDER3` | TDBFLOAT |  | Foreign currency cost expense 3 |
+| `CURMALGIDER4` | TDBFLOAT |  | Foreign currency cost expense 4 |
+| `CURMALGIDER5` | TDBFLOAT |  | Foreign currency cost expense 5 |
+| `CURMALFIAT` | TDBFLOAT |  | Foreign currency monthly cost price |
+| `CURSATIS_TUT` | TDBFLOAT |  | Foreign currency sales amount |
+| `CURORTSFIAT` | TDBFLOAT |  | Foreign currency average sales price |
+| `CURORTMAL` | TDBFLOAT |  | Foreign currency average cost |
+| `CURIADETUT` | TDBFLOAT |  | Foreign currency return amount |
+| `CURYARIMSARF` | TDBFLOAT |  | Foreign currency semi-finished product consumption |
+| `CURHAMORAN` | TDBFLOAT |  | Foreign currency raw material rate |
+| `HAMYUZ` | TDBFLOAT |  | Raw material percentage |
+| `ISCYUZ` | TDBFLOAT |  | Labor percentage |
+| `ENERJIYUZ` | TDBFLOAT |  | Energy percentage |
+| `AMORYUZ` | TDBFLOAT |  | Depreciation percentage |
+| `AMBYUZ` | TDBFLOAT |  | Packaging percentage |
+| `YARDSERYUZ` | TDBFLOAT |  | Auxiliary service percentage |
+| `YEDEKPYUZ` | TDBFLOAT |  | Spare part percentage |
+| `MALGIDER1_YUZ` | TDBFLOAT |  | Percentage of cost expense 1 |
+| `MALGIDER2_YUZ` | TDBFLOAT |  | Percentage of cost expense 2 |
+| `MALGIDER3_YUZ` | TDBFLOAT |  | Percentage of cost expense 3 |
+| `MALGIDER4_YUZ` | TDBFLOAT |  | Percentage of cost expense 4 |
+| `MALGIDER5_YUZ` | TDBFLOAT |  | Percentage of cost expense 5 |
+| `MASRAFYUZ` | TDBFLOAT |  | Expense percentage |
+| `STOK_MIK` | TDBFLOAT |  | Stock quantity of the undelivered order |
+| `YAPKOD` | varchar |  | Configuration code |
+| `DEVIR` | char |  | Set if the record is an opening entry * |
+| `YEDEK1` | varchar |  | Reserved field |
+| `YEDEK2` | varchar |  | Reserved field |
+| `YEDEK3` | TDBFLOAT |  | Reserved field |
+| `YEDEK4` | TDBFLOAT |  | Reserved field |
+| `YEDEK5` | TDBFLOAT |  | Reserved field |
+| `YEDEK6` | TDBFLOAT |  | Reserved field |
+| `YEDEK7` | TDBFLOAT |  | Reserved field |

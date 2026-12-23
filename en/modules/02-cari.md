@@ -44,7 +44,7 @@
 | [`TBLKOSVADEGUN`](#tblkosvadegun) | Payment term discount values |
 | [`TBLKOSVADEMAS`](#tblkosvademas) | Payment term discount codes |
 | [`TBLDUYURU`](#tblduyuru) | Account e-mail announcements |
-| [`TBLCARIGORUNURLUK`](#tblcarigorunurluk) | Account visibility settings * |
+| [`TBLCARIGORUNURLUK`](#tblcarigorunurluk) | Account details used in foreign trade documents * |
 | [`TBLCARIIHRINFO`](#tblcariihrinfo) | Export information of the account |
 | [`TBLCARIIHRSOZLESME`](#tblcariihrsozlesme) | Export contracts of the account |
 | [`TBLEMUTABAKATMAS`](#tblemutabakatmas) | E-reconciliation headers |
@@ -1311,13 +1311,31 @@ Account e-mail announcements
 
 ## TBLCARIGORUNURLUK
 
-Account visibility settings *
+Account details used in foreign trade documents *
 
 **Fields**
 
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `CARI_KODU` | TDBCARIKOD | 15 | Account code |
+| `GOZLEMCI_KODU` | TDBCARIKOD |  | Account code of the inspector * |
+| `GUMRUK_KODU` | varchar |  | Customs code |
+| `ACENTA_KODU` | TDBCARIKOD |  | Account code of the agency |
+| `TASIYICI_KODU` | TDBCARIKOD |  | Account code of the carrier |
+| `TEMSILCI_KODU` | TDBCARIKOD |  | Account code of the representative |
+| `SIGORTACI_KODU` | TDBCARIKOD |  | Account code of the insurer |
+| `MENSEI` | varchar |  | Origin |
+| `SEVK_YERI` | varchar |  | Place of shipment |
+| `YUKLEME_YERI` | varchar |  | Place of loading |
+| `TRANSFER_YERI` | varchar |  | Place of transshipment |
+| `VARIS_YERI` | varchar |  | Place of arrival |
+| `NAKLIYE_TIPI` | varchar |  | Transport type |
+| `ODEME_SEKLI` | TDBINTEGER |  | Payment method |
+| `ODEMEACIK` | TDBINTEGER |  | Number of the payment description * |
+| `GOZLEMNO` | varchar |  | Inspection number * |
+| `BNKHESKOD` | varchar |  | G/L account code of the bank |
+| `SUBE_KODU` | TDBSMALLINT |  | Branch code |
+| `KAYITYAPANKUL` | TDBNETSISKUL |  | User who created the record |
 
 ## TBLCARIIHRINFO
 

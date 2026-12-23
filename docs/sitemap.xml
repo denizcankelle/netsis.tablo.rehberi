@@ -159,6 +159,8 @@
 <url><loc>https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLEFATSERI.html</loc></url>
 <url><loc>https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLEFATUNO.html</loc></url>
 <url><loc>https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLTEVKIFATKOD.html</loc></url>
+<url><loc>https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLEFATURALOG.html</loc></url>
+<url><loc>https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLEFATOLCUBIRIM.html</loc></url>
 <url><loc>https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLKAMBBSEN.html</loc></url>
 <url><loc>https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLBCEK.html</loc></url>
 <url><loc>https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLBCEKNO.html</loc></url>
@@ -551,6 +553,7 @@
 <url><loc>https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLMALIYET.html</loc></url>
 <url><loc>https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLMALITEMP.html</loc></url>
 <url><loc>https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLSTMGRUP.html</loc></url>
+<url><loc>https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLMALIYETDETAIL.html</loc></url>
 <url><loc>https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLTMPDISSIPATRA.html</loc></url>
 <url><loc>https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLDAGBOLGESABIT.html</loc></url>
 <url><loc>https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLDAGCARIDAGITIM.html</loc></url>
@@ -809,6 +812,8 @@
 <url><loc>https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLEFATSERI.html</loc></url>
 <url><loc>https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLEFATUNO.html</loc></url>
 <url><loc>https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLTEVKIFATKOD.html</loc></url>
+<url><loc>https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLEFATURALOG.html</loc></url>
+<url><loc>https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLEFATOLCUBIRIM.html</loc></url>
 <url><loc>https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLKAMBBSEN.html</loc></url>
 <url><loc>https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLBCEK.html</loc></url>
 <url><loc>https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLBCEKNO.html</loc></url>
@@ -1201,6 +1206,7 @@
 <url><loc>https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLMALIYET.html</loc></url>
 <url><loc>https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLMALITEMP.html</loc></url>
 <url><loc>https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLSTMGRUP.html</loc></url>
+<url><loc>https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLMALIYETDETAIL.html</loc></url>
 <url><loc>https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLTMPDISSIPATRA.html</loc></url>
 <url><loc>https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLDAGBOLGESABIT.html</loc></url>
 <url><loc>https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLDAGCARIDAGITIM.html</loc></url>

@@ -2,7 +2,7 @@
 
 # Netsis Table Guide
 
-A reference to the SQL Server database of Logo Netsis, a Turkish ERP system, organized by module. It covers the field lists, types, keys, indexes and default values of 648 tables.
+A reference to the SQL Server database of Logo Netsis, a Turkish ERP system, organized by module. It covers the field lists, types, keys, indexes and default values of 651 tables.
 
 > **Note:** The table and field descriptions were prepared with the help of AI. This project is not official Logo Yazılım documentation and may contain errors. Tables may change by version; check them in your own database before use.
 
@@ -15,7 +15,7 @@ A reference to the SQL Server database of Logo Netsis, a Turkish ERP system, org
 | [General](modules/01-genel.md) | 8 |
 | [Customer/Vendor Accounts](modules/02-cari.md) | 45 |
 | [Stock](modules/03-stok.md) | 59 |
-| [Invoices and Orders](modules/04-fatura-ve-siparis.md) | 45 |
+| [Invoices and Orders](modules/04-fatura-ve-siparis.md) | 47 |
 | [Checks and Promissory Notes](modules/05-cek-ve-senet.md) | 27 |
 | [Cash](modules/06-kasa.md) | 4 |
 | [Integration](modules/07-entegrasyon.md) | 5 |
@@ -38,13 +38,13 @@ A reference to the SQL Server database of Logo Netsis, a Turkish ERP system, org
 | [Production Flow Control](modules/24-uretim-akis-kontrol.md) | 4 |
 | [Workflow Management](modules/25-is-akis-yonetimi.md) | 4 |
 | [Dynamic Warehouse](modules/26-dinamik-depo.md) | 9 |
-| [Cost Accounting](modules/27-maliyet-muhasebesi.md) | 8 |
+| [Cost Accounting](modules/27-maliyet-muhasebesi.md) | 9 |
 | [Distribution](modules/28-dagitim.md) | 28 |
 | [Machine Maintenance](modules/29-makine-bakim.md) | 24 |
 | [Process Management](modules/30-surec-yonetimi.md) | 15 |
 | [Foreign Trade](modules/31-dis-ticaret.md) | 32 |
 
-228 tables without a field list: [list](modules/99-alan-bilgisi-olmayanlar.md)
+225 tables without a field list: [list](modules/99-alan-bilgisi-olmayanlar.md)
 
 ## Other files
 
