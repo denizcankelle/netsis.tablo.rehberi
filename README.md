@@ -51,6 +51,7 @@ Alan listesi olmayan 228 tablo: [liste](moduller/99-alan-bilgisi-olmayanlar.md)
 - [Arama sayfası](https://denizcankelle.github.io/netsis.tablo.rehberi/): tablo veya alan adı yazıp bulun
 - [En çok kullanılan tablolar](netsis/tablolar.md)
 - [Hazır raporlar](netsis/raporlar/README.md): yaşlandırma, açık sipariş, stok devir hızı, kârlılık, satınalma performansı, KDV kontrolü ve diğerleri
+- Nasıl yapılır? [Netsis cari bakiye sorgusu](https://denizcankelle.github.io/erp.tablo.rehberi/nasil/netsis-cari-bakiye.html), [Netsis cari ekstre sorgusu (yürüyen bakiyeli)](https://denizcankelle.github.io/erp.tablo.rehberi/nasil/netsis-cari-ekstre.html), [Netsis fatura kalemleri hangi tabloda?](https://denizcankelle.github.io/erp.tablo.rehberi/nasil/netsis-fatura-kalemleri.html), [Netsis FTIRSIP kodları: belge tipleri](https://denizcankelle.github.io/erp.tablo.rehberi/nasil/netsis-ftirsip-kodlari.html), [Netsis stok bakiyesi hangi tabloda?](https://denizcankelle.github.io/erp.tablo.rehberi/nasil/netsis-stok-bakiyesi.html)
 - [Kod listeleri](netsis/kod-listeleri.md): belge tipi, hareket türü, kasa ve banka kodları
 - [Tablo ilişki şeması](netsis/iliski-semasi.md)
 - [Sık yapılan hatalar](netsis/sik-yapilan-hatalar.md)
