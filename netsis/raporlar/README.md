@@ -12,6 +12,9 @@
 | [En çok satan ürünler](06-en-cok-satan-urunler.sql) | Net ciroya göre ilk 20 ürün |
 | [Hareketsiz stoklar](07-hareketsiz-stoklar.sql) | Uzun süredir çıkışı olmayan stoklar |
 | [Müşteri ciro payı](08-musteri-ciro-payi.sql) | Müşterilerin net cirodaki payı ve ABC sınıfı |
+| [Ürün kârlılığı](09-urun-karliligi.sql) | Ürün bazında net satış, maliyet, kâr ve kâr yüzdesi |
+| [Satınalma performansı](10-satinalma-performansi.sql) | Satıcı bazında zamanında teslim, gecikme ve karşılama oranı |
+| [KDV kontrolü](11-kdv-kontrolu.sql) | Kayıtlı KDV ile orandan hesaplanan KDV arasındaki farklar |
 
 - Tarihleri her dosyanın başındaki `DECLARE` satırlarından değiştirin.
 - Satış raporlarında satıştan iadeler düşülür. İadeleri farklı kaydediyorsanız (örneğin gider pusulası veya dekontla) koşulu kendi kullanımınıza göre değiştirin.

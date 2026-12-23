@@ -2,6 +2,10 @@
 
 [← Home](README.md) · [Türkçe](../DEGISIKLIKLER.md)
 
+## 1.5.0 (2026-12-23)
+
+- 3 new reports: profitability, purchasing performance, VAT check
+
 ## 1.4.0 (2026-12-23)
 
 - English version added: table and field descriptions, guides, 8 reports and the search page

@@ -50,7 +50,7 @@ Alan listesi olmayan 228 tablo: [liste](moduller/99-alan-bilgisi-olmayanlar.md)
 - [Sürüm ve değişiklikler](DEGISIKLIKLER.md)
 - [Arama sayfası](https://denizcankelle.github.io/netsis.tablo.rehberi/): tablo veya alan adı yazıp bulun
 - [En çok kullanılan tablolar](netsis/tablolar.md)
-- [Hazır raporlar](netsis/raporlar/README.md): yaşlandırma, açık sipariş, stok devir hızı ve diğerleri
+- [Hazır raporlar](netsis/raporlar/README.md): yaşlandırma, açık sipariş, stok devir hızı, kârlılık, satınalma performansı, KDV kontrolü ve diğerleri
 - [Kod listeleri](netsis/kod-listeleri.md): belge tipi, hareket türü, kasa ve banka kodları
 - [Tablo ilişki şeması](netsis/iliski-semasi.md)
 - [Sık yapılan hatalar](netsis/sik-yapilan-hatalar.md)

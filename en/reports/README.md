@@ -12,6 +12,9 @@
 | [Best-selling items](06-en-cok-satan-urunler.sql) | Top 20 items by net turnover |
 | [Slow-moving stock](07-hareketsiz-stoklar.sql) | Items with no issue for a long time |
 | [Customer share of turnover](08-musteri-ciro-payi.sql) | Each customer's share of net turnover and ABC class |
+| [Item profitability](09-urun-karliligi.sql) | Net sales, cost, profit and margin by item |
+| [Purchasing performance](10-satinalma-performansi.sql) | On-time delivery, delay and fill rate by vendor |
+| [VAT check](11-kdv-kontrolu.sql) | Differences between recorded VAT and VAT calculated from the rate |
 
 - Change the dates in the `DECLARE` lines at the top of each file.
 - Sales reports deduct sales returns. If you record returns in another way (for example with an expense slip or a voucher), change the condition to match your own use.
