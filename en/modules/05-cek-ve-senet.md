@@ -117,6 +117,13 @@ Own checks
 | `YEDEK10` | TDBDATETIME | 8 | Reserved field |
 | `YEDEK11` | TDBDATETIME | 8 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PLASIYER_KODU` | [`TBLCARIPLASIYER`](02-cari.md#tblcariplasiyer) | matches PLASIYER_KODU |
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
+
 ## TBLBCEKNO
 
 Own check number changes
@@ -269,6 +276,12 @@ Own promissory notes
 | `YEDEK10` | TDBDATETIME | 8 | Reserved field |
 | `YEDEK11` | TDBDATETIME | 8 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
+
 ## TBLBSENNO
 
 Own promissory note number changes
@@ -354,6 +367,12 @@ Check/note slip headers
 | `V_YEDEK7` | varchar | 50 | Reserved field |
 | `V_YEDEK8` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
+
 ## TBLCEKSENDEK
 
 Check/note records posted from vouchers
@@ -404,6 +423,12 @@ Check/note records posted from vouchers
 | `SC_VERB_NO` | varchar | 15 | Issue payroll slip number |
 | `YERI` | varchar | 25 | Bank/place of payment |
 | `TERSISLEM` | char | 1 | Whether it is a reversal |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `DEKPLASKODU` | [`TBLCARIPLASIYER`](02-cari.md#tblcariplasiyer) | matches PLASIYER_KODU |
 
 ## TBLMSEN
 
@@ -476,6 +501,14 @@ Customer promissory notes
 | `YEDEK9` | TDBINTEGER | 4 | Reserved field |
 | `YEDEK10` | TDBDATETIME | 8 | Reserved field |
 | `YEDEK11` | TDBDATETIME | 8 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SC_VERILENK` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `PLASIYER_KODU` | [`TBLCARIPLASIYER`](02-cari.md#tblcariplasiyer) | matches PLASIYER_KODU |
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
 
 ## TBLMSENPAR
 
@@ -563,6 +596,12 @@ Installment sales parameters
 | `YEDEK9` | TDBFLOAT | 13 | Reserved field |
 | `YEDEK10` | varchar | 10 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `YETSATKOD` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+
 ## TBLMCEK
 
 Customer checks
@@ -634,6 +673,14 @@ Customer checks
 | `YEDEK9` | TDBINTEGER | 4 | Reserved field |
 | `YEDEK10` | TDBDATETIME | 8 | Reserved field |
 | `YEDEK11` | TDBDATETIME | 8 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SC_VERILENK` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `PLASIYER_KODU` | [`TBLCARIPLASIYER`](02-cari.md#tblcariplasiyer) | matches PLASIYER_KODU |
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
 
 ## TBLMCEKNO
 
@@ -820,6 +867,14 @@ Customer promissory note part information
 | `D_YEDEK3` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK4` | TDBDATETIME | 8 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARI_KODU` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
+| `PLASIYER_KODU` | [`TBLCARIPLASIYER`](02-cari.md#tblcariplasiyer) | matches PLASIYER_KODU |
+
 ## TBLMCEKPARCA
 
 Customer check part information
@@ -865,6 +920,14 @@ Customer check part information
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK3` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK4` | TDBDATETIME | 8 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARI_KODU` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
+| `PLASIYER_KODU` | [`TBLCARIPLASIYER`](02-cari.md#tblcariplasiyer) | matches PLASIYER_KODU |
 
 ## TBLBCEKPARCA
 
@@ -912,6 +975,14 @@ Own check part information
 | `D_YEDEK3` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK4` | TDBDATETIME | 8 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARI_KODU` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
+| `PLASIYER_KODU` | [`TBLCARIPLASIYER`](02-cari.md#tblcariplasiyer) | matches PLASIYER_KODU |
+
 ## TBLBSENPARCA
 
 Own promissory note part information
@@ -957,6 +1028,14 @@ Own promissory note part information
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK3` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK4` | TDBDATETIME | 8 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARI_KODU` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
+| `PLASIYER_KODU` | [`TBLCARIPLASIYER`](02-cari.md#tblcariplasiyer) | matches PLASIYER_KODU |
 
 ## TBLCSISLEMTIP
 

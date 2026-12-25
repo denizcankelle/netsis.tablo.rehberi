@@ -24,6 +24,12 @@ Kasa fiş numaraları
 | `TIP` | char | 1 | hayır | PK | Tip |
 | `FISNO` | TDBBELGENO | 15 | evet |  | Fiş / belge numarası |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KSMAS_KOD` | [`TBLKASAMAS`](#tblkasamas) | KSMAS_KOD ile eşleşir |
+
 **İndeksler**
 
 | İndeks | Alanlar | Benzersiz | Tür |
@@ -89,6 +95,15 @@ Yedek alanlar: `YEDEK1` (varchar 8), `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YE
 
 **Otomatik artan:** `SIRA`
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KSMAS_KOD` | [`TBLKASAMAS`](#tblkasamas) | KSMAS_KOD ile eşleşir |
+| `PLASIYER_KODU` | [`TBLCARIPLASIYER`](02-cari.md#tblcariplasiyer) | PLASIYER_KODU ile eşleşir |
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | PROJE_KODU ile eşleşir |
+| `BFORMCARIKODU` | [`TBLCASABIT`](02-cari.md#tblcasabit) | CARI_KOD ile eşleşir |
+
 **İndeksler**
 
 | İndeks | Alanlar | Benzersiz | Tür |
@@ -142,6 +157,14 @@ Kasa kartları
 
 Yedek alanlar: `YEDEK` (varchar 35)
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `MUH_KOD` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | HESAP_KODU ile eşleşir |
+| `KURFARKIGELIRKODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | HESAP_KODU ile eşleşir |
+| `KURFARKIGIDERKODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | HESAP_KODU ile eşleşir |
+
 **İndeksler**
 
 | İndeks | Alanlar | Benzersiz | Tür |
@@ -191,6 +214,12 @@ Kasa hareketi ek bilgileri
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
 **Otomatik artan:** `INCKEY_NO`
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KSMAS_KOD` | [`TBLKASAMAS`](#tblkasamas) | KSMAS_KOD ile eşleşir |
 
 **İndeksler**
 

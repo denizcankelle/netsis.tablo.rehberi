@@ -187,6 +187,12 @@ Materials used in maintenance
 | `DYEDEK3` | TDBDATETIME | 8 | Reserved field |
 | `DYEDEK4` | TDBDATETIME | 8 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOKKODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+
 ## TBLBKMSBPER
 
 Personnel who did the maintenance
@@ -275,6 +281,14 @@ Maintenance module parameters
 | `STRYEDEK1` | varchar | 50 | Reserved field |
 | `STRYEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PLASIYERKODU` | [`TBLCARIPLASIYER`](02-cari.md#tblcariplasiyer) | matches PLASIYER_KODU |
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
+| `DEPO_KODU` | [`TBLSTOKDP`](03-stok.md#tblstokdp) | matches DEPO_KODU |
+
 ## TBLBKMSBIS
 
 Maintenance job (procedure) definitions
@@ -339,6 +353,12 @@ Maintenance contracts
 | `DYEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `STRYEDEK1` | varchar | 50 | Reserved field |
 | `STRYEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARIKOD` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
 
 ## TBLBKMTALEP
 
@@ -547,6 +567,12 @@ Machine consumption
 | `STRYEDEK1` | varchar | 50 | Reserved field |
 | `STRYEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOKKODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+
 ## TBLMAKKATSAYI
 
 Machine expense coefficients
@@ -746,6 +772,12 @@ Stock lines of maintenance jobs
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK3` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK4` | TDBDATETIME | 8 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOKKODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
 
 ## TBLBKMTALEPKONTROL
 

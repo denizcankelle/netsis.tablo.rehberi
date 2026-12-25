@@ -56,6 +56,12 @@ Accounting records waiting for integration
 | `YEDEK9` | TDBINTEGER | 4 | Reserved field |
 | `YEDEK10` | TDBDATETIME | 8 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
+
 ## TBLREFERANS
 
 Transaction type definitions
@@ -95,6 +101,21 @@ Discount G/L accounts by special code 2
 | `VERISK_HES_KOD_4` | TDBMUHKOD | 35 | Discount given G/L account code 4 |
 | `VERISK_HES_KOD_5` | TDBMUHKOD | 35 | Discount given G/L account code 5 |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ALIS_HES_KOD_1` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `ALIS_HES_KOD_2` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `ALIS_HES_KOD_3` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `ALIS_HES_KOD_4` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `ALIS_HES_KOD_5` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `VERISK_HES_KOD_1` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `VERISK_HES_KOD_2` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `VERISK_HES_KOD_3` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `VERISK_HES_KOD_4` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `VERISK_HES_KOD_5` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+
 ## TBLENTKUMULASYON
 
 Accounting codes summarized during integration
@@ -120,6 +141,12 @@ Accounting codes summarized during integration
 | `YEDEK8` | TDBDATETIME | 8 | Reserved field |
 | `YEDEK9` | varchar | 50 | Reserved field |
 | `YEDEK10` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `MUHASEBE_KODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
 
 ## TBLHESKODESLES
 
@@ -148,3 +175,10 @@ G/L account mappings by transaction type
 | `D_YEDEK8` | TDBDATETIME | 8 | Reserved field |
 | `V_YEDEK10` | varchar | 50 | Reserved field |
 | `V_YEDEK11` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KAYNAKHESKOD` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `HEDEFHESKOD` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |

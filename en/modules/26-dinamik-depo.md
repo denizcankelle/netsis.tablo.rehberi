@@ -64,6 +64,12 @@ Warehouse status per bin
 | `V_YEDEK10` | varchar | 50 | Reserved field |
 | `V_YEDEK11` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOKKODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+
 ## TBLDEPHACIMGRP
 
 Volume groups
@@ -129,6 +135,12 @@ Dynamic warehouse movements
 | `V_YEDEK15` | varchar | 20 | Reserved field |
 | `V_YEDEK16` | varchar | 20 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOKKODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+
 ## TBLDEPHUCREGRP
 
 Bin groups
@@ -185,6 +197,12 @@ Warehouse bin definitions
 | `D_YEDEK8` | TDBDATETIME | 8 | Reserved field |
 | `V_YEDEK10` | varchar | 50 | Reserved field |
 | `V_YEDEK11` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `DEPO_KODU` | [`TBLSTOKDP`](03-stok.md#tblstokdp) | matches DEPO_KODU |
 
 ## TBLDEPPARAM
 
@@ -250,6 +268,12 @@ Dynamic warehouse counts
 | `V_YEDEK10` | varchar | 50 | Reserved field |
 | `V_YEDEK11` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+
 ## TBLDEPTESAYRIBAKIYE
 
 Dynamic warehouse delivery/balance records *
@@ -267,6 +291,12 @@ Dynamic warehouse delivery/balance records *
 | `FIRMA_DOVMAL` | TDBFLOAT | 13 | Company currency cost |
 | `F_YEDEK3` | TDBFLOAT | 13 | Reserved field |
 | `F_YEDEK4` | TDBFLOAT | 13 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
 
 ## TBLDEPSAYIMSERI
 
@@ -306,3 +336,10 @@ Serial numbers in the warehouse count
 | `YEDEK6` | TDBBYTE | 1 | Reserved field |
 | `YEDEK7` | char | 1 | Reserved field |
 | `YEDEK8` | char | 1 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `DEPOKOD` | [`TBLSTOKDP`](03-stok.md#tblstokdp) | matches DEPO_KODU |

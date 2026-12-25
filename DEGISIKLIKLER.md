@@ -2,6 +2,12 @@
 
 Sürüm numarası: ilk sayı yapı değişince, ikinci sayı içerik eklenince, üçüncü sayı küçük düzeltmelerde artar.
 
+## 1.8.0 (2026-12-25)
+
+- Tablo sayfalarına ilişkiler eklendi: 278 tabloda 850 bağlantı. Alanın veri tipinden (örneğin `TDBSTOKKOD`) ve açıklamasından çıkarıldı
+- Tablo sayfalarında o tabloyu kullanan hazır sorgular ve "Nasıl yapılır?" soruları listeleniyor
+- Ana sayfaya en çok kullanılan kodların bağlantısı eklendi
+
 ## 1.7.1 (2026-12-25)
 
 - `TBLKKGRP`, `TBLMSENNO` ve `TBLCONFIGACIKLAMALAR` tablolarında bir satır kaymış olan alan tipleri düzeltildi; doğrulanamayan tipler boş bırakıldı

@@ -246,6 +246,12 @@ Requisition/quotation parameters
 | `C_YEDEK19` | char | 1 | Reserved field |
 | `C_YEDEK20` | char | 1 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
+
 ## TBLTEKLIFMAS
 
 Requisition/quotation headers
@@ -348,6 +354,16 @@ Requisition/quotation headers
 | `L_YEDEK9` | TDBINTEGER | 4 | Reserved field |
 | `D_YEDEK10` | TDBDATETIME | 8 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARI_KODU` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+| `CARI_KOD2` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
+| `ODEKOD` | [`TBLCAODEMAS`](02-cari.md#tblcaodemas) | matches ODEKOD |
+| `YAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
+
 ## TBLTEKLIFTRA
 
 Requisition/quotation lines
@@ -441,3 +457,16 @@ Requisition/quotation lines
 | `I_YEDEK8` | TDBSMALLINT | 2 | Reserved field |
 | `L_YEDEK9` | TDBINTEGER | 4 | Reserved field |
 | `D_YEDEK10` | TDBDATETIME | 8 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `DEPO_KODU` | [`TBLSTOKDP`](03-stok.md#tblstokdp) | matches DEPO_KODU |
+| `STHAR_CARIKOD` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+| `PLASIYER_KODU` | [`TBLCARIPLASIYER`](02-cari.md#tblcariplasiyer) | matches PLASIYER_KODU |
+| `MUH_KODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
+| `YAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
+| `MAMYAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |

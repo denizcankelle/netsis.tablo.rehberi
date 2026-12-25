@@ -63,6 +63,10 @@
 <tr><td><code>YERI</code></td><td>Bank/place of payment</td><td>varchar (25)</td></tr>
 <tr><td><code>TERSISLEM</code></td><td>Whether it is a reversal</td><td>char (1)</td></tr>
 </tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>DEKPLASKODU</code></td><td><a href="TBLCARIPLASIYER.html"><code>TBLCARIPLASIYER</code></a></td><td>matches PLASIYER_KODU</td></tr>
+</tbody></table>
 <h2>Indexes</h2>
 <table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
 <tr><td><code>TBLCEKSENDEK_IND_2</code></td><td>SUBE_KODU, SERI_NO, DEKONT_NO (unique)</td></tr>

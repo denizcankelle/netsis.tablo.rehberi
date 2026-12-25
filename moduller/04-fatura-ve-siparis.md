@@ -92,6 +92,12 @@ Belge satır açıklamaları
 
 Yedek alanlar: `S_YEDEK1` (varchar 8), `S_YEDEK2` (varchar 8), `S_YEDEK3` (varchar 8), `S_YEDEK4` (varchar 8), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `F_YEDEK7` (TDBFLOAT 13), `F_YEDEK8` (TDBFLOAT 13), `I_YEDEK9` (TDBSMALLINT 2), `I_YEDEK10` (TDBSMALLINT 2), `G_YEDEK11` (TDBINTEGER 4)
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `CKOD` | [`TBLCASABIT`](02-cari.md#tblcasabit) | CARI_KOD ile eşleşir |
+
 **İndeksler**
 
 | İndeks | Alanlar | Benzersiz | Tür |
@@ -201,6 +207,16 @@ Sipariş başlıkları
 
 Yedek alanlar: `YEDEK22` (varchar 2), `YEDEK` (char 1), `YEDEK2` (varchar 7), `S_YEDEK1` (TDBBELGENO 15), `S_YEDEK2` (varchar 8), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `F_YEDEK5` (TDBFLOAT 13), `C_YEDEK6` (char 1), `B_YEDEK7` (TDBBYTE 1), `I_YEDEK8` (TDBSMALLINT 2), `L_YEDEK9` (TDBINTEGER 4), `D_YEDEK10` (TDBDATETIME 8)
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `CARI_KODU` | [`TBLCASABIT`](02-cari.md#tblcasabit) | CARI_KOD ile eşleşir |
+| `CARI_KOD2` | [`TBLCASABIT`](02-cari.md#tblcasabit) | CARI_KOD ile eşleşir |
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | PROJE_KODU ile eşleşir |
+| `ODEKOD` | [`TBLCAODEMAS`](02-cari.md#tblcaodemas) | ODEKOD ile eşleşir |
+| `YAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | YAPKOD ile eşleşir |
+
 **Yabancı anahtarlar**
 
 | Ad | Alanlar |
@@ -289,6 +305,14 @@ Sevk ve yükleme emri satırları
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBSMALLINT 2), `I_YEDEK2` (TDBSMALLINT 2), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `T_YEDEK1` (TDBDATETIME 8)
 
 **Otomatik artan:** `INCKEYNO`
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `TESCARI` | [`TBLCASABIT`](02-cari.md#tblcasabit) | CARI_KOD ile eşleşir |
+| `STOKKODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | STOK_KODU ile eşleşir |
+| `YAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | YAPKOD ile eşleşir |
 
 **İndeksler**
 
@@ -551,6 +575,12 @@ Satış faturası parametreleri
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C_YEDEK4` (char 1), `C_YEDEK5` (char 1), `C_YEDEK6` (char 1), `C_YEDEK7` (char 1), `C_YEDEK8` (char 1), `C_YEDEK9` (char 1), `C_YEDEK10` (char 1), `C_YEDEK11` (char 1), `C_YEDEK12` (char 1), `C_YEDEK13` (char 1), `C_YEDEK14` (char 1), `C_YEDEK15` (char 1), `C_YEDEK16` (char 1), `C_YEDEK17` (char 1), `C_YEDEK18` (char 1), `C_YEDEK19` (char 1), `C_YEDEK20` (char 1)
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | PROJE_KODU ile eşleşir |
+
 **İndeksler**
 
 | İndeks | Alanlar | Benzersiz | Tür |
@@ -649,6 +679,20 @@ Yedek alanlar: `S_YEDEK1` (TDBREFKOD 15), `S_YEDEK2` (varchar 8), `F_YEDEK3` (TD
 
 **Otomatik artan:** `INCKEYNO`
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `FISNO, STHAR_FTIRSIP, SUBE_KODU` | [`TBLSIPAMAS`](#tblsipamas) | FISNO = FATIRS_NO, STHAR_FTIRSIP = FTIRSIP, SUBE_KODU eşit |
+| `STOK_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | STOK_KODU ile eşleşir |
+| `DEPO_KODU` | [`TBLSTOKDP`](03-stok.md#tblstokdp) | DEPO_KODU ile eşleşir |
+| `STHAR_CARIKOD` | [`TBLCASABIT`](02-cari.md#tblcasabit) | CARI_KOD ile eşleşir |
+| `PLASIYER_KODU` | [`TBLCARIPLASIYER`](02-cari.md#tblcariplasiyer) | PLASIYER_KODU ile eşleşir |
+| `MUH_KODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | HESAP_KODU ile eşleşir |
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | PROJE_KODU ile eşleşir |
+| `YAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | YAPKOD ile eşleşir |
+| `MAMYAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | YAPKOD ile eşleşir |
+
 **İndeksler**
 
 | İndeks | Alanlar | Benzersiz | Tür |
@@ -707,6 +751,13 @@ Hızlı tahsilat kayıtları
 
 **Otomatik artan:** `INCKEYNO`
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | PROJE_KODU ile eşleşir |
+| `PLASIYER_KODU` | [`TBLCARIPLASIYER`](02-cari.md#tblcariplasiyer) | PLASIYER_KODU ile eşleşir |
+
 **İndeksler**
 
 | İndeks | Alanlar | Benzersiz | Tür |
@@ -752,6 +803,12 @@ Nakliye kayıtları
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `D_YEDEK7` (TDBDATETIME 8), `D_YEDEK8` (TDBDATETIME 8), `V_YEDEK10` (varchar 50), `V_YEDEK11` (varchar 50)
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `NAKCARKOD` | [`TBLCASABIT`](02-cari.md#tblcasabit) | CARI_KOD ile eşleşir |
+
 **İndeksler**
 
 | İndeks | Alanlar | Benzersiz | Tür |
@@ -784,6 +841,12 @@ Nakliyeye bağlı belgeler
 | `CARI_KOD` | TDBCARIKOD | 15 | hayır | PK/FK | Cari kodu |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `D_YEDEK7` (TDBDATETIME 8), `D_YEDEK8` (TDBDATETIME 8), `V_YEDEK10` (varchar 50), `V_YEDEK11` (varchar 50)
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `CARI_KOD` | [`TBLCASABIT`](02-cari.md#tblcasabit) | CARI_KOD ile eşleşir |
 
 **İndeksler**
 
@@ -915,6 +978,13 @@ Fatura/irsaliye ek açıklamaları
 
 Yedek alanlar: `S_YEDEK1` (varchar 8), `S_YEDEK2` (varchar 8), `S_YEDEK3` (varchar 8), `S_YEDEK4` (varchar 8), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `F_YEDEK7` (TDBFLOAT 13), `F_YEDEK8` (TDBFLOAT 13), `I_YEDEK9` (TDBSMALLINT 2), `I_YEDEK10` (TDBSMALLINT 2), `G_YEDEK11` (TDBINTEGER 4)
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `FATIRSNO, FKOD, CKOD` | [`TBLFATUIRS`](#tblfatuirs) | FATIRSNO = FATIRS_NO, FKOD = FTIRSIP, CKOD = CARI_KODU |
+| `CKOD` | [`TBLCASABIT`](02-cari.md#tblcasabit) | CARI_KOD ile eşleşir |
+
 **İndeksler**
 
 | İndeks | Alanlar | Benzersiz | Tür |
@@ -978,6 +1048,13 @@ Faturanın bölünmüş vadeleri
 | `PROJE_KODU` | TDBPROJEKOD | 15 | evet |  | Proje kodu |
 
 Yedek alanlar: `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `I_YEDEK4` (TDBSMALLINT 2), `I_YEDEK5` (TDBSMALLINT 2)
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `CKOD` | [`TBLCASABIT`](02-cari.md#tblcasabit) | CARI_KOD ile eşleşir |
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | PROJE_KODU ile eşleşir |
 
 **İndeksler**
 
@@ -1236,6 +1313,12 @@ Alış faturası parametreleri
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C_YEDEK4` (char 1), `C_YEDEK5` (char 1), `C_YEDEK6` (char 1), `C_YEDEK7` (char 1), `C_YEDEK8` (char 1), `C_YEDEK9` (char 1), `C_YEDEK10` (char 1), `C_YEDEK11` (char 1), `C_YEDEK12` (char 1), `C_YEDEK13` (char 1), `C_YEDEK14` (char 1), `C_YEDEK15` (char 1), `C_YEDEK16` (char 1), `C_YEDEK17` (char 1), `C_YEDEK18` (char 1), `C_YEDEK19` (char 1), `C_YEDEK20` (char 1)
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | PROJE_KODU ile eşleşir |
+
 **İndeksler**
 
 | İndeks | Alanlar | Benzersiz | Tür |
@@ -1312,6 +1395,13 @@ Masraf merkezleri
 | `ISLETME_KODU` | TDBSMALLINT | 2 | evet | FK | İşletme kodu |
 
 Yedek alanlar: `S_YEDEK1` (varchar 35), `S_YEDEK2` (varchar 35), `S_YEDEK3` (varchar 35), `S_YEDEK4` (varchar 35), `S_YEDEK5` (varchar 35)
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `MUHKOD` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | HESAP_KODU ile eşleşir |
+| `SATMUHKOD` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | HESAP_KODU ile eşleşir |
 
 **İndeksler**
 
@@ -1447,6 +1537,17 @@ Fatura ve irsaliye başlıkları
 
 Yedek alanlar: `YEDEK22` (varchar 2), `YEDEK` (char 1), `YEDEK2` (varchar 7), `S_YEDEK1` (TDBBELGENO 15), `S_YEDEK2` (varchar 8), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `F_YEDEK5` (TDBFLOAT 13), `C_YEDEK6` (char 1), `B_YEDEK7` (TDBBYTE 1), `I_YEDEK8` (TDBSMALLINT 2), `L_YEDEK9` (TDBINTEGER 4), `D_YEDEK10` (TDBDATETIME 8)
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `CARI_KODU` | [`TBLCASABIT`](02-cari.md#tblcasabit) | CARI_KOD ile eşleşir |
+| `CARI_KOD2` | [`TBLCASABIT`](02-cari.md#tblcasabit) | CARI_KOD ile eşleşir |
+| `PLA_KODU` | [`TBLCARIPLASIYER`](02-cari.md#tblcariplasiyer) | PLASIYER_KODU ile eşleşir |
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | PROJE_KODU ile eşleşir |
+| `ODEKOD` | [`TBLCAODEMAS`](02-cari.md#tblcaodemas) | ODEKOD ile eşleşir |
+| `YAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | YAPKOD ile eşleşir |
+
 **İndeksler**
 
 | İndeks | Alanlar | Benzersiz | Tür |
@@ -1493,6 +1594,13 @@ Farklı teslim yerine kesilen belgeler
 | `SIPARIS_NO` | TDBSTOKKOD | 35 | evet |  | Sipariş numarası |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `S_YEDEK1` (varchar 20), `S_YEDEK2` (varchar 20), `S_YEDEK3` (varchar 20), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (decimal 13)
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `CARI_KOD` | [`TBLCASABIT`](02-cari.md#tblcasabit) | CARI_KOD ile eşleşir |
+| `STOK_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | STOK_KODU ile eşleşir |
 
 **İndeksler**
 
@@ -1694,6 +1802,12 @@ e-Fatura kayıtları
 
 Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (int 4), `YEDEK4` (int 4), `YEDEK5` (float 8), `YEDEK6` (float 8), `YEDEK7` (datetime 8), `YEDEK8` (datetime 8), `YEDEK9` (varchar 250), `YEDEK10` (varchar 250), `YEDEK11` (varchar 250), `YEDEK12` (varchar 250)
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `CARI_KODU` | [`TBLCASABIT`](02-cari.md#tblcasabit) | CARI_KOD ile eşleşir |
+
 ## TBLEFATZARF
 
 e-Fatura ve yanıt zarfları
@@ -1722,6 +1836,12 @@ e-Fatura ve yanıt zarfları
 | `XMLBYTES` | varbinary | -1 | evet |  | Zarf içeriği |
 
 Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (int 4), `YEDEK4` (int 4), `YEDEK5` (float 8), `YEDEK6` (float 8), `YEDEK7` (datetime 8), `YEDEK8` (datetime 8), `YEDEK9` (varchar 50), `YEDEK10` (varchar 50)
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `CARI_KODU` | [`TBLCASABIT`](02-cari.md#tblcasabit) | CARI_KOD ile eşleşir |
 
 ## TBLEFATYANIT
 
@@ -1840,6 +1960,12 @@ Belgenin indirilecek KDV ek bilgileri
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `CARI_KODU` | [`TBLCASABIT`](02-cari.md#tblcasabit) | CARI_KOD ile eşleşir |
+
 ## TBLEFATPRM
 
 e-Fatura parametreleri
@@ -1898,6 +2024,12 @@ e-Arşiv faturaları
 | `EARSIVID` | TDBINTEGER | 4 | evet |  | e-Arşiv numarası |
 
 Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (int 4), `YEDEK4` (int 4), `YEDEK5` (float 8), `YEDEK6` (float 8), `YEDEK7` (datetime 8), `YEDEK8` (datetime 8), `YEDEK9` (varchar 250), `YEDEK10` (varchar 250), `YEDEK11` (varchar 250), `YEDEK12` (varchar 250)
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `CARI_KODU` | [`TBLCASABIT`](02-cari.md#tblcasabit) | CARI_KOD ile eşleşir |
 
 ## TBLEARSIVPRM
 
@@ -1977,6 +2109,12 @@ e-Fatura kalemleri
 | `DLVADDPOSTALZONE` | varchar | 10 | evet |  | Teslim adresi: posta kodu |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | STOK_KODU ile eşleşir |
 
 ## TBLEFATKALEMDELIVERY
 
@@ -2150,6 +2288,13 @@ Tevkifat kod ve oranları
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `D_YEDEK7` (TDBDATETIME 8), `D_YEDEK8` (TDBDATETIME 8), `S_YEDEK9` (varchar 50), `S_YEDEK10` (varchar 50)
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SATIS_HESAP_KODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | HESAP_KODU ile eşleşir |
+| `ALIS_HESAP_KODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | HESAP_KODU ile eşleşir |
+
 ## TBLEFATURALOG
 
 e-Fatura logları
@@ -2300,6 +2445,12 @@ e-İrsaliye kalemleri
 | `SIPKONT` | TDBINTEGER | 4 | evet |  | Siparişteki satır numarası |
 | `SIPARIS_TARIH` | TDBDATETIME | 8 | evet |  | Sipariş tarihi |
 | `SIRA` | TDBINTEGER | 4 | evet |  | Sıra numarası |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | STOK_KODU ile eşleşir |
 
 ## TBLEIRSMAS
 
@@ -2459,3 +2610,9 @@ Hal faturasının masrafları
 | `HKSDIGERKDVORAN` | TDBFLOAT | 13 | evet |  | Diğer masraf KDV oranı |
 | `HKSDIGERTUTAR` | TDBFLOAT | 13 | evet |  | Diğer masraf tutarı |
 | `HKSDIGERKDVTUTAR` | TDBFLOAT | 13 | evet |  | Diğer masraf KDV tutarı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `CKOD` | [`TBLCASABIT`](02-cari.md#tblcasabit) | CARI_KOD ile eşleşir |

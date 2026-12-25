@@ -82,6 +82,11 @@
 <tr><td><code>FIREISKONTOTIPI</code></td><td>Wastage discount type</td><td>TDBSMALLINT (2)</td></tr>
 <tr><td><code>ISLEMTIPI</code></td><td>Transaction type</td><td>char (1)</td></tr>
 </tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>STOKKODU</code></td><td><a href="TBLSTSABIT.html"><code>TBLSTSABIT</code></a></td><td>matches STOK_KODU</td></tr>
+<tr><td><code>MALFSTOKKODU</code></td><td><a href="TBLSTSABIT.html"><code>TBLSTSABIT</code></a></td><td>matches STOK_KODU</td></tr>
+</tbody></table>
 <h2>Indexes</h2>
 <table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
 <tr><td><code>TBLKOSDETAY_IND_1</code></td><td>KOSUL_KOD, BASLANGICTARIHI, STOKKODU, RAPORKODU (unique)</td></tr>

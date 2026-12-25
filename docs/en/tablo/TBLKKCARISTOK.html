@@ -43,6 +43,11 @@
 <tr><td><code>V_YEDEK10</code></td><td>Reserved field</td><td>varchar (50)</td></tr>
 <tr><td><code>V_YEDEK11</code></td><td>Reserved field</td><td>varchar (50)</td></tr>
 </tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>CARIKODU</code></td><td><a href="TBLCASABIT.html"><code>TBLCASABIT</code></a></td><td>matches CARI_KOD</td></tr>
+<tr><td><code>STOKKODU</code></td><td><a href="TBLSTSABIT.html"><code>TBLSTSABIT</code></a></td><td>matches STOK_KODU</td></tr>
+</tbody></table>
 <h2>Indexes</h2>
 <table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
 <tr><td><code>TBLKKCARISTOK_IND1</code></td><td>CARIKODU, STOKKODU, DEPKODU (unique)</td></tr>

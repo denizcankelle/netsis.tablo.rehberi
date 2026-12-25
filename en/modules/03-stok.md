@@ -205,6 +205,14 @@ Stock cards
 | `D_YEDEK10` | TDBDATETIME | 8 | Reserved field |
 | `S_YEDEK3` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SATICI_KODU` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+| `DEPO_KODU` | [`TBLSTOKDP`](#tblstokdp) | matches DEPO_KODU |
+| `YAPKOD` | [`TBLESNYAPMAS`](#tblesnyapmas) | matches YAPKOD |
+
 ## TBLSTOKBIL
 
 Notes written on the stock card
@@ -243,6 +251,12 @@ Warehouse definitions
 | `C_YEDEK1` | char | 1 | Reserved field |
 | `C_YEDEK2` | char | 1 | Reserved field |
 | `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARI_KODU` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
 
 ## TBLSTOKKOD1
 
@@ -378,6 +392,13 @@ Stock price list
 | `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
 | `KAYIT_SUBE_KODU` | TDBSMALLINT | 2 | Branch where the record was entered |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOKKODU` | [`TBLSTSABIT`](#tblstsabit) | matches STOK_KODU |
+| `YAPKOD` | [`TBLESNYAPMAS`](#tblesnyapmas) | matches YAPKOD |
+
 ## TBLSTOKKOLI
 
 Contents of mixed cases
@@ -402,6 +423,16 @@ Contents of mixed cases
 | `BILESENOZELFIYAT` | char | 1 | Apply a component-specific price |
 | `BILESENISKONTO` | char | 1 | Exclude the component from discounts |
 | `INCKEYNO` | TDBINTEGER | 4 | Auto-increment record number |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KOLISTOK_KODU` | [`TBLSTSABIT`](#tblstsabit) | matches STOK_KODU |
+| `KOLIYAPKOD` | [`TBLESNYAPMAS`](#tblesnyapmas) | matches YAPKOD |
+| `BILESENSTOK_KODU` | [`TBLSTSABIT`](#tblstsabit) | matches STOK_KODU |
+| `BILESENYAPKOD` | [`TBLESNYAPMAS`](#tblesnyapmas) | matches YAPKOD |
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
 
 ## TBLSTOKPARAM
 
@@ -492,6 +523,14 @@ Stock balances per warehouse (updated by the system)
 | `L_YEDEK1` | TDBINTEGER | 4 | Reserved field |
 | `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](#tblstsabit) | matches STOK_KODU |
+| `DEPO_KODU` | [`TBLSTOKDP`](#tblstokdp) | matches DEPO_KODU |
+| `YAPKOD` | [`TBLESNYAPMAS`](#tblesnyapmas) | matches YAPKOD |
+
 ## TBLSTGRUP
 
 Stock group codes
@@ -523,6 +562,12 @@ Links between stock items and additional group codes
 | `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](#tblstsabit) | matches STOK_KODU |
 
 ## TBLSTMUHDETAY
 
@@ -563,6 +608,23 @@ Stock accounting detail codes
 | `I_YEDEK2` | TDBSMALLINT | 2 | Reserved field |
 | `C_YEDEK1` | char | 1 | Reserved field |
 | `C_YEDEK2` | char | 1 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ALIS_HESABI` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `SATISTAN_IADE` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `SATIS_HESABI` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `ALISTAN_IADE` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `SATIS_DIGER_1` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `SATIS_DIGER_2` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `SATIS_DIGER_3` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `SATIS_DIGER_4` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `SATIS_DIGER_5` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `SATIS_DIGER_6` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `SATIS_DIGER_7` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `SATIS_DIGER_8` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
 
 ## TBLSTOKSORUMGRUP
 
@@ -626,6 +688,12 @@ Special code 1 definitions
 | `HESAP_KODU` | TDBMUHKOD | 35 | G/L account code |
 | `HANGIFIYAT` | char | 1 | Price linked to the code |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `HESAP_KODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+
 ## TBLOZELKOD2
 
 Special code 2 definitions
@@ -639,6 +707,12 @@ Special code 2 definitions
 | `ACIKLAMA` | varchar | 30 | Description |
 | `HESAP_KODU` | TDBMUHKOD | 35 | G/L account code |
 | `REF_KOD` | TDBREFKOD | 15 | Reference code |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `HESAP_KODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
 
 ## TBLSAYIM
 
@@ -671,6 +745,15 @@ Stock count records
 | `I_YEDEK1` | TDBSMALLINT | 2 | Reserved field |
 | `L_YEDEK1` | TDBINTEGER | 4 | Reserved field |
 | `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](#tblstsabit) | matches STOK_KODU |
+| `DEPO_KODU` | [`TBLSTOKDP`](#tblstokdp) | matches DEPO_KODU |
+| `CARI_KODU` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+| `YAPKOD` | [`TBLESNYAPMAS`](#tblesnyapmas) | matches YAPKOD |
 
 ## TBLSERIPARAM
 
@@ -757,6 +840,14 @@ Serial movements linked to stock movements
 | `YEDEK7` | char | 1 | Reserved field |
 | `YEDEK8` | char | 1 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STRA_INC` | [`TBLSTHAR`](#tblsthar) | matches INCKEYNO |
+| `STOK_KODU` | [`TBLSTSABIT`](#tblstsabit) | matches STOK_KODU |
+| `DEPOKOD` | [`TBLSTOKDP`](#tblstokdp) | matches DEPO_KODU |
+
 ## TBLSERINUM
 
 Serial number generation records
@@ -791,6 +882,15 @@ Parameters for posting count differences
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
 | `YEDEK` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `FAZLABORCMKOD` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `FAZLAALACMKOD` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `ESKIBORCMKOD` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `ESKIALACMKOD` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
 
 ## TBLSTSABITEK
 
@@ -842,6 +942,12 @@ Additional and user-defined fields of the stock card
 | `I_YEDEK1` | TDBSMALLINT | 2 | Reserved field |
 | `L_YEDEK1` | TDBINTEGER | 4 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](#tblstsabit) | matches STOK_KODU |
+
 ## TBLSTOKBAR
 
 Stock barcodes
@@ -865,6 +971,13 @@ Stock barcodes
 | `C_YEDEK1` | char | 1 | Reserved field |
 | `C_YEDEK2` | char | 1 | Reserved field |
 | `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](#tblstsabit) | matches STOK_KODU |
+| `YAPKOD` | [`TBLESNYAPMAS`](#tblesnyapmas) | matches YAPKOD |
 
 ## TBLSTOKABC
 
@@ -912,6 +1025,14 @@ Stock average usage (OKM)/ABC monitoring results
 | `AZAMI_STOK` | TDBFLOAT | 13 | Maximum stock level |
 | `YAPKOD` | varchar | 15 | Flexible configuration code |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](#tblstsabit) | matches STOK_KODU |
+| `DEPO_KODU` | [`TBLSTOKDP`](#tblstokdp) | matches DEPO_KODU |
+| `YAPKOD` | [`TBLESNYAPMAS`](#tblesnyapmas) | matches YAPKOD |
+
 ## TBLSAYIMSERI
 
 Serial numbers entered during the count
@@ -949,6 +1070,13 @@ Serial numbers entered during the count
 | `YEDEK6` | TDBBYTE | 1 | Reserved field |
 | `YEDEK7` | char | 1 | Reserved field |
 | `YEDEK8` | char | 1 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](#tblstsabit) | matches STOK_KODU |
+| `DEPOKOD` | [`TBLSTOKDP`](#tblstokdp) | matches DEPO_KODU |
 
 ## TBLSTHAR
 
@@ -1046,6 +1174,21 @@ Stock movements; invoice and delivery note lines
 | `L_YEDEK9` | TDBINTEGER | 4 | Reserved field |
 | `D_YEDEK10` | TDBDATETIME | 8 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `FISNO, STHAR_FTIRSIP, SUBE_KODU` | [`TBLFATUIRS`](04-fatura-ve-siparis.md#tblfatuirs) | FISNO = FATIRS_NO, STHAR_FTIRSIP = FTIRSIP, same SUBE_KODU |
+| `STHAR_SIPNUM, STRA_SIPKONT, STOK_KODU, SUBE_KODU` | [`TBLSIPATRA`](04-fatura-ve-siparis.md#tblsipatra) | STHAR_SIPNUM = FISNO, the other fields are the same |
+| `STOK_KODU` | [`TBLSTSABIT`](#tblstsabit) | matches STOK_KODU |
+| `DEPO_KODU` | [`TBLSTOKDP`](#tblstokdp) | matches DEPO_KODU |
+| `STHAR_CARIKOD` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+| `PLASIYER_KODU` | [`TBLCARIPLASIYER`](02-cari.md#tblcariplasiyer) | matches PLASIYER_KODU |
+| `MUH_KODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
+| `YAPKOD` | [`TBLESNYAPMAS`](#tblesnyapmas) | matches YAPKOD |
+| `MAMYAPKOD` | [`TBLESNYAPMAS`](#tblesnyapmas) | matches YAPKOD |
+
 ## TBLREPLANISH
 
 Order suggestion results
@@ -1075,6 +1218,16 @@ Order suggestion results
 | `FIATKOD` | TDBGRUPKOD | 8 | Price code |
 | `PROJE_KODU` | TDBPROJEKOD | 15 | Project code |
 | `YAPKOD` | varchar | 15 | Flexible configuration code |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `DEPO_KODU` | [`TBLSTOKDP`](#tblstokdp) | matches DEPO_KODU |
+| `SATICI_KODU` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+| `STOK_KODU` | [`TBLSTSABIT`](#tblstsabit) | matches STOK_KODU |
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
+| `YAPKOD` | [`TBLESNYAPMAS`](#tblesnyapmas) | matches YAPKOD |
 
 ## TBLESNOZFIY
 
@@ -1115,6 +1268,12 @@ Flexible configuration feature prices
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK3` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK4` | TDBDATETIME | 8 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](#tblstsabit) | matches STOK_KODU |
 
 ## TBLESNOZMAS
 
@@ -1209,6 +1368,13 @@ BOM information of the stock card
 | `F_YEDEK1` | TDBFLOAT | 13 | Reserved field |
 | `I_YEDEK1` | TDBSMALLINT | 2 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOKKODU` | [`TBLSTSABIT`](#tblstsabit) | matches STOK_KODU |
+| `YAPKOD` | [`TBLESNYAPMAS`](#tblesnyapmas) | matches YAPKOD |
+
 ## TBLESNYAPMAS
 
 Product configuration definitions
@@ -1301,6 +1467,12 @@ Product configuration profiles
 | `D_YEDEK3` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK4` | TDBDATETIME | 8 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](#tblstsabit) | matches STOK_KODU |
+
 ## TBLESNYAPTRA
 
 Product configuration details
@@ -1330,6 +1502,12 @@ Product configuration details
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK3` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK4` | TDBDATETIME | 8 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `YAPKOD` | [`TBLESNYAPMAS`](#tblesnyapmas) | matches YAPKOD |
 
 ## TBLBARKODBIL
 
@@ -1450,6 +1628,12 @@ Stock production records *
 | `L_YEDEK1` | TDBINTEGER | 4 | Reserved field |
 | `C_YEDEK1` | char | 1 | Reserved field |
 | `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](#tblstsabit) | matches STOK_KODU |
 
 ## TBLSTOKASORTITRA
 
@@ -1596,6 +1780,12 @@ Service cost definitions
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARIKODU` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+
 ## TBLHIZMETMALIYETSTHARFISTRA
 
 Stock movement links of service costs
@@ -1693,6 +1883,12 @@ Service bonus definitions
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `FATURASTOKKODU` | [`TBLSTSABIT`](#tblstsabit) | matches STOK_KODU |
 
 ## TBLHIZMETTUTARKAPSAMMAS
 
@@ -1807,6 +2003,12 @@ Assortment details
 | `V_YEDEK1` | varchar | 50 | Reserved field |
 | `V_YEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `YAPKOD` | [`TBLESNYAPMAS`](#tblesnyapmas) | matches YAPKOD |
+
 ## TBLFIYATLISTINFO
 
 Feature price list definitions
@@ -1869,3 +2071,13 @@ Records created by the order suggestion
 | `FIATKOD` | TDBGRUPKOD | 8 | Price code |
 | `PROJE_KODU` | TDBPROJEKOD | 15 | Project code |
 | `YAPKOD` | varchar | 15 | Flexible configuration code |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `DEPO_KODU` | [`TBLSTOKDP`](#tblstokdp) | matches DEPO_KODU |
+| `SATICI_KODU` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+| `STOK_KODU` | [`TBLSTSABIT`](#tblstsabit) | matches STOK_KODU |
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
+| `YAPKOD` | [`TBLESNYAPMAS`](#tblesnyapmas) | matches YAPKOD |

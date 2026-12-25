@@ -31,6 +31,11 @@
 <tr><td><code>KDV</code></td><td>KDV</td><td>decimal (5)</td></tr>
 <tr><td><code>INCKEYNO</code></td><td>Auto-increment record number</td><td>TDBINTEGER (4)</td></tr>
 </tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>KASAKODU</code></td><td><a href="TBLKASAMAS.html"><code>TBLKASAMAS</code></a></td><td>matches KSMAS_KOD</td></tr>
+<tr><td><code>STOKKODU</code></td><td><a href="TBLSTSABIT.html"><code>TBLSTSABIT</code></a></td><td>matches STOK_KODU</td></tr>
+</tbody></table>
 <h2>Indexes</h2>
 <table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
 <tr><td><code>TBLMICROSSTHAR_KEY1</code></td><td>TARIH, UNITE, KASAKODU, STOKKODU (unique)</td></tr>

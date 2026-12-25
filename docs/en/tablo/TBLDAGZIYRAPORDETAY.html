@@ -42,6 +42,11 @@
 <tr><td><code>S_YEDEK1</code></td><td>Reserved field</td><td>varchar (50)</td></tr>
 <tr><td><code>S_YEDEK2</code></td><td>Reserved field</td><td>varchar (50)</td></tr>
 </tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>PLSKOD</code></td><td><a href="TBLCARIPLASIYER.html"><code>TBLCARIPLASIYER</code></a></td><td>matches PLASIYER_KODU</td></tr>
+<tr><td><code>CARIKOD</code></td><td><a href="TBLCASABIT.html"><code>TBLCASABIT</code></a></td><td>matches CARI_KOD</td></tr>
+</tbody></table>
 <h2>Indexes</h2>
 <table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
 <tr><td><code>PK_TBLDAGZIYRAPORDETAY</code></td><td>ZTARIH, PLSKOD, CARIKOD, ISLEMKOD, BELGENO (unique)</td></tr>

@@ -25,6 +25,11 @@
 <tr><td><code>YANSITMA_KODU</code></td><td>Reflection account entered for the account</td><td>TDBMUHKOD (35)</td></tr>
 <tr><td><code>KONTROL</code></td><td>Check information</td><td>char (1)</td></tr>
 </tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>MUHASEBE_KODU</code></td><td><a href="TBLMUPLAN.html"><code>TBLMUPLAN</code></a></td><td>matches HESAP_KODU</td></tr>
+<tr><td><code>YANSITMA_KODU</code></td><td><a href="TBLMUPLAN.html"><code>TBLMUPLAN</code></a></td><td>matches HESAP_KODU</td></tr>
+</tbody></table>
 <h2>Indexes</h2>
 <table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
 <tr><td><code>TBLYANS600_PKEY</code></td><td>ISLETME_KODU, MUHASEBE_KODU (unique)</td></tr>

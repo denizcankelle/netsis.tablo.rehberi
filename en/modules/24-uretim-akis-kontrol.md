@@ -151,3 +151,11 @@ Production flow records
 | `D_YEDEK8` | TDBDATETIME | 8 | Reserved field |
 | `V_YEDEK10` | varchar | 50 | Reserved field |
 | `V_YEDEK11` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISEMRINO` | [`TBLISEMRI`](10-uretim.md#tblisemri) | matches ISEMRINO |
+| `STOKKODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `PROJEKODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |

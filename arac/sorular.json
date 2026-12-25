@@ -1,0 +1,19 @@
+[
+["netsis-acik-siparisler", "Netsis açık siparişler sorgusu (bakiye sipariş)", "Netsis: open orders query", ["TBLSIPAMAS", "TBLSIPATRA", "TBLCASABIT", "TBLSTSABIT"]],
+["netsis-asgari-stok", "Netsis asgari stok SQL sorgusu", "Netsis: minimum stock SQL query", ["TBLSTSABIT", "TBLSTOKPH"]],
+["netsis-aylik-satis", "Netsis aylık satış raporu sorgusu", "Netsis: monthly sales query", ["TBLFATUIRS"]],
+["netsis-banka-bakiyeleri", "Netsis banka bakiyesi SQL sorgusu", "Netsis: bank balances SQL query", ["TBLBNKHESTRA", "TBLBNKHESSABIT"]],
+["netsis-cari-bakiye", "Netsis cari bakiye sorgusu", "Netsis: customer and vendor balance query", ["TBLCAHAR", "TBLCASABIT"]],
+["netsis-cari-ekstre", "Netsis cari ekstre sorgusu (yürüyen bakiyeli)", "Netsis: account statement query with running balance", ["TBLCAHAR"]],
+["netsis-cek-senet-portfoyu", "Netsis çek ve senet portföyü SQL sorgusu", "Netsis: checks and notes on hand SQL query", ["TBLCASABIT", "TBLMCEK", "TBLMSEN"]],
+["netsis-fatura-kalemleri", "Netsis fatura kalemleri hangi tabloda?", "Netsis: which table holds invoice lines?", ["TBLFATUIRS", "TBLSTHAR", "TBLCASABIT", "TBLSTSABIT"]],
+["netsis-faturalanmamis-irsaliyeler", "Netsis faturalanmamış irsaliyeler SQL sorgusu", "Netsis: delivery notes not invoiced SQL query", ["TBLFATUIRS", "TBLCASABIT"]],
+["netsis-ftirsip-kodlari", "Netsis FTIRSIP kodları: belge tipleri", "Netsis FTIRSIP codes: document types", ["TBLFATUIRS"]],
+["netsis-kasa-bakiyesi", "Netsis kasa bakiyesi SQL sorgusu", "Netsis: cash balance SQL query", ["TBLKASA", "TBLKASAMAS"]],
+["netsis-kdv-raporu", "Netsis KDV raporu: aylık matrah ve KDV sorgusu", "Netsis: monthly VAT report query", ["TBLFATUIRS"]],
+["netsis-mizan", "Netsis mizan SQL sorgusu", "Netsis: trial balance SQL query", ["TBLMUPLAN", "TBLMUHFIS"]],
+["netsis-plasiyer-cirosu", "Netsis plasiyer cirosu SQL sorgusu", "Netsis: sales by salesperson SQL query", ["TBLCARIPLASIYER", "TBLFATUIRS"]],
+["netsis-satis-fiyat-listesi", "Netsis satış fiyatları hangi tabloda?", "Netsis: which table holds sales prices?", ["TBLSTSABIT", "TBLSTOKFIAT"]],
+["netsis-stok-bakiyesi", "Netsis stok bakiyesi hangi tabloda?", "Netsis: which table holds the stock balance?", ["TBLSTHAR", "TBLSTSABIT", "TBLSTOKDP"]],
+["netsis-vadesi-gecen-alacaklar", "Netsis vadesi geçen alacaklar sorgusu", "Netsis: overdue receivables query", ["TBLCAHAR", "TBLCASABIT"]]
+]

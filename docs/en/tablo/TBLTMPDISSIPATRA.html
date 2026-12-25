@@ -83,6 +83,15 @@
 <tr><td><code>IRSMIK</code></td><td>Delivery note quantity †</td><td>TDBINTEGER (4)</td></tr>
 <tr><td><code>BELGE_NO</code></td><td>Document number</td><td>varchar (15)</td></tr>
 </tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>STOK_KODU</code></td><td><a href="TBLSTSABIT.html"><code>TBLSTSABIT</code></a></td><td>matches STOK_KODU</td></tr>
+<tr><td><code>DEPO_KODU</code></td><td><a href="TBLSTOKDP.html"><code>TBLSTOKDP</code></a></td><td>matches DEPO_KODU</td></tr>
+<tr><td><code>STHAR_CARIKOD</code></td><td><a href="TBLCASABIT.html"><code>TBLCASABIT</code></a></td><td>matches CARI_KOD</td></tr>
+<tr><td><code>PLASIYER_KODU</code></td><td><a href="TBLCARIPLASIYER.html"><code>TBLCARIPLASIYER</code></a></td><td>matches PLASIYER_KODU</td></tr>
+<tr><td><code>MUH_KODU</code></td><td><a href="TBLMUPLAN.html"><code>TBLMUPLAN</code></a></td><td>matches HESAP_KODU</td></tr>
+<tr><td><code>PROJE_KODU</code></td><td><a href="TBLPROJE.html"><code>TBLPROJE</code></a></td><td>matches PROJE_KODU</td></tr>
+</tbody></table>
 <h2>Indexes</h2>
 <table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
 <tr><td><code>TBLTMPDISSIPATRA_IND1</code></td><td>UPDATE_KODU, STHAR_TESTAR, STHAR_ACIKLAMA, STOK_KODU</td></tr>

@@ -51,6 +51,15 @@
 <tr><td><code>ESKIBILYAPKOD</code></td><td>Eski bileşenin yapılandırma kodu</td><td>varchar (15)</td></tr>
 <tr><td><code>YENIBILYAPKOD</code></td><td>Yeni bileşenin yapılandırma kodu</td><td>varchar (15)</td></tr>
 </tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>MAMUL_KODU</code></td><td><a href="TBLSTSABIT.html"><code>TBLSTSABIT</code></a></td><td>STOK_KODU ile eşleşir</td></tr>
+<tr><td><code>ESKIBIL</code></td><td><a href="TBLSTSABIT.html"><code>TBLSTSABIT</code></a></td><td>STOK_KODU ile eşleşir</td></tr>
+<tr><td><code>YENIBIL</code></td><td><a href="TBLSTSABIT.html"><code>TBLSTSABIT</code></a></td><td>STOK_KODU ile eşleşir</td></tr>
+<tr><td><code>MAMYAPKOD</code></td><td><a href="TBLESNYAPMAS.html"><code>TBLESNYAPMAS</code></a></td><td>YAPKOD ile eşleşir</td></tr>
+<tr><td><code>ESKIBILYAPKOD</code></td><td><a href="TBLESNYAPMAS.html"><code>TBLESNYAPMAS</code></a></td><td>YAPKOD ile eşleşir</td></tr>
+<tr><td><code>YENIBILYAPKOD</code></td><td><a href="TBLESNYAPMAS.html"><code>TBLESNYAPMAS</code></a></td><td>YAPKOD ile eşleşir</td></tr>
+</tbody></table>
 <h2>İndeksler</h2>
 <table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
 <tr><td><code>TBLBILDEG_IDX_YAPKOD1</code></td><td>MAMYAPKOD, MAMUL_KODU</td></tr>

@@ -183,6 +183,13 @@ Budget planning entries
 | `MIKTAR_12` | TDBFLOAT | 13 | Quantity of month 12 |
 | `YAPKOD` | varchar | 15 | Flexible configuration code |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `YAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
+
 ## TBLSTOKURM
 
 Product BOMs
@@ -257,6 +264,18 @@ Product BOMs
 | `C_YEDEK1` | char | 1 | Reserved field |
 | `C_YEDEK2` | char | 1 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `MAMUL_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `HAM_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `GEC_SON_BILESEN` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `SARFEDILEN_MAMUL` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `MAMYAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
+| `HAMYAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
+| `GECSONBILYAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
+
 ## TBLSTOKURS
 
 Production completion records
@@ -308,6 +327,13 @@ Production completion records
 | `B_YEDEK2` | TDBBYTE | 1 | Reserved field |
 | `C_YEDEK1` | char | 1 | Reserved field |
 | `C_YEDEK2` | char | 1 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
+| `YAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
 
 ## TBLSTOKURSNO
 
@@ -425,6 +451,17 @@ Alternative materials
 | `V_YEDEK15` | varchar | 20 | Reserved field |
 | `V_YEDEK16` | varchar | 20 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BILESENKODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `ALTKODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `MAMULKODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `MAMYAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
+| `BILYAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
+| `ALTYAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
+
 ## TBLTEMPHAIS
 
 Temporary work order data
@@ -443,6 +480,16 @@ Temporary work order data
 | `MIKTAR` | TDBFLOAT | 13 | Quantity |
 | `PROJE_KODU` | TDBPROJEKOD | 15 | Project code |
 | `SARFEDILEN_MAMUL` | TDBSTOKKOD | 35 | Consumed finished product |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISEMRINO` | [`TBLISEMRI`](#tblisemri) | matches ISEMRINO |
+| `STOK_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `MAM_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
+| `SARFEDILEN_MAMUL` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
 
 ## TBLURMPAR
 
@@ -596,6 +643,15 @@ Work orders
 | `YEDEK4` | varchar | 10 | Reserved field |
 | `YEDEK5` | TDBFLOAT | 13 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
+| `YAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
+| `DEPO_KODU` | [`TBLSTOKDP`](03-stok.md#tblstokdp) | matches DEPO_KODU |
+
 ## TBLISEMRIEK
 
 Additional work order information
@@ -682,6 +738,19 @@ BOMs linked to work orders
 | `C_YEDEK1` | char | 1 | Reserved field |
 | `C_YEDEK2` | char | 1 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISEMRINO` | [`TBLISEMRI`](#tblisemri) | matches ISEMRINO |
+| `MAMUL_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `HAM_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `GEC_SON_BILESEN` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
+| `MAMYAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
+| `HAMYAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
+| `GECSONBILYAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
+
 ## TBLSIPTEMP
 
 Real-time production planning data
@@ -696,6 +765,13 @@ Real-time production planning data
 | `RECETE_TARIHI` | TDBDATETIME | 8 | Date of production |
 | `SETNO` | varchar | 25 | Revision number |
 | `YAPKOD` | varchar | 15 | Flexible configuration code |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `YAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
 
 ## TBLESNSTOKURM
 
@@ -765,6 +841,18 @@ Super BOM records
 | `C_YEDEK1` | char | 1 | Reserved field |
 | `C_YEDEK2` | char | 1 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `MAMUL_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `HAM_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `GEC_SON_BILESEN` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `SARFEDILEN_MAMUL` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `MAMYAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
+| `HAMYAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
+| `GECSONBILYAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
+
 ## TBLBILDEG
 
 Planned component changes
@@ -804,6 +892,17 @@ Planned component changes
 | `MAMYAPKOD` | varchar | 15 | Configuration code of the finished product |
 | `ESKIBILYAPKOD` | varchar | 15 | Configuration code of the old component |
 | `YENIBILYAPKOD` | varchar | 15 | Configuration code of the new component |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `MAMUL_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `ESKIBIL` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `YENIBIL` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `MAMYAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
+| `ESKIBILYAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
+| `YENIBILYAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
 
 ## TBLCONFIGACIKLAMALAR
 
@@ -900,6 +999,12 @@ Configuration links
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK3` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK4` | TDBDATETIME | 8 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOKKODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
 
 ## TBLCONFIGBELGELER
 
@@ -1036,6 +1141,13 @@ Configuration headers
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BAZ_MAMUL_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `YENI_STOK_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
 
 ## TBLCONFIGOZELLIK
 
@@ -1184,6 +1296,15 @@ Configuration lines
 | `URM_C_YEDEK2` | char | 1 | Reserved field |
 | `URM_C_YEDEK1` | char | 1 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `MAMUL_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `HAM_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `YENI_HAM_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `URM_GEC_SON_BILESEN` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+
 ## TBLCONFIGURUNGRUP
 
 Configuration product groups
@@ -1247,6 +1368,14 @@ Stock allocated to work orders
 | `D_YEDEK3` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK4` | TDBDATETIME | 8 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISEMRINO` | [`TBLISEMRI`](#tblisemri) | matches ISEMRINO |
+| `STOK_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `YAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
+
 ## TBLCONFIGURUNGRUPBAGLANTI
 
 Product group links
@@ -1307,6 +1436,12 @@ Links between product groups and finished products
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOKKODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
 
 ## TBLCONFIGYENIOZELLIKDEGERLER
 
@@ -1414,6 +1549,18 @@ Alternative BOMs
 | `B_YEDEK2` | TDBBYTE | 1 | Reserved field |
 | `C_YEDEK1` | char | 1 | Reserved field |
 | `C_YEDEK2` | char | 1 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `MAMUL_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `HAM_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `GEC_SON_BILESEN` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `SARFEDILEN_MAMUL` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `MAMYAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
+| `HAMYAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
+| `GECSONBILYAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
 
 ## TBLROTAMAS
 
@@ -1535,3 +1682,9 @@ Resource and finished product mappings
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `YAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |

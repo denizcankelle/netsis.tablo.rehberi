@@ -61,7 +61,7 @@ td:nth-child(3){color:var(--mut);white-space:nowrap}
 <p id="d" role="status">Yükleniyor…</p>
 <div id="s"></div>
 <p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
-<p><a href="tablolar.html">Bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/sema/netsis.html">ilişki şeması</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/">bütün programlarda birden ara</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/netsis/kod-listeleri.md">kod listeleri</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a>, <a href="https://denizcankelle.github.io/tiger.tablo.rehberi/">Tiger tablo rehberi</a>, <a href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/">SAP tablo rehberi</a></p>
+<p><a href="tablolar.html">Bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/sema/netsis.html">ilişki şeması</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/kod/netsis.html">en çok kullanılan kodlar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/">bütün programlarda birden ara</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/netsis/kod-listeleri.md">kod listeleri</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a>, <a href="https://denizcankelle.github.io/tiger.tablo.rehberi/">Tiger tablo rehberi</a>, <a href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/">SAP tablo rehberi</a></p>
 <p><a id="sur" href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/DEGISIKLIKLER.md">Sürüm ve değişiklikler</a></p>
 </main>
 <script>
@@ -95,7 +95,8 @@ function tabloKart(t,a,k,p){
   c.innerHTML=`<div class="ust"><button type="button" class="kp">Tablo adını kopyala</button>${t.a.length?`<a href="${'tablo/'+t.t.replace(/^\/|\/$/g,'').replace(/\W+/g,'_')+'.html'}">Tablonun sayfası</a>`:""}<a href="${DEPO}/blob/main/moduller/${t.f}#${t.a.length?t.t.toLowerCase():''}">GitHub'da aç</a></div>`
   +(x?`<p>Anahtar: <code>${kac(x)}</code></p>`:'')
   +(t.a.length?`<table><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>${t.a.map(({v})=>`<tr><td><code>${vurgu(v[0],k)}</code></td><td>${vurgu(v[5],k)}</td><td>${kac(v[1])}${v[2]?` (${kac(v[2])})`:''}${v[3]==='hayır'?', zorunlu':''}</td></tr>`).join('')}</tbody></table>`:'<p>Bu tablonun alan listesi henüz yok.</p>')
-  +(t.i?`<h2>İndeksler</h2><ul>${t.i.map(x=>`<li><code>${kac(x[0])}</code>: ${kac(x[1])}${x[2]==='evet'?' (benzersiz)':''}</li>`).join('')}</ul>`:'');
+  +(t.r&&t.r.length?`<h2>İlişkiler</h2><ul>${t.r.map(x=>`<li><code>${kac(x[0])}</code> → <a href="?q=${encodeURIComponent(x[1])}"><code>${kac(x[1])}</code></a> (${kac(x[2])})</li>`).join('')}</ul>`:'')
+  +(t.i&&t.i.length?`<h2>İndeksler</h2><ul>${t.i.map(x=>`<li><code>${kac(x[0])}</code>: ${kac(x[1])}${x[2]==='evet'?' (benzersiz)':''}</li>`).join('')}</ul>`:'');
   c.querySelector('.kp').onclick=e=>kopya(e.target,t.t)})}
 function ara(){
  const ham=$('q').value.trim(),k=ifade(sade(ham)).split(/[\s.~"-]+/).filter(w=>w&&w!=='dbo'),m=$('m').value;
@@ -127,7 +128,7 @@ function ara(){
  tekil='';
 }
 fetch('veri.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(v=>{
- V=v;if(v.s)$('sur').textContent=`Sürüm ${v.s} ve değişiklikler`;T=v.t.map(([t,m,d,f,c,i])=>{const a=c.map(x=>({v:x,s:ara_(x[0]+' '+x[5])}));return{t,m,d,f,a,i,ad:sade(t),s:ara_(t+' '+d),h:a.map(x=>x.s).join(' ')}});
+ V=v;if(v.s)$('sur').textContent=`Sürüm ${v.s} ve değişiklikler`;T=v.t.map(([t,m,d,f,c,i,r])=>{const a=c.map(x=>({v:x,s:ara_(x[0]+' '+x[5])}));return{t,m,d,f,a,i,r,ad:sade(t),s:ara_(t+' '+d),h:a.map(x=>x.s).join(' ')}});
  R=v.r.map(x=>({v:x,s:ara_(x.join(' '))}));
  v.m.forEach((x,i)=>$('m').add(new Option(x,i)));
  const u=new URLSearchParams(location.search);$('q').value=u.get('q')||'';const i=v.m.indexOf(u.get('m'));if(i>=0)$('m').value=i;if(u.get('g')==='sorgular')gor='r';

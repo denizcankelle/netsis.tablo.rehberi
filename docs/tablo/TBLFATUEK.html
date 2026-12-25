@@ -58,6 +58,11 @@
 <tr><td><code>I_YEDEK10</code></td><td>Yedek alan</td><td>TDBSMALLINT (2)</td></tr>
 <tr><td><code>G_YEDEK11</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
 </tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>FATIRSNO, FKOD, CKOD</code></td><td><a href="TBLFATUIRS.html"><code>TBLFATUIRS</code></a></td><td>FATIRSNO = FATIRS_NO, FKOD = FTIRSIP, CKOD = CARI_KODU</td></tr>
+<tr><td><code>CKOD</code></td><td><a href="TBLCASABIT.html"><code>TBLCASABIT</code></a></td><td>CARI_KOD ile eşleşir</td></tr>
+</tbody></table>
 <h2>İndeksler</h2>
 <table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
 <tr><td><code>TBLFATUEK_IND_1</code></td><td>SUBE_KODU, FKOD, FATIRSNO, CKOD (benzersiz)</td></tr>

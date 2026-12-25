@@ -5813,5 +5813,22 @@
 "Birden çok DİİB kullanılsın": "Use several inward processing certificates",
 "Kapatması yapılan ihracat dosyası kapalı sayılsın": "Mark settled export files as closed",
 "Tekliften ön çeki listesi oluşturulsun": "Create a preliminary packing list from the quotation",
-"Paket hacmi": "Package volume"
+"Paket hacmi": "Package volume",
+"NETBANKAKODU ile eşleşir": "matches NETBANKAKODU",
+"STHAR_SIPNUM = FISNO, öbür alanlar eşit": "STHAR_SIPNUM = FISNO, the other fields are the same",
+"YAPKOD ile eşleşir": "matches YAPKOD",
+"PROJE_KODU ile eşleşir": "matches PROJE_KODU",
+"INCKEYNO ile eşleşir": "matches INCKEYNO",
+"DEPO_KODU ile eşleşir": "matches DEPO_KODU",
+"PLASIYER_KODU ile eşleşir": "matches PLASIYER_KODU",
+"FATIRSNO = FATIRS_NO, FKOD = FTIRSIP, CKOD = CARI_KODU": "FATIRSNO = FATIRS_NO, FKOD = FTIRSIP, CKOD = CARI_KODU",
+"FISNO = MAS_FISNO, AY_KODU eşit": "FISNO = MAS_FISNO, same AY_KODU",
+"CARI_KOD ile eşleşir": "matches CARI_KOD",
+"ODEKOD ile eşleşir": "matches ODEKOD",
+"NETHESKODU ile eşleşir": "matches NETHESKODU",
+"KSMAS_KOD ile eşleşir": "matches KSMAS_KOD",
+"ISEMRINO ile eşleşir": "matches ISEMRINO",
+"STOK_KODU ile eşleşir": "matches STOK_KODU",
+"FISNO = FATIRS_NO, STHAR_FTIRSIP = FTIRSIP, SUBE_KODU eşit": "FISNO = FATIRS_NO, STHAR_FTIRSIP = FTIRSIP, same SUBE_KODU",
+"HESAP_KODU ile eşleşir": "matches HESAP_KODU"
 }

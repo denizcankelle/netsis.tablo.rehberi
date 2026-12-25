@@ -2,6 +2,12 @@
 
 [← Home](README.md) · [Türkçe](../DEGISIKLIKLER.md)
 
+## 1.8.0 (2026-12-25)
+
+- Relations were added to the table pages: 850 links in 278 tables. They were worked out from the data type of the field (such as `TDBSTOKKOD`) and its description
+- Table pages now list the ready queries and how-to questions that use the table
+- The home page links to the most used codes
+
 ## 1.7.1 (2026-12-25)
 
 - Field types that were shifted by one row in `TBLKKGRP`, `TBLMSENNO` and `TBLCONFIGACIKLAMALAR` were corrected; types that could not be confirmed were left empty

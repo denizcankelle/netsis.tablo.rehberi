@@ -79,6 +79,16 @@ Producer receipts (müstahsil)
 | `L_YEDEK9` | TDBINTEGER | 4 | Reserved field |
 | `D_YEDEK10` | TDBDATETIME | 8 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARI_KODU` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+| `URUN_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `KASA_KODU` | [`TBLKASAMAS`](06-kasa.md#tblkasamas) | matches KSMAS_KOD |
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
+| `ODEKOD` | [`TBLCAODEMAS`](02-cari.md#tblcaodemas) | matches ODEKOD |
+
 ## TBLMUSTNO
 
 Producer receipt numbers
@@ -129,6 +139,15 @@ Producer receipt parameters
 | `YEDEK6` | char | 1 | Reserved field |
 | `YEDEK7` | char | 1 | Reserved field |
 | `YEDEK8` | TDBDATETIME | 8 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOPAJ_MUHASEBE_KODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `FON_MUHASEBE_KODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `BORSA_MUHASEBE_KODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `MERA_MUHASEBE_KODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
 
 ## TBLTEMPBAG
 
@@ -236,6 +255,12 @@ E-producer receipts
 | `YEDEK10` | varchar | 250 | Reserved field |
 | `YEDEK11` | varchar | 250 | Reserved field |
 | `YEDEK12` | varchar | 250 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARI_KODU` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
 
 ## TBLEMUSTAHSILPRM
 

@@ -106,6 +106,17 @@
 <tr><td><code>L_YEDEK9</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
 <tr><td><code>D_YEDEK10</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
 </tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>STOK_KODU</code></td><td><a href="TBLSTSABIT.html"><code>TBLSTSABIT</code></a></td><td>matches STOK_KODU</td></tr>
+<tr><td><code>DEPO_KODU</code></td><td><a href="TBLSTOKDP.html"><code>TBLSTOKDP</code></a></td><td>matches DEPO_KODU</td></tr>
+<tr><td><code>STHAR_CARIKOD</code></td><td><a href="TBLCASABIT.html"><code>TBLCASABIT</code></a></td><td>matches CARI_KOD</td></tr>
+<tr><td><code>PLASIYER_KODU</code></td><td><a href="TBLCARIPLASIYER.html"><code>TBLCARIPLASIYER</code></a></td><td>matches PLASIYER_KODU</td></tr>
+<tr><td><code>MUH_KODU</code></td><td><a href="TBLMUPLAN.html"><code>TBLMUPLAN</code></a></td><td>matches HESAP_KODU</td></tr>
+<tr><td><code>PROJE_KODU</code></td><td><a href="TBLPROJE.html"><code>TBLPROJE</code></a></td><td>matches PROJE_KODU</td></tr>
+<tr><td><code>YAPKOD</code></td><td><a href="TBLESNYAPMAS.html"><code>TBLESNYAPMAS</code></a></td><td>matches YAPKOD</td></tr>
+<tr><td><code>MAMYAPKOD</code></td><td><a href="TBLESNYAPMAS.html"><code>TBLESNYAPMAS</code></a></td><td>matches YAPKOD</td></tr>
+</tbody></table>
 <h2>Indexes</h2>
 <table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
 <tr><td><code>TBLTEKLIFTRA_IDX_YAPKOD1</code></td><td>YAPKOD, STOK_KODU, FISNO</td></tr>

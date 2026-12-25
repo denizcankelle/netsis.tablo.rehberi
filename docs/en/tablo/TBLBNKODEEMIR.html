@@ -49,6 +49,11 @@
 <tr><td><code>BELGETURU</code></td><td>Document type</td><td>varchar (50)</td></tr>
 <tr><td><code>REFERANS</code></td><td>Reference</td><td>varchar (15)</td></tr>
 </tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>SATICI_KOD</code></td><td><a href="TBLCASABIT.html"><code>TBLCASABIT</code></a></td><td>matches CARI_KOD</td></tr>
+<tr><td><code>PROJE_KODU</code></td><td><a href="TBLPROJE.html"><code>TBLPROJE</code></a></td><td>matches PROJE_KODU</td></tr>
+</tbody></table>
 <h2>Indexes</h2>
 <table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
 <tr><td><code>TBLBNKODEEMIR_IND_1</code></td><td>SUBE_KODU, CH, SATICI_KOD, STATUS</td></tr>

@@ -198,6 +198,14 @@ Stok kartları
 
 Yedek alanlar: `S_YEDEK1` (varchar 15), `S_YEDEK2` (TDBGRUPKOD 8), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `C_YEDEK5` (char 1), `C_YEDEK6` (char 1), `B_YEDEK7` (TDBBYTE 1), `I_YEDEK8` (TDBSMALLINT 2), `L_YEDEK9` (TDBINTEGER 4), `D_YEDEK10` (TDBDATETIME 8), `S_YEDEK3` (varchar 50)
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SATICI_KODU` | [`TBLCASABIT`](02-cari.md#tblcasabit) | CARI_KOD ile eşleşir |
+| `DEPO_KODU` | [`TBLSTOKDP`](#tblstokdp) | DEPO_KODU ile eşleşir |
+| `YAPKOD` | [`TBLESNYAPMAS`](#tblesnyapmas) | YAPKOD ile eşleşir |
+
 **İndeksler**
 
 | İndeks | Alanlar | Benzersiz | Tür |
@@ -282,6 +290,12 @@ Depo tanımları
 | `EMANETDEPO` | char | 1 | evet |  | Emanet depo mu |
 
 Yedek alanlar: `S_YEDEK1` (TDBREFKOD 15), `S_YEDEK2` (varchar 8), `I_YEDEK1` (TDBSMALLINT 2), `I_YEDEK2` (TDBSMALLINT 2), `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (TDBDATETIME 8)
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `CARI_KODU` | [`TBLCASABIT`](02-cari.md#tblcasabit) | CARI_KOD ile eşleşir |
 
 **İndeksler**
 
@@ -552,6 +566,13 @@ Stok fiyat listesi
 
 **Otomatik artan:** `INCKEYNO`
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `STOKKODU` | [`TBLSTSABIT`](#tblstsabit) | STOK_KODU ile eşleşir |
+| `YAPKOD` | [`TBLESNYAPMAS`](#tblesnyapmas) | YAPKOD ile eşleşir |
+
 **İndeksler**
 
 | İndeks | Alanlar | Benzersiz | Tür |
@@ -598,6 +619,16 @@ Karma koli içerikleri
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
 
 **Otomatik artan:** `INCKEYNO`
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KOLISTOK_KODU` | [`TBLSTSABIT`](#tblstsabit) | STOK_KODU ile eşleşir |
+| `KOLIYAPKOD` | [`TBLESNYAPMAS`](#tblesnyapmas) | YAPKOD ile eşleşir |
+| `BILESENSTOK_KODU` | [`TBLSTSABIT`](#tblstsabit) | STOK_KODU ile eşleşir |
+| `BILESENYAPKOD` | [`TBLESNYAPMAS`](#tblesnyapmas) | YAPKOD ile eşleşir |
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | PROJE_KODU ile eşleşir |
 
 **İndeksler**
 
@@ -707,6 +738,14 @@ Depo bazında stok bakiyeleri (sistem günceller)
 
 Yedek alanlar: `S_YEDEK1` (varchar 8), `S_YEDEK2` (varchar 8), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `B_YEDEK1` (TDBBYTE 1), `I_YEDEK1` (TDBSMALLINT 2), `L_YEDEK1` (TDBINTEGER 4), `D_YEDEK1` (TDBDATETIME 8)
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](#tblstsabit) | STOK_KODU ile eşleşir |
+| `DEPO_KODU` | [`TBLSTOKDP`](#tblstokdp) | DEPO_KODU ile eşleşir |
+| `YAPKOD` | [`TBLESNYAPMAS`](#tblesnyapmas) | YAPKOD ile eşleşir |
+
 **İndeksler**
 
 | İndeks | Alanlar | Benzersiz | Tür |
@@ -778,6 +817,12 @@ Stok ile ek grup kodu eşleşmeleri
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](#tblstsabit) | STOK_KODU ile eşleşir |
+
 **İndeksler**
 
 | İndeks | Alanlar | Benzersiz | Tür |
@@ -817,6 +862,23 @@ Stok muhasebe detay kodları
 | `SATIS_DIGER_8` | TDBMUHKOD | 35 | evet |  | 8. diğer satış hesabı |
 
 Yedek alanlar: `S_YEDEK1` (varchar 50), `S_YEDEK2` (TDBMUHKOD 35), `S_YEDEK3` (TDBMUHKOD 35), `S_YEDEK4` (TDBMUHKOD 35), `S_YEDEK5` (TDBMUHKOD 35), `S_YEDEK6` (TDBMUHKOD 35), `S_YEDEK7` (TDBMUHKOD 35), `S_YEDEK8` (TDBMUHKOD 35), `S_YEDEK9` (TDBMUHKOD 35), `S_YEDEK10` (TDBMUHKOD 35), `S_YEDEK11` (TDBMUHKOD 35), `S_YEDEK12` (TDBMUHKOD 35), `I_YEDEK1` (TDBSMALLINT 2), `I_YEDEK2` (TDBSMALLINT 2), `C_YEDEK1` (char 1), `C_YEDEK2` (char 1)
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ALIS_HESABI` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | HESAP_KODU ile eşleşir |
+| `SATISTAN_IADE` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | HESAP_KODU ile eşleşir |
+| `SATIS_HESABI` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | HESAP_KODU ile eşleşir |
+| `ALISTAN_IADE` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | HESAP_KODU ile eşleşir |
+| `SATIS_DIGER_1` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | HESAP_KODU ile eşleşir |
+| `SATIS_DIGER_2` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | HESAP_KODU ile eşleşir |
+| `SATIS_DIGER_3` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | HESAP_KODU ile eşleşir |
+| `SATIS_DIGER_4` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | HESAP_KODU ile eşleşir |
+| `SATIS_DIGER_5` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | HESAP_KODU ile eşleşir |
+| `SATIS_DIGER_6` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | HESAP_KODU ile eşleşir |
+| `SATIS_DIGER_7` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | HESAP_KODU ile eşleşir |
+| `SATIS_DIGER_8` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | HESAP_KODU ile eşleşir |
 
 **İndeksler**
 
@@ -915,6 +977,12 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 | `HESAP_KODU` | TDBMUHKOD | 35 | evet | FK | Muhasebe hesap kodu |
 | `HANGIFIYAT` | char | 1 | evet |  | Koda bağlı fiyat |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `HESAP_KODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | HESAP_KODU ile eşleşir |
+
 **İndeksler**
 
 | İndeks | Alanlar | Benzersiz | Tür |
@@ -944,6 +1012,12 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 | `ACIKLAMA` | varchar | 30 | evet |  | Açıklama |
 | `HESAP_KODU` | TDBMUHKOD | 35 | evet | FK | Muhasebe hesap kodu |
 | `REF_KOD` | TDBREFKOD | 15 | evet |  | Referans kodu |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `HESAP_KODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | HESAP_KODU ile eşleşir |
 
 **İndeksler**
 
@@ -986,6 +1060,15 @@ Stok sayım kayıtları
 Yedek alanlar: `S_YEDEK1` (TDBPROJEKOD 15), `S_YEDEK2` (varchar 8), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `B_YEDEK1` (TDBBYTE 1), `I_YEDEK1` (TDBSMALLINT 2), `L_YEDEK1` (TDBINTEGER 4), `D_YEDEK1` (TDBDATETIME 8)
 
 **Otomatik artan:** `INCKEYNO`
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](#tblstsabit) | STOK_KODU ile eşleşir |
+| `DEPO_KODU` | [`TBLSTOKDP`](#tblstokdp) | DEPO_KODU ile eşleşir |
+| `CARI_KODU` | [`TBLCASABIT`](02-cari.md#tblcasabit) | CARI_KOD ile eşleşir |
+| `YAPKOD` | [`TBLESNYAPMAS`](#tblesnyapmas) | YAPKOD ile eşleşir |
 
 **İndeksler**
 
@@ -1099,6 +1182,14 @@ Stok hareketlerine bağlı seri hareketleri
 
 Yedek alanlar: `YEDEK1` (varchar 30), `YEDEK2` (TDBDATETIME 8), `YEDEK3` (TDBFLOAT 13), `YEDEK4` (TDBINTEGER 4), `YEDEK5` (TDBSMALLINT 2), `YEDEK6` (TDBBYTE 1), `YEDEK7` (char 1), `YEDEK8` (char 1)
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `STRA_INC` | [`TBLSTHAR`](#tblsthar) | INCKEYNO ile eşleşir |
+| `STOK_KODU` | [`TBLSTSABIT`](#tblstsabit) | STOK_KODU ile eşleşir |
+| `DEPOKOD` | [`TBLSTOKDP`](#tblstokdp) | DEPO_KODU ile eşleşir |
+
 **İndeksler**
 
 | İndeks | Alanlar | Benzersiz | Tür |
@@ -1177,6 +1268,15 @@ Sayım farkı işleme parametreleri
 
 Yedek alanlar: `YEDEK` (varchar 50)
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `FAZLABORCMKOD` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | HESAP_KODU ile eşleşir |
+| `FAZLAALACMKOD` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | HESAP_KODU ile eşleşir |
+| `ESKIBORCMKOD` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | HESAP_KODU ile eşleşir |
+| `ESKIALACMKOD` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | HESAP_KODU ile eşleşir |
+
 **İndeksler**
 
 | İndeks | Alanlar | Benzersiz | Tür |
@@ -1234,6 +1334,12 @@ Stok kartının ek ve kullanıcı tanımlı alanları
 
 Yedek alanlar: `S_YEDEK1` (varchar 15), `S_YEDEK2` (varchar 15), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `B_YEDEK1` (TDBBYTE 1), `I_YEDEK1` (TDBSMALLINT 2), `L_YEDEK1` (TDBINTEGER 4)
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](#tblstsabit) | STOK_KODU ile eşleşir |
+
 **İndeksler**
 
 | İndeks | Alanlar | Benzersiz | Tür |
@@ -1284,6 +1390,13 @@ Stok barkodları
 | `YAPKOD` | varchar | 15 | evet | FK | Esnek yapılandırma kodu |
 
 Yedek alanlar: `S_YEDEK1` (varchar 15), `S_YEDEK2` (varchar 15), `S_YEDEK3` (varchar 8), `S_YEDEK4` (varchar 8), `I_YEDEK1` (TDBSMALLINT 2), `I_YEDEK2` (TDBSMALLINT 2), `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (TDBDATETIME 8)
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](#tblstsabit) | STOK_KODU ile eşleşir |
+| `YAPKOD` | [`TBLESNYAPMAS`](#tblesnyapmas) | YAPKOD ile eşleşir |
 
 **İndeksler**
 
@@ -1384,6 +1497,14 @@ Stok OKM/ABC izleme sonuçları
 
 **Otomatik artan:** `INCKEYNO`
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](#tblstsabit) | STOK_KODU ile eşleşir |
+| `DEPO_KODU` | [`TBLSTOKDP`](#tblstokdp) | DEPO_KODU ile eşleşir |
+| `YAPKOD` | [`TBLESNYAPMAS`](#tblesnyapmas) | YAPKOD ile eşleşir |
+
 **İndeksler**
 
 | İndeks | Alanlar | Benzersiz | Tür |
@@ -1436,6 +1557,13 @@ Sayımda girilen seri numaraları
 Yedek alanlar: `YEDEK1` (varchar 30), `YEDEK2` (TDBDATETIME 8), `YEDEK3` (TDBFLOAT 13), `YEDEK4` (TDBINTEGER 4), `YEDEK5` (TDBSMALLINT 2), `YEDEK6` (TDBBYTE 1), `YEDEK7` (char 1), `YEDEK8` (char 1)
 
 **Otomatik artan:** `SIRA_NO`
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](#tblstsabit) | STOK_KODU ile eşleşir |
+| `DEPOKOD` | [`TBLSTOKDP`](#tblstokdp) | DEPO_KODU ile eşleşir |
 
 **İndeksler**
 
@@ -1546,6 +1674,21 @@ Yedek alanlar: `S_YEDEK1` (TDBREFKOD 15), `S_YEDEK2` (varchar 8), `F_YEDEK3` (TD
 
 **Otomatik artan:** `INCKEYNO`
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `FISNO, STHAR_FTIRSIP, SUBE_KODU` | [`TBLFATUIRS`](04-fatura-ve-siparis.md#tblfatuirs) | FISNO = FATIRS_NO, STHAR_FTIRSIP = FTIRSIP, SUBE_KODU eşit |
+| `STHAR_SIPNUM, STRA_SIPKONT, STOK_KODU, SUBE_KODU` | [`TBLSIPATRA`](04-fatura-ve-siparis.md#tblsipatra) | STHAR_SIPNUM = FISNO, öbür alanlar eşit |
+| `STOK_KODU` | [`TBLSTSABIT`](#tblstsabit) | STOK_KODU ile eşleşir |
+| `DEPO_KODU` | [`TBLSTOKDP`](#tblstokdp) | DEPO_KODU ile eşleşir |
+| `STHAR_CARIKOD` | [`TBLCASABIT`](02-cari.md#tblcasabit) | CARI_KOD ile eşleşir |
+| `PLASIYER_KODU` | [`TBLCARIPLASIYER`](02-cari.md#tblcariplasiyer) | PLASIYER_KODU ile eşleşir |
+| `MUH_KODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | HESAP_KODU ile eşleşir |
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | PROJE_KODU ile eşleşir |
+| `YAPKOD` | [`TBLESNYAPMAS`](#tblesnyapmas) | YAPKOD ile eşleşir |
+| `MAMYAPKOD` | [`TBLESNYAPMAS`](#tblesnyapmas) | YAPKOD ile eşleşir |
+
 **İndeksler**
 
 | İndeks | Alanlar | Benzersiz | Tür |
@@ -1610,6 +1753,16 @@ Sipariş önerisi sonuçları
 
 **Otomatik artan:** `INCKEYNO`
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `DEPO_KODU` | [`TBLSTOKDP`](#tblstokdp) | DEPO_KODU ile eşleşir |
+| `SATICI_KODU` | [`TBLCASABIT`](02-cari.md#tblcasabit) | CARI_KOD ile eşleşir |
+| `STOK_KODU` | [`TBLSTSABIT`](#tblstsabit) | STOK_KODU ile eşleşir |
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | PROJE_KODU ile eşleşir |
+| `YAPKOD` | [`TBLESNYAPMAS`](#tblesnyapmas) | YAPKOD ile eşleşir |
+
 **İndeksler**
 
 | İndeks | Alanlar | Benzersiz | Tür |
@@ -1661,6 +1814,12 @@ Esnek yapılandırma özellik fiyatları
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 4), `L_YEDEK2` (TDBINTEGER 4), `L_YEDEK3` (TDBINTEGER 4), `L_YEDEK4` (TDBINTEGER 4), `F_YEDEK1` (TDBINTEGER 4), `F_YEDEK2` (TDBINTEGER 4), `F_YEDEK3` (TDBINTEGER 4), `F_YEDEK4` (TDBINTEGER 4), `D_YEDEK1` (TDBINTEGER 4), `D_YEDEK2` (TDBDATETIME 8), `D_YEDEK3` (TDBDATETIME 8), `D_YEDEK4` (TDBDATETIME 8)
 
 **Otomatik artan:** `INCKEYNO`
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](#tblstsabit) | STOK_KODU ile eşleşir |
 
 **İndeksler**
 
@@ -1782,6 +1941,13 @@ Stok kartının reçete bilgileri
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `F_YEDEK1` (TDBFLOAT 13), `I_YEDEK1` (TDBSMALLINT 2)
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `STOKKODU` | [`TBLSTSABIT`](#tblstsabit) | STOK_KODU ile eşleşir |
+| `YAPKOD` | [`TBLESNYAPMAS`](#tblesnyapmas) | YAPKOD ile eşleşir |
+
 **İndeksler**
 
 | İndeks | Alanlar | Benzersiz | Tür |
@@ -1893,6 +2059,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 4), `L_YEDEK2` (TDBINTEGER 4), `L_YEDEK3` (TDBINTEGER 4), `L_YEDEK4` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `D_YEDEK3` (TDBDATETIME 8), `D_YEDEK4` (TDBDATETIME 8)
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](#tblstsabit) | STOK_KODU ile eşleşir |
+
 **İndeksler**
 
 | İndeks | Alanlar | Benzersiz | Tür |
@@ -1924,6 +2096,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 4), `L_YEDEK2` (TDBINTEGER 4), `L_YEDEK3` (TDBINTEGER 4), `L_YEDEK4` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `D_YEDEK3` (TDBDATETIME 8), `D_YEDEK4` (TDBDATETIME 8)
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `YAPKOD` | [`TBLESNYAPMAS`](#tblesnyapmas) | YAPKOD ile eşleşir |
 
 **İndeksler**
 
@@ -2114,6 +2292,12 @@ Stok üretim kayıtları *
 
 Yedek alanlar: `S_YEDEK1` (varchar 15), `S_YEDEK2` (varchar 8), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `B_YEDEK1` (TDBBYTE 1), `I_YEDEK1` (TDBSMALLINT 2), `L_YEDEK1` (TDBINTEGER 4), `C_YEDEK1` (char 1), `D_YEDEK1` (TDBDATETIME 8)
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](#tblstsabit) | STOK_KODU ile eşleşir |
+
 **İndeksler**
 
 | İndeks | Alanlar | Benzersiz | Tür |
@@ -2295,6 +2479,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 
 **Otomatik artan:** `INCKEYNO`
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `CARIKODU` | [`TBLCASABIT`](02-cari.md#tblcasabit) | CARI_KOD ile eşleşir |
+
 **İndeksler**
 
 | İndeks | Alanlar | Benzersiz | Tür |
@@ -2410,6 +2600,12 @@ Hizmet primi tanımları
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
 **Otomatik artan:** `INCKEYNO`
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `FATURASTOKKODU` | [`TBLSTSABIT`](#tblstsabit) | STOK_KODU ile eşleşir |
 
 **İndeksler**
 
@@ -2535,6 +2731,12 @@ Asorti detayları
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 4), `L_YEDEK2` (TDBINTEGER 4), `L_YEDEK3` (TDBINTEGER 4), `L_YEDEK4` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `V_YEDEK1` (varchar 50), `V_YEDEK2` (varchar 50)
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `YAPKOD` | [`TBLESNYAPMAS`](#tblesnyapmas) | YAPKOD ile eşleşir |
+
 ## TBLFIYATLISTINFO
 
 Özellik fiyat listesi tanımları
@@ -2591,3 +2793,13 @@ Netsis sipariş önerisinden oluşan kayıtlar
 | `FIATKOD` | TDBGRUPKOD | 8 | evet |  | Fiyat kodu |
 | `PROJE_KODU` | TDBPROJEKOD | 15 | evet |  | Proje kodu |
 | `YAPKOD` | varchar | 15 | evet |  | Esnek yapılandırma kodu |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `DEPO_KODU` | [`TBLSTOKDP`](#tblstokdp) | DEPO_KODU ile eşleşir |
+| `SATICI_KODU` | [`TBLCASABIT`](02-cari.md#tblcasabit) | CARI_KOD ile eşleşir |
+| `STOK_KODU` | [`TBLSTSABIT`](#tblstsabit) | STOK_KODU ile eşleşir |
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | PROJE_KODU ile eşleşir |
+| `YAPKOD` | [`TBLESNYAPMAS`](#tblesnyapmas) | YAPKOD ile eşleşir |

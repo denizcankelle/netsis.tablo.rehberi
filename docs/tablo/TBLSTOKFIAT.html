@@ -17,6 +17,7 @@
 <nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m2">Stok</a></nav>
 <h1><code>TBLSTOKFIAT</code> tablosu</h1>
 <p>Stok fiyat listesi. Logo Netsis veritabanında, Stok modülünde yer alır.</p>
+<p><a href="#sorgular">Bu tabloyu kullanan 1 hazır sorgu var</a></p>
 <p>Birincil anahtar: <code>INCKEYNO</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -45,6 +46,13 @@
 <tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>TDBSMALLINT (2)</td></tr>
 <tr><td><code>KAYIT_SUBE_KODU</code></td><td>Kaydın girildiği şube</td><td>TDBSMALLINT (2)</td></tr>
 </tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>STOKKODU</code></td><td><a href="TBLSTSABIT.html"><code>TBLSTSABIT</code></a></td><td>STOK_KODU ile eşleşir</td></tr>
+<tr><td><code>YAPKOD</code></td><td><a href="TBLESNYAPMAS.html"><code>TBLESNYAPMAS</code></a></td><td>YAPKOD ile eşleşir</td></tr>
+</tbody></table>
+<h2 id="sorgular">Bu tabloyu kullanan hazır sorgular</h2>
+<ul><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/nasil/netsis-satis-fiyat-listesi.html">Netsis satış fiyatları hangi tabloda?</a></li></ul>
 <h2>İndeksler</h2>
 <table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
 <tr><td><code>TBLSTOKFIAT_IND_1</code></td><td>STOKKODU, FIYATGRUBU, BASTAR (benzersiz)</td></tr>
