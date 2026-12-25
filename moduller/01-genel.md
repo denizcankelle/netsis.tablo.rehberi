@@ -1,17 +1,19 @@
 # Genel Modülü
 
-[← Ana sayfa](../README.md) · 8 tablo
+[← Ana sayfa](../README.md) · 10 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
 | [`TBLNFDMAS`](#tblnfdmas) | Form bazı güvenlik tanımları | 20 |
 | [`TBLNFDTRA`](#tblnfdtra) | Form bazı güvenlik alanları | 24 |
-| [`TBLPARAM`](#tblparam) | Genel Netsis parametreleri | 207 |
+| [`TBLPARAM`](#tblparam) | Genel Netsis parametreleri | 235 |
 | [`TBLEVRAK`](#tblevrak) | Cari ve stok kartına eklenen dosyalar | 11 |
 | [`TBLIMZALOG`](#tblimzalog) | Dosya imzalama logları | 9 |
 | [`TBLKODHARICHAR`](#tblkodharichar) | Hariç tutulan şube kayıtları | 3 |
-| [`TBLKODTANIMMAS`](#tblkodtanimmas) | Kod yapısı tanımları * | 17 |
-| [`TBLKODTANIMTRA`](#tblkodtanimtra) | Kod yapısı detayları * | 25 |
+| [`TBLKODTANIMMAS`](#tblkodtanimmas) | Kod yapısı tanımları | 17 |
+| [`TBLKODTANIMTRA`](#tblkodtanimtra) | Kod yapısı detayları | 25 |
+| [`TBLSCHEDULERTASK`](#tblschedulertask) | Zamanlanmış görevler | 19 |
+| [`TBLGECERSIZBELGE`](#tblgecersizbelge) | Geçersiz veya eksik belgeler | 5 |
 
 ## TBLNFDMAS
 
@@ -51,7 +53,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 |---|---|
 | `TBLNFDMAS_FKEY1` | `SUBE_KODU`, `KULLANICI_NO` |
 | `TBLNFDMAS_FKEY2` | `SUBE_KODU` |
-
 
 ## TBLNFDTRA
 
@@ -98,7 +99,6 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (smallint 2), `
 | Ad | Alanlar |
 |---|---|
 | `TBLNFDTRA_FKEY1` | `RECID` |
-
 
 ## TBLPARAM
 
@@ -270,6 +270,34 @@ Genel Netsis parametreleri
 | `MALDAGSATISKONTOKOD` | char | 1 | evet |  | Mal dağıtım satış iskonto hesabı |
 | `MALDAGSATGELIRKOD` | char | 1 | evet |  | Mal dağıtım satış gelir hesabı |
 | `FISBAS` | char | 1 | evet |  | Fiş basılsın (E/H) |
+| `DOKUMAN` | TDBBYTE | 1 | evet |  | Doküman yönetimi bağlantısı |
+| `DETAYLI_FIAT_LISTESI` | char | 1 | evet |  | Detaylı fiyat listesi kullanılsın (E/H) |
+| `YUVARLAMA_KODU_ALACAK` | varchar | 35 | evet |  | Yuvarlama farkının alacak hesabı |
+| `KKEGGIDER` | TDBMUHKOD | 35 | evet |  | KKEG gider hesabı |
+| `KKEGKDV` | TDBMUHKOD | 35 | evet |  | KKEG KDV hesabı |
+| `ALISM_HES_KOD_3` | TDBMUHKOD | 35 | evet |  | Alışta 3. ek maliyetin muhasebe hesabı |
+| `SATISM_HES_KOD_3` | TDBMUHKOD | 35 | evet |  | Satışta 3. ek maliyetin muhasebe hesabı |
+| `GEKAPALISHES` | TDBMUHKOD | 35 | evet |  | Alış GEKAP hesabı |
+| `GEKAPALISIADEHES` | TDBMUHKOD | 35 | evet |  | Alış iade GEKAP hesabı |
+| `GEKAPALISAMBALAJHES` | TDBMUHKOD | 35 | evet |  | Alış GEKAP ambalaj hesabı |
+| `GEKAPALISIADEAMBALAJHES` | TDBMUHKOD | 35 | evet |  | Alış iade GEKAP ambalaj hesabı |
+| `GEKAPSATISHES` | TDBMUHKOD | 35 | evet |  | Satış GEKAP hesabı |
+| `GEKAPSATISIADEHES` | TDBMUHKOD | 35 | evet |  | Satış iade GEKAP hesabı |
+| `GEKAPSATISAMBALAJHES` | TDBMUHKOD | 35 | evet |  | Satış GEKAP ambalaj hesabı |
+| `GEKAPSATISIADEAMBALAJHES` | TDBMUHKOD | 35 | evet |  | Satış iade GEKAP ambalaj hesabı |
+| `ONLINE_ONAY_SISTEMI` | char | 1 | evet |  | Çevrim içi onay açık mı |
+| `ALIS_OTV_TEVKIFAT` | TDBMUHKOD | 35 | evet |  | Alış ÖTV tevkifat hesabı |
+| `ALIS_IADEOTV_TEVKIFAT` | TDBMUHKOD | 35 | evet |  | Alış iade ÖTV tevkifat hesabı |
+| `SATIS_OTV_TEVKIFAT` | TDBMUHKOD | 35 | evet |  | Satış ÖTV tevkifat hesabı |
+| `SATIS_IADEOTV_TEVKIFAT` | TDBMUHKOD | 35 | evet |  | Satış iade ÖTV tevkifat hesabı |
+| `ISAKIS_ONLINE_ONAY_SISTEMI` | char | 1 | evet |  | İş akışında çevrim içi onay açık mı |
+| `TWO_FACTOR` | TDBBYTE | 1 | hayır |  | İki adımlı doğrulama değeri |
+| `KKEGDETAYKDV` | TDBMUHKOD | 35 | evet |  | KKEG KDV detay hesabı |
+| `RAPORSONUCLARI` | char | 1 | hayır |  | Rapor sonuçları saklansın |
+| `RAPORSAYISI` | TDBBYTE | 1 | hayır |  | Saklanacak rapor sayısı |
+| `RAPORKAYITYOLU` | varchar | 255 | evet |  | Rapor kayıt yolu |
+| `TWO_FACTOR_TYPE` | TDBBYTE | 1 | hayır |  | İki adımlı doğrulama yolu |
+| `KULHAKDEVIR` | char | 1 | evet |  | Kullanıcı hak devri kullanılsın |
 
 Yedek alanlar: `YEDEK1` (varchar 35), `YEDEK2` (varchar 35), `YEDEK3` (varchar 35), `YEDEK4` (varchar 35), `YEDEK5` (varchar 35), `YEDEK6` (varchar 8), `YEDEK7` (varchar 8), `YEDEK8` (varchar 8), `YEDEK9` (varchar 8), `YEDEK10` (varchar 8), `YEDEK11` (char 1), `YEDEK12` (char 1), `YEDEK13` (char 1), `YEDEK14` (char 1), `YEDEK15` (char 1), `YEDEK16` (char 1), `YEDEK17` (char 1), `YEDEK18` (char 1), `YEDEK19` (char 1), `YEDEK20` (char 1), `YEDEK21` (TDBBYTE 1), `YEDEK22` (TDBBYTE 1), `YEDEK23` (TDBBYTE 1), `YEDEK24` (TDBBYTE 1), `YEDEK25` (TDBBYTE 1), `YEDEK26` (TDBSMALLINT 2), `YEDEK27` (TDBSMALLINT 2), `YEDEK28` (TDBSMALLINT 2), `YEDEK29` (TDBSMALLINT 2), `YEDEK30` (TDBSMALLINT 2), `YEDEK31` (TDBINTEGER 4), `YEDEK32` (TDBINTEGER 4), `YEDEK33` (TDBINTEGER 4), `YEDEK34` (TDBINTEGER 4), `YEDEK35` (TDBINTEGER 4), `YEDEK36` (TDBDATETIME 8), `YEDEK37` (TDBDATETIME 8), `YEDEK60` (char 1), `YEDEK61` (char 1), `YEDEK62` (char 1), `YEDEK63` (char 1), `YEDEK64` (char 1), `YEDEK65` (TDBBYTE 1), `YEDEK66` (TDBBYTE 1), `YEDEK67` (TDBBYTE 1), `YEDEK68` (TDBINTEGER 4), `YEDEK69` (TDBINTEGER 4)
 
@@ -286,7 +314,6 @@ Yedek alanlar: `YEDEK1` (varchar 35), `YEDEK2` (varchar 35), `YEDEK3` (varchar 3
 | `TBLPARAM_FKEY` | `SUBE_KODU` |
 
 **Varsayılan değerler:** `CONCURRENT_USER_CNT` = 0, `DOVIZ_CEVRIM` = 0, `EPOSTAVAR` = 'H', `FIRMA_DOV_TIPI` = 0, `FORMBAZIGUVENLIK` = 'H', `HIZLIREHBERKULLAN` = 'H', `HS_SEV` = 0, `ILERIGUVENLIKSISTEMI` = 'H', `ISLTIPBAZHESKODDEGISIM` = 'H', `KAC_KDV` = 0, `KDV_ORAN_1` = 0, `KDV_ORAN_2` = 0, `KDV_ORAN_3` = 0, `KDV_ORAN_4` = 0, `KDV_ORAN_5` = 0, `PAKET_KULLANICI_SAY` = 0, `SATIS_KOD_ADEDI` = 0, `SCRIPTSYSTEM` = 'H', `SEVIYELER1` = 0, `SEVIYELER2` = 0, `SEVIYELER3` = 0, `SEVIYELER4` = 0, `SEVIYELER5` = 0, `SEVIYELER6` = 0, `SEVIYELER7` = 0, `SEVIYELER8` = 0, `SEVIYELER9` = 0, `SEVIYELER10` = 0, `WORKPLACEVARMI` = 'H'
-
 
 ## TBLEVRAK
 
@@ -322,7 +349,6 @@ Cari ve stok kartına eklenen dosyalar
 | `TBLEVRAK_PKEY` | `KAYITNO` | evet | clustered |
 
 **Varsayılan değerler:** `KAYITTAR` = getdate()
-
 
 ## TBLIMZALOG
 
@@ -362,7 +388,6 @@ Dosya imzalama logları
 
 **Varsayılan değerler:** `ZAMAN` = getdate()
 
-
 ## TBLKODHARICHAR
 
 Hariç tutulan şube kayıtları
@@ -389,10 +414,9 @@ Hariç tutulan şube kayıtları
 |---|---|
 | `TBLKODHARICHAR_FKEY` | `SUBE_KODU` |
 
-
 ## TBLKODTANIMMAS
 
-Kod yapısı tanımları *
+Kod yapısı tanımları
 
 **Birincil anahtar:** `KOD`
 
@@ -416,10 +440,9 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 |---|---|---|---|
 | `TBLKODTANIMMAS_PKEY` | `KOD` | evet | clustered |
 
-
 ## TBLKODTANIMTRA
 
-Kod yapısı detayları *
+Kod yapısı detayları
 
 **Birincil anahtar:** `INCKEYNO`
 
@@ -459,3 +482,44 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C
 
 **Varsayılan değerler:** `DINAMIK` = 0, `SOR` = 0
 
+## TBLSCHEDULERTASK
+
+Zamanlanmış görevler
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `ID` | int | 4 | hayır |  | Kayıt numarası |
+| `TITLE` | varchar | 250 | evet |  | Başlık |
+| `DESCRIPTION` | varchar | 250 | evet |  | Açıklama |
+| `MESSAGE` | varchar | -1 | evet |  | Bildirim metni |
+| `TASKTYPE` | smallint | 2 | hayır |  | Görev tipi |
+| `SSOUSERID` | int | 4 | evet |  | Kullanıcının SSO numarası |
+| `STARTTIME` | datetime | 8 | evet |  | Başlangıç zamanı |
+| `ENDTIME` | datetime | 8 | evet |  | Bitiş zamanı |
+| `RECURRENCE` | int | 4 | evet |  | Yinelenen görev mi |
+| `RECURRENCETYPE` | int | 4 | evet |  | Yineleme sıklığı |
+| `COMPLETED` | bit | 1 | evet |  | Tamamlandı mı |
+| `ACTIVE` | bit | 1 | evet |  | Etkin mi |
+| `NOTIFICATIONTYPE` | int | 4 | evet |  | Bildirim türü (0 program içi, 1 e-posta, 2 SMS) |
+| `BRANCHCODE` | int | 4 | evet |  | Şube kodu † |
+| `COMPANYNAME` | varchar | 30 | evet |  | Şirket adı |
+| `BEFORETASKID` | int | 4 | evet |  | Öncül görev numarası |
+| `AFTERTASKID` | int | 4 | evet |  | Ardıl görev numarası † |
+| `SETTINGS` | varbinary | -1 | evet |  | Görevin ayarları |
+| `RECORDDATE` | datetime | 8 | evet |  | Kayıt tarihi |
+
+## TBLGECERSIZBELGE
+
+Geçersiz veya eksik belgeler
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `FTIRSIP` | char | 1 | hayır |  | Belge tipi (1 satış fat., 2 alış fat., 3 satış irs., 4 alış irs., 6 müşteri sip., 7 satıcı sip.) |
+| `FATIRS_NO` | TDBBELGENO | 15 | hayır |  | Belge numarası |
+| `CARI_KODU` | TDBCARIKOD | 15 | hayır |  | Cari kodu |
+| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |

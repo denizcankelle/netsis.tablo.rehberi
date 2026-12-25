@@ -23,11 +23,11 @@
 | [`TBLMAKINE_TAKVIM`](#tblmakine_takvim) | Machine maintenance calendar |
 | [`TBLMAKBLGNO`](#tblmakblgno) | Numbers of maintenance documents |
 | [`TBLMAKMALIYET`](#tblmakmaliyet) | Machine costs |
-| [`TBLBKMSBISDETAY`](#tblbkmsbisdetay) | Details of maintenance jobs * |
-| [`TBLBKMSBISPERTRA`](#tblbkmsbispertra) | Personnel lines of maintenance jobs * |
-| [`TBLBKMSBISSTOKTRA`](#tblbkmsbisstoktra) | Stock lines of maintenance jobs * |
-| [`TBLBKMTALEPKONTROL`](#tblbkmtalepkontrol) | Inspection records of maintenance requests * |
-| [`TBLBKMSOZDET`](#tblbkmsozdet) | Maintenance contract details * |
+| [`TBLBKMSBISDETAY`](#tblbkmsbisdetay) | Details of maintenance jobs |
+| [`TBLBKMSBISPERTRA`](#tblbkmsbispertra) | Personnel lines of maintenance jobs |
+| [`TBLBKMSBISSTOKTRA`](#tblbkmsbisstoktra) | Stock lines of maintenance jobs |
+| [`TBLBKMTALEPKONTROL`](#tblbkmtalepkontrol) | Inspection records of maintenance requests |
+| [`TBLBKMSOZDET`](#tblbkmsozdet) | Maintenance contract details |
 
 ## TBLBKMSB
 
@@ -52,6 +52,7 @@ Maintenance templates
 | `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+| `ACIKLAMA` | varchar | 150 | Description |
 | `CYEDEK1` | char | 1 | Reserved field |
 | `CYEDEK2` | char | 1 | Reserved field |
 | `IYEDEK1` | TDBINTEGER | 4 | Reserved field |
@@ -255,6 +256,12 @@ Maintenance module parameters
 | `TATILGUNLERI` | int | 4 | Holidays |
 | `EKSIBAKIYEKONTROL` | char | 1 | Check for negative balances |
 | `EKSIBAKIYEDEVAM` | char | 1 | Continue processing on a negative balance |
+| `GEREKSINIMKONTROL` | char | 1 | Check maintenance requirements |
+| `ASGARIAZAMI` | char | 1 | Minimum/maximum stock check |
+| `UAKDURUSKONTROL` | char | 1 | Check maintenance orders with downtime in the production flow record |
+| `MTBFLIMIT` | TDBINTEGER | 4 | Date limit for the time between failures analysis |
+| `MTBFLIMITUNIT` | char | 1 | Unit of that limit (day, week, month) |
+| `OTONOMTUMONAYZORUNLU` | char | 1 | All steps must be approved in autonomous maintenance |
 | `CYEDEK1` | char | 1 | Reserved field |
 | `CYEDEK2` | char | 1 | Reserved field |
 | `CYEDEK3` | char | 1 | Reserved field |
@@ -360,6 +367,11 @@ Maintenance requests and orders
 | `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+| `KATEGORI` | TDBBYTE | 1 | Category † |
+| `DURUSLU` | char | 1 | Does maintenance need downtime † |
+| `MAKTIP` | TDBINTEGER | 4 | Machine type † |
+| `ONAYTIPI` | char | 1 | Approval status |
+| `ONAYNUM` | TDBINTEGER | 4 | Approval number |
 | `CYEDEK1` | char | 1 | Reserved field |
 | `CYEDEK2` | char | 1 | Reserved field |
 | `IYEDEK1` | TDBINTEGER | 4 | Reserved field |
@@ -458,6 +470,15 @@ Machine and maintenance procedure mappings
 | `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+| `SIKLIKTIPI` | char | 1 | Type of maintenance frequency † |
+| `DURUMTIPI1` | char | 1 | Type of condition 1 † |
+| `DURUMTIPI2` | char | 1 | Type of condition 2 † |
+| `DURUMDEGER1` | TDBFLOAT | 13 | Condition value 1 † |
+| `DURUMDEGER2` | TDBFLOAT | 13 | Condition value 2 † |
+| `DURUMSURETIPI1` | char | 1 | Time unit of condition 1 † |
+| `DURUMSURETIPI2` | char | 1 | Time unit of condition 2 † |
+| `DURUMOPERATOR` | char | 1 | Operator of the condition † |
+| `MAKTIP` | TDBINTEGER | 4 | Machine type † |
 | `CYEDEK1` | char | 1 | Reserved field |
 | `CYEDEK2` | char | 1 | Reserved field |
 | `IYEDEK1` | TDBINTEGER | 4 | Reserved field |
@@ -624,7 +645,7 @@ Machine costs
 
 ## TBLBKMSBISDETAY
 
-Details of maintenance jobs *
+Details of maintenance jobs
 
 **Fields**
 
@@ -656,7 +677,7 @@ Details of maintenance jobs *
 
 ## TBLBKMSBISPERTRA
 
-Personnel lines of maintenance jobs *
+Personnel lines of maintenance jobs
 
 **Fields**
 
@@ -691,7 +712,7 @@ Personnel lines of maintenance jobs *
 
 ## TBLBKMSBISSTOKTRA
 
-Stock lines of maintenance jobs *
+Stock lines of maintenance jobs
 
 **Fields**
 
@@ -701,12 +722,12 @@ Stock lines of maintenance jobs *
 | `SIRANO` | varchar | 8 | Sequence number |
 | `STOKKODU` | TDBSTOKKOD | 35 | Stock code |
 | `MIKTAR` | TDBFLOAT | 13 | Quantity |
-| `BIRIMFIYAT` | TDBFLOAT | 13 | Unit price † |
-| `HAREKETTIPI` | TDBSMALLINT | 2 | Transaction type † |
+| `BIRIMFIYAT` | TDBFLOAT | 13 | Unit price |
+| `HAREKETTIPI` | TDBSMALLINT | 2 | Transaction type |
 | `DURUMU` | TDBBYTE | 1 | Status |
 | `BELGENO` | TDBBELGENO | 15 | Document number |
-| `HAREKET_ID` | TDBINTEGER | 4 | Transaction number † |
-| `REF_ISLEM_ID` | TDBINTEGER | 4 | Reference transaction number † |
+| `HAREKET_ID` | TDBINTEGER | 4 | Transaction number |
+| `REF_ISLEM_ID` | TDBINTEGER | 4 | Reference transaction number |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | User who created the record |
 | `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
@@ -728,7 +749,7 @@ Stock lines of maintenance jobs *
 
 ## TBLBKMTALEPKONTROL
 
-Inspection records of maintenance requests *
+Inspection records of maintenance requests
 
 **Fields**
 
@@ -763,7 +784,7 @@ Inspection records of maintenance requests *
 
 ## TBLBKMSOZDET
 
-Maintenance contract details *
+Maintenance contract details
 
 **Fields**
 

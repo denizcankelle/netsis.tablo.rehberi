@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TBLCARIEMAIL table: Account e-mail addresses | Logo Netsis</title>
-<meta name="description" content="Logo Netsis table TBLCARIEMAIL: Account e-mail addresses. Descriptions and types of its 17 fields: CARI_KOD, YETKILIKISI, UNVAN, DAHILITEL, CEPTEL, ADRES.">
+<meta name="description" content="Logo Netsis table TBLCARIEMAIL: Account e-mail addresses. Descriptions and types of its 36 fields: CARI_KOD, YETKILIKISI, UNVAN, DAHILITEL, CEPTEL, ADRES.">
 <link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLCARIEMAIL.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLCARIEMAIL.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLCARIEMAIL.html">
@@ -36,6 +36,25 @@
 <tr><td><code>TEL</code></td><td>Phone</td><td>TDBTELFAX (20)</td></tr>
 <tr><td><code>CRMDEN</code></td><td>Whether it came from the CRM</td><td>char (1)</td></tr>
 <tr><td><code>SMSISLEMTIPI</code></td><td>Transaction types that trigger an SMS</td><td>varchar (255)</td></tr>
+<tr><td><code>DIZAYNBILGILERI</code></td><td>Design settings</td><td>text (16)</td></tr>
+<tr><td><code>ULKETELKODU</code></td><td>Country code of the phone †</td><td>varchar (5)</td></tr>
+<tr><td><code>RECID</code></td><td>Record number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>EKBILGI</code></td><td>Additional information</td><td>varchar (200)</td></tr>
+<tr><td><code>AKTIF</code></td><td>Active status</td><td>bit (1)</td></tr>
+<tr><td><code>CEPTEL2</code></td><td>Second mobile phone</td><td>varchar (20)</td></tr>
+<tr><td><code>TEL2</code></td><td>Phone 2</td><td>TDBTELFAX (20)</td></tr>
+<tr><td><code>ULKETEL2KODU</code></td><td>Country code of the second phone †</td><td>varchar (5)</td></tr>
+<tr><td><code>DAHILITEL2</code></td><td>Second extension number</td><td>varchar (5)</td></tr>
+<tr><td><code>DIREKTTEL</code></td><td>Direct phone</td><td>TDBTELFAX (20)</td></tr>
+<tr><td><code>ULKEDIREKTTELKODU</code></td><td>Country code of the direct phone †</td><td>varchar (5)</td></tr>
+<tr><td><code>OZELEMAIL</code></td><td>Private e-mail address †</td><td>varchar (70)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>User who created the record</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Record creation date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Last modified by</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Last modification date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>EMUTABAKATEMAIL</code></td><td>E-mail addresses for e-reconciliation</td><td>varchar (255)</td></tr>
+<tr><td><code>BAMUTABAKATEMAIL</code></td><td>E-mail address for BA reconciliation</td><td>varchar (255)</td></tr>
+<tr><td><code>BSMUTABAKATEMAIL</code></td><td>E-mail address for BS reconciliation</td><td>varchar (255)</td></tr>
 </tbody></table>
 <h2>Indexes</h2>
 <table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLEMUTABAKATTRADETAY table: E-reconciliation line details | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLEMUTABAKATTRADETAY: E-reconciliation line details. Descriptions and types of its 30 fields: INCKEYNO, ISLETME_KODU, TRAINCKEYNO, BELGENO.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLEMUTABAKATTRADETAY.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLEMUTABAKATTRADETAY.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLEMUTABAKATTRADETAY.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLEMUTABAKATTRADETAY", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLEMUTABAKATTRADETAY.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m1">Customer/Vendor Accounts</a></nav>
+<h1><code>TBLEMUTABAKATTRADETAY</code> table</h1>
+<p>E-reconciliation line details. Part of the Customer/Vendor Accounts module in the Logo Netsis database.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>INCKEYNO</code></td><td>Auto-increment record number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>ISLETME_KODU</code></td><td>Enterprise code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>TRAINCKEYNO</code></td><td>Record number of the linked line</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>BELGENO</code></td><td>Document number</td><td>TDBBELGENO (15)</td></tr>
+<tr><td><code>FTIRSIP</code></td><td>Document type (1 sales inv., 2 purchase inv., 3 sales del. note, 4 purchase del. note, 6 sales order, 7 purchase order)</td><td>char (1)</td></tr>
+<tr><td><code>TUTAR</code></td><td>Amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>BORCALACAK</code></td><td>Debit/credit (B debit, A credit)</td><td>char (1)</td></tr>
+<tr><td><code>DOVIZTUTAR</code></td><td>Foreign currency amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>TARIH</code></td><td>Transaction date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>GIB_FATIRS_NO</code></td><td>e-Document number (not used on order headers)</td><td>varchar (16)</td></tr>
+<tr><td><code>MODULNO</code></td><td>Module number</td><td>varchar (50)</td></tr>
+<tr><td><code>ULKE_KODU</code></td><td>Country code</td><td>varchar (4)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>User who created the record</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Record creation date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Last modified by</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Last modification date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>C_YEDEK1</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK2</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>I_YEDEK1</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>I_YEDEK2</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>I_YEDEK3</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>I_YEDEK4</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>F_YEDEK1</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK2</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK3</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK4</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>D_YEDEK1</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK2</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK3</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK4</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/02-cari.md#tblemutabakattradetay">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLEMUTABAKATTRADETAY.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

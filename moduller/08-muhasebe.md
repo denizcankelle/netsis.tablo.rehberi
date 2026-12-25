@@ -1,6 +1,6 @@
 # Muhasebe Modülü
 
-[← Ana sayfa](../README.md) · 42 tablo
+[← Ana sayfa](../README.md) · 46 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
@@ -11,7 +11,7 @@
 | [`TBLNETGEL`](#tblnetgel) | İşletme gelir tablosu | 7 |
 | [`TBLMUHAREF`](#tblmuharef) | Muhasebe referans kodları | 8 |
 | [`TBLMUHMAS`](#tblmuhmas) | Muhasebe fiş başlıkları | 23 |
-| [`TBLMUHFIS`](#tblmuhfis) | Muhasebe fiş satırları | 39 |
+| [`TBLMUHFIS`](#tblmuhfis) | Muhasebe fiş satırları | 48 |
 | [`TBLMUPLAN`](#tblmuplan) | Muhasebe hesap planı | 33 |
 | [`TBLMUPLANEK`](#tblmuplanek) | Hesap planı ek bilgileri | 30 |
 | [`TBLPROJE`](#tblproje) | Proje kartları | 22 |
@@ -31,13 +31,13 @@
 | [`TBLMUHACIK`](#tblmuhacik) | Hazır fiş açıklamaları | 3 |
 | [`TBLMUGRUP`](#tblmugrup) | Muhasebe grup kodları | 4 |
 | [`TBLBFORMU`](#tblbformu) | B formu satırları | 14 |
-| [`TBLBFORMMAS`](#tblbformmas) | B formu mükellef ve düzenleyen bilgileri | 108 |
-| [`TBLBEYANBASIM`](#tblbeyanbasim) | Vergi beyannamesi basım parametreleri | 18 |
-| [`TBLKDVBEYAN`](#tblkdvbeyan) | KDV beyanı verileri * | 118 |
-| [`TBLKDVTEVKIFATTUR`](#tblkdvtevkifattur) | KDV tevkifat türleri * | 2 |
-| [`TBLKDVICMALPRM`](#tblkdvicmalprm) | KDV icmal parametreleri * | 23 |
-| [`TBLINDKDVLOG`](#tblindkdvlog) | İndirilecek KDV logları * | 18 |
-| [`TBLINDKDVPRM`](#tblindkdvprm) | İndirilecek KDV parametreleri * | 25 |
+| [`TBLBFORMMAS`](#tblbformmas) | B formu mükellef ve düzenleyen bilgileri | 110 |
+| [`TBLBEYANBASIM`](#tblbeyanbasim) | Vergi beyannamesi basım parametreleri | 19 |
+| [`TBLKDVBEYAN`](#tblkdvbeyan) | KDV beyanı verileri | 118 |
+| [`TBLKDVTEVKIFATTUR`](#tblkdvtevkifattur) | KDV tevkifat türleri | 2 |
+| [`TBLKDVICMALPRM`](#tblkdvicmalprm) | KDV icmal parametreleri | 23 |
+| [`TBLINDKDVLOG`](#tblindkdvlog) | İndirilecek KDV logları | 18 |
+| [`TBLINDKDVPRM`](#tblindkdvprm) | İndirilecek KDV parametreleri | 25 |
 | [`TBLVERGIDAIRESI`](#tblvergidairesi) | Vergi daireleri | 2 |
 | [`TBLVUK431PRM`](#tblvuk431prm) | VUK 431 parametreleri | 23 |
 | [`TBLEDEFTER`](#tbledefter) | e-Defter bilgileri | 34 |
@@ -46,6 +46,10 @@
 | [`TBLMUHFISEK`](#tblmuhfisek) | Fişin kaynak bilgileri (e-Defter için) | 35 |
 | [`TBLMUHTASARBELGETUR`](#tblmuhtasarbelgetur) | Muhtasar ödeme belgesi türleri | 2 |
 | [`TBLMUSTAHSILTUR`](#tblmustahsiltur) | Muhtasar ödeme tür kodları | 3 |
+| [`TBLBEYANREHBER`](#tblbeyanrehber) | Beyanname il ve ilçe kodları | 6 |
+| [`TBLBYNVERGIDAIRE`](#tblbynvergidaire) | Beyannamede kullanılan vergi daireleri | 3 |
+| [`TBLPROJEK`](#tblprojek) | İşletme ve proje kodları | 2 |
+| [`TBLBFORMMASEK`](#tblbformmasek) | B formunda tam tasdik düzenleyen bilgileri | 34 |
 
 ## TBLMUHAPRM
 
@@ -135,7 +139,6 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4`
 
 **Varsayılan değerler:** `MAXYUVTUT` = 1, `YUVYONTEM` = 1
 
-
 ## TBLYANS600
 
 Yansıtma hesapları
@@ -162,7 +165,6 @@ Yansıtma hesapları
 | Ad | Alanlar |
 |---|---|
 | `TBLYANS600_FKEY` | `ISLETME_KODU` |
-
 
 ## TBLYANS700
 
@@ -191,7 +193,6 @@ Gelir hesapları yansıtma tanımları
 |---|---|
 | `TBLYANS700_FKEY` | `ISLETME_KODU` |
 
-
 ## TBLNETBIL
 
 İşletme bilançosu
@@ -214,7 +215,6 @@ Gelir hesapları yansıtma tanımları
 | İndeks | Alanlar | Benzersiz | Tür |
 |---|---|---|---|
 | `TBLNETBIL_PKEY` | `AY` | evet | clustered |
-
 
 ## TBLNETGEL
 
@@ -239,7 +239,6 @@ Gelir hesapları yansıtma tanımları
 | İndeks | Alanlar | Benzersiz | Tür |
 |---|---|---|---|
 | `TBLNETGEL_PKEY` | `AY` | evet | clustered |
-
 
 ## TBLMUHAREF
 
@@ -273,7 +272,6 @@ Muhasebe referans kodları
 |---|---|
 | `TBLMUHAREF_FKEY1` | `SUBE_KODU` |
 | `TBLMUHAREF_FKEY2` | `ISLETME_KODU` |
-
 
 ## TBLMUHMAS
 
@@ -316,7 +314,6 @@ Yedek alanlar: `YEDEK1` (varchar 8), `YEDEK2` (varchar 8), `YEDEK3` (varchar 8),
 |---|---|
 | `TBLMUHMAS_FKEY` | `SUBE_KODU` |
 
-
 ## TBLMUHFIS
 
 Muhasebe fiş satırları
@@ -355,6 +352,15 @@ Muhasebe fiş satırları
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
+| `BFORMCARIKODU` | TDBCARIKOD | 15 | evet |  | B formu cari kodu |
+| `BFORMBELGENO` | varchar | 16 | evet |  | B formu belge numarası |
+| `GUID` | varchar | 50 | evet |  | Benzersiz kayıt numarası (GUID) |
+| `ISLEMSIRANO` | TDBINTEGER | 4 | evet |  | İşlem sıra numarası |
+| `KAYITSEKLI` | char | 1 | evet |  | Kayıt şekli (D doğrudan, T transfer) |
+| `MGECDK` | varchar | 2 | evet |  | Kaydın türü |
+| `KULL_ID` | TDBSMALLINT | 2 | evet |  | Kaydı yapan kullanıcı |
+| `ISLEMTIPI` | varchar | 8 | evet |  | İşlem tipi |
+| `EDEFTER_SIRA` | TDBINTEGER | 4 | evet |  | e-Defterdeki sıra † |
 
 Yedek alanlar: `YEDEK1` (varchar 8), `YEDEK2` (varchar 8), `YEDEK3` (TDBFLOAT 13), `YEDEK4` (TDBFLOAT 13), `YEDEK5` (TDBSMALLINT 2), `YEDEK6` (TDBSMALLINT 2), `YEDEK7` (TDBINTEGER 4), `YEDEK8` (char 1), `YEDEK9` (char 1), `YEDEK10` (TDBBYTE 1), `YEDEK11` (TDBDATETIME 8)
 
@@ -381,7 +387,6 @@ Yedek alanlar: `YEDEK1` (varchar 8), `YEDEK2` (varchar 8), `YEDEK3` (TDBFLOAT 13
 | `TBLMUHFIS_FKEYPROJE` | `PROJE_KODU` |
 
 **Varsayılan değerler:** `DOVIZTUT` = 0, `FIRMADOVTUT` = 0, `HARKONTROL` = 0, `MIKTAR` = 0, `SUBELI` = 'H', `TUTAR` = 0
-
 
 ## TBLMUPLAN
 
@@ -442,7 +447,6 @@ Yedek alanlar: `YEDEK1` (varchar 8), `YEDEK2` (varchar 8), `YEDEK3` (TDBFLOAT 13
 | `TBLMUPLAN_FKEY2` | `ISLETME_KODU` |
 
 **Varsayılan değerler:** `ONAYNUM` = 0, `ONAYTIPI` = 'A'
-
 
 ## TBLMUPLANEK
 
@@ -508,7 +512,6 @@ Yedek alanlar: `YEDEK1` (varchar 20), `YEDEK2` (varchar 20), `YEDEK3` (TDBFLOAT 
 
 **Varsayılan değerler:** `KULL1N` = 0, `KULL2N` = 0, `KULL3N` = 0, `KULL4N` = 0, `KULL5N` = 0, `KULL6N` = 0, `KULL7N` = 0, `KULL8N` = 0
 
-
 ## TBLPROJE
 
 Proje kartları
@@ -547,7 +550,6 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (TDBINTEGER 4),
 | Ad | Alanlar |
 |---|---|
 | `TBLPROJE1_FKEY` | `ISLETME_KODU` |
-
 
 ## TBLPROJEEK
 
@@ -605,7 +607,6 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (TDBINTEGER 4),
 |---|---|
 | `TBLPROJESIRKET_FKEY1` | `PROJE_KODU` |
 
-
 ## TBLPROJEYENIALAN
 
 Proje kullanıcı tanımlı alanları
@@ -646,7 +647,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 |---|---|
 | `TBLPROJEYENIALAN_FKEY1` | `ISLETME_KODU` |
 
-
 ## TBLPROJEYENIALANTABLO
 
 Proje ek alanlarının tablo eşleşmeleri
@@ -686,7 +686,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 
 **Varsayılan değerler:** `AKTIF` = 'H', `VTDEGISTI` = 'H', `ZORUNLU` = 'H'
 
-
 ## TBLPRJDETAYSABLON
 
 Proje detay rapor şablonları
@@ -722,7 +721,6 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (int 4), `IYEDE
 |---|---|
 | `TBLPRJDETAYSABLONFKEY1` | `ISLETME_KODU` |
 | `TBLPRJDETAYSABLONFKEY2` | `SUBE_KODU` |
-
 
 ## TBLPRJKUMULETRA
 
@@ -768,7 +766,6 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (int 4), `IYEDE
 | `TBLPRJKUMULETRA_FKEY2` | `SUBE_KODU` |
 | `TBLPRJKUMULETRAFKEY1` | `RAPORKOD` |
 
-
 ## TBLPRJKUMULEMAS
 
 Proje kümüle rapor şablonları
@@ -813,7 +810,6 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (int 4), `IYEDE
 | `TBLPRJKUMULEMAS_FKEY1` | `ISLETME_KODU` |
 | `TBLPRJKUMULEMAS_FKEY2` | `SUBE_KODU` |
 
-
 ## TBLPROJEYENIALANDEGER
 
 Proje ek alanlarının değerleri
@@ -846,7 +842,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 | Ad | Alanlar |
 |---|---|
 | `TBLPROJEKULALANDEGER_FKEY1` | `ALANADI` |
-
 
 ## TBLMUHARES
 
@@ -970,7 +965,6 @@ Resmî yevmiye defteri basım kayıtları
 
 **Varsayılan değerler:** `IASKUMULEB01` = 0, `IASKUMULEA01` = 0, `IASKUMULEB02` = 0, `IASKUMULEA02` = 0, `IASKUMULEB03` = 0, `IASKUMULEA03` = 0, `IASKUMULEB04` = 0, `IASKUMULEA04` = 0, `IASKUMULEB05` = 0, `IASKUMULEA05` = 0, `IASKUMULEB06` = 0, `IASKUMULEA06` = 0, `IASKUMULEB07` = 0, `IASKUMULEA07` = 0, `IASKUMULEB08` = 0, `IASKUMULEA08` = 0, `IASKUMULEB09` = 0, `IASKUMULEA09` = 0, `IASKUMULEB10` = 0, `IASKUMULEA10` = 0, `IASKUMULEB11` = 0, `IASKUMULEA11` = 0, `IASKUMULEB12` = 0, `IASKUMULEA12` = 0, `IASYEVMIYE01` = 0, `IASYEVMIYE02` = 0, `IASYEVMIYE03` = 0, `IASYEVMIYE04` = 0, `IASYEVMIYE05` = 0, `IASYEVMIYE06` = 0, `IASYEVMIYE07` = 0, `IASYEVMIYE08` = 0, `IASYEVMIYE09` = 0, `IASYEVMIYE10` = 0, `IASYEVMIYE11` = 0, `IASYEVMIYE12` = 0, `KUMULEB01` = 0, `KUMULEA01` = 0, `KUMULEB02` = 0, `KUMULEA02` = 0, `KUMULEB03` = 0, `KUMULEA03` = 0, `KUMULEB04` = 0, `KUMULEA04` = 0, `KUMULEB05` = 0, `KUMULEA05` = 0, `KUMULEB06` = 0, `KUMULEA06` = 0, `KUMULEB07` = 0, `KUMULEA07` = 0, `KUMULEB08` = 0, `KUMULEA08` = 0, `KUMULEB09` = 0, `KUMULEA09` = 0, `KUMULEB10` = 0, `KUMULEA10` = 0, `KUMULEB11` = 0, `KUMULEA11` = 0, `KUMULEB12` = 0, `KUMULEA12` = 0, `YEVMIYE01` = 0, `YEVMIYE02` = 0, `YEVMIYE03` = 0, `YEVMIYE04` = 0, `YEVMIYE05` = 0, `YEVMIYE06` = 0, `YEVMIYE07` = 0, `YEVMIYE08` = 0, `YEVMIYE09` = 0, `YEVMIYE10` = 0, `YEVMIYE11` = 0, `YEVMIYE12` = 0
 
-
 ## TBLMUPLANSUBE
 
 Aylık mizan verileri
@@ -1050,7 +1044,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `F
 
 **Varsayılan değerler:** `ALAY_TUT10` = 0, `ALAY_TUT11` = 0, `ALAY_TUT12` = 0, `ALAY_MIK1` = 0, `ALAY_MIK2` = 0, `ALAY_MIK3` = 0, `ALAY_MIK4` = 0, `ALAY_MIK5` = 0, `ALAY_MIK6` = 0, `ALAY_MIK7` = 0, `ALAY_MIK8` = 0, `ALAY_MIK9` = 0, `ALAY_MIK10` = 0, `ALAY_MIK11` = 0, `ALAY_MIK12` = 0, `ALAY_TUT1` = 0, `ALAY_TUT2` = 0, `ALAY_TUT3` = 0, `ALAY_TUT4` = 0, `ALAY_TUT5` = 0, `ALAY_TUT6` = 0, `ALAY_TUT7` = 0, `ALAY_TUT8` = 0, `ALAY_TUT9` = 0, `BOAY_TUT1` = 0, `BOAY_TUT2` = 0, `BOAY_TUT3` = 0, `BOAY_TUT4` = 0, `BOAY_TUT5` = 0, `BOAY_TUT6` = 0, `BOAY_TUT7` = 0, `BOAY_TUT8` = 0, `BOAY_TUT9` = 0, `BOAY_TUT10` = 0, `BOAY_TUT11` = 0, `BOAY_TUT12` = 0, `BOAY_MIK1` = 0, `BOAY_MIK2` = 0, `BOAY_MIK3` = 0, `BOAY_MIK4` = 0, `BOAY_MIK5` = 0, `BOAY_MIK6` = 0, `BOAY_MIK7` = 0, `BOAY_MIK8` = 0, `BOAY_MIK9` = 0, `BOAY_MIK10` = 0, `BOAY_MIK11` = 0, `BOAY_MIK12` = 0
 
-
 ## TBLSTOKHESDEG
 
 Düzeltilecek stok muhasebe hesapları
@@ -1093,7 +1086,6 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 
 **Varsayılan değerler:** `AMORTISMANORAN` = 0, `AMORTISMANDURMAGUNU` = 0, `DURMAGUNU` = 0, `FINANSMANGIDERORAN` = 0, `FINANSMANGIDERDURMAGUNU` = 0, `GENURETIMGIDERORAN` = 0, `GENURETIMGIDERDURMAGUNU` = 0, `ILKMADDEORAN` = 0, `ISCILIKORAN` = 0, `ISCILIKDURMAGUNU` = 0
 
-
 ## TBLTMPDAGIT
 
 Yardımcı servis dağıtımı geçici verileri
@@ -1132,7 +1124,6 @@ Yardımcı servis dağıtımı geçici verileri
 | `TBLTMPDAGIT_FKEYPROJE` | `PROJE_KODU` ‡ |
 
 **Varsayılan değerler:** `FIRMADOVTUTVADE` = 0, `FIRMADOVTUTDZLT` = 0, `FIRMADOVTUT` = 0, `TUTARVADE` = 0, `TUTARDZLT` = 0, `TUTAR` = 0
-
 
 ## TBLTMPPRJKUMULE
 
@@ -1176,7 +1167,6 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (int 4), `IYEDE
 | `TBLPRJKUMULE_FKEY2` | `SUBE_KODU` |
 | `TMPPRJKUMULE_FKEY1` | `RAPORKOD`, `SIRANO` |
 
-
 ## TBLMUHACIK
 
 Hazır fiş açıklamaları
@@ -1206,7 +1196,6 @@ Hazır fiş açıklamaları
 |---|---|
 | `TBLMUHACIK_FKEY` | `ISLETME_KODU` |
 
-
 ## TBLMUGRUP
 
 Muhasebe grup kodları
@@ -1234,7 +1223,6 @@ Muhasebe grup kodları
 | Ad | Alanlar |
 |---|---|
 | `TBLMUGRUP_FKEY` | `ISLETME_KODU` |
-
 
 ## TBLBFORMU
 
@@ -1279,7 +1267,6 @@ B formu satırları
 | `TBLBFORMU_FKEY1` | `ISLETME_KODU` |
 
 **Varsayılan değerler:** `BELGESAYISI` = 0, `SIRANO` = 0, `TUTAR` = 0
-
 
 ## TBLBFORMMAS
 
@@ -1397,7 +1384,8 @@ B formu mükellef ve düzenleyen bilgileri
 | `ALISFATDOVKUR` | varchar | 100 | evet |  | Alış faturası kur kaynağı |
 | `SATISFATDOVKUR` | varchar | 100 | evet |  | Satış faturası kur kaynağı |
 | `DIGERDOVKUR` | varchar | 100 | evet |  | Diğer fişlerin kur kaynağı |
-
+| `EDEFTERDONEMAYBASI` | char | 1 | evet |  | e-Defter dönem başlangıcı |
+| `EDEFTERBELGEKONTROL` | char | 1 | evet |  | e-Defteri oluşturulan ayın belgeleri değiştirilemesin |
 
 ## TBLBEYANBASIM
 
@@ -1419,6 +1407,7 @@ Vergi beyannamesi basım parametreleri
 | `DUZELTMEYAPANKUL` | varchar | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | smalldatetime | 4 | evet |  | Son düzeltme tarihi |
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | İşletme kodu |
+| `VDKOD` | varchar | 6 | hayır |  | Vergi dairesi kodu |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 4), `L_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8)
 
@@ -1435,10 +1424,9 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 |---|---|
 | `TBLBEYANBASIM_FKEY` | `ISLETME_KODU` |
 
-
 ## TBLKDVBEYAN
 
-KDV beyanı verileri *
+KDV beyanı verileri
 
 **Birincil anahtar:** `AYKODU`
 
@@ -1573,10 +1561,9 @@ KDV beyanı verileri *
 
 **Varsayılan değerler:** `AYKODU` = 0, `BEYANNAME_KIM` = 'M', `BU_DONEM_INDIRILECEK` = 0, `D_HAV_DEMYOL_ISTISNA` = 0, `D_HAV_DEMYOL_ISTISNA_KDV` = 0, `DIPL_KURULUS_ISTISNA` = 0, `DIPL_KURULUS_ISTISNA_KDV` = 0, `IHRACAT_ISTISNA` = 0, `IHRACAT_ISTISNA_KDV` = 0, `IHRAC1_MAT` = 0, `IHRAC1_ORAN` = 0, `IHRAC1` = 0, `IHRAC2_MAT` = 0, `IHRAC2_ORAN` = 0, `IHRAC2` = 0, `IHRAC3_MAT` = 0, `IHRAC3_ORAN` = 0, `IHRAC3` = 0, `IHRAC4_MAT` = 0, `IHRAC4_ORAN` = 0, `IHRAC4` = 0, `ILAVE_KDV` = 0, `KDV1_ORAN` = 0, `KDV1_MATRAH` = 0, `KDV2_ORAN` = 0, `KDV2_MATRAH` = 0, `KDV3_ORAN` = 0, `KDV3_MATRAH` = 0, `KDV4_ORAN` = 0, `KDV4_MATRAH` = 0, `KDV5_ORAN` = 0, `KDV5_MATRAH` = 0, `KISMI_ISTISNA` = 0, `KREDIKARTMAT` = 0, `LIMAN_HAV_HIZM_IST` = 0, `LIMAN_HAV_HIZM_IST_KDV` = 0, `ONCEKI_DONEM_INDIRILECEK` = 0, `OZEL_MATRAH_DAHIL_OLMAYAN` = 0, `PETROL_ARAMA_ISTISNA` = 0, `PETROL_ARAMA_ISTISNA_KDV` = 0, `SATISTAN_IADE_INDIRILECEK` = 0, `SHURDA_TESLIM_ISTISNA` = 0, `SHURDA_TESLIM_ISTISNA_KDV` = 0, `T_IKAMET_ETM_YOLCU_IADE` = 0, `T_IKA_ETMYOLCU_ISTISNA` = 0, `T_IKA_ETMYOLCU_ISTISNA_KDV` = 0, `TES_MALLAR_ISTISNA` = 0, `TES_MALLAR_ISTISNA_KDV` = 0, `TESLIM_HIZMET` = 0, `TRAN_TASIMA_ISTISNA` = 0, `TRAN_TASIMA_ISTISNA_KDV` = 0, `KDV1` = 0, `KDV2` = 0, `KDV3` = 0, `KDV4` = 0, `KDV5` = 0
 
-
 ## TBLKDVTEVKIFATTUR
 
-KDV tevkifat türleri *
+KDV tevkifat türleri
 
 **Birincil anahtar:** `TUR_KODU`
 
@@ -1593,10 +1580,9 @@ KDV tevkifat türleri *
 |---|---|---|---|
 | `TBLKDVTEVKIFATTUR_PKEY` | `TUR_KODU` | evet | clustered |
 
-
 ## TBLKDVICMALPRM
 
-KDV icmal parametreleri *
+KDV icmal parametreleri
 
 **Birincil anahtar:** `ISLETME_KODU`, `MODULTIPI`
 
@@ -1630,10 +1616,9 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C
 |---|---|
 | `TBLKDVICMALPRM_FKEY1` | `ISLETME_KODU` |
 
-
 ## TBLINDKDVLOG
 
-İndirilecek KDV logları *
+İndirilecek KDV logları
 
 **Birincil anahtar:** `INCKEY_NO`
 
@@ -1667,10 +1652,9 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 | `TBLINDKDVLOG_FKEY1` | `ISLETME_KODU` |
 | `TBLINDKDVLOG_FKEY2` | `SUBE_KODU` |
 
-
 ## TBLINDKDVPRM
 
-İndirilecek KDV parametreleri *
+İndirilecek KDV parametreleri
 
 **Birincil anahtar:** `ISLETME_KODU`, `MODULTIPI`
 
@@ -1708,7 +1692,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C
 
 **Varsayılan değerler:** `KDVLIMATRAH` = 'E'
 
-
 ## TBLVERGIDAIRESI
 
 Vergi daireleri
@@ -1719,7 +1702,6 @@ Vergi daireleri
 |---|---|---|---|---|---|
 | `VD_KODU` | varchar | 6 | hayır |  | Vergi dairesi kodu |
 | `VD_ADI` | varchar | 500 | evet |  | Vergi dairesi adı |
-
 
 ## TBLVUK431PRM
 
@@ -1742,7 +1724,6 @@ VUK 431 parametreleri
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C_YEDEK4` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
-
 
 ## TBLEDEFTER
 
@@ -1774,7 +1755,6 @@ e-Defter bilgileri
 
 Yedek alanlar: `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 1000), `S_YEDEK3` (varchar 50), `F_YEDEK1` (float 8), `F_YEDEK2` (float 8), `F_YEDEK3` (float 8), `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `I_YEDEK1` (smallint 2), `I_YEDEK2` (smallint 2), `I_YEDEK3` (smallint 2), `D_YEDEK1` (datetime 8), `D_YEDEK2` (datetime 8), `D_YEDEK3` (datetime 8)
 
-
 ## TBLKDV1ISLEMTUR
 
 Kısmi tevkifat işlem türleri
@@ -1787,7 +1767,6 @@ Kısmi tevkifat işlem türleri
 | `ISLEM_AD` | varchar | 200 | hayır |  | İşlem adı † |
 | `ORAN` | varchar | 100 | hayır |  | Oran |
 
-
 ## TBLKDVODEMETUR
 
 KDV beyannamesi ödeme türleri
@@ -1798,7 +1777,6 @@ KDV beyannamesi ödeme türleri
 |---|---|---|---|---|---|
 | `TUR_KODU` | TDBSMALLINT | 2 | hayır |  | Tür kodu |
 | `TUR_AD` | varchar | 200 | hayır |  | Tür adı |
-
 
 ## TBLMUHFISEK
 
@@ -1836,7 +1814,6 @@ Fişin kaynak bilgileri (e-Defter için)
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
-
 ## TBLMUHTASARBELGETUR
 
 Muhtasar ödeme belgesi türleri
@@ -1847,7 +1824,6 @@ Muhtasar ödeme belgesi türleri
 |---|---|---|---|---|---|
 | `TUR_KODU` | TDBSMALLINT | 2 | hayır |  | Tür kodu |
 | `TUR_ACIKLAMA` | varchar | 200 | hayır |  | Tür açıklaması |
-
 
 ## TBLMUSTAHSILTUR
 
@@ -1861,3 +1837,78 @@ Muhtasar ödeme tür kodları
 | `GRUP` | varchar | 200 | hayır |  | Grup |
 | `ACIKLAMA` | varchar | 800 | evet |  | Açıklama |
 
+## TBLBEYANREHBER
+
+Beyanname il ve ilçe kodları
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `TAG` | varchar | 100 | hayır |  | Etiket † |
+| `KOD` | varchar | 60 | hayır |  | Kod |
+| `ACIKLAMA` | varchar | 150 | evet |  | Açıklama |
+| `DEGER` | varchar | 50 | evet |  | Değer |
+
+Yedek alanlar: `CYEDEK1` (varchar 150), `CYEDEK2` (varchar 150)
+
+## TBLBYNVERGIDAIRE
+
+Beyannamede kullanılan vergi daireleri
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `VDKOD` | varchar | 6 | hayır |  | Vergi dairesi kodu |
+| `VDIL` | varchar | 100 | hayır |  | Vergi dairesinin ili |
+| `VDAD` | varchar | 100 | hayır |  | Vergi dairesi adı |
+
+## TBLPROJEK
+
+İşletme ve proje kodları
+
+**Birincil anahtar:** `PROJEKODU`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `ISLETMEKODU` | TDBSMALLINT | 2 | hayır |  | İşletme kodu |
+| `PROJEKODU` | TDBPROJEKOD | 15 | hayır | PK | Proje kodu |
+
+## TBLBFORMMASEK
+
+B formunda tam tasdik düzenleyen bilgileri
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `ISLETME_KODU` | TDBSMALLINT | 2 | hayır |  | İşletme kodu |
+| `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
+| `TTSTIPI` | char | 1 | evet |  | Tam tasdik düzenleyen tipi |
+| `TTSTICSICILNO` | varchar | 15 | evet |  | Tam tasdik yapanın ticaret sicil numarası |
+| `TTSVERGINUMARASI` | varchar | 15 | evet |  | Tam tasdik yapanın vergi numarası |
+| `TTSEPOSTA` | varchar | 60 | evet |  | Tam tasdik yapanın e-posta adresi |
+| `TTSSOYADI` | varchar | 150 | evet |  | Tam tasdik yapanın soyadı |
+| `TTSALANKOD` | varchar | 8 | evet |  | Tam tasdik yapanın telefon alan kodu |
+| `TTSADI` | varchar | 150 | evet |  | Tam tasdik yapanın adı |
+| `TTSTELNO` | varchar | 10 | evet |  | Tam tasdik yapanın telefonu |
+| `TTSTCKIMLIKNO` | varchar | 35 | evet |  | Tam tasdik yapanın T.C. kimlik numarası |
+| `TTSFAXNO` | TDBTELFAX | 20 | evet |  | Tam tasdik yapanın faks numarası |
+| `TTSMAHALLE` | varchar | 50 | evet |  | Tam tasdik yapanın mahallesi |
+| `TTSSOKAK` | varchar | 50 | evet |  | Tam tasdik yapanın sokağı |
+| `TTSBINA_NUM` | varchar | 15 | evet |  | Tam tasdik yapanın bina numarası |
+| `TTSSEHIR` | varchar | 15 | evet |  | Tam tasdik yapanın şehri |
+| `TTSPOSTAKODU` | varchar | 8 | evet |  | Tam tasdik yapanın posta kodu |
+| `TTSULKE` | varchar | 15 | evet |  | Tam tasdik yapanın ülkesi |
+| `TTSWEB` | varchar | 60 | evet |  | Tam tasdik yapanın web adresi |
+| `TTSACIKLAMA` | varchar | 100 | evet |  | Tam tasdik sözleşmesi açıklaması |
+| `TTSCESIDI` | varchar | 50 | evet |  | Tam tasdik sözleşmesinin çeşidi |
+| `TTSNUMARASI` | varchar | 15 | evet |  | Tam tasdik sözleşmesinin numarası |
+| `TTSIRTTEL` | TDBTELFAX | 20 | evet |  | Tam tasdik irtibat telefonu |
+| `TTSIRTEPOSTA` | varchar | 60 | evet |  | Tam tasdik irtibat e-postası |
+| `TTSTARIHI` | TDBDATETIME | 8 | evet |  | Tam tasdik sözleşmesinin tarihi |
+
+Yedek alanlar: `S_YEDEK1` (varchar 15), `S_YEDEK2` (varchar 15), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `B_YEDEK1` (TDBBYTE 1), `I_YEDEK1` (TDBSMALLINT 2), `L_YEDEK1` (TDBINTEGER 4)

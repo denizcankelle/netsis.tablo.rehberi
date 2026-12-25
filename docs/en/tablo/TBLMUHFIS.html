@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TBLMUHFIS table: Accounting slip lines | Logo Netsis</title>
-<meta name="description" content="Logo Netsis table TBLMUHFIS: Accounting slip lines. Descriptions and types of its 39 fields: AY_KODU, FISNO, SIRA, HES_KOD, TARIH, BA.">
+<meta name="description" content="Logo Netsis table TBLMUHFIS: Accounting slip lines. Descriptions and types of its 48 fields: AY_KODU, FISNO, SIRA, HES_KOD, TARIH, BA.">
 <link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLMUHFIS.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLMUHFIS.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLMUHFIS.html">
@@ -48,6 +48,15 @@
 <tr><td><code>KAYITTARIHI</code></td><td>Record creation date</td><td>TDBDATETIME (8)</td></tr>
 <tr><td><code>DUZELTMEYAPANKUL</code></td><td>Last modified by</td><td>TDBNETSISKUL (12)</td></tr>
 <tr><td><code>DUZELTMETARIHI</code></td><td>Last modification date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>BFORMCARIKODU</code></td><td>B form account code</td><td>TDBCARIKOD (15)</td></tr>
+<tr><td><code>BFORMBELGENO</code></td><td>B form document number</td><td>varchar (16)</td></tr>
+<tr><td><code>GUID</code></td><td>Unique record ID (GUID)</td><td>varchar (50)</td></tr>
+<tr><td><code>ISLEMSIRANO</code></td><td>Operation sequence number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>KAYITSEKLI</code></td><td>How it was recorded (D directly, T transferred)</td><td>char (1)</td></tr>
+<tr><td><code>MGECDK</code></td><td>Kind of record</td><td>varchar (2)</td></tr>
+<tr><td><code>KULL_ID</code></td><td>User who made the entry</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>ISLEMTIPI</code></td><td>Transaction type</td><td>varchar (8)</td></tr>
+<tr><td><code>EDEFTER_SIRA</code></td><td>Position in the e-ledger †</td><td>TDBINTEGER (4)</td></tr>
 <tr><td><code>YEDEK1</code></td><td>Reserved field</td><td>varchar (8)</td></tr>
 <tr><td><code>YEDEK2</code></td><td>Reserved field</td><td>varchar (8)</td></tr>
 <tr><td><code>YEDEK3</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>

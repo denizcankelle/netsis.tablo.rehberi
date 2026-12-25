@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLPOLICEMAS tablosu: Sigorta poliçeleri | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLPOLICEMAS tablosu: Sigorta poliçeleri. 38 alanın Türkçe açıklaması ve tipi: INCKEYNO, POLICENO, YENILEMENO, CARIKODU, FIRMAKODU, POLICETIP_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLPOLICEMAS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLPOLICEMAS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLPOLICEMAS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLPOLICEMAS", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLPOLICEMAS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m1">Cari</a></nav>
+<h1><code>TBLPOLICEMAS</code> tablosu</h1>
+<p>Sigorta poliçeleri. Logo Netsis veritabanında, Cari modülünde yer alır.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>INCKEYNO</code></td><td>Otomatik artan kayıt numarası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>POLICENO</code></td><td>Poliçe numarası</td><td>varchar (20)</td></tr>
+<tr><td><code>YENILEMENO</code></td><td>Poliçe yenileme numarası</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>CARIKODU</code></td><td>Cari kodu</td><td>TDBCARIKOD (15)</td></tr>
+<tr><td><code>FIRMAKODU</code></td><td>Firma kodu</td><td>TDBCARIKOD (15)</td></tr>
+<tr><td><code>POLICETIP_ID</code></td><td>Poliçe tipinin kayıt numarası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>TANZIMTARIHI</code></td><td>Düzenlenme tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>TANZIMYERI</code></td><td>Düzenlenme yeri</td><td>varchar (50)</td></tr>
+<tr><td><code>BASTAR</code></td><td>Başlangıç tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>BITTAR</code></td><td>Bitiş tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DOVTIP</code></td><td>Döviz tipi</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>DOVTUT</code></td><td>Döviz tutarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>DOVKURU</code></td><td>Döviz kuru</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>TUTAR</code></td><td>Tutar</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>AYGIDERHES</code></td><td>Gelecek aylara ait giderler hesabı</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>YILGIDERHES</code></td><td>Gelecek yıllara ait giderler hesabı</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>PLASIYER_KODU</code></td><td>Plasiyer kodu</td><td>TDBPLASIYER (8)</td></tr>
+<tr><td><code>PROJE_KODU</code></td><td>Proje kodu</td><td>TDBPROJEKOD (15)</td></tr>
+<tr><td><code>REFERANS_NO</code></td><td>Referans numarası</td><td>varchar (50)</td></tr>
+<tr><td><code>ACK1</code></td><td>Açıklama 1</td><td>varchar (250)</td></tr>
+<tr><td><code>ACK2</code></td><td>Açıklama 2</td><td>varchar (250)</td></tr>
+<tr><td><code>ACK3</code></td><td>Açıklama 3</td><td>varchar (250)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>Kaydı oluşturan kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Kaydın oluşturulma tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Son düzelten kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Son düzeltme tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>ISLETME_KODU</code></td><td>İşletme kodu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>C_YEDEK1</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK2</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>I_YEDEK3</code></td><td>Yedek alan</td><td>int (4)</td></tr>
+<tr><td><code>I_YEDEK4</code></td><td>Yedek alan</td><td>int (4)</td></tr>
+<tr><td><code>F_YEDEK5</code></td><td>Yedek alan</td><td>float (8)</td></tr>
+<tr><td><code>F_YEDEK6</code></td><td>Yedek alan</td><td>float (8)</td></tr>
+<tr><td><code>D_YEDEK7</code></td><td>Yedek alan</td><td>datetime (8)</td></tr>
+<tr><td><code>D_YEDEK8</code></td><td>Yedek alan</td><td>datetime (8)</td></tr>
+<tr><td><code>V_YEDEK9</code></td><td>Yedek alan</td><td>varchar (50)</td></tr>
+<tr><td><code>V_YEDEK10</code></td><td>Yedek alan</td><td>varchar (50)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/02-cari.md#tblpolicemas">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/TBLPOLICEMAS.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

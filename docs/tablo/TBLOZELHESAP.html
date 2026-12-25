@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TBLOZELHESAP tablosu: Özel hesap kapatma kayıtları | Logo Netsis</title>
-<meta name="description" content="Logo Netsis TBLOZELHESAP tablosu: Özel hesap kapatma kayıtları. 8 alanın Türkçe açıklaması ve tipi: BORCNO, ALACAKNO, TUTAR, F_YEDEK1, F_YEDEK2, S_YEDEK1.">
+<meta name="description" content="Logo Netsis TBLOZELHESAP tablosu: Özel hesap kapatma kayıtları. 12 alanın Türkçe açıklaması ve tipi: BORCNO, ALACAKNO, TUTAR, TUTAR_ALACAK, KURBORC.">
 <link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLOZELHESAP.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLOZELHESAP.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLOZELHESAP.html">
@@ -23,6 +23,10 @@
 <tr><td><code>BORCNO</code></td><td>Kapatılan borç kaydının numarası</td><td>TDBINTEGER (4)</td></tr>
 <tr><td><code>ALACAKNO</code></td><td>Kapatılan alacak kaydının numarası</td><td>TDBINTEGER (4)</td></tr>
 <tr><td><code>TUTAR</code></td><td>Tutar</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>TUTAR_ALACAK</code></td><td>Kapatılan alacak tutarı †</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KURBORC</code></td><td>Kapatmada kullanılan borç kuru</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KURALACAK</code></td><td>Kapatmada kullanılan alacak kuru</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Kaydın oluşturulma tarihi</td><td>TDBDATETIME (8)</td></tr>
 <tr><td><code>F_YEDEK1</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
 <tr><td><code>F_YEDEK2</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
 <tr><td><code>S_YEDEK1</code></td><td>Yedek alan</td><td>varchar (8)</td></tr>

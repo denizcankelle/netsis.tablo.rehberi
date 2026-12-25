@@ -11,8 +11,8 @@
 | [`TBLDEKOTRA`](#tbldekotra) | Dekont satırları | 49 |
 | [`TBLDEKPRM`](#tbldekprm) | Genel dekontta stopaj bilgileri | 9 |
 | [`TBLDEKSERI`](#tbldekseri) | Dekont serileri | 5 |
-| [`TBLDEKOMAS`](#tbldekomas) | Dekont başlıkları * | 16 |
-| [`TBLDEKOTRAEK`](#tbldekotraek) | Dekont satırlarının ek bilgileri * | 28 |
+| [`TBLDEKOMAS`](#tbldekomas) | Dekont başlıkları | 16 |
+| [`TBLDEKOTRAEK`](#tbldekotraek) | Dekont satırlarının ek bilgileri | 28 |
 
 ## TBLDEKONO
 
@@ -40,7 +40,6 @@ Dekont seri ve numaraları
 |---|---|
 | `TBLDEKONO_FK` | `SUBE_KODU` |
 | `TBLDEKONO_FK1` | `SERI_NO` |
-
 
 ## TBLDAMGASOZ
 
@@ -70,7 +69,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 | `TBLDAMGASOZ_PKEY` | `SOZKODU` | evet | clustered |
 
 **Varsayılan değerler:** `DEGER` = 0
-
 
 ## TBLDAMGAVERGISI
 
@@ -128,7 +126,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 
 **Varsayılan değerler:** `DOVMATRAH` = 0, `DOVTIP` = 0, `DVORAN` = 0, `DVTUTAR` = 0, `MASRAF` = 0, `MATRAH` = 0, `MIKTAR` = 0
 
-
 ## TBLDEKOPRM
 
 Dekont parametreleri
@@ -162,7 +159,6 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4`
 | Ad | Alanlar |
 |---|---|
 | `TBLDEKOPRM_FKEY` | `ISLETME_KODU` |
-
 
 ## TBLDEKOTRA
 
@@ -235,7 +231,6 @@ Yedek alanlar: `YEDEK1` (varchar 8), `YEDEK2` (varchar 8), `YEDEK3` (TDBFLOAT 13
 
 **Varsayılan değerler:** `CMISLENECEK` = 'H', `DOVTUT` = 0, `EXEXPENSETYPE` = 0, `KDV_ORAN` = 0, `KDVDOVIZ` = 0, `MIKTAR` = 0, `SUBEGIRILECEK` = 'H', `TUTAR` = 0, `VALORGUN` = 0, `YEDEK3` = 0, `YEDEK4` = 0, `YEDEK5` = 0, `YEDEK7` = 0, `YEDEK8` = 0, `YEDEK9` = 0
 
-
 ## TBLDEKPRM
 
 Genel dekontta stopaj bilgileri
@@ -268,7 +263,6 @@ Genel dekontta stopaj bilgileri
 |---|---|
 | `TBLDEKPRM_FKEY` | `ISLETME_KODU` |
 
-
 ## TBLDEKSERI
 
 Dekont serileri
@@ -290,10 +284,9 @@ Yedek alanlar: `YEDEK1` (varchar 8), `YEDEK2` (varchar 8), `YEDEK3` (TDBSMALLINT
 |---|---|---|---|
 | `TBLDEKSERI_PKEY` | `SERI_NO` | evet |  |
 
-
 ## TBLDEKOMAS
 
-Dekont başlıkları *
+Dekont başlıkları
 
 **Birincil anahtar:** `INCKEYNO`
 
@@ -327,10 +320,9 @@ Yedek alanlar: `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `F_YEDEK1` (TDB
 
 **Varsayılan değerler:** `DEGISTI` = 0, `MUH` = 0
 
-
 ## TBLDEKOTRAEK
 
-Dekont satırlarının ek bilgileri *
+Dekont satırlarının ek bilgileri
 
 **Birincil anahtar:** `INCKEY_NO`
 
@@ -374,4 +366,3 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 |---|---|
 | `TBLDEKOTRAEK_FKEY1` | `SUBE_KODU`, `DEKSERI_NO`, `DEKDEKONT_NO`, `DEKSIRA_NO` |
 | `TBLDEKOTRAEK_FKEY2` | `SUBE_KODU` |
-

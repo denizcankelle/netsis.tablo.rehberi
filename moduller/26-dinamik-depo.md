@@ -1,6 +1,6 @@
 # Dinamik Depo Modülü
 
-[← Ana sayfa](../README.md) · 9 tablo
+[← Ana sayfa](../README.md) · 10 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
@@ -13,6 +13,7 @@
 | [`TBLDEPPARAM`](#tbldepparam) | Dinamik depo parametreleri | 24 |
 | [`TBLDEPSAYIM`](#tbldepsayim) | Dinamik depo sayımları | 22 |
 | [`TBLDEPTESAYRIBAKIYE`](#tbldeptesayribakiye) | Dinamik depo teslim/bakiye kayıtları * | 9 |
+| [`TBLDEPSAYIMSERI`](#tbldepsayimseri) | Depo sayımındaki seri numaraları | 30 |
 
 ## TBLSTHACIM
 
@@ -48,7 +49,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 
 **Varsayılan değerler:** `F_YEDEK5` = 0, `F_YEDEK6` = 0, `I_YEDEK3` = 0, `I_YEDEK4` = 0
 
-
 ## TBLDEPDURUM
 
 Hücre bazında depo durumu
@@ -82,7 +82,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 | `TBLDEPDURUM_FKEY1` | `HUCREKODU` |
 
 **Varsayılan değerler:** `BRUTBAKIYE` = 0, `F_YEDEK5` = 0, `F_YEDEK6` = 0, `I_YEDEK3` = 0, `I_YEDEK4` = 0, `NETBAKIYE` = 0
-
 
 ## TBLDEPHACIMGRP
 
@@ -121,7 +120,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 | `TBLDEPHACIMGRP_FKEY2` | `ISLETME_KODU` |
 
 **Varsayılan değerler:** `F_YEDEK5` = 0, `F_YEDEK6` = 0, `KAPASITE` = 0
-
 
 ## TBLDEPHAR
 
@@ -170,7 +168,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 
 **Varsayılan değerler:** `BRUTMIKTAR` = 0, `F_YEDEK7` = 0, `F_YEDEK8` = 0, `F_YEDEK9` = 0, `F_YEDEK10` = 0, `HARKONT` = 0, `I_YEDEK3` = 0, `I_YEDEK4` = 0, `I_YEDEK5` = 0, `I_YEDEK6` = 0, `NETMIKTAR` = 0, `STHARINC` = 0
 
-
 ## TBLDEPHUCREGRP
 
 Hücre grupları
@@ -211,7 +208,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 
 **Varsayılan değerler:** `F_YEDEK5` = 0, `F_YEDEK6` = 0, `HUCREADEDI` = 0, `YUKSEKLIK` = 0, `BOY` = 0, `EN` = 0
 
-
 ## TBLDEPMAS
 
 Depo hücre tanımları
@@ -249,7 +245,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 | `TBLDEPMAS_FKEY1` | `SUBE_KODU` |
 
 **Varsayılan değerler:** `DEPO_KODU` = 0, `F_YEDEK5` = 0, `F_YEDEK6` = 0
-
 
 ## TBLDEPPARAM
 
@@ -289,7 +284,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C
 | `TBLDEPPARAM_FKEY` | `SUBE_KODU` |
 
 **Varsayılan değerler:** `BAKIYEZORLANSIN` = 'H', `BRUTNET_TAKIBI` = 'H', `F_YEDEK7` = 0, `F_YEDEK8` = 0, `HUCREMALGRUBUKONT` = 'H', `I_YEDEK5` = 0, `I_YEDEK6` = 0, `IRSKAYIT_TUTSUN` = 'H', `KAPASITEKONTROLU` = 'H', `SERIFATURADAMI` = 'H', `URUNHACIMKONTROLU` = 'H'
-
 
 ## TBLDEPSAYIM
 
@@ -337,7 +331,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 
 **Varsayılan değerler:** `BRUTMIKTAR` = 0, `F_YEDEK5` = 0, `F_YEDEK6` = 0, `I_YEDEK3` = 0, `I_YEDEK4` = 0, `NETMIKTAR` = 0
 
-
 ## TBLDEPTESAYRIBAKIYE
 
 Dinamik depo teslim/bakiye kayıtları *
@@ -370,3 +363,35 @@ Yedek alanlar: `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13)
 |---|---|
 | `TBLDEPTESAYRIBAKIYE_FKEY1` | `SUBE_KODU` |
 
+## TBLDEPSAYIMSERI
+
+Depo sayımındaki seri numaraları
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `KAYIT_TIPI` | char | 1 | evet |  | Kayıt tipi (D devir) |
+| `SERI_NO` | varchar | 50 | evet |  | Seri numarası |
+| `STOK_KODU` | TDBSTOKKOD | 35 | evet |  | Stok kodu |
+| `SIRA_NO` | TDBINTEGER | 4 | hayır |  | Sıra numarası |
+| `STRA_INC` | TDBINTEGER | 4 | evet |  | Bağlı stok hareketi numarası |
+| `HUCREKODU` | varchar | 15 | hayır |  | Hücre kodu |
+| `TARIH` | TDBDATETIME | 8 | evet |  | İşlem tarihi |
+| `ACIK1` | varchar | 50 | evet |  | Açıklama 1 |
+| `ACIK2` | varchar | 50 | evet |  | Açıklama 2 |
+| `GCKOD` | char | 1 | evet |  | Yön (G giriş, C çıkış) |
+| `MIKTAR` | TDBFLOAT | 13 | evet |  | Miktar |
+| `MIKTAR2` | TDBFLOAT | 13 | evet |  | 2. miktar sınırı |
+| `BELGENO` | TDBBELGENO | 15 | evet |  | Belge numarası |
+| `BELGETIP` | char | 1 | evet |  | Belge tipi |
+| `HARACIK` | varchar | 35 | evet |  | Hareket açıklaması |
+| `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
+| `DEPOKOD` | TDBSMALLINT | 2 | evet |  | Depo kodu |
+| `SIPNO` | TDBBELGENO | 15 | evet |  | Sipariş numarası |
+| `KARSISERI` | varchar | 50 | evet |  | Mamulün karşı seri numarası |
+| `ONAYTIPI` | char | 1 | evet |  | Onay durumu |
+| `ONAYNUM` | TDBINTEGER | 4 | evet |  | Onay numarası |
+| `ACIK3` | varchar | 100 | evet |  | Açıklama 3 |
+
+Yedek alanlar: `YEDEK1` (varchar 30), `YEDEK2` (TDBDATETIME 8), `YEDEK3` (TDBFLOAT 13), `YEDEK4` (TDBINTEGER 4), `YEDEK5` (TDBSMALLINT 2), `YEDEK6` (TDBBYTE 1), `YEDEK7` (char 1), `YEDEK8` (char 1)

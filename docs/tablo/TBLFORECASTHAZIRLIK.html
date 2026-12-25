@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TBLFORECASTHAZIRLIK tablosu: Tahmin hazırlık verileri | Logo Netsis</title>
-<meta name="description" content="Logo Netsis TBLFORECASTHAZIRLIK tablosu: Tahmin hazırlık verileri. 21 alanın Türkçe açıklaması ve tipi: INCKEYNO, ISLETME_KODU, PERIYOTNO, STOK_KODU, YAPKOD, KOD.">
+<meta name="description" content="Logo Netsis TBLFORECASTHAZIRLIK tablosu: Tahmin hazırlık verileri. 31 alanın Türkçe açıklaması ve tipi: INCKEYNO, ISLETME_KODU, PERIYOTNO, STOK_KODU, YAPKOD.">
 <link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLFORECASTHAZIRLIK.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLFORECASTHAZIRLIK.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLFORECASTHAZIRLIK.html">
@@ -16,7 +16,7 @@
 <main>
 <nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m19">MRP</a></nav>
 <h1><code>TBLFORECASTHAZIRLIK</code> tablosu</h1>
-<p>Tahmin hazırlık verileri *. Logo Netsis veritabanında, MRP modülünde yer alır.</p>
+<p>Tahmin hazırlık verileri. Logo Netsis veritabanında, MRP modülünde yer alır.</p>
 <p>Birincil anahtar: <code>INCKEYNO</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -31,6 +31,16 @@
 <tr><td><code>FIRMA_DOVTUT</code></td><td>Siparişte teslim edilen miktar</td><td>TDBFLOAT (13)</td></tr>
 <tr><td><code>YILKODU</code></td><td>Yıl kodu</td><td>varchar (4)</td></tr>
 <tr><td><code>FLAG</code></td><td>Tür (1 alış, 2 satış, 3 sarf, 4 üretim)</td><td>char (1)</td></tr>
+<tr><td><code>ROOTID</code></td><td>Kök kayıt numarası †</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>PLANID</code></td><td>Plan numarası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>MIKTAR2</code></td><td>2. miktar sınırı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>OLCUBR_MIKTAR2</code></td><td>2. birimdeki miktar †</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>ISMISSING</code></td><td>Eksik veri mi †</td><td>char (1)</td></tr>
+<tr><td><code>MISSING_MIKTAR</code></td><td>Eksik verinin miktarı †</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SIRKET</code></td><td>Şirket</td><td>varchar (30)</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>ISDECIMAL</code></td><td>Ondalıklı miktar mı †</td><td>int (4)</td></tr>
+<tr><td><code>GUNCELSATIS</code></td><td>Güncel satışlar tahmine katılsın</td><td>TDBBYTE (1)</td></tr>
 <tr><td><code>C_YEDEK1</code></td><td>Yedek alan</td><td>char (1)</td></tr>
 <tr><td><code>C_YEDEK2</code></td><td>Yedek alan</td><td>char (1)</td></tr>
 <tr><td><code>I_YEDEK1</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>

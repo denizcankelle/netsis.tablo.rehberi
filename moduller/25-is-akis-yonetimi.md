@@ -6,8 +6,8 @@
 |---|---|---|
 | [`TBLWORKPATH`](#tblworkpath) | İş akışları | 22 |
 | [`TBLWORKPATHTRA`](#tblworkpathtra) | İş akışı adımları | 27 |
-| [`TBLWORKFLOWTRA`](#tblworkflowtra) | İş akışında kapatılan açık işler | 36 |
-| [`TBLWORKPATHOPERATOR`](#tblworkpathoperator) | İş akışı operatörleri * | 31 |
+| [`TBLWORKFLOWTRA`](#tblworkflowtra) | İş akışında kapatılan açık işler | 37 |
+| [`TBLWORKPATHOPERATOR`](#tblworkpathoperator) | İş akışı operatörleri | 31 |
 
 ## TBLWORKPATH
 
@@ -49,7 +49,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 
 **Varsayılan değerler:** `PATHTIPI` = 'H'
 
-
 ## TBLWORKPATHTRA
 
 İş akışı adımları
@@ -90,7 +89,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 
 **Varsayılan değerler:** `TAKVIMEBAKILSIN` = 'H', `SURE` = 0
 
-
 ## TBLWORKFLOWTRA
 
 İş akışında kapatılan açık işler
@@ -121,6 +119,7 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | varchar | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
+| `ONLINE_ONAY_ID` | int | 4 | evet |  | E-posta ile alınan onayın numarası |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 4), `L_YEDEK2` (TDBINTEGER 4), `L_YEDEK3` (TDBINTEGER 4), `L_YEDEK4` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `D_YEDEK3` (TDBDATETIME 8), `D_YEDEK4` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
@@ -142,10 +141,9 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 
 **Varsayılan değerler:** `DBOPTYPE` = 'I', `DURUMU` = 'B'
 
-
 ## TBLWORKPATHOPERATOR
 
-İş akışı operatörleri *
+İş akışı operatörleri
 
 **Birincil anahtar:** `SUBE_KODU`, `MASPATHCODE`, `MASUSERCODE`, `STATUS`
 
@@ -178,4 +176,3 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 | `TBLWORKPATHOPERATORPKEY` | `SUBE_KODU`, `MASPATHCODE`, `MASUSERCODE`, `STATUS` | evet | clustered |
 
 **Varsayılan değerler:** `DELEGATIONTYPE` = 0, `DELEGATEDUSER` = -1, `EMAIL` = 'H', `EMAILTYPE` = 0, `EMAILRECEIVER` = -1, `EMAILDESIGN` = 'H', `MASUSERCODE` = -1
-

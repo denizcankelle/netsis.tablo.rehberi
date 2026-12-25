@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLEIRSMAS tablosu: e-İrsaliye başlıkları; gönderici ve alıcı bilgileri | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLEIRSMAS tablosu: e-İrsaliye başlıkları; gönderici ve alıcı bilgileri. 55 alanın Türkçe açıklaması ve tipi: INCKEYNO, EFATINCKEYNO, FATIRS_NO.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLEIRSMAS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLEIRSMAS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLEIRSMAS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLEIRSMAS", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLEIRSMAS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m3">Fatura ve Sipariş</a></nav>
+<h1><code>TBLEIRSMAS</code> tablosu</h1>
+<p>e-İrsaliye başlıkları; gönderici ve alıcı bilgileri. Logo Netsis veritabanında, Fatura ve Sipariş modülünde yer alır.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>INCKEYNO</code></td><td>Otomatik artan kayıt numarası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>EFATINCKEYNO</code></td><td>Bağlı e-fatura kaydı</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>FATIRS_NO</code></td><td>Belge numarası</td><td>varchar (17)</td></tr>
+<tr><td><code>CARIKOD</code></td><td>Cari kodu</td><td>varchar (15)</td></tr>
+<tr><td><code>FTIRSIP</code></td><td>Belge tipi (1 satış fat., 2 alış fat., 3 satış irs., 4 alış irs., 6 müşteri sip., 7 satıcı sip.)</td><td>char (1)</td></tr>
+<tr><td><code>SUPP_CARI_ISIM</code></td><td>Göndericinin unvanı</td><td>varchar (100)</td></tr>
+<tr><td><code>TARIH</code></td><td>İşlem tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>SUPP_CARI_VERGINUMARASI</code></td><td>Göndericinin vergi numarası</td><td>varchar (15)</td></tr>
+<tr><td><code>SUPP_CARI_TCKIMLIKNO</code></td><td>Göndericinin T.C. kimlik numarası</td><td>varchar (15)</td></tr>
+<tr><td><code>SUPP_CARI_VERGIDAIRESI</code></td><td>Göndericinin vergi dairesi</td><td>varchar (50)</td></tr>
+<tr><td><code>SUPP_CARI_ADRES</code></td><td>Göndericinin adresi</td><td>varchar (100)</td></tr>
+<tr><td><code>SUPP_CARI_ULKEKODU</code></td><td>Göndericinin ülke kodu</td><td>varchar (50)</td></tr>
+<tr><td><code>SUPP_CARI_IL</code></td><td>Göndericinin ili</td><td>varchar (50)</td></tr>
+<tr><td><code>SUPP_CARI_ILCE</code></td><td>Göndericinin ilçesi</td><td>varchar (50)</td></tr>
+<tr><td><code>SUPP_CARI_EMAIL</code></td><td>Göndericinin e-posta adresi</td><td>varchar (50)</td></tr>
+<tr><td><code>SUPP_CARI_WEBSITEURI</code></td><td>Göndericinin web adresi</td><td>varchar (50)</td></tr>
+<tr><td><code>DURUM</code></td><td>Durum</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>UUID</code></td><td>e-Belge benzersiz numarası (ETTN)</td><td>varchar (200)</td></tr>
+<tr><td><code>RESPONSECODE</code></td><td>Yanıt kodu</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>SENDERNAME</code></td><td>Gönderen unvanı</td><td>varchar (200)</td></tr>
+<tr><td><code>SENDERVNO</code></td><td>Gönderen vergi numarası</td><td>varchar (50)</td></tr>
+<tr><td><code>CUST_CARI_VERGINUMARASI</code></td><td>Alıcının vergi numarası</td><td>varchar (15)</td></tr>
+<tr><td><code>CUST_CARI_VERGIDAIRESI</code></td><td>Alıcının vergi dairesi</td><td>varchar (50)</td></tr>
+<tr><td><code>CUST_CARI_ISIM</code></td><td>Alıcının unvanı</td><td>varchar (100)</td></tr>
+<tr><td><code>CUST_CARI_ADRES</code></td><td>Alıcının adresi</td><td>varchar (100)</td></tr>
+<tr><td><code>CUST_CARI_ULKEKODU</code></td><td>Alıcının ülke kodu</td><td>varchar (50)</td></tr>
+<tr><td><code>CUST_CARI_IL</code></td><td>Alıcının ili</td><td>varchar (50)</td></tr>
+<tr><td><code>CUST_CARI_ILCE</code></td><td>Alıcının ilçesi</td><td>varchar (50)</td></tr>
+<tr><td><code>CUST_CARI_WEBSITEURI</code></td><td>Alıcının web adresi</td><td>varchar (50)</td></tr>
+<tr><td><code>CUST_CARI_TCKIMLIKNO</code></td><td>Alıcının T.C. kimlik numarası</td><td>varchar (15)</td></tr>
+<tr><td><code>SHIP_LICENSEPLATEID</code></td><td>Araç plakası</td><td>varchar (20)</td></tr>
+<tr><td><code>SHIP_CARRIERVKN</code></td><td>Taşıyıcının vergi numarası</td><td>varchar (25)</td></tr>
+<tr><td><code>SHIP_CARRIERNAME</code></td><td>Taşıyıcının unvanı</td><td>varchar (50)</td></tr>
+<tr><td><code>SHIP_CARRIERSUBCITY</code></td><td>Taşıyıcının ilçesi</td><td>varchar (50)</td></tr>
+<tr><td><code>SHIP_CARRIERCITY</code></td><td>Taşıyıcının ili</td><td>varchar (50)</td></tr>
+<tr><td><code>SHIP_CARRIERCOUNTRY</code></td><td>Taşıyıcının ülkesi</td><td>varchar (50)</td></tr>
+<tr><td><code>SHIP_CARRIERPOSTAL</code></td><td>Taşıyıcının posta kodu</td><td>varchar (8)</td></tr>
+<tr><td><code>SHIP_DPERSON1FIRSTNAME</code></td><td>1. şoförün adı</td><td>varchar (50)</td></tr>
+<tr><td><code>SHIP_DPERSON1FAMILYNAME</code></td><td>1. şoförün soyadı</td><td>varchar (50)</td></tr>
+<tr><td><code>SHIP_DPERSON1TITLE</code></td><td>1. şoförün açıklaması</td><td>varchar (50)</td></tr>
+<tr><td><code>SHIP_DPERSON1NID</code></td><td>1. şoförün T.C. kimlik numarası</td><td>varchar (20)</td></tr>
+<tr><td><code>SHIP_DPERSON2FIRSTNAME</code></td><td>2. şoförün adı</td><td>varchar (50)</td></tr>
+<tr><td><code>SHIP_DPERSON2FAMILYNAME</code></td><td>2. şoförün soyadı</td><td>varchar (50)</td></tr>
+<tr><td><code>SHIP_DPERSON2TITLE</code></td><td>2. şoförün açıklaması</td><td>varchar (50)</td></tr>
+<tr><td><code>SHIP_DPERSON2NID</code></td><td>2. şoförün T.C. kimlik numarası</td><td>varchar (20)</td></tr>
+<tr><td><code>SHIP_DPERSON3FIRSTNAME</code></td><td>3. şoförün adı</td><td>varchar (50)</td></tr>
+<tr><td><code>SHIP_DPERSON3FAMILYNAME</code></td><td>3. şoförün soyadı</td><td>varchar (50)</td></tr>
+<tr><td><code>SHIP_DPERSON3TITLE</code></td><td>3. şoförün açıklaması</td><td>varchar (50)</td></tr>
+<tr><td><code>SHIP_DPERSON3NID</code></td><td>3. şoförün T.C. kimlik numarası</td><td>varchar (20)</td></tr>
+<tr><td><code>SHIP_SEVKTAR</code></td><td>Sevk tarihi ve saati</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>SHIPDORSEPLAKA1</code></td><td>1. dorse plakası</td><td>varchar (20)</td></tr>
+<tr><td><code>SHIPDORSEPLAKA2</code></td><td>2. dorse plakası</td><td>varchar (20)</td></tr>
+<tr><td><code>SHIPDORSEPLAKA3</code></td><td>3. dorse plakası</td><td>varchar (20)</td></tr>
+<tr><td><code>PROFILEID</code></td><td>e-Fatura senaryosu (0 temel, 1 ticari)</td><td>tinyint (1)</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>TDBSMALLINT (2)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/04-fatura-ve-siparis.md#tbleirsmas">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/TBLEIRSMAS.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

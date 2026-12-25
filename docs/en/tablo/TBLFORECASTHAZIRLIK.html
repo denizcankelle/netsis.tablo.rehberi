@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TBLFORECASTHAZIRLIK table: Forecast preparation data | Logo Netsis</title>
-<meta name="description" content="Logo Netsis table TBLFORECASTHAZIRLIK: Forecast preparation data. Descriptions and types of its 21 fields: INCKEYNO, ISLETME_KODU, PERIYOTNO, STOK_KODU, YAPKOD, KOD.">
+<meta name="description" content="Logo Netsis table TBLFORECASTHAZIRLIK: Forecast preparation data. Descriptions and types of its 31 fields: INCKEYNO, ISLETME_KODU, PERIYOTNO, STOK_KODU.">
 <link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLFORECASTHAZIRLIK.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLFORECASTHAZIRLIK.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLFORECASTHAZIRLIK.html">
@@ -16,7 +16,7 @@
 <main>
 <nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m19">MRP</a></nav>
 <h1><code>TBLFORECASTHAZIRLIK</code> table</h1>
-<p>Forecast preparation data *. Part of the MRP module in the Logo Netsis database.</p>
+<p>Forecast preparation data. Part of the MRP module in the Logo Netsis database.</p>
 <p>Primary key: <code>INCKEYNO</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -31,6 +31,16 @@
 <tr><td><code>FIRMA_DOVTUT</code></td><td>Quantity delivered on the order</td><td>TDBFLOAT (13)</td></tr>
 <tr><td><code>YILKODU</code></td><td>Year code</td><td>varchar (4)</td></tr>
 <tr><td><code>FLAG</code></td><td>Type (1 purchase, 2 sales, 3 consumption, 4 production)</td><td>char (1)</td></tr>
+<tr><td><code>ROOTID</code></td><td>Root record number †</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>PLANID</code></td><td>Plan number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>MIKTAR2</code></td><td>Quantity threshold 2</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>OLCUBR_MIKTAR2</code></td><td>Quantity in the second unit †</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>ISMISSING</code></td><td>Is the data missing †</td><td>char (1)</td></tr>
+<tr><td><code>MISSING_MIKTAR</code></td><td>Quantity of the missing data †</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SIRKET</code></td><td>Company</td><td>varchar (30)</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>ISDECIMAL</code></td><td>Is the quantity decimal †</td><td>int (4)</td></tr>
+<tr><td><code>GUNCELSATIS</code></td><td>Include current sales in the forecast</td><td>TDBBYTE (1)</td></tr>
 <tr><td><code>C_YEDEK1</code></td><td>Reserved field</td><td>char (1)</td></tr>
 <tr><td><code>C_YEDEK2</code></td><td>Reserved field</td><td>char (1)</td></tr>
 <tr><td><code>I_YEDEK1</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>

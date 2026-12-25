@@ -1,6 +1,6 @@
 # Banka Modülü
 
-[← Ana sayfa](../README.md) · 45 tablo
+[← Ana sayfa](../README.md) · 51 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
@@ -22,12 +22,12 @@
 | [`TBLBNKHESTRASIRA`](#tblbnkhestrasira) | Banka hareketleri için sıradaki kayıt numarası | 1 |
 | [`TBLBNKTEMSABIT`](#tblbnktemsabit) | Alınan ve verilen teminat mektupları | 42 |
 | [`TBLBNKKURUMMAS`](#tblbnkkurummas) | Banka bazında kurum bilgileri | 18 |
-| [`TBLBNKLOGTRA`](#tblbnklogtra) | Banka modülü işlem kayıtları (log) | 92 |
+| [`TBLBNKLOGTRA`](#tblbnklogtra) | Banka modülü işlem kayıtları (log) | 128 |
 | [`TBLBNKMSRF`](#tblbnkmsrf) | Kredi tahsilatlarından doğan kesintiler | 19 |
 | [`TBLBNKODEEMIR`](#tblbnkodeemir) | Banka ödeme emirleri | 29 |
-| [`TBLBNKONLINEFONK`](#tblbnkonlinefonk) | Online bankacılık fonksiyonları * | 18 |
-| [`TBLBNKONLOTMODEME`](#tblbnkonlotmodeme) | Online otomatik ödeme kayıtları * | 41 |
-| [`TBLBNKONLOTMTRANS`](#tblbnkonlotmtrans) | Online otomatik transfer kayıtları * | 21 |
+| [`TBLBNKONLINEFONK`](#tblbnkonlinefonk) | Online bankacılık fonksiyonları | 18 |
+| [`TBLBNKONLOTMODEME`](#tblbnkonlotmodeme) | Online otomatik ödeme kayıtları | 41 |
+| [`TBLBNKONLOTMTRANS`](#tblbnkonlotmtrans) | Online otomatik transfer kayıtları | 21 |
 | [`TBLBNKTEMTRA`](#tblbnktemtra) | Teminat mektubu komisyon hareketleri | 42 |
 | [`TBLBNKTMPEMIR`](#tblbnktmpemir) | Online ödeme emirleri için geçici kayıtlar | 5 |
 | [`TBLKRTMAS`](#tblkrtmas) | Kredi kartı tanımları | 20 |
@@ -36,19 +36,25 @@
 | [`TBLKRTSOZTRA`](#tblkrtsoztra) | Kart sözleşmesi detayları | 24 |
 | [`TBLKRTTIP`](#tblkrttip) | Kredi kartı tipleri | 18 |
 | [`TBLKRTTHSLT`](#tblkrtthslt) | Kredi kartı tahsilatları | 25 |
-| [`TBLKRTTHSLTEK`](#tblkrtthsltek) | Kredi kartı tahsilatı ek bilgileri * | 20 |
-| [`TBLBNKODEPLAN`](#tblbnkodeplan) | Banka ödeme planları * | 28 |
-| [`TBLBNKONLINEPRM`](#tblbnkonlineprm) | Online bankacılık parametreleri * | 3 |
-| [`TBLONLINEBANKLOG`](#tblonlinebanklog) | Online bankacılık logları * | 20 |
-| [`TBLSWIFTPARAM`](#tblswiftparam) | MT940 parametreleri | 25 |
+| [`TBLKRTTHSLTEK`](#tblkrtthsltek) | Kredi kartı tahsilatı ek bilgileri | 20 |
+| [`TBLBNKODEPLAN`](#tblbnkodeplan) | Banka ödeme planları | 28 |
+| [`TBLBNKONLINEPRM`](#tblbnkonlineprm) | Online bankacılık parametreleri | 3 |
+| [`TBLONLINEBANKLOG`](#tblonlinebanklog) | Online bankacılık logları | 20 |
+| [`TBLSWIFTPARAM`](#tblswiftparam) | MT940 parametreleri | 26 |
 | [`TBLSWIFTISLEMKOD`](#tblswiftislemkod) | MT940 işlem kodları | 16 |
-| [`TBLSWIFTKURAL`](#tblswiftkural) | MT940 eşleştirme kuralları | 25 |
+| [`TBLSWIFTKURAL`](#tblswiftkural) | MT940 eşleştirme kuralları | 27 |
 | [`TBLSWIFTISLEMKODKURAL`](#tblswiftislemkodkural) | MT940 işlem kodu–kural eşleşmeleri | 19 |
 | [`TBLSWIFTDOCMAS`](#tblswiftdocmas) | MT940 ekstre başlıkları | 26 |
 | [`TBLSWIFTDOCTRA`](#tblswiftdoctra) | MT940 ekstre hareketleri | 40 |
-| [`TBLSWIFTDOCTRAEK`](#tblswiftdoctraek) | MT940 hareketlerinin ek açıklamaları | 20 |
+| [`TBLSWIFTDOCTRAEK`](#tblswiftdoctraek) | MT940 hareketlerinin ek açıklamaları | 22 |
 | [`TBLBNKDESENMAS`](#tblbnkdesenmas) | Banka dosya deseni başlıkları | 24 |
 | [`TBLBNKDESENTRA`](#tblbnkdesentra) | Banka dosya deseni detayları | 40 |
+| [`TBLFONSABIT`](#tblfonsabit) | Fon tanımları | 11 |
+| [`TBLKRTMASFIRMA`](#tblkrtmasfirma) | Firma kredi kartları | 29 |
+| [`TBLKRTODEME`](#tblkrtodeme) | Firma kredi kartı ödemeleri | 35 |
+| [`TBLDBSFATURATRA`](#tbldbsfaturatra) | Doğrudan borçlandırma (DBS) fatura satırları | 30 |
+| [`TBLDBSFATURAMAS`](#tbldbsfaturamas) | Doğrudan borçlandırma (DBS) fatura başlıkları | 18 |
+| [`TBLDBSLIMITRISK`](#tbldbslimitrisk) | DBS limit ve risk bilgileri | 25 |
 
 ## TBLTCMBANASABIT
 
@@ -79,7 +85,6 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 | `TBLTCMBANASABITPK` | `BANKAKODU` | evet | clustered |
 
 **Varsayılan değerler:** `ONLINEDESTEK` = 'H', `YURTDISI` = 'H'
-
 
 ## TBLTCMBSUBESABIT
 
@@ -121,7 +126,6 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 
 **Varsayılan değerler:** `DURUM` = 0, `ULKEKODU` = 'TR'
 
-
 ## TBLBNKGKSSABIT
 
 Genel kredi sözleşmeleri
@@ -162,7 +166,6 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 | `TBLBNKGKSSABITFK1` | `NETBANKAKODU`, `NETSUBEKODU` |
 
 **Varsayılan değerler:** `DOVTIP` = 0, `TUTAR` = 0, `TIPI` = 0
-
 
 ## TBLBNKHESSABIT
 
@@ -239,7 +242,6 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 
 **Varsayılan değerler:** `CEKSENKARKREDI` = 'H', `DOVIZTIPI` = 0, `DURUM` = 0, `FAIZDEGSAY` = 0, `HESALACTOP` = 0, `HESALACTOPDOV` = 0, `HESAPTIPI` = 0, `HESBORCTOP` = 0, `HESBORCTOPDOV` = 0, `KILIT` = 'H', `ONAYNUM` = 0, `ONAYTIPI` = 'A'
 
-
 ## TBLBNKSABIT
 
 Banka ana kartları
@@ -282,7 +284,6 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 
 **Varsayılan değerler:** `DURUM` = 0
 
-
 ## TBLBNKSUBESABIT
 
 Banka şubeleri
@@ -309,7 +310,7 @@ Banka şubeleri
 | `ACIKLAMA3` | varchar | 50 | evet |  | Açıklama 3 |
 | `CEKSENKREDIORAN` | TDBFLOAT | 13 | evet |  | Çek/senet kredi oranı |
 | `DURUM` | TDBBYTE | 1 | evet |  | Durum |
-| `ILGILI` | varchar | 50 | evet |  | İlgili kişi † |
+| `ILGILI` | varchar | 50 | evet |  | İlgili kişi |
 | `GENKRDDOVIZTIPI` | TDBBYTE | 1 | evet |  | Kredi limiti döviz tipi |
 | `GENELKREDILIMIT` | TDBFLOAT | 13 | evet |  | Genel kredi limiti |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
@@ -337,7 +338,6 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 
 **Varsayılan değerler:** `CEKSENKREDIORAN` = 0, `DURUM` = 0, `GENELKREDILIMIT` = 0, `GENKRDDOVIZTIPI` = 0, `TAKVIMKODU` = 0
 
-
 ## TBLBNKPARAMGENEL
 
 Banka modülü genel parametreleri
@@ -359,7 +359,6 @@ Banka modülü genel parametreleri
 Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4` (char 1), `YEDEK5` (TDBINTEGER 4), `YEDEK6` (TDBINTEGER 4), `YEDEK7` (TDBFLOAT 13), `YEDEK8` (TDBFLOAT 13), `YEDEK9` (TDBDATETIME 8), `YEDEK10` (TDBDATETIME 8), `YEDEK11` (varchar 50), `YEDEK12` (varchar 50)
 
 **Varsayılan değerler:** `BSMVORAN` = 0, `DAMGAORAN` = 0, `KKDFORAN` = 0, `MSIGVORAN` = 0, `SSDFORAN` = 0
-
 
 ## TBLBNKPARAMSUBE
 
@@ -404,7 +403,6 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4`
 |---|---|
 | `TBLBNKPARAMSUBEFK1` | `SUBE_KODU` |
 
-
 ## TBLBNKTEMTIPSABIT
 
 Teminat tipleri
@@ -429,7 +427,6 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 | İndeks | Alanlar | Benzersiz | Tür |
 |---|---|---|---|
 | `TBLBNKTEMTIPSABITPK` | `TEMTIPI` | evet | clustered |
-
 
 ## TBLBNKSUBELIMIT
 
@@ -468,7 +465,6 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 | `TBLBNKSUBELIMITFK2` | `TEMTIPI` |
 
 **Varsayılan değerler:** `DOVIZTIPI` = 0, `KREDILIMIT` = 0
-
 
 ## TBLBNKYETSABIT
 
@@ -520,7 +516,6 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 |---|---|
 | `TBLBNKYETSABITFK1` | `NETBANKAKODU`, `NETSUBEKODU` |
 
-
 ## TBLBNKYETEMAIL
 
 Banka yetkililerinin e-posta adresleri
@@ -553,7 +548,6 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 | Ad | Alanlar |
 |---|---|
 | `TBLBNKYETEMAILFK1` | `YETKILIKODU` |
-
 
 ## TBLBNKKSTTIP
 
@@ -589,7 +583,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 | Ad | Alanlar |
 |---|---|
 | `TBLBNKKSTTIP_FKEY` | `ISLETME_KODU` |
-
 
 ## TBLBNKKSTMAS
 
@@ -635,7 +628,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 | `TBLBNKKSTMAS_FKEY2` | `KSTTIPINCKEYNO` |
 
 **Varsayılan değerler:** `KSTSIRA` = 0
-
 
 ## TBLBNKHESTRA
 
@@ -701,7 +693,6 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 
 **Varsayılan değerler:** `DOVIZTIPI` = 0, `DOVIZTUTAR` = 0, `FAIZORAN` = 0, `HARTIPI` = 0, `HARTURU` = 0, `ONAYNUM` = 0, `ONAYTIPI` = 'A', `OTOINCKEYNO` = 'E', `TUTAR` = 0
 
-
 ## TBLBNKHESTRASIRA
 
 Banka hareketleri için sıradaki kayıt numarası
@@ -719,7 +710,6 @@ Banka hareketleri için sıradaki kayıt numarası
 | İndeks | Alanlar | Benzersiz | Tür |
 |---|---|---|---|
 | `TBLBNKHESTRASIRAPK` | `NEXTINCKEYNO` | evet | clustered |
-
 
 ## TBLBNKTEMSABIT
 
@@ -787,7 +777,6 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 
 **Varsayılan değerler:** `DOVIZTIPI` = 0, `DOVIZTUTAR` = 0, `DURUM` = 0, `HARTURU` = -1, `KOMISYONORAN` = 0, `KOMODEMEORAN` = 0, `RISKDOVIZ` = 'H', `RISKEDAHIL` = 'H', `SURETIPI` = 0, `TEMTIPI` = 0, `TEMTURU` = 0, `TUTAR` = 0
 
-
 ## TBLBNKKURUMMAS
 
 Banka bazında kurum bilgileri
@@ -821,7 +810,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 | Ad | Alanlar |
 |---|---|
 | `TBLBNKKURUMMAS_FKEY` | `SUBE_KODU` |
-
 
 ## TBLBNKLOGTRA
 
@@ -909,6 +897,42 @@ Banka modülü işlem kayıtları (log)
 | `ONAYNUM` | TDBINTEGER | 4 | evet |  | Onay numarası |
 | `MASRAFTEKCOK` | TDBBYTE | 1 | evet |  | Masraf tek/çok ayarı |
 | `KAYNAK` | char+C1188 | 1 | evet |  | Kayıt kaynağı |
+| `LIBORORAN` | TDBFLOAT | 13 | evet |  | Libor oranı † |
+| `SPREADORAN` | TDBFLOAT | 13 | evet |  | Spread oranı † |
+| `IHRACAT` | char | 1 | evet |  | İhracat e-faturası kullanılıyor mu |
+| `TAKSIT` | TDBBYTE | 1 | evet |  | Taksit bilgisi |
+| `DONEM` | TDBBYTE | 1 | evet |  | Dönem † |
+| `TAKSITTUTAR` | TDBFLOAT | 13 | evet |  | Taksit tutarı |
+| `TAKSITDOVTUTAR` | TDBFLOAT | 13 | evet |  | Taksit tutarı, döviz |
+| `KALANTUTAR` | TDBFLOAT | 13 | evet |  | Kalan ana para |
+| `KALANDOVTUTAR` | TDBFLOAT | 13 | evet |  | Kalan ana para, döviz |
+| `HANGITAKSIT` | TDBBYTE | 1 | evet |  | Taksit sırası † |
+| `KARSIIBANNO` | varchar | 30 | evet |  | Karşı hesabın IBAN numarası † |
+| `BASITFAIZKULLAN` | char | 1 | evet |  | Basit faiz kullanılsın |
+| `ODEPLAN` | char | 1 | evet |  | Taksitli kredide ödeme planı kullanılsın |
+| `FAIZVERGIDAHIL` | char | 1 | evet |  | Taksitli kredide faize vergi dahil mi |
+| `CEZABA` | char | 1 | evet |  | Ceza kaydının borç/alacak yönü |
+| `CEZAMUHKODU` | TDBMUHKOD | 35 | evet |  | Cezanın muhasebe hesabı |
+| `CEZATUTAR` | TDBFLOAT | 13 | evet |  | Ceza tutarı |
+| `CEZADOVIZTIPI` | TDBBYTE | 1 | evet |  | Cezanın döviz tipi |
+| `CEZADOVIZTUTAR` | TDBFLOAT | 13 | evet |  | Cezanın döviz tutarı |
+| `CEZANETHESKODU` | varchar | 15 | evet |  | Cezanın banka hesap kodu † |
+| `CEZAPROJEKODU` | varchar | 15 | evet |  | Cezanın proje kodu |
+| `CEZAMUHREFKOD` | varchar | 15 | evet |  | Cezanın muhasebe referans kodu |
+| `CEZAORANI` | TDBFLOAT | 13 | evet |  | Ceza oranı |
+| `ERKENKAPATILMIS` | char | 1 | evet |  | Kredi erken kapatıldı mı |
+| `ARAODEME` | char | 1 | evet |  | Rotatif kredide ara ödeme |
+| `KREDI_NO` | varchar | 50 | evet |  | Kredi numarası |
+| `BELGE_TURU` | char | 1 | evet |  | Belge türü |
+| `STOPAJBA` | char | 1 | evet |  | Stopaj kaydının borç/alacak yönü |
+| `STOPAJMUHKODU` | TDBMUHKOD | 35 | evet |  | Stopajın muhasebe hesabı |
+| `STOPAJTUTAR` | TDBFLOAT | 13 | evet |  | Stopaj tutarı |
+| `STOPAJDOVIZTIPI` | TDBBYTE | 1 | evet |  | Stopajın döviz tipi |
+| `STOPAJDOVIZTUTAR` | TDBFLOAT | 13 | evet |  | Stopajın döviz tutarı |
+| `STOPAJNETHESKODU` | varchar | 15 | evet |  | Stopajın banka hesap kodu |
+| `STOPAJPROJEKODU` | varchar | 15 | evet |  | Stopajın proje kodu |
+| `STOPAJMUHREFKOD` | varchar | 15 | evet |  | Stopajın muhasebe referans kodu |
+| `VADEDENONCE` | char | 1 | evet |  | Vadeli hesaptan vadesinden önce para çekme |
 
 Yedek alanlar: `YEDEK1` (varchar 15), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `YEDEK4` (TDBINTEGER 4), `YEDEK5` (TDBINTEGER 4), `YEDEK6` (TDBINTEGER 4), `YEDEK7` (TDBFLOAT 13), `YEDEK8` (TDBFLOAT 13), `YEDEK9` (TDBFLOAT 13), `YEDEK10` (TDBFLOAT 13), `YEDEK11` (TDBDATETIME 8), `YEDEK12` (TDBDATETIME 8), `YEDEK13` (TDBDATETIME 8), `YEDEK14` (TDBDATETIME 8), `YEDEK15` (varchar 50), `YEDEK16` (varchar 50)
 
@@ -938,7 +962,6 @@ Yedek alanlar: `YEDEK1` (varchar 15), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4)
 
 **Varsayılan değerler:** `DOVIZTIPI` = 0, `DOVIZTUTAR` = 0, `FAIZORAN` = 0, `GELGIDTUTAR` = 0, `GELGIDDOVIZTIPI` = 0, `GELGIDDOVIZTUTAR` = 0, `ISLEMTIPI` = 0, `KARSIDOVIZTIPI` = 0, `KARSIDOVIZTUTAR` = 0, `MASRAFTEKCOK` = 0, `ONAYNUM` = 0, `ONAYTIPI` = 'A', `TERSKAYIT` = 'H', `TUTAR` = 0, `VERGITUTAR1` = 0, `VERGIDOVIZTIPI1` = 0, `VERGIDOVIZTUTAR1` = 0, `VERGITUTAR2` = 0, `VERGIDOVIZTIPI2` = 0, `VERGIDOVIZTUTAR2` = 0, `YEDMASDOVIZTUTAR2` = 0, `YEDMASTUTAR1` = 0, `YEDMASDOVIZTIPI1` = 0, `YEDMASDOVIZTUTAR1` = 0, `YEDMASTUTAR2` = 0, `YEDMASDOVIZTIPI2` = 0, `YERTIPI` = 0
 
-
 ## TBLBNKMSRF
 
 Kredi tahsilatlarından doğan kesintiler
@@ -957,7 +980,7 @@ Kredi tahsilatlarından doğan kesintiler
 | `BNKKSTINCKEYNO` | TDBINTEGER | 4 | hayır | FK | Banka kesintisi kayıt numarası |
 | `TUTAR` | TDBFLOAT | 13 | evet |  | Tutar |
 | `DOVIZTIPI` | TDBBYTE | 1 | evet |  | Döviz tipi |
-| `DOVIZTUTARI` | TDBFLOAT | 13 | evet |  | Döviz tutarı † |
+| `DOVIZTUTARI` | TDBFLOAT | 13 | evet |  | Döviz tutarı |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `V_YEDEK1` (varchar 50), `V_YEDEK2` (varchar 50)
 
@@ -977,7 +1000,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 | `TBLBNKMSRF_FKEY` | `MUHKODU` |
 | `TBLBNKMSRF_FKEY2` | `PROJEKODU` |
 | `TBLBNKMSRF_FKEY3` | `BNKKSTINCKEYNO` |
-
 
 ## TBLBNKODEEMIR
 
@@ -1027,10 +1049,9 @@ Banka ödeme emirleri
 
 **Varsayılan değerler:** `DOVIZTIPI` = 0, `GONDERILDI` = 'H', `ISKO_TUT` = 0, `TUTAR` = 0, `CH` = 'H'
 
-
 ## TBLBNKONLINEFONK
 
-Online bankacılık fonksiyonları *
+Online bankacılık fonksiyonları
 
 **Birincil anahtar:** `ISLETME_KODU`, `BANKAKODU`, `FONKSIYONID`
 
@@ -1064,10 +1085,9 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 
 **Varsayılan değerler:** `ONLINEDESTEK` = 'H'
 
-
 ## TBLBNKONLOTMODEME
 
-Online otomatik ödeme kayıtları *
+Online otomatik ödeme kayıtları
 
 **Birincil anahtar:** `BANKAKODU`, `KURUM`, `ABONENO`
 
@@ -1122,10 +1142,9 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 |---|---|
 | `TBLBNKONLOTMODEME_FKEY` | `SUBE_KODU` |
 
-
 ## TBLBNKONLOTMTRANS
 
-Online otomatik transfer kayıtları *
+Online otomatik transfer kayıtları
 
 **Birincil anahtar:** `KURUM`, `ABONENO`, `ODEMETARIHI`, `FATURATARIHI`
 
@@ -1160,7 +1179,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 |---|---|
 | `TBLBNKONLOTMTRANS_FKEY` | `SUBE_KODU` |
 | `TBLBNKONLOTMTRANS_FKEY2` | `BANKAKODU`, `KURUM`, `ABONENO` |
-
 
 ## TBLBNKTEMTRA
 
@@ -1222,7 +1240,6 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 
 **Varsayılan değerler:** `BSMVDOVIZTUTAR` = 0, `BSMVTUTAR` = 0, `DAMGATUTAR` = 0, `DAMGADOVIZTUTAR` = 0, `KOMDOVIZTUTAR` = 0, `KOMORAN` = 0, `KOMTUTAR` = 0, `TERSKAYIT` = 'H'
 
-
 ## TBLBNKTMPEMIR
 
 Online ödeme emirleri için geçici kayıtlar
@@ -1249,7 +1266,6 @@ Online ödeme emirleri için geçici kayıtlar
 | `TBLBNKTMPEMIRPKEY` | `HARINCKEYNO` | evet | clustered |
 
 **Varsayılan değerler:** `TUTAR` = 0
-
 
 ## TBLKRTMAS
 
@@ -1292,7 +1308,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 | `TBLKRTMAS_FKEY2` | `NETBANKAKODU` |
 | `TBLKRTMAS_FKEY3` | `KRTTIPINCKEYNO` |
 
-
 ## TBLKRTSOZKST
 
 Kart sözleşmesi kesintileri
@@ -1328,7 +1343,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 |---|---|
 | `TBLKRTSOZKST_FKEY` | `KRTSOZTRAINCKEYNO` |
 | `TBLKRTSOZKST_FKEY2` | `BNKKSTINCKEYNO` |
-
 
 ## TBLKRTSOZMAS
 
@@ -1379,7 +1393,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 
 **Varsayılan değerler:** `KILIT` = 'H'
 
-
 ## TBLKRTSOZTRA
 
 Kart sözleşmesi detayları
@@ -1424,7 +1437,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 
 **Varsayılan değerler:** `BLOKAJGUNILAVEGUN` = 0, `BLOKAJGUN` = 0, `TAHSILATSEKLI` = 0, `TAKSITBAS` = 0, `TAKSITBIT` = 0, `VADEATLAMA` = 0, `VADEGUNILAVEGUN` = 0, `VADEGUN` = 0
 
-
 ## TBLKRTTIP
 
 Kredi kartı tipleri
@@ -1462,7 +1474,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 |---|---|
 | `TBLKRTTIP_FKEY` | `ISLETME_KODU` |
 
-
 ## TBLKRTTHSLT
 
 Kredi kartı tahsilatları
@@ -1483,10 +1494,10 @@ Kredi kartı tahsilatları
 | `TUTAR` | TDBFLOAT | 13 | evet |  | Tutar |
 | `DUZELTILMISTUTAR` | TDBFLOAT | 13 | evet |  | Tutar elle düzeltildiyse yeni tutar |
 | `DOVIZTIPI` | TDBBYTE | 1 | evet |  | Döviz tipi |
-| `DOVIZTUTARI` | TDBFLOAT | 13 | evet |  | Döviz tutarı † |
+| `DOVIZTUTARI` | TDBFLOAT | 13 | evet |  | Döviz tutarı |
 | `DUZELTILMISDOVIZTUTAR` | TDBFLOAT | 13 | evet |  | Döviz tutarı elle düzeltildiyse yeni tutar |
 | `PROJE_KODU` | TDBPROJEKOD | 15 | evet | FK | Proje kodu |
-| `PLASIYERKODU` | TDBPLASIYER | 8 | evet |  | Plasiyer kodu † |
+| `PLASIYERKODU` | TDBPLASIYER | 8 | evet |  | Plasiyer kodu |
 | `ONAY` | char | 1 | evet |  | Onay bilgisi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `V_YEDEK1` (varchar 50), `V_YEDEK2` (varchar 50)
@@ -1510,10 +1521,9 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 | `TBLKRTTHSLT_FKEY2` | `BORCNETHESKODU` |
 | `TBLKRTTHSLT_FKEY3` | `PROJE_KODU` |
 
-
 ## TBLKRTTHSLTEK
 
-Kredi kartı tahsilatı ek bilgileri *
+Kredi kartı tahsilatı ek bilgileri
 
 **Birincil anahtar:** `INCKEYNO`
 
@@ -1544,10 +1554,9 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 | `TBLKRTTHSLTEK_FKEY1` | `SUBE_KODU` |
 | `TBLKRTTHSLTEK_FKEY2` | `KRTTHSLTINCKEYNO` |
 
-
 ## TBLBNKODEPLAN
 
-Banka ödeme planları *
+Banka ödeme planları
 
 **Birincil anahtar:** `INCKEYNO`
 
@@ -1591,10 +1600,9 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 
 **Varsayılan değerler:** `BIRIMFIYAT` = 0, `DURUMU` = 0, `MIKTAR` = 0
 
-
 ## TBLBNKONLINEPRM
 
-Online bankacılık parametreleri *
+Online bankacılık parametreleri
 
 **Birincil anahtar:** `ISLETME_KODU`, `ANAHTAR`
 
@@ -1614,10 +1622,9 @@ Online bankacılık parametreleri *
 
 **Varsayılan değerler:** `ISLETME_KODU` = 1
 
-
 ## TBLONLINEBANKLOG
 
-Online bankacılık logları *
+Online bankacılık logları
 
 **Birincil anahtar:** `INCKEYNO`
 
@@ -1654,7 +1661,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 | `TBLONLINEBANKLOG_FKEY_1` | `ISLETME_KODU` |
 | `TBLONLINEBANKLOG_FKEY_2` | `SUBE_KODU` |
 
-
 ## TBLSWIFTPARAM
 
 MT940 parametreleri
@@ -1676,9 +1682,9 @@ MT940 parametreleri
 | `FTP_DOSYA_DIZIN` | varchar | 255 | evet |  | FTP adresi |
 | `FTP_KULLANICI_AD` | varchar | 50 | evet |  | FTP kullanıcı adı |
 | `FTP_KULLANICI_SIFRE` | varchar | 20 | evet |  | FTP şifresi |
+| `KURAL_UYUM_ESLESTIRILSIN` | char | 1 | evet |  | MT940 kuralında yalnızca metin eşleştirilsin |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C_YEDEK4` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
-
 
 ## TBLSWIFTISLEMKOD
 
@@ -1696,7 +1702,6 @@ MT940 işlem kodları
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
-
 
 ## TBLSWIFTKURAL
 
@@ -1721,9 +1726,10 @@ MT940 eşleştirme kuralları
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 | `KURAL_AMACI` | TDBBYTE | 1 | hayır |  | Bilgi amaçlı mı (1: evet) |
+| `PARA_BIRIM` | varchar | 1 | evet |  | Para birimi |
+| `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
-
 
 ## TBLSWIFTISLEMKODKURAL
 
@@ -1744,7 +1750,6 @@ MT940 işlem kodu–kural eşleşmeleri
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
-
 
 ## TBLSWIFTDOCMAS
 
@@ -1772,7 +1777,6 @@ MT940 ekstre başlıkları
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
-
 
 ## TBLSWIFTDOCTRA
 
@@ -1811,7 +1815,6 @@ MT940 ekstre hareketleri
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBSMALLINT 2), `I_YEDEK2` (TDBSMALLINT 2), `I_YEDEK3` (TDBSMALLINT 2), `I_YEDEK4` (TDBSMALLINT 2), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `D_YEDEK3` (TDBDATETIME 8), `D_YEDEK4` (TDBDATETIME 8)
 
-
 ## TBLSWIFTDOCTRAEK
 
 MT940 hareketlerinin ek açıklamaları
@@ -1830,9 +1833,10 @@ MT940 hareketlerinin ek açıklamaları
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
+| `PROJE_KODU` | TDBPROJEKOD | 15 | evet |  | Proje kodu |
+| `REFERANS` | varchar | 15 | evet |  | Referans |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
-
 
 ## TBLBNKDESENMAS
 
@@ -1858,7 +1862,6 @@ Banka dosya deseni başlıkları
 | `DOSYA_ADI_OLUSTURULSUN` | TDBBYTE | 1 | evet |  | Dosya adı oluşturulsun |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
-
 
 ## TBLBNKDESENTRA
 
@@ -1897,3 +1900,160 @@ Banka dosya deseni detayları
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `D_YEDEK3` (TDBDATETIME 8), `D_YEDEK4` (TDBDATETIME 8)
 
+## TBLFONSABIT
+
+Fon tanımları
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `KOD` | varchar | 50 | hayır |  | Kod |
+| `NETBANKAKODU` | varchar | 10 | hayır |  | Banka kodu |
+| `ACIKLAMA` | varchar | 200 | evet |  | Açıklama |
+| `ONAYTIPI` | char | 1 | hayır |  | Onay durumu |
+| `ONAYNUM` | TDBINTEGER | 4 | hayır |  | Onay numarası |
+| `ISLETME_KODU` | TDBSMALLINT | 2 | hayır |  | İşletme kodu |
+| `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
+| `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
+| `KAYITYAPANKUL` | varchar | 12 | evet |  | Kaydı oluşturan kullanıcı |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
+| `DUZELTMEYAPANKUL` | varchar | 12 | evet |  | Son düzelten kullanıcı |
+
+## TBLKRTMASFIRMA
+
+Firma kredi kartları
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `ISLETME_KODU` | TDBSMALLINT | 2 | evet |  | İşletme kodu |
+| `KRTKODU` | TDBBELGENO | 15 | hayır |  | Kart kodu |
+| `KRTNUMARA` | varchar | 16 | evet |  | Kart numarası |
+| `EKKART` | char | 1 | evet |  | Ek kart mı |
+| `BAGLIKARTNO` | TDBBELGENO | 15 | evet |  | Bağlı olduğu kart |
+| `KARTLIMITI` | TDBFLOAT | 13 | evet |  | Kart limiti |
+| `LIMITKONTROL` | char | 1 | evet |  | Limit kontrolü yapılsın |
+| `SONKULLANMAAY` | TDBINTEGER | 4 | evet |  | Son kullanma ayı |
+| `SONKULLANMAYIL` | TDBINTEGER | 4 | evet |  | Son kullanma yılı |
+| `HESKESIMGUNU` | TDBINTEGER | 4 | evet |  | Hesap kesim günü |
+| `ODEMEGUNU` | TDBINTEGER | 4 | evet |  | Ödeme günü |
+| `HESOZETMUHKODU` | TDBMUHKOD | 35 | evet |  | Hesap özetinin muhasebe hesabı |
+| `VERILENPERSONEL` | varchar | 15 | evet |  | Kartın verildiği personel |
+| `FAIZMUHKODU` | TDBMUHKOD | 35 | evet |  | Faiz hesabı |
+| `KREDIKARTBANKAHES` | varchar | 15 | evet |  | Kartın banka hesap kodu |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
+| `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
+| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
+
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `V_YEDEK1` (varchar 50), `V_YEDEK2` (varchar 50)
+
+## TBLKRTODEME
+
+Firma kredi kartı ödemeleri
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER | 4 | hayır |  | Otomatik artan kayıt numarası |
+| `HESAPOZETTARIHI` | TDBDATETIME | 8 | hayır |  | Hesap özeti tarihi |
+| `SONODEMETARIHI` | TDBDATETIME | 8 | hayır |  | Son ödeme tarihi |
+| `KARTKODU` | TDBBELGENO | 15 | evet |  | Kart kodu |
+| `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
+| `ALACAKNETHESKODU` | varchar | 15 | hayır |  | Alacak banka hesap kodu |
+| `BORCNETHESKODU` | varchar | 15 | evet |  | Borç banka hesap kodu |
+| `HARTURU` | TDBBYTE | 1 | hayır |  | Hareket türü |
+| `TUTAR` | TDBFLOAT | 13 | evet |  | Tutar |
+| `DUZELTILMISTUTAR` | TDBFLOAT | 13 | evet |  | Tutar elle düzeltildiyse yeni tutar |
+| `DOVIZTIPI` | TDBBYTE | 1 | evet |  | Döviz tipi |
+| `DOVIZTUTARI` | TDBFLOAT | 13 | evet |  | Döviz tutarı † |
+| `DUZELTILMISDOVIZTUTAR` | TDBFLOAT | 13 | evet |  | Döviz tutarı elle düzeltildiyse yeni tutar |
+| `PROJE_KODU` | TDBPROJEKOD | 15 | evet |  | Proje kodu |
+| `PLASIYERKODU` | TDBPLASIYER | 8 | evet |  | Plasiyer kodu |
+| `HESAPOZETONAY` | char | 1 | evet |  | Hesap özeti onaylandı mı |
+| `ODEMEKAYDIONAY` | char | 1 | evet |  | Ödeme kaydı onaylandı mı |
+| `KRTODEMETRAINCKEY` | TDBINTEGER | 4 | evet |  | Bağlı ödeme satırının kayıt numarası † |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
+| `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
+| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
+| `ODENECEKTUTAR` | TDBFLOAT | 13 | evet |  | Ödenecek tutar |
+| `ODEBNKKODU` | varchar | 15 | evet |  | Ödemenin çıkacağı vadesiz hesap |
+| `ODEMETARIHI` | TDBDATETIME | 8 | evet |  | Ödeme tarihi |
+
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `V_YEDEK1` (varchar 50), `V_YEDEK2` (varchar 50)
+
+## TBLDBSFATURATRA
+
+Doğrudan borçlandırma (DBS) fatura satırları
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER | 4 | hayır |  | Otomatik artan kayıt numarası |
+| `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
+| `TIP` | char | 1 | hayır |  | Tip |
+| `BELGENO` | TDBBELGENO | 15 | hayır |  | Belge numarası |
+| `VADE_TARIHI` | TDBDATETIME | 8 | evet |  | Vade tarihi |
+| `BRUTTUTAR` | TDBFLOAT | 13 | evet |  | Brüt tutar |
+| `DEKONT_NO` | TDBINTEGER | 4 | evet |  | Dekont numarası |
+| `GONDERILDI` | char | 1 | evet |  | Gönderildi mi |
+| `DURUMU` | varchar | 35 | evet |  | Durum |
+| `MASINCKEYNO` | TDBINTEGER | 4 | hayır |  | Bağlı başlık kaydının numarası |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
+| `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
+| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
+| `DESEN_KODU` | varchar | 35 | evet |  | Desen kodu |
+| `AKIBETDESEN_KODU` | varchar | 35 | evet |  | Bankadan gelen sonuç dosyasının desen kodu |
+
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBSMALLINT 2), `I_YEDEK2` (TDBSMALLINT 2), `I_YEDEK3` (TDBSMALLINT 2), `I_YEDEK4` (TDBSMALLINT 2), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `D_YEDEK3` (TDBDATETIME 8), `D_YEDEK4` (TDBDATETIME 8)
+
+## TBLDBSFATURAMAS
+
+Doğrudan borçlandırma (DBS) fatura başlıkları
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER | 4 | hayır |  | Otomatik artan kayıt numarası |
+| `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
+| `CARI_KOD` | TDBCARIKOD | 15 | hayır |  | Cari kodu |
+| `NETHESKODU` | varchar | 15 | hayır |  | Banka hesap kodu |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
+| `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
+| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
+
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
+
+## TBLDBSLIMITRISK
+
+DBS limit ve risk bilgileri
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER | 4 | hayır |  | Otomatik artan kayıt numarası |
+| `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
+| `CARI_KOD` | TDBCARIKOD | 15 | hayır |  | Cari kodu |
+| `BANKID` | TDBBYTE | 1 | hayır |  | Banka numarası † |
+| `HESAPNO` | varchar | 30 | hayır |  | Hesap numarası |
+| `LIMITTUT` | TDBFLOAT | 13 | evet |  | Limit tutarı |
+| `RISKTUT` | TDBFLOAT | 13 | evet |  | Risk tutarı |
+| `TAHSILKABULTUT` | TDBFLOAT | 13 | evet |  | Kabul edilen tahsilat toplamı |
+| `TOPLAMFATTUT` | TDBFLOAT | 13 | evet |  | Toplam fatura tutarı |
+| `KREDIKABULFATTUT` | TDBFLOAT | 13 | evet |  | Kabul edilen fatura toplamı |
+| `KREDIYETERSIZFATTUT` | TDBFLOAT | 13 | evet |  | Limiti aşan fatura toplamı |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
+| `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
+| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
+
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)

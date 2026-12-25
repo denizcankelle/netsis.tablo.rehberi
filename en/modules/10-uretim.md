@@ -1,6 +1,6 @@
 # Production
 
-[← Home](../README.md) · [Türkçe](../../moduller/10-uretim.md) · 40 tables
+[← Home](../README.md) · [Türkçe](../../moduller/10-uretim.md) · 42 tables
 
 | Table | Description |
 |---|---|
@@ -25,25 +25,27 @@
 | [`TBLSIPTEMP`](#tblsiptemp) | Real-time production planning data |
 | [`TBLESNSTOKURM`](#tblesnstokurm) | Super BOM records |
 | [`TBLBILDEG`](#tblbildeg) | Planned component changes |
-| [`TBLCONFIGACIKLAMALAR`](#tblconfigaciklamalar) | Product configuration descriptions * |
-| [`TBLCONFIGALTERNATIFGRUP`](#tblconfigalternatifgrup) | Configuration alternative groups * |
-| [`TBLCONFIGBAGLANTI`](#tblconfigbaglanti) | Configuration links * |
-| [`TBLCONFIGBELGELER`](#tblconfigbelgeler) | Documents linked to the configuration * |
-| [`TBLCONFIGDEGER`](#tblconfigdeger) | Configuration feature values * |
-| [`TBLCONFIGKURALLAR`](#tblconfigkurallar) | Configuration rules * |
-| [`TBLCONFIGMAS`](#tblconfigmas) | Configuration headers * |
-| [`TBLCONFIGOZELLIK`](#tblconfigozellik) | Configuration features * |
-| [`TBLCONFIGPARAMS`](#tblconfigparams) | Configuration parameters * |
-| [`TBLCONFIGTRA`](#tblconfigtra) | Configuration lines * |
-| [`TBLCONFIGURUNGRUP`](#tblconfigurungrup) | Configuration product groups * |
-| [`TBLISEMRIREZERVESTOK`](#tblisemrirezervestok) | Stock allocated to work orders * |
-| [`TBLCONFIGURUNGRUPBAGLANTI`](#tblconfigurungrupbaglanti) | Product group links * |
-| [`TBLCONFIGURUNGRUPMAMULBAGLANTI`](#tblconfigurungrupmamulbaglanti) | Links between product groups and finished products * |
-| [`TBLCONFIGYENIOZELLIKDEGERLER`](#tblconfigyeniozellikdegerler) | Feature values added later * |
+| [`TBLCONFIGACIKLAMALAR`](#tblconfigaciklamalar) | Product configuration descriptions |
+| [`TBLCONFIGALTERNATIFGRUP`](#tblconfigalternatifgrup) | Configuration alternative groups |
+| [`TBLCONFIGBAGLANTI`](#tblconfigbaglanti) | Configuration links |
+| [`TBLCONFIGBELGELER`](#tblconfigbelgeler) | Documents linked to the configuration |
+| [`TBLCONFIGDEGER`](#tblconfigdeger) | Configuration feature values |
+| [`TBLCONFIGKURALLAR`](#tblconfigkurallar) | Configuration rules |
+| [`TBLCONFIGMAS`](#tblconfigmas) | Configuration headers |
+| [`TBLCONFIGOZELLIK`](#tblconfigozellik) | Configuration features |
+| [`TBLCONFIGPARAMS`](#tblconfigparams) | Configuration parameters |
+| [`TBLCONFIGTRA`](#tblconfigtra) | Configuration lines |
+| [`TBLCONFIGURUNGRUP`](#tblconfigurungrup) | Configuration product groups |
+| [`TBLISEMRIREZERVESTOK`](#tblisemrirezervestok) | Stock allocated to work orders |
+| [`TBLCONFIGURUNGRUPBAGLANTI`](#tblconfigurungrupbaglanti) | Product group links |
+| [`TBLCONFIGURUNGRUPMAMULBAGLANTI`](#tblconfigurungrupmamulbaglanti) | Links between product groups and finished products |
+| [`TBLCONFIGYENIOZELLIKDEGERLER`](#tblconfigyeniozellikdegerler) | Feature values added later |
 | [`TBLALTREC`](#tblaltrec) | Alternative BOMs |
 | [`TBLROTAMAS`](#tblrotamas) | Production routings |
 | [`TBLROTATRA`](#tblrotatra) | Production routing steps |
 | [`TBLSTOKURMEK`](#tblstokurmek) | Additional information of the BOM record |
+| [`TBLISEMRIRECEK`](#tblisemrirecek) | Additional information of the work order BOM |
+| [`TBLURETKAYMAMES`](#tbluretkaymames) | Resource and finished product mappings |
 
 ## TBLURTYENIALAN
 
@@ -521,6 +523,13 @@ Production module parameters
 | `YAYIMLANDI_ISEMRI_DEGIS` | char | 1 | Allow changing released work orders |
 | `USK_ASGARI_STOK_KONTROL` | char | 1 | Minimum stock check on production completion |
 | `ISEMRI_BAG_KAPAT` | char | 1 | Close linked records together with the work order |
+| `STOK_DEPO_KONTROL` | char | 1 | Check item and warehouse in production receipts |
+| `YAYIMLANDI_ISEMRI_DEGIS_TARIH` | char | 1 | Allow changing the delivery date of released work orders |
+| `BELGESERIGETIR` | char | 1 | Take material serials from the transfer document |
+| `MALZEMETALEP_SERIOLUSTUR` | char | 1 | Create FIFO serials for material requests |
+| `FIREDETAY` | char | 1 | Ask for a scrap code |
+| `ARALIKLIFIRETANIMI` | char | 1 | Take the scrap rate by quantity range |
+| `DAT_TRANSFER_ONAYI` | char | 1 | Check the approval of warehouse transfers |
 | `C_YEDEK1` | char | 1 | Reserved field |
 | `C_YEDEK2` | char | 1 | Reserved field |
 | `C_YEDEK3` | char | 1 | Reserved field |
@@ -798,7 +807,7 @@ Planned component changes
 
 ## TBLCONFIGACIKLAMALAR
 
-Product configuration descriptions *
+Product configuration descriptions
 
 **Fields**
 
@@ -831,7 +840,7 @@ Product configuration descriptions *
 
 ## TBLCONFIGALTERNATIFGRUP
 
-Configuration alternative groups *
+Configuration alternative groups
 
 **Fields**
 
@@ -860,7 +869,7 @@ Configuration alternative groups *
 
 ## TBLCONFIGBAGLANTI
 
-Configuration links *
+Configuration links
 
 **Fields**
 
@@ -894,7 +903,7 @@ Configuration links *
 
 ## TBLCONFIGBELGELER
 
-Documents linked to the configuration *
+Documents linked to the configuration
 
 **Fields**
 
@@ -925,7 +934,7 @@ Documents linked to the configuration *
 
 ## TBLCONFIGDEGER
 
-Configuration feature values *
+Configuration feature values
 
 **Fields**
 
@@ -954,7 +963,7 @@ Configuration feature values *
 
 ## TBLCONFIGKURALLAR
 
-Configuration rules *
+Configuration rules
 
 **Fields**
 
@@ -989,7 +998,7 @@ Configuration rules *
 
 ## TBLCONFIGMAS
 
-Configuration headers *
+Configuration headers
 
 **Fields**
 
@@ -1030,7 +1039,7 @@ Configuration headers *
 
 ## TBLCONFIGOZELLIK
 
-Configuration features *
+Configuration features
 
 **Fields**
 
@@ -1058,7 +1067,7 @@ Configuration features *
 
 ## TBLCONFIGPARAMS
 
-Configuration parameters *
+Configuration parameters
 
 **Fields**
 
@@ -1076,6 +1085,16 @@ Configuration parameters *
 | `TEKLIF_GUNCELLE` | char | 1 | Update the quotation |
 | `TEKLIF_KONFIG` | char | 1 | Whether quotations are configured |
 | `SIPARIS_KONFIG` | char | 1 | Whether orders are configured |
+| `TALEP_KONFIG` | char | 1 | Can requests be configured |
+| `SIPARIS_GUNCELLE` | char | 1 | Update the order on approval |
+| `TALEP_GUNCELLE` | char | 1 | Update the request on approval |
+| `BELGE_SATIR_KAPAT` | char | 1 | Close the linked document line when a draft is rejected |
+| `BIRLIKTELIK` | char | 1 | Compatibility check in configurations |
+| `HATA_ONAYLAMA` | char | 1 | Configurations with errors cannot be approved |
+| `HATA_BELG_KULLANMA` | char | 1 | Configurations with errors cannot be used in documents |
+| `BIRLIKTELIK_OTO_SECIM` | char | 1 | Pick the only remaining option automatically |
+| `OZELLIK_KOPYALAMA` | char | 1 | Change shared properties automatically |
+| `GUNCELLEME_MODU_ACIK` | char | 1 | Open the configurator in edit mode |
 | `C_YEDEK1` | char | 1 | Reserved field |
 | `C_YEDEK2` | char | 1 | Reserved field |
 | `C_YEDEK3` | char | 1 | Reserved field |
@@ -1091,7 +1110,7 @@ Configuration parameters *
 
 ## TBLCONFIGTRA
 
-Configuration lines *
+Configuration lines
 
 **Fields**
 
@@ -1167,7 +1186,7 @@ Configuration lines *
 
 ## TBLCONFIGURUNGRUP
 
-Configuration product groups *
+Configuration product groups
 
 **Fields**
 
@@ -1195,7 +1214,7 @@ Configuration product groups *
 
 ## TBLISEMRIREZERVESTOK
 
-Stock allocated to work orders *
+Stock allocated to work orders
 
 **Fields**
 
@@ -1230,7 +1249,7 @@ Stock allocated to work orders *
 
 ## TBLCONFIGURUNGRUPBAGLANTI
 
-Product group links *
+Product group links
 
 **Fields**
 
@@ -1263,7 +1282,7 @@ Product group links *
 
 ## TBLCONFIGURUNGRUPMAMULBAGLANTI
 
-Links between product groups and finished products *
+Links between product groups and finished products
 
 **Fields**
 
@@ -1291,7 +1310,7 @@ Links between product groups and finished products *
 
 ## TBLCONFIGYENIOZELLIKDEGERLER
 
-Feature values added later *
+Feature values added later
 
 **Fields**
 
@@ -1467,3 +1486,52 @@ Additional information of the BOM record
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `INCKEYNOEK` | TDBINTEGER | 4 | BOM record number |
+
+## TBLISEMRIRECEK
+
+Additional information of the work order BOM
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `INCKEYNOEK` | TDBINTEGER | 4 | BOM record number |
+
+## TBLURETKAYMAMES
+
+Resource and finished product mappings
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER | 4 | Auto-increment record number |
+| `ISLETME_KODU` | TDBSMALLINT | 2 | Enterprise code |
+| `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
+| `KAY_DEGER_TIPI` | TDBSMALLINT | 2 | Resource selection type |
+| `KAY_DEGER` | varchar | 35 | Resource value |
+| `URUN_DEGER_TIPI` | TDBSMALLINT | 2 | Product value type |
+| `URUN_DEGER` | varchar | 100 | Product value |
+| `URETMIK` | TDBFLOAT | 13 | Production quantity |
+| `URETMIKTIPI` | char | 1 | Production quantity type |
+| `ESZAMCIKMAZORUNLU` | TDBSMALLINT | 2 | Must they finish together † |
+| `SETNO` | TDBSMALLINT | 2 | Revision number |
+| `SET_ONCELIK` | TDBSMALLINT | 2 | Set priority |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | User who created the record |
+| `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
+| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+| `YAPKOD` | varchar | 15 | Flexible configuration code |
+| `AKTIF` | char | 1 | Active status |
+| `C_YEDEK1` | char | 1 | Reserved field |
+| `C_YEDEK2` | char | 1 | Reserved field |
+| `C_YEDEK3` | char | 1 | Reserved field |
+| `C_YEDEK4` | char | 1 | Reserved field |
+| `I_YEDEK1` | TDBINTEGER | 4 | Reserved field |
+| `I_YEDEK2` | TDBINTEGER | 4 | Reserved field |
+| `F_YEDEK1` | TDBFLOAT | 13 | Reserved field |
+| `F_YEDEK2` | TDBFLOAT | 13 | Reserved field |
+| `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
+| `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
+| `S_YEDEK1` | varchar | 50 | Reserved field |
+| `S_YEDEK2` | varchar | 50 | Reserved field |

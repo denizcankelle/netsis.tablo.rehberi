@@ -18,7 +18,7 @@
 | [`TBLNPMLOG`](#tblnpmlog) | Süreç yönetimi logları | 32 |
 | [`TBLNPMNODEINFO`](#tblnpmnodeinfo) | Süreç içindeki makro ve betikler | 28 |
 | [`TBLNPMKULLAN`](#tblnpmkullan) | Süreç erişim hakları | 23 |
-| [`TBLBSCOLCUMHISTORY`](#tblbscolcumhistory) | Kurumsal karne ölçüm geçmişi * | 18 |
+| [`TBLBSCOLCUMHISTORY`](#tblbscolcumhistory) | Kurumsal karne ölçüm geçmişi | 18 |
 
 ## TBLBSCMODELMAS
 
@@ -62,7 +62,6 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 | `TBLBSCMODELMAS_FKEY1` | `ISLETME_KODU` |
 | `TBLBSCMODELMAS_FKEY2` | `SUBE_KODU` |
 
-
 ## TBLBSCVIZYONMAS
 
 Kurumsal karne vizyonları
@@ -100,7 +99,6 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 | Ad | Alanlar |
 |---|---|
 | `TBLBSCVIZYONMAS_FKEY` | `MODELINCKEYNO` |
-
 
 ## TBLBSCMISYONMAS
 
@@ -140,7 +138,6 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 |---|---|
 | `TBLBSCMISYONMAS_FKEY` | `VIZYONINCKEYNO` |
 
-
 ## TBLBSCSTRATEJIMAS
 
 Kurumsal karne stratejileri
@@ -178,7 +175,6 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 | Ad | Alanlar |
 |---|---|
 | `TBLBSCSTRATEJIMAS_FKEY` | `MODELINCKEYNO` |
-
 
 ## TBLBSCPERSPEKTIFMAS
 
@@ -218,7 +214,6 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 | Ad | Alanlar |
 |---|---|
 | `TBLBSCPERSPEKTIFMAS_FKEY` | `MODELINCKEYNO` |
-
 
 ## TBLBSCPERSPEKTIFTRA
 
@@ -260,7 +255,6 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 | Ad | Alanlar |
 |---|---|
 | `TBLBSCPERSPEKTIFTRA_FKEY` | `PERSPEKTIFINCKEYNO` |
-
 
 ## TBLBSCAMACMAS
 
@@ -304,7 +298,6 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 | `TBLBSCAMACMAS_FKEY` | `MISYONINCKEYNO` |
 | `TBLBSCAMACMAS_FKEY2` | `STRATEJIINCKEYNO` |
 | `TBLBSCAMACMAS_FKEY3` | `PERSPEKTIFMASINCKEYNO` |
-
 
 ## TBLBSCOLCUMMAS
 
@@ -352,7 +345,6 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 |---|---|
 | `TBLBSCOLCUMMAS_FKEY` | `AMACINCKEYNO` |
 
-
 ## TBLBSCOLCUMTRA
 
 Ölçümlerin aralık değerleri
@@ -389,7 +381,6 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 |---|---|
 | `TBLBSCOLCUMTRA_FKEY` | `OLCUMINCKEYNO` |
 | `TBLBSCOLCUMTRA_FKEY2` | `PERSPEKTIFTRAINCKEYNO` |
-
 
 ## TBLNPMRELMAS
 
@@ -445,7 +436,6 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (TDBINTEGER 4),
 
 **Varsayılan değerler:** `AUTOPROC` = 'H', `AUTOCYCLE` = 'H', `ISPROCESS` = 'E', `NETPROGNO` = 0, `NETSISDEF` = 'H', `REPLOG` = 'E', `SHOWFULLEX` = 'E'
 
-
 ## TBLNPMRELDET
 
 Süreç kayıtlarının detayları
@@ -495,7 +485,6 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (TDBINTEGER 4),
 | `TBLNPMRELDET_FK1` | `RELMASINCKEYNO` |
 
 **Varsayılan değerler:** `EXECLIST` = 0, `ORDERNO` = 0, `READAFTEXEC` = 'H'
-
 
 ## TBLNPMLOG
 
@@ -552,7 +541,6 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `CYEDEK3` (char 1), `CYED
 
 **Varsayılan değerler:** `RTM` = 1
 
-
 ## TBLNPMNODEINFO
 
 Süreç içindeki makro ve betikler
@@ -592,7 +580,6 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (TDBINTEGER 4),
 | `TBLNPMNODEINFO_FK1` | `RELDETINCKEYNO` |
 
 **Varsayılan değerler:** `EXECORDER` = 0, `EXECTYPE` = 0
-
 
 ## TBLNPMKULLAN
 
@@ -636,10 +623,9 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `CYEDEK3` (char 1), `CYED
 
 **Varsayılan değerler:** `ENABLESOUND` = 0, `MENUDISABLE` = 0, `SHOWMSG` = 1
 
-
 ## TBLBSCOLCUMHISTORY
 
-Kurumsal karne ölçüm geçmişi *
+Kurumsal karne ölçüm geçmişi
 
 **Birincil anahtar:** `INCKEYNO`
 
@@ -671,4 +657,3 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 | Ad | Alanlar |
 |---|---|
 | `TBLBSCOLCUMHISTORY_FKEY` | `OLCUMMASINCKEYNO` |
-

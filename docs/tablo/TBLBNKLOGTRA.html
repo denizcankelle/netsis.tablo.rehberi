@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TBLBNKLOGTRA tablosu: Banka modülü işlem kayıtları (log) | Logo Netsis</title>
-<meta name="description" content="Logo Netsis TBLBNKLOGTRA tablosu: Banka modülü işlem kayıtları (log). 92 alanın Türkçe açıklaması ve tipi: BA, ISLEMTIPI, REFERANSNO, YERTIPI, TERSKAYIT, TERSREFERANSNO.">
+<meta name="description" content="Logo Netsis TBLBNKLOGTRA tablosu: Banka modülü işlem kayıtları (log). 128 alanın Türkçe açıklaması ve tipi: BA, ISLEMTIPI, REFERANSNO, YERTIPI, TERSKAYIT.">
 <link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLBNKLOGTRA.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLBNKLOGTRA.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLBNKLOGTRA.html">
@@ -96,6 +96,42 @@
 <tr><td><code>ONAYNUM</code></td><td>Onay numarası</td><td>TDBINTEGER (4)</td></tr>
 <tr><td><code>MASRAFTEKCOK</code></td><td>Masraf tek/çok ayarı</td><td>TDBBYTE (1)</td></tr>
 <tr><td><code>KAYNAK</code></td><td>Kayıt kaynağı</td><td>char+C1188 (1)</td></tr>
+<tr><td><code>LIBORORAN</code></td><td>Libor oranı †</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SPREADORAN</code></td><td>Spread oranı †</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>IHRACAT</code></td><td>İhracat e-faturası kullanılıyor mu</td><td>char (1)</td></tr>
+<tr><td><code>TAKSIT</code></td><td>Taksit bilgisi</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>DONEM</code></td><td>Dönem †</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>TAKSITTUTAR</code></td><td>Taksit tutarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>TAKSITDOVTUTAR</code></td><td>Taksit tutarı, döviz</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KALANTUTAR</code></td><td>Kalan ana para</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KALANDOVTUTAR</code></td><td>Kalan ana para, döviz</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>HANGITAKSIT</code></td><td>Taksit sırası †</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>KARSIIBANNO</code></td><td>Karşı hesabın IBAN numarası †</td><td>varchar (30)</td></tr>
+<tr><td><code>BASITFAIZKULLAN</code></td><td>Basit faiz kullanılsın</td><td>char (1)</td></tr>
+<tr><td><code>ODEPLAN</code></td><td>Taksitli kredide ödeme planı kullanılsın</td><td>char (1)</td></tr>
+<tr><td><code>FAIZVERGIDAHIL</code></td><td>Taksitli kredide faize vergi dahil mi</td><td>char (1)</td></tr>
+<tr><td><code>CEZABA</code></td><td>Ceza kaydının borç/alacak yönü</td><td>char (1)</td></tr>
+<tr><td><code>CEZAMUHKODU</code></td><td>Cezanın muhasebe hesabı</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>CEZATUTAR</code></td><td>Ceza tutarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>CEZADOVIZTIPI</code></td><td>Cezanın döviz tipi</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>CEZADOVIZTUTAR</code></td><td>Cezanın döviz tutarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>CEZANETHESKODU</code></td><td>Cezanın banka hesap kodu †</td><td>varchar (15)</td></tr>
+<tr><td><code>CEZAPROJEKODU</code></td><td>Cezanın proje kodu</td><td>varchar (15)</td></tr>
+<tr><td><code>CEZAMUHREFKOD</code></td><td>Cezanın muhasebe referans kodu</td><td>varchar (15)</td></tr>
+<tr><td><code>CEZAORANI</code></td><td>Ceza oranı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ERKENKAPATILMIS</code></td><td>Kredi erken kapatıldı mı</td><td>char (1)</td></tr>
+<tr><td><code>ARAODEME</code></td><td>Rotatif kredide ara ödeme</td><td>char (1)</td></tr>
+<tr><td><code>KREDI_NO</code></td><td>Kredi numarası</td><td>varchar (50)</td></tr>
+<tr><td><code>BELGE_TURU</code></td><td>Belge türü</td><td>char (1)</td></tr>
+<tr><td><code>STOPAJBA</code></td><td>Stopaj kaydının borç/alacak yönü</td><td>char (1)</td></tr>
+<tr><td><code>STOPAJMUHKODU</code></td><td>Stopajın muhasebe hesabı</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>STOPAJTUTAR</code></td><td>Stopaj tutarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>STOPAJDOVIZTIPI</code></td><td>Stopajın döviz tipi</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>STOPAJDOVIZTUTAR</code></td><td>Stopajın döviz tutarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>STOPAJNETHESKODU</code></td><td>Stopajın banka hesap kodu</td><td>varchar (15)</td></tr>
+<tr><td><code>STOPAJPROJEKODU</code></td><td>Stopajın proje kodu</td><td>varchar (15)</td></tr>
+<tr><td><code>STOPAJMUHREFKOD</code></td><td>Stopajın muhasebe referans kodu</td><td>varchar (15)</td></tr>
+<tr><td><code>VADEDENONCE</code></td><td>Vadeli hesaptan vadesinden önce para çekme</td><td>char (1)</td></tr>
 <tr><td><code>YEDEK1</code></td><td>Yedek alan</td><td>varchar (15)</td></tr>
 <tr><td><code>YEDEK2</code></td><td>Yedek alan</td><td>char (1)</td></tr>
 <tr><td><code>YEDEK3</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>

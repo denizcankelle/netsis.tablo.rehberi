@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TBLSERITRA table: Serial movements linked to stock movements | Logo Netsis</title>
-<meta name="description" content="Logo Netsis table TBLSERITRA: Serial movements linked to stock movements. Descriptions and types of its 29 fields: KAYIT_TIPI, SERI_NO, STOK_KODU, SIRA_NO, STRA_INC, TARIH.">
+<meta name="description" content="Logo Netsis table TBLSERITRA: Serial movements linked to stock movements. Descriptions and types of its 37 fields: KAYIT_TIPI, SERI_NO, STOK_KODU, SIRA_NO.">
 <link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLSERITRA.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLSERITRA.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLSERITRA.html">
@@ -41,6 +41,14 @@
 <tr><td><code>ONAYTIPI</code></td><td>Approval status</td><td>char (1)</td></tr>
 <tr><td><code>ONAYNUM</code></td><td>Approval number</td><td>TDBINTEGER (4)</td></tr>
 <tr><td><code>ACIK3</code></td><td>Description 3</td><td>varchar (100)</td></tr>
+<tr><td><code>SERI_NO_3</code></td><td>Third serial number</td><td>varchar (50)</td></tr>
+<tr><td><code>SERI_NO_4</code></td><td>Fourth serial number</td><td>varchar (50)</td></tr>
+<tr><td><code>ACIKLAMA_4</code></td><td>Description 4</td><td>varchar (100)</td></tr>
+<tr><td><code>ACIKLAMA_5</code></td><td>Description 5</td><td>varchar (100)</td></tr>
+<tr><td><code>SON_KULLANMA_TARIHI</code></td><td>Expiry date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>PARENT_ID</code></td><td>Serial record number on the delivery note</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>INIT_MIKTAR</code></td><td>Initial quantity in partial invoicing</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>AKTARILAN_MIKTAR</code></td><td>Quantity moved to the invoice</td><td>TDBFLOAT (13)</td></tr>
 <tr><td><code>YEDEK1</code></td><td>Reserved field</td><td>varchar (30)</td></tr>
 <tr><td><code>YEDEK2</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
 <tr><td><code>YEDEK3</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>

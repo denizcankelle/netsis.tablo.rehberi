@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TBLBSEN tablosu: Borç senetleri | Logo Netsis</title>
-<meta name="description" content="Logo Netsis TBLBSEN tablosu: Borç senetleri. 52 alanın Türkçe açıklaması ve tipi: SUBE_KODU, SC_NO, SC_GIRTRH, VADETRH, SC_CIKTRH, SC_ODETRH.">
+<meta name="description" content="Logo Netsis TBLBSEN tablosu: Borç senetleri. 63 alanın Türkçe açıklaması ve tipi: SUBE_KODU, SC_NO, SC_GIRTRH, VADETRH, SC_CIKTRH, SC_ODETRH.">
 <link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLBSEN.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLBSEN.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLBSEN.html">
@@ -62,6 +62,16 @@
 <tr><td><code>ONAYNUM</code></td><td>Onay numarası</td><td>TDBINTEGER (4)</td></tr>
 <tr><td><code>VONAYNUM</code></td><td>Çıkış onay numarası</td><td>TDBINTEGER (4)</td></tr>
 <tr><td><code>VONAYTIPI</code></td><td>Çıkış onay durumu</td><td>char (1)</td></tr>
+<tr><td><code>CEK_SUBE</code></td><td>Çekin banka şubesi</td><td>varchar (50)</td></tr>
+<tr><td><code>CEK_IL</code></td><td>Çekin düzenlendiği il</td><td>varchar (50)</td></tr>
+<tr><td><code>CEK_ILCE</code></td><td>Çekin düzenlendiği ilçe</td><td>varchar (50)</td></tr>
+<tr><td><code>IBANNO</code></td><td>IBAN numarası</td><td>varchar (30)</td></tr>
+<tr><td><code>ACIKLAMA1</code></td><td>Açıklama 1</td><td>varchar (50)</td></tr>
+<tr><td><code>ACIKLAMA2</code></td><td>Açıklama 2</td><td>varchar (50)</td></tr>
+<tr><td><code>ACIKLAMA3</code></td><td>Açıklama 3</td><td>varchar (50)</td></tr>
+<tr><td><code>TAHSILODENENTUT</code></td><td>Ödenen tutar</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ASILBORCLUTCKIMLIKNO</code></td><td>Asıl borçlunun T.C. kimlik numarası</td><td>varchar (15)</td></tr>
+<tr><td><code>ASILBORCLUVERGI_NUMARASI</code></td><td>Asıl borçlunun vergi numarası</td><td>varchar (15)</td></tr>
 <tr><td><code>YEDEK1</code></td><td>Yedek alan</td><td>varchar (8)</td></tr>
 <tr><td><code>YEDEK2</code></td><td>Yedek alan</td><td>varchar (8)</td></tr>
 <tr><td><code>YEDEK3</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
@@ -72,6 +82,7 @@
 <tr><td><code>YEDEK8</code></td><td>Yedek alan</td><td>TDBSMALLINT (2)</td></tr>
 <tr><td><code>YEDEK9</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
 <tr><td><code>YEDEK10</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>YEDEK11</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
 </tbody></table>
 <h2>İndeksler</h2>
 <table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>

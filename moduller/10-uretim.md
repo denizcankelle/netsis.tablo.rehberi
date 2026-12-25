@@ -1,6 +1,6 @@
 # Üretim Modülü
 
-[← Ana sayfa](../README.md) · 40 tablo
+[← Ana sayfa](../README.md) · 42 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
@@ -17,7 +17,7 @@
 | [`TBLREVYANSNO`](#tblrevyansno) | Reçete değişikliği yansıtma kayıtları | 15 |
 | [`TBLSTOKURMALT`](#tblstokurmalt) | Alternatif malzemeler | 46 |
 | [`TBLTEMPHAIS`](#tbltemphais) | İş emri geçici verileri | 10 |
-| [`TBLURMPAR`](#tblurmpar) | Üretim modülü parametreleri | 81 |
+| [`TBLURMPAR`](#tblurmpar) | Üretim modülü parametreleri | 88 |
 | [`TBLISEMRI`](#tblisemri) | İş emirleri | 46 |
 | [`TBLISEMRIEK`](#tblisemriek) | İş emri ek bilgileri | 1 |
 | [`TBLISEMRINO`](#tblisemrino) | İş emri numara serileri | 2 |
@@ -25,25 +25,27 @@
 | [`TBLSIPTEMP`](#tblsiptemp) | Anlık üretim planlama verileri | 6 |
 | [`TBLESNSTOKURM`](#tblesnstokurm) | Süper reçete kayıtları | 59 |
 | [`TBLBILDEG`](#tblbildeg) | Planlanan bileşen değişiklikleri | 31 |
-| [`TBLCONFIGACIKLAMALAR`](#tblconfigaciklamalar) | Ürün konfigürasyonu açıklamaları * | 24 |
-| [`TBLCONFIGALTERNATIFGRUP`](#tblconfigalternatifgrup) | Konfigürasyon alternatif grupları * | 20 |
-| [`TBLCONFIGBAGLANTI`](#tblconfigbaglanti) | Konfigürasyon bağlantıları * | 25 |
-| [`TBLCONFIGBELGELER`](#tblconfigbelgeler) | Konfigürasyona bağlı belgeler * | 22 |
-| [`TBLCONFIGDEGER`](#tblconfigdeger) | Konfigürasyon özellik değerleri * | 20 |
-| [`TBLCONFIGKURALLAR`](#tblconfigkurallar) | Konfigürasyon kuralları * | 26 |
-| [`TBLCONFIGMAS`](#tblconfigmas) | Konfigürasyon başlıkları * | 32 |
-| [`TBLCONFIGOZELLIK`](#tblconfigozellik) | Konfigürasyon özellikleri * | 19 |
-| [`TBLCONFIGPARAMS`](#tblconfigparams) | Konfigürasyon parametreleri * | 24 |
-| [`TBLCONFIGTRA`](#tblconfigtra) | Konfigürasyon satırları * | 67 |
-| [`TBLCONFIGURUNGRUP`](#tblconfigurungrup) | Konfigürasyon ürün grupları * | 19 |
-| [`TBLISEMRIREZERVESTOK`](#tblisemrirezervestok) | İş emri için ayrılan stoklar * | 26 |
-| [`TBLCONFIGURUNGRUPBAGLANTI`](#tblconfigurungrupbaglanti) | Ürün grubu bağlantıları * | 24 |
-| [`TBLCONFIGURUNGRUPMAMULBAGLANTI`](#tblconfigurungrupmamulbaglanti) | Ürün grubu ile mamul bağlantıları * | 19 |
-| [`TBLCONFIGYENIOZELLIKDEGERLER`](#tblconfigyeniozellikdegerler) | Sonradan eklenen özellik değerleri * | 24 |
+| [`TBLCONFIGACIKLAMALAR`](#tblconfigaciklamalar) | Ürün konfigürasyonu açıklamaları | 24 |
+| [`TBLCONFIGALTERNATIFGRUP`](#tblconfigalternatifgrup) | Konfigürasyon alternatif grupları | 20 |
+| [`TBLCONFIGBAGLANTI`](#tblconfigbaglanti) | Konfigürasyon bağlantıları | 25 |
+| [`TBLCONFIGBELGELER`](#tblconfigbelgeler) | Konfigürasyona bağlı belgeler | 22 |
+| [`TBLCONFIGDEGER`](#tblconfigdeger) | Konfigürasyon özellik değerleri | 20 |
+| [`TBLCONFIGKURALLAR`](#tblconfigkurallar) | Konfigürasyon kuralları | 26 |
+| [`TBLCONFIGMAS`](#tblconfigmas) | Konfigürasyon başlıkları | 32 |
+| [`TBLCONFIGOZELLIK`](#tblconfigozellik) | Konfigürasyon özellikleri | 19 |
+| [`TBLCONFIGPARAMS`](#tblconfigparams) | Konfigürasyon parametreleri | 34 |
+| [`TBLCONFIGTRA`](#tblconfigtra) | Konfigürasyon satırları | 67 |
+| [`TBLCONFIGURUNGRUP`](#tblconfigurungrup) | Konfigürasyon ürün grupları | 19 |
+| [`TBLISEMRIREZERVESTOK`](#tblisemrirezervestok) | İş emri için ayrılan stoklar | 26 |
+| [`TBLCONFIGURUNGRUPBAGLANTI`](#tblconfigurungrupbaglanti) | Ürün grubu bağlantıları | 24 |
+| [`TBLCONFIGURUNGRUPMAMULBAGLANTI`](#tblconfigurungrupmamulbaglanti) | Ürün grubu ile mamul bağlantıları | 19 |
+| [`TBLCONFIGYENIOZELLIKDEGERLER`](#tblconfigyeniozellikdegerler) | Sonradan eklenen özellik değerleri | 24 |
 | [`TBLALTREC`](#tblaltrec) | Alternatif reçeteler | 65 |
 | [`TBLROTAMAS`](#tblrotamas) | Üretim rotaları | 20 |
 | [`TBLROTATRA`](#tblrotatra) | Üretim rotası adımları | 24 |
 | [`TBLSTOKURMEK`](#tblstokurmek) | Reçete kaydı ek bilgileri | 1 |
+| [`TBLISEMRIRECEK`](#tblisemrirecek) | İş emri reçetesinin ek bilgileri | 1 |
+| [`TBLURETKAYMAMES`](#tbluretkaymames) | Kaynak ile mamul eşleşmeleri | 30 |
 
 ## TBLURTYENIALAN
 
@@ -85,7 +87,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 |---|---|
 | `TBLURTYENIALAN_FKEY1` | `ISLETME_KODU` |
 
-
 ## TBLURTYENIALANTABLO
 
 Üretim ek alanlarının tablo eşleşmeleri
@@ -126,7 +127,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 
 **Varsayılan değerler:** `AKTIF` = 'H', `VTDEGISTI` = 'H', `ZORUNLU` = 'H'
 
-
 ## TBLURTYENIALANDEGER
 
 Üretim ek alanlarının ön değerleri
@@ -159,7 +159,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 | Ad | Alanlar |
 |---|---|
 | `TBLURTKULALANDEGER_FKEY1` | `ALANADI` |
-
 
 ## TBLURMSUBEDEPO
 
@@ -194,7 +193,6 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 | `TBLURMSUBEDEPO_FKEY` | `ISLETME_KODU` |
 
 **Varsayılan değerler:** `SDKOD` = 0, `SUBEDEPO` = 0
-
 
 ## TBLSIP12TMP
 
@@ -236,7 +234,6 @@ Bütçe planlama girişleri
 | `TBLSIP12TMP_FKEY1` | `SUBE_KODU` |
 
 **Varsayılan değerler:** `MIKTAR_1` = 0, `MIKTAR_2` = 0, `MIKTAR_3` = 0, `MIKTAR_4` = 0, `MIKTAR_5` = 0, `MIKTAR_6` = 0, `MIKTAR_7` = 0, `MIKTAR_8` = 0, `MIKTAR_9` = 0, `MIKTAR_10` = 0, `MIKTAR_11` = 0, `MIKTAR_12` = 0
-
 
 ## TBLSTOKURM
 
@@ -300,7 +297,6 @@ Bütçe planlama girişleri
 
 Yedek alanlar: `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 25), `S_YEDEK2` (varchar 25), `S_YEDEK3` (varchar 8), `S_YEDEK4` (varchar 8), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `I_YEDEK1` (TDBSMALLINT 2), `I_YEDEK2` (TDBSMALLINT 2), `B_YEDEK1` (TDBBYTE 1), `B_YEDEK2` (TDBBYTE 1), `C_YEDEK1` (char 1), `C_YEDEK2` (char 1)
 
-
 ## TBLSTOKURS
 
 Üretim sonu kayıtları
@@ -356,7 +352,6 @@ Yedek alanlar: `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1
 
 **Varsayılan değerler:** `ONCELIK` = 0, `URETSON_DEPO` = 0, `URETSON_MIKTAR` = 0, `URETSON_MALY1` = 0, `URETSON_MALY2` = 0
 
-
 ## TBLSTOKURSNO
 
 Üretim belge numaraları
@@ -383,7 +378,6 @@ Yedek alanlar: `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1
 |---|---|
 | `TBLSTOKURSNO_FKEY` | `SUBE_KODU` |
 
-
 ## TBLSTOKURSEK
 
 Üretim sonu kaydının ek alanları
@@ -406,7 +400,6 @@ Yedek alanlar: `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1
 | Ad | Alanlar |
 |---|---|
 | `TBLSTOKURSEK_FKEY1` | `INCKEYNO` ‡ |
-
 
 ## TBLSETNOTAR
 
@@ -439,7 +432,6 @@ Planlanan bileşen değişikliği başlıkları
 | `TBLSETNOTAR_FKEY` | `ISLETME_KODU` |
 
 **Varsayılan değerler:** `KAYIT_TARIHI` = getdate()
-
 
 ## TBLREVYANSNO
 
@@ -474,7 +466,6 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 | `TBLREVYANSNO_FKEY1` | `REVNO` |
 
 **Varsayılan değerler:** `KAYITTARIHI` = getdate(), `KULAMAC` = 'R'
-
 
 ## TBLSTOKURMALT
 
@@ -537,7 +528,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 
 **Varsayılan değerler:** `DIGERMAL` = 0, `FIREMIKTAR` = 0, `GECISSURE` = 0, `GECISMIK` = 0, `GENELMAL` = 0, `ISCILIKMAL` = 0, `MALIYET_KAT_SABIT` = 'S', `MIKTAR_KAT_SABIT` = 'S', `MIKTAR` = 0, `ONCELIK` = 0, `OPMIK` = 0, `OPR_BIL` = 'B', `PLANLAMA_ORANI` = 0, `SETUPSURE` = 0, `SURE_KAT_SABIT` = 'S', `URETSURE` = 0
 
-
 ## TBLTEMPHAIS
 
 İş emri geçici verileri
@@ -571,7 +561,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 | Ad | Alanlar |
 |---|---|
 | `TBLTEMPHAIS_FKEYPROJE` | `PROJE_KODU` |
-
 
 ## TBLURMPAR
 
@@ -654,6 +643,13 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 | `YAYIMLANDI_ISEMRI_DEGIS` | char | 1 | hayır |  | Yayımlanan iş emri değiştirilebilsin |
 | `USK_ASGARI_STOK_KONTROL` | char | 1 | hayır |  | Üretim sonunda asgari stok kontrolü |
 | `ISEMRI_BAG_KAPAT` | char | 1 | hayır |  | İş emriyle birlikte bağlantıları kapatılsın |
+| `STOK_DEPO_KONTROL` | char | 1 | hayır |  | Üretim sonunda stok ve depo eşleşmesi kontrol edilsin |
+| `YAYIMLANDI_ISEMRI_DEGIS_TARIH` | char | 1 | hayır |  | Yayımlanan iş emrinin teslim tarihi değişebilsin |
+| `BELGESERIGETIR` | char | 1 | hayır |  | Malzeme serileri transfer belgesinden gelsin |
+| `MALZEMETALEP_SERIOLUSTUR` | char | 1 | hayır |  | Malzeme talebinde FIFO seri oluşturulsun |
+| `FIREDETAY` | char | 1 | hayır |  | Fire girişinde fire kodu istensin |
+| `ARALIKLIFIRETANIMI` | char | 1 | hayır |  | Fire oranı miktar aralığına göre alınsın |
+| `DAT_TRANSFER_ONAYI` | char | 1 | hayır |  | Depolar arası transfer onayı kontrol edilsin |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C_YEDEK4` (char 1), `C_YEDEK5` (char 1), `C_YEDEK6` (char 1), `C_YEDEK7` (char 1), `C_YEDEK8` (char 1), `C_YEDEK9` (char 1), `C_YEDEK10` (char 1)
 
@@ -670,7 +666,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C
 | `TBLURMPAR_FKEY` | `ISLETME_KODU` |
 
 **Varsayılan değerler:** `BARKODLUISLEM` = 'H', `DAT_ISEMRIBAKTAKIP` = 'H', `FAZLAURORAN` = 0, `HASS` = 0, `HASSTUT` = 0, `HATSUBE` = 0, `ISFAZLAURYAP` = 'E', `LDEPO_1` = 0, `LDEPO_2` = 0, `LDEPO_3` = 0, `LDEPO_4` = 0, `LDEPO_5` = 0, `LDEPO_6` = 0, `LDEPO_7` = 0, `LDEPO_8` = 0, `LDEPO_9` = 0, `LDEPO_10` = 0, `LDEPO_11` = 0, `LDEPO_12` = 0, `LDEPO_13` = 0, `LDEPO_14` = 0, `LDEPO_15` = 0, `MIKDEFALAN` = 'H', `MRPTALEPOLUS` = 'H', `SUBE_1` = 0, `SUBE_2` = 0, `SUBE_3` = 0, `SUBE_4` = 0, `SUBE_5` = 0, `SUBE_6` = 0, `SUBE_7` = 0, `SUBE_8` = 0, `SUBE_9` = 0, `SUBE_10` = 0, `SUBE_11` = 0, `SUBE_12` = 0, `SUBE_13` = 0, `SUBE_14` = 0, `SUBE_15` = 0, `URETDEPO` = 0, `USK_ISEMRIBAKTAKIP` = 'H'
-
 
 ## TBLISEMRI
 
@@ -749,7 +744,6 @@ Yedek alanlar: `YEDEK1` (varchar 80), `YEDEK2` (varchar 80), `YEDEK3` (varchar 8
 
 **Varsayılan değerler:** `MIKTAR` = 0, `ONCELIK` = 0, `SIPKONT` = 0, `TEPESIPKONT` = 0
 
-
 ## TBLISEMRIEK
 
 İş emri ek bilgileri
@@ -773,7 +767,6 @@ Yedek alanlar: `YEDEK1` (varchar 80), `YEDEK2` (varchar 80), `YEDEK3` (varchar 8
 | Ad | Alanlar |
 |---|---|
 | `TBLISEMRIEK_FKEY1` | `ISEMRINO` ‡ |
-
 
 ## TBLISEMRINO
 
@@ -800,7 +793,6 @@ Yedek alanlar: `YEDEK1` (varchar 80), `YEDEK2` (varchar 80), `YEDEK3` (varchar 8
 | Ad | Alanlar |
 |---|---|
 | `TBLISEMRINO_FKEY` | `ISLETME_KODU` |
-
 
 ## TBLISEMRIREC
 
@@ -885,7 +877,6 @@ Yedek alanlar: `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1
 
 **Varsayılan değerler:** `ALTERNATIF_POLITIKASI_DAT` = 'H', `ALTERNATIF_POLITIKASI_ACF` = 'H', `ALTERNATIF_POLITIKASI_USK` = 'H', `ALTERNATIF_POLITIKASI_MRP` = 'H', `DIGERMAL` = 0, `GEC_FLAG` = 0, `GEC_SON_MIKTAR` = 0, `GECISSURE` = 0, `GENELMAL` = 0, `ISCILIKMAL` = 0, `MIKTAR` = 0, `ONCELIK` = 0, `OPERASYON_UAK` = 'H', `OPMIK` = 0, `OPR_BIL` = 'B', `OVERLAPMIK` = 0, `PLANLAMA_ORANI` = 0, `SETUPSURE` = 0, `SON_OPERASYON` = 'H', `URETSURE` = 0
 
-
 ## TBLSIPTEMP
 
 Anlık üretim planlama verileri
@@ -917,7 +908,6 @@ Anlık üretim planlama verileri
 | `TBLSIPTEMPFKEY` | `YAPKOD` |
 
 **Varsayılan değerler:** `MIKTAR` = 0
-
 
 ## TBLESNSTOKURM
 
@@ -1003,7 +993,6 @@ Yedek alanlar: `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1
 
 **Varsayılan değerler:** `ALTERNATIF_POLITIKASI_DAT` = 'H', `ALTERNATIF_POLITIKASI_ACF` = 'H', `ALTERNATIF_POLITIKASI_USK` = 'H', `ALTERNATIF_POLITIKASI_MRP` = 'H', `BASLANGIC_TARIHI` = getdate(), `DIGERMAL` = 0, `GEC_FLAG` = 0, `GEC_SON_MIKTAR` = 0, `GEC_SON_SETNO` = 0, `GEC_SON_DURUM` = 'E', `GECISSURE` = 0, `GENELMAL` = 0, `ISCILIKMAL` = 0, `MIKTAR` = -1, `MIKTARSABITLE` = 'H', `ONCELIK` = 0, `OPERASYON_UAK` = 'H', `OPMIK` = -1, `OPR_BIL` = 'B', `OVERLAPMIK` = 0, `PLANLAMA_ORANI` = 0, `SETNO` = 0, `SETUPSURE` = 0, `SON_OPERASYON` = 'H', `STOK_MALIYET` = 'S', `URETSURE` = 0
 
-
 ## TBLBILDEG
 
 Planlanan bileşen değişiklikleri
@@ -1067,10 +1056,9 @@ Planlanan bileşen değişiklikleri
 
 **Varsayılan değerler:** `ISLENDI` = 'H', `OPR_BIL` = 'B', `YENIALTERNATIF_POLITIKASI_DAT` = 'H', `YENIALTERNATIF_POLITIKASI_ACF` = 'H', `YENIALTERNATIF_POLITIKASI_USK` = 'H', `YENIALTERNATIF_POLITIKASI_MRP` = 'H', `YENIDURUM` = 'E', `YENIDIGERMAL` = 0, `YENIGECISSURE` = 0, `YENIGENELMAL` = 0, `YENIISCILIKMAL` = 0, `YENIMIKTAR` = 0, `YENIMIKTARSABITLE` = 'H', `YENIONCELIK` = 0, `YENIOVERLAPMIK` = 0, `YENIOPMIK` = -1, `YENIPLANLAMA_ORANI` = 0, `YENISTOK_MALIYET` = 'S', `YENISETUPSURE` = 0, `YENIURETSURE` = 0
 
-
 ## TBLCONFIGACIKLAMALAR
 
-Ürün konfigürasyonu açıklamaları *
+Ürün konfigürasyonu açıklamaları
 
 **Birincil anahtar:** `INCKEYNO`
 
@@ -1111,10 +1099,9 @@ Yedek alanlar: `C_YEDEK1` (varchar 15), `C_YEDEK2` (varchar 35), `I_YEDEK1` (TDB
 
 **Varsayılan değerler:** `SYSTEM_MESSAGE` = 'E'
 
-
 ## TBLCONFIGALTERNATIFGRUP
 
-Konfigürasyon alternatif grupları *
+Konfigürasyon alternatif grupları
 
 **Birincil anahtar:** `INCKEYNO`
 
@@ -1154,10 +1141,9 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 
 **Varsayılan değerler:** `EKPARCA` = 'H'
 
-
 ## TBLCONFIGBAGLANTI
 
-Konfigürasyon bağlantıları *
+Konfigürasyon bağlantıları
 
 **Birincil anahtar:** `INCKEYNO`
 
@@ -1200,10 +1186,9 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 | `TBLCONFIGBAGLANTI_FKEY5` | `ISLETME_KODU` |
 | `TBLCONFIGBAGLANTI_FKEY6` | `SUBE_KODU` |
 
-
 ## TBLCONFIGBELGELER
 
-Konfigürasyona bağlı belgeler *
+Konfigürasyona bağlı belgeler
 
 **Birincil anahtar:** `INCKEYNO`
 
@@ -1245,10 +1230,9 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C
 | `TBLCONFIGBELGELER_FKEY2` | `SUBE_KODU` |
 | `TBLCONFIGBELGELER_FKEY3` | `CONFIGMAS_ID` |
 
-
 ## TBLCONFIGDEGER
 
-Konfigürasyon özellik değerleri *
+Konfigürasyon özellik değerleri
 
 **Birincil anahtar:** `INCKEYNO`
 
@@ -1289,10 +1273,9 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 | `TBLCONFIGDEGER_FKEY2` | `ISLETME_KODU` |
 | `TBLCONFIGDEGER_FKEY3` | `SUBE_KODU` |
 
-
 ## TBLCONFIGKURALLAR
 
-Konfigürasyon kuralları *
+Konfigürasyon kuralları
 
 **Birincil anahtar:** `INCKEYNO`
 
@@ -1334,10 +1317,9 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C
 
 **Varsayılan değerler:** `KURAL_DEGER` = 'H'
 
-
 ## TBLCONFIGMAS
 
-Konfigürasyon başlıkları *
+Konfigürasyon başlıkları
 
 **Birincil anahtar:** `INCKEYNO`
 
@@ -1391,10 +1373,9 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 
 **Varsayılan değerler:** `HAVE_INS_DEL_NODES` = 'H'
 
-
 ## TBLCONFIGOZELLIK
 
-Konfigürasyon özellikleri *
+Konfigürasyon özellikleri
 
 **Birincil anahtar:** `INCKEYNO`
 
@@ -1431,10 +1412,9 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 | `TBLCONFIGOZELLIK_FKEY1` | `ISLETME_KODU` |
 | `TBLCONFIGOZELLIK_FKEY2` | `SUBE_KODU` |
 
-
 ## TBLCONFIGPARAMS
 
-Konfigürasyon parametreleri *
+Konfigürasyon parametreleri
 
 **Birincil anahtar:** `INCKEYNO`
 
@@ -1454,6 +1434,16 @@ Konfigürasyon parametreleri *
 | `TEKLIF_GUNCELLE` | char | 1 | evet |  | Teklif güncellensin |
 | `TEKLIF_KONFIG` | char | 1 | evet |  | Teklif yapılandırılsın mı |
 | `SIPARIS_KONFIG` | char | 1 | evet |  | Sipariş yapılandırılsın mı |
+| `TALEP_KONFIG` | char | 1 | evet |  | Talep konfigüre edilsin mi |
+| `SIPARIS_GUNCELLE` | char | 1 | evet |  | Onayda sipariş güncellensin |
+| `TALEP_GUNCELLE` | char | 1 | evet |  | Onayda talep güncellensin |
+| `BELGE_SATIR_KAPAT` | char | 1 | evet |  | Taslak reddedilince bağlı belge satırı kapansın |
+| `BIRLIKTELIK` | char | 1 | evet |  | Konfigürasyonda birliktelik kontrolü |
+| `HATA_ONAYLAMA` | char | 1 | evet |  | Hatalı konfigürasyon onaylanamasın |
+| `HATA_BELG_KULLANMA` | char | 1 | evet |  | Hatalı konfigürasyon belgede kullanılamasın |
+| `BIRLIKTELIK_OTO_SECIM` | char | 1 | evet |  | Tek kalan seçenek kendiliğinden seçilsin |
+| `OZELLIK_KOPYALAMA` | char | 1 | evet |  | Ortak özellikler kendiliğinden değişsin |
+| `GUNCELLEME_MODU_ACIK` | char | 1 | evet |  | Konfigüratör güncelleme modunda açılsın |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C_YEDEK4` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
@@ -1474,10 +1464,9 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C
 
 **Varsayılan değerler:** `ON_ONAY_SISTEMI` = 'H', `SIPARIS_KONFIG` = 'H', `TEKLIF_GUNCELLE` = 'H', `TEKLIF_KONFIG` = 'H'
 
-
 ## TBLCONFIGTRA
 
-Konfigürasyon satırları *
+Konfigürasyon satırları
 
 **Birincil anahtar:** `INCKEYNO`
 
@@ -1560,10 +1549,9 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 
 **Varsayılan değerler:** `DEGISEBILIR` = 'E', `HAVE_INS_DEL_NODES` = 'H', `IS_NEW_NODE` = 'H'
 
-
 ## TBLCONFIGURUNGRUP
 
-Konfigürasyon ürün grupları *
+Konfigürasyon ürün grupları
 
 **Birincil anahtar:** `INCKEYNO`
 
@@ -1598,10 +1586,9 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 | `TBLCONFIGURUNGRUP_FKEY1` | `ISLETME_KODU` |
 | `TBLCONFIGURUNGRUP_FKEY2` | `SUBE_KODU` |
 
-
 ## TBLISEMRIREZERVESTOK
 
-İş emri için ayrılan stoklar *
+İş emri için ayrılan stoklar
 
 **Birincil anahtar:** `INCKEYNO`
 
@@ -1642,10 +1629,9 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK2` (TDBINTEGER 
 |---|---|
 | `TBLISEMRIREZERVESTOK_FKEY_1` | `ISEMRINO` |
 
-
 ## TBLCONFIGURUNGRUPBAGLANTI
 
-Ürün grubu bağlantıları *
+Ürün grubu bağlantıları
 
 **Birincil anahtar:** `INCKEYNO`
 
@@ -1687,10 +1673,9 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 
 **Varsayılan değerler:** `EKPARCA` = 'H'
 
-
 ## TBLCONFIGURUNGRUPMAMULBAGLANTI
 
-Ürün grubu ile mamul bağlantıları *
+Ürün grubu ile mamul bağlantıları
 
 **Birincil anahtar:** `INCKEYNO`
 
@@ -1731,10 +1716,9 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 | `TBLCONFIGURUNGRUPMAMULBAGLANTI_FKEY3` | `URUNGRUBU_ID` |
 | `TBLCONFIGURUNGRUPMAMULBAGLANTI_FKEY4` | `STOKKODU` |
 
-
 ## TBLCONFIGYENIOZELLIKDEGERLER
 
-Sonradan eklenen özellik değerleri *
+Sonradan eklenen özellik değerleri
 
 **Birincil anahtar:** `INCKEYNO`
 
@@ -1777,7 +1761,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C
 | `TBLCONFIGYENIOZELLIKDEGERLER_FKEY4` | `OZELLIK_ID` |
 
 **Varsayılan değerler:** `YENI_INSERT_NODE` = 'H'
-
 
 ## TBLALTREC
 
@@ -1841,7 +1824,6 @@ Alternatif reçeteler
 
 Yedek alanlar: `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 25), `S_YEDEK2` (varchar 25), `S_YEDEK3` (varchar 8), `S_YEDEK4` (varchar 8), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `I_YEDEK1` (TDBSMALLINT 2), `I_YEDEK2` (TDBSMALLINT 2), `B_YEDEK1` (TDBBYTE 1), `B_YEDEK2` (TDBBYTE 1), `C_YEDEK1` (char 1), `C_YEDEK2` (char 1)
 
-
 ## TBLROTAMAS
 
 Üretim rotaları
@@ -1862,7 +1844,6 @@ Yedek alanlar: `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
-
 
 ## TBLROTATRA
 
@@ -1885,7 +1866,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `D_YEDEK3` (TDBDATETIME 8), `D_YEDEK4` (TDBDATETIME 8)
 
-
 ## TBLSTOKURMEK
 
 Reçete kaydı ek bilgileri
@@ -1896,3 +1876,41 @@ Reçete kaydı ek bilgileri
 |---|---|---|---|---|---|
 | `INCKEYNOEK` | TDBINTEGER | 4 | hayır |  | Reçete kayıt numarası |
 
+## TBLISEMRIRECEK
+
+İş emri reçetesinin ek bilgileri
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `INCKEYNOEK` | TDBINTEGER | 4 | hayır |  | Reçete kayıt numarası |
+
+## TBLURETKAYMAMES
+
+Kaynak ile mamul eşleşmeleri
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER | 4 | hayır |  | Otomatik artan kayıt numarası |
+| `ISLETME_KODU` | TDBSMALLINT | 2 | hayır |  | İşletme kodu |
+| `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
+| `KAY_DEGER_TIPI` | TDBSMALLINT | 2 | hayır |  | Kaynak seçim tipi |
+| `KAY_DEGER` | varchar | 35 | evet |  | Kaynak değeri |
+| `URUN_DEGER_TIPI` | TDBSMALLINT | 2 | hayır |  | Ürün değer tipi |
+| `URUN_DEGER` | varchar | 100 | evet |  | Ürün değeri |
+| `URETMIK` | TDBFLOAT | 13 | evet |  | Üretim miktarı |
+| `URETMIKTIPI` | char | 1 | evet |  | Üretim miktarı tipi |
+| `ESZAMCIKMAZORUNLU` | TDBSMALLINT | 2 | evet |  | Eş zamanlı çıkış zorunlu mu † |
+| `SETNO` | TDBSMALLINT | 2 | hayır |  | Revizyon numarası |
+| `SET_ONCELIK` | TDBSMALLINT | 2 | hayır |  | Set önceliği |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
+| `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
+| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
+| `YAPKOD` | varchar | 15 | evet |  | Esnek yapılandırma kodu |
+| `AKTIF` | char | 1 | hayır |  | Aktiflik bilgisi |
+
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C_YEDEK4` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)

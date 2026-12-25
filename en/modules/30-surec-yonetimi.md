@@ -18,7 +18,7 @@
 | [`TBLNPMLOG`](#tblnpmlog) | Process management logs |
 | [`TBLNPMNODEINFO`](#tblnpmnodeinfo) | Macros and scripts in the process |
 | [`TBLNPMKULLAN`](#tblnpmkullan) | Process access rights |
-| [`TBLBSCOLCUMHISTORY`](#tblbscolcumhistory) | Measurement history of the balanced scorecard * |
+| [`TBLBSCOLCUMHISTORY`](#tblbscolcumhistory) | Measurement history of the balanced scorecard |
 
 ## TBLBSCMODELMAS
 
@@ -487,7 +487,7 @@ Process access rights
 
 ## TBLBSCOLCUMHISTORY
 
-Measurement history of the balanced scorecard *
+Measurement history of the balanced scorecard
 
 **Fields**
 

@@ -1,6 +1,6 @@
 # Reports
 
-[← Home](../README.md) · [Türkçe](../../moduller/14-rapor.md) · 27 tables
+[← Home](../README.md) · [Türkçe](../../moduller/14-rapor.md) · 30 tables
 
 | Table | Description |
 |---|---|
@@ -31,6 +31,9 @@
 | [`TBLIMALAT`](#tblimalat) | Raw material manufacturing ledger data |
 | [`TBLSIP12TOP`](#tblsip12top) | Budget planning totals * |
 | [`TBLSIPTTOP`](#tblsipttop) | Real-time production planning totals * |
+| [`TBLRAPORTASLAK`](#tblraportaslak) | Saved report drafts |
+| [`TBLRAPORTASLAKVARSAYILAN`](#tblraportaslakvarsayilan) | Default report drafts |
+| [`TBLRAPORTASLAKYETKILILER`](#tblraportaslakyetkililer) | Users allowed to use a report draft |
 
 ## TBLMUSMAL
 
@@ -766,6 +769,12 @@ Finance report data
 | `DEGIS_TUTAR` | TDBFLOAT | 13 | Variable amount |
 | `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
 | `INCKEYNO` | TDBINTEGER | 4 | Auto-increment record number |
+| `NAKITAKIS_ID` | TDBINTEGER | 4 | Record number of the cash flow report |
+| `TAHMIN_TIP` | TDBINTEGER | 4 | Forecast type |
+| `TAHMIN_KOD` | varchar | 35 | Forecast code † |
+| `TAHMIN_DONEM` | TDBSMALLINT | 2 | Forecast period † |
+| `TAHMIN_YIL` | TDBSMALLINT | 2 | Forecast year † |
+| `TAHMIN_AKTIF` | char | 1 | Is the forecast active (E yes, H no) |
 
 ## TBLMAL12
 
@@ -981,3 +990,97 @@ Real-time production planning totals *
 | `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+
+## TBLRAPORTASLAK
+
+Saved report drafts
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER | 4 | Auto-increment record number |
+| `ISLETME_KODU` | TDBSMALLINT | 2 | Enterprise code |
+| `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
+| `KULNO` | TDBINTEGER | 4 | User number |
+| `RAPFORDATA_SIRANO` | TDBINTEGER | 4 | Position in the report data |
+| `YETKI_TIPI` | TDBSMALLINT | 2 | Permission type |
+| `MODUL_NO` | TDBSMALLINT | 2 | Module number |
+| `PROGRAM_NO` | TDBSMALLINT | 2 | Program number |
+| `TASLAK_TIPI` | TDBSMALLINT | 2 | Draft type |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | User who created the record |
+| `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
+| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+| `MODUL_RAPORUNA_EKLE` | char | 1 | Show under module reports |
+| `RAPORUNA_EKLENEN_MODULNO` | TDBSMALLINT | 2 | Number of the module it was added to |
+| `RAPORUNA_EKLENEN_PROGNO` | TDBSMALLINT | 2 | Number of the program it was added to |
+| `C_YEDEK1` | char | 1 | Reserved field |
+| `C_YEDEK2` | char | 1 | Reserved field |
+| `C_YEDEK3` | char | 1 | Reserved field |
+| `C_YEDEK4` | char | 1 | Reserved field |
+| `I_YEDEK1` | TDBINTEGER | 4 | Reserved field |
+| `I_YEDEK2` | TDBINTEGER | 4 | Reserved field |
+| `F_YEDEK1` | TDBFLOAT | 13 | Reserved field |
+| `F_YEDEK2` | TDBFLOAT | 13 | Reserved field |
+| `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
+| `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
+| `S_YEDEK1` | varchar | 50 | Reserved field |
+| `S_YEDEK2` | varchar | 50 | Reserved field |
+
+## TBLRAPORTASLAKVARSAYILAN
+
+Default report drafts
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER | 4 | Auto-increment record number |
+| `RAPORTASLAKBILGI_ID` | TDBINTEGER | 4 | Record number of the report draft |
+| `KULNO` | TDBINTEGER | 4 | User number |
+| `VARSAYILAN` | char | 1 | Whether it is the default |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | User who created the record |
+| `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
+| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+| `C_YEDEK1` | char | 1 | Reserved field |
+| `C_YEDEK2` | char | 1 | Reserved field |
+| `C_YEDEK3` | char | 1 | Reserved field |
+| `C_YEDEK4` | char | 1 | Reserved field |
+| `I_YEDEK1` | TDBINTEGER | 4 | Reserved field |
+| `I_YEDEK2` | TDBINTEGER | 4 | Reserved field |
+| `F_YEDEK1` | TDBFLOAT | 13 | Reserved field |
+| `F_YEDEK2` | TDBFLOAT | 13 | Reserved field |
+| `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
+| `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
+| `S_YEDEK1` | varchar | 50 | Reserved field |
+| `S_YEDEK2` | varchar | 50 | Reserved field |
+
+## TBLRAPORTASLAKYETKILILER
+
+Users allowed to use a report draft
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER | 4 | Auto-increment record number |
+| `RAPORTASLAKBILGI_ID` | TDBINTEGER | 4 | Record number of the report draft |
+| `YETKILI` | varchar | 50 | Authorized user or group |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | User who created the record |
+| `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
+| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+| `C_YEDEK1` | char | 1 | Reserved field |
+| `C_YEDEK2` | char | 1 | Reserved field |
+| `C_YEDEK3` | char | 1 | Reserved field |
+| `C_YEDEK4` | char | 1 | Reserved field |
+| `I_YEDEK1` | TDBINTEGER | 4 | Reserved field |
+| `I_YEDEK2` | TDBINTEGER | 4 | Reserved field |
+| `F_YEDEK1` | TDBFLOAT | 13 | Reserved field |
+| `F_YEDEK2` | TDBFLOAT | 13 | Reserved field |
+| `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
+| `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
+| `S_YEDEK1` | varchar | 50 | Reserved field |
+| `S_YEDEK2` | varchar | 50 | Reserved field |

@@ -1,6 +1,6 @@
 # User Operations
 
-[← Home](../README.md) · [Türkçe](../../moduller/18-kullanici-islemleri.md) · 8 tables
+[← Home](../README.md) · [Türkçe](../../moduller/18-kullanici-islemleri.md) · 10 tables
 
 | Table | Description |
 |---|---|
@@ -12,6 +12,8 @@
 | [`TBLKULPARAM`](#tblkulparam) | User parameters |
 | [`TBLKULLANENET`](#tblkullanenet) | Security question information of e-Netsis users |
 | [`TBLKOLONGUVENLIK`](#tblkolonguvenlik) | Valid values per column |
+| [`TBLLOCKEDDATAMAS`](#tbllockeddatamas) | Locked documents |
+| [`TBLLOCKEDDATAYETKILILER`](#tbllockeddatayetkililer) | Users allowed to open locked documents |
 
 ## TBLSATIRGUVENLIK
 
@@ -54,6 +56,8 @@ User e-mail definitions
 | `EMAILKULID` | varchar | 100 | User the e-mail is sent to |
 | `CCMAILKULID` | varchar | 100 | User added to CC |
 | `SMSKULID` | varchar | 100 | User the SMS is sent to |
+| `NOTIF_SSO_USERID` | varchar | 100 | SSO ID of the user to be notified |
+| `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
 
 ## TBLKULLANHAKP
 
@@ -74,6 +78,8 @@ User module permissions
 | `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+| `TRH_KILIT_GUNGECMIS` | TDBINTEGER | 4 | Past days allowed by the date lock |
+| `TRH_KILIT_GUNGELECEK` | TDBINTEGER | 4 | Future days allowed by the date lock |
 | `YEDEK1` | TDBINTEGER | 4 | Reserved field |
 | `YEDEK2` | TDBINTEGER | 4 | Reserved field |
 | `YEDEK3` | char | 1 | Reserved field |
@@ -130,6 +136,9 @@ Users
 | `FORCECARD` | TDBBYTE | 1 | Card required at login |
 | `CARDID` | varchar | 30 | Card serial number |
 | `CEPTEL` | varchar | 20 | Mobile phone |
+| `SSOUSERID` | TDBINTEGER | 4 | SSO ID of the user |
+| `TRH_KILIT_GUNGECMIS` | TDBINTEGER | 4 | Past days allowed by the date lock |
+| `TRH_KILIT_GUNGELECEK` | TDBINTEGER | 4 | Future days allowed by the date lock |
 | `YEDEK1` | varchar | 8 | Reserved field |
 | `YEDEK2` | char | 1 | Reserved field |
 | `YEDEK3` | TDBBYTE | 1 | Reserved field |
@@ -157,6 +166,8 @@ User program permissions
 | `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+| `TRH_KILIT_GUNGECMIS` | TDBINTEGER | 4 | Past days allowed by the date lock |
+| `TRH_KILIT_GUNGELECEK` | TDBINTEGER | 4 | Future days allowed by the date lock |
 | `YEDEK1` | TDBINTEGER | 4 | Reserved field |
 | `YEDEK2` | TDBINTEGER | 4 | Reserved field |
 | `YEDEK3` | char | 1 | Reserved field |
@@ -257,3 +268,58 @@ Valid values per column
 | `D_YEDEK8` | TDBDATETIME | 8 | Reserved field |
 | `V_YEDEK10` | varchar | 50 | Reserved field |
 | `V_YEDEK11` | varchar | 50 | Reserved field |
+
+## TBLLOCKEDDATAMAS
+
+Locked documents
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER | 4 | Auto-increment record number |
+| `ISLETME_KODU` | TDBSMALLINT | 2 | Enterprise code |
+| `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
+| `MODUL_NO` | TDBINTEGER | 4 | Module number |
+| `PROGRAM_NO` | TDBINTEGER | 4 | Program number |
+| `KEYDATA` | varchar | 255 | Key of the locked document |
+| `USERID` | TDBINTEGER | 4 | User number |
+| `KILIT_DURUMU` | TDBSMALLINT | 2 | Lock status |
+| `C_YEDEK1` | char | 1 | Reserved field |
+| `C_YEDEK2` | char | 1 | Reserved field |
+| `I_YEDEK1` | TDBINTEGER | 4 | Reserved field |
+| `I_YEDEK2` | TDBINTEGER | 4 | Reserved field |
+| `F_YEDEK1` | TDBFLOAT | 13 | Reserved field |
+| `F_YEDEK2` | TDBFLOAT | 13 | Reserved field |
+| `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
+| `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
+| `S_YEDEK1` | varchar | 50 | Reserved field |
+| `S_YEDEK2` | varchar | 50 | Reserved field |
+
+## TBLLOCKEDDATAYETKILILER
+
+Users allowed to open locked documents
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER | 4 | Auto-increment record number |
+| `LOCKEDDATAMAS_ID` | TDBINTEGER | 4 | Record number of the lock |
+| `YETKILI_KULLANICI_NO` | TDBSMALLINT | 2 | Number of the authorized user |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | User who created the record |
+| `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
+| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+| `C_YEDEK1` | char | 1 | Reserved field |
+| `C_YEDEK2` | char | 1 | Reserved field |
+| `C_YEDEK3` | char | 1 | Reserved field |
+| `C_YEDEK4` | char | 1 | Reserved field |
+| `I_YEDEK1` | TDBINTEGER | 4 | Reserved field |
+| `I_YEDEK2` | TDBINTEGER | 4 | Reserved field |
+| `F_YEDEK1` | TDBFLOAT | 13 | Reserved field |
+| `F_YEDEK2` | TDBFLOAT | 13 | Reserved field |
+| `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
+| `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
+| `S_YEDEK1` | varchar | 50 | Reserved field |
+| `S_YEDEK2` | varchar | 50 | Reserved field |

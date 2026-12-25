@@ -1,6 +1,6 @@
 # Distribution
 
-[← Home](../README.md) · [Türkçe](../../moduller/28-dagitim.md) · 28 tables
+[← Home](../README.md) · [Türkçe](../../moduller/28-dagitim.md) · 29 tables
 
 | Table | Description |
 |---|---|
@@ -23,15 +23,16 @@
 | [`TBLDAGPLASZIYARET`](#tbldagplasziyaret) | Salesperson visits |
 | [`TBLDAGZIYRAPORDETAY`](#tbldagziyrapordetay) | Detailed visit report data |
 | [`TBLDAGKMTAKIP`](#tbldagkmtakip) | Vehicle mileage tracking |
-| [`TBLDAGFUNCHIST`](#tbldagfunchist) | Execution history of distribution functions * |
-| [`TBLDAGFUNCHISTXML`](#tbldagfunchistxml) | XML contents of the function history * |
-| [`TBLDAGPENETRASYON`](#tbldagpenetrasyon) | Distribution market penetration records * |
+| [`TBLDAGFUNCHIST`](#tbldagfunchist) | Execution history of distribution functions |
+| [`TBLDAGFUNCHISTXML`](#tbldagfunchistxml) | XML contents of the function history |
+| [`TBLDAGPENETRASYON`](#tbldagpenetrasyon) | Distribution market penetration records |
 | [`TBLDAGFUNCSCRIPT`](#tbldagfuncscript) | Default values of function fields |
 | [`TBLDAGAKTARIMLOG`](#tbldagaktarimlog) | Distribution transfer logs |
-| [`TBLDAGITIM`](#tbldagitim) | Distribution records * |
-| [`TBLDAGROTAGRUPLARI`](#tbldagrotagruplari) | Route groups * |
-| [`TBLDAGROTASABIT`](#tbldagrotasabit) | Route definitions * |
-| [`TBLDAGROTAZIYARETFREKANS`](#tbldagrotaziyaretfrekans) | Visit frequencies of routes * |
+| [`TBLDAGITIM`](#tbldagitim) | Distribution records |
+| [`TBLDAGROTAGRUPLARI`](#tbldagrotagruplari) | Route groups |
+| [`TBLDAGROTASABIT`](#tbldagrotasabit) | Route definitions |
+| [`TBLDAGROTAZIYARETFREKANS`](#tbldagrotaziyaretfrekans) | Visit frequencies of routes |
+| [`TBLDAGDISPATCHING`](#tbldagdispatching) | Dispatching records of the distribution system |
 
 ## TBLTMPDISSIPATRA
 
@@ -706,7 +707,7 @@ Vehicle mileage tracking
 
 ## TBLDAGFUNCHIST
 
-Execution history of distribution functions *
+Execution history of distribution functions
 
 **Fields**
 
@@ -738,7 +739,7 @@ Execution history of distribution functions *
 
 ## TBLDAGFUNCHISTXML
 
-XML contents of the function history *
+XML contents of the function history
 
 **Fields**
 
@@ -768,7 +769,7 @@ XML contents of the function history *
 
 ## TBLDAGPENETRASYON
 
-Distribution market penetration records *
+Distribution market penetration records
 
 **Fields**
 
@@ -851,7 +852,7 @@ Distribution transfer logs
 
 ## TBLDAGITIM
 
-Distribution records *
+Distribution records
 
 **Fields**
 
@@ -880,7 +881,7 @@ Distribution records *
 
 ## TBLDAGROTAGRUPLARI
 
-Route groups *
+Route groups
 
 **Fields**
 
@@ -907,7 +908,7 @@ Route groups *
 
 ## TBLDAGROTASABIT
 
-Route definitions *
+Route definitions
 
 **Fields**
 
@@ -938,7 +939,7 @@ Route definitions *
 
 ## TBLDAGROTAZIYARETFREKANS
 
-Visit frequencies of routes *
+Visit frequencies of routes
 
 **Fields**
 
@@ -985,5 +986,45 @@ Visit frequencies of routes *
 | `F_YEDEK2` | TDBFLOAT | 13 | Reserved field |
 | `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
+| `S_YEDEK1` | varchar | 50 | Reserved field |
+| `S_YEDEK2` | varchar | 50 | Reserved field |
+
+## TBLDAGDISPATCHING
+
+Dispatching records of the distribution system
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
+| `TARIH` | TDBDATETIME | 8 | Transaction date |
+| `VASITAKOD` | varchar | 15 | Vehicle code |
+| `IRSNO` | TDBBELGENO | 15 | Delivery note number † |
+| `CARIKOD` | varchar | 15 | Account code |
+| `TOPLAMHACIM` | TDBFLOAT | 13 | Total volume † |
+| `TOPLAMAGIRLIK` | TDBFLOAT | 13 | Total weight |
+| `TUTAR` | TDBFLOAT | 13 | Amount |
+| `BOLGEKOD` | varchar | 15 | Region code |
+| `PLSKOD` | TDBPLASIYER | 8 | Salesperson code |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | User who created the record |
+| `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
+| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+| `YUKLEMEKODU` | varchar | 15 | Loading code † |
+| `C_YEDEK1` | char | 1 | Reserved field |
+| `C_YEDEK2` | char | 1 | Reserved field |
+| `L_YEDEK1` | TDBINTEGER | 4 | Reserved field |
+| `L_YEDEK2` | TDBINTEGER | 4 | Reserved field |
+| `L_YEDEK3` | TDBINTEGER | 4 | Reserved field |
+| `L_YEDEK4` | TDBINTEGER | 4 | Reserved field |
+| `F_YEDEK1` | TDBFLOAT | 13 | Reserved field |
+| `F_YEDEK2` | TDBFLOAT | 13 | Reserved field |
+| `F_YEDEK3` | TDBFLOAT | 13 | Reserved field |
+| `F_YEDEK4` | TDBFLOAT | 13 | Reserved field |
+| `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
+| `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
+| `D_YEDEK3` | TDBDATETIME | 8 | Reserved field |
+| `D_YEDEK4` | TDBDATETIME | 8 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |

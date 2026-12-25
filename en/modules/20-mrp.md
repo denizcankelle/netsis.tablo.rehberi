@@ -1,6 +1,6 @@
 # MRP
 
-[← Home](../README.md) · [Türkçe](../../moduller/20-mrp.md) · 56 tables
+[← Home](../README.md) · [Türkçe](../../moduller/20-mrp.md) · 60 tables
 
 | Table | Description |
 |---|---|
@@ -23,32 +23,32 @@
 | [`TBLMRPMAKINE`](#tblmrpmakine) | Production machines |
 | [`TBLMPSKAPASITE`](#tblmpskapasite) | Master production schedule capacity calculations |
 | [`TBLKAPASITE`](#tblkapasite) | Work center capacities |
-| [`TBLFORECAST`](#tblforecast) | Sales forecast records * |
-| [`TBLFORECASTHAZIRLIK`](#tblforecasthazirlik) | Forecast preparation data * |
-| [`TBLFORECASTTIP`](#tblforecasttip) | Forecast types * |
-| [`TBLMRPSIPEKRTRA`](#tblmrpsipekrtra) | MRP order screen lines * |
-| [`TBLMRPSIPEKRMAS`](#tblmrpsipekrmas) | MRP order screen headers * |
-| [`TBLMRPSIPBELGELOG`](#tblmrpsipbelgelog) | Logs of documents created from MRP * |
-| [`TBLMRPSIPBAGLANTI`](#tblmrpsipbaglanti) | MRP order links * |
-| [`TBLMRPDENGELEMESABLON`](#tblmrpdengelemesablon) | MRP balancing templates * |
-| [`TBLBELGESABLON`](#tblbelgesablon) | Document templates * |
-| [`TBLBUTCEBILANCODEGER`](#tblbutcebilancodeger) | Budget balance sheet values * |
-| [`TBLBUTCEBILESENMAS`](#tblbutcebilesenmas) | Budget components * |
-| [`TBLBUTCEBILESENROLTRA`](#tblbutcebilesenroltra) | Budget component and role mappings * |
-| [`TBLBUTCEDONEMTRA`](#tblbutcedonemtra) | Budget periods * |
-| [`TBLBUTCEKURTAHMIN`](#tblbutcekurtahmin) | Budget exchange rate forecasts * |
-| [`TBLBUTCEMAS`](#tblbutcemas) | Budget headers * |
-| [`TBLBUTCENAKITAKIM`](#tblbutcenakitakim) | Budget cash flow * |
-| [`TBLBUTCEODEPLANMAS`](#tblbutceodeplanmas) | Budget payment plan headers * |
-| [`TBLBUTCEODEPLANTRA`](#tblbutceodeplantra) | Budget payment plan lines * |
-| [`TBLBUTCEPARAM`](#tblbutceparam) | Budget parameters * |
-| [`TBLBUTCEROLTRA`](#tblbutceroltra) | Budget roles * |
+| [`TBLFORECAST`](#tblforecast) | Sales forecast records |
+| [`TBLFORECASTHAZIRLIK`](#tblforecasthazirlik) | Forecast preparation data |
+| [`TBLFORECASTTIP`](#tblforecasttip) | Forecast types |
+| [`TBLMRPSIPEKRTRA`](#tblmrpsipekrtra) | MRP order screen lines |
+| [`TBLMRPSIPEKRMAS`](#tblmrpsipekrmas) | MRP order screen headers |
+| [`TBLMRPSIPBELGELOG`](#tblmrpsipbelgelog) | Logs of documents created from MRP |
+| [`TBLMRPSIPBAGLANTI`](#tblmrpsipbaglanti) | MRP order links |
+| [`TBLMRPDENGELEMESABLON`](#tblmrpdengelemesablon) | MRP balancing templates |
+| [`TBLBELGESABLON`](#tblbelgesablon) | Document templates |
+| [`TBLBUTCEBILANCODEGER`](#tblbutcebilancodeger) | Budget balance sheet values |
+| [`TBLBUTCEBILESENMAS`](#tblbutcebilesenmas) | Budget components |
+| [`TBLBUTCEBILESENROLTRA`](#tblbutcebilesenroltra) | Budget component and role mappings |
+| [`TBLBUTCEDONEMTRA`](#tblbutcedonemtra) | Budget periods |
+| [`TBLBUTCEKURTAHMIN`](#tblbutcekurtahmin) | Budget exchange rate forecasts |
+| [`TBLBUTCEMAS`](#tblbutcemas) | Budget headers |
+| [`TBLBUTCENAKITAKIM`](#tblbutcenakitakim) | Budget cash flow |
+| [`TBLBUTCEODEPLANMAS`](#tblbutceodeplanmas) | Budget payment plan headers |
+| [`TBLBUTCEODEPLANTRA`](#tblbutceodeplantra) | Budget payment plan lines |
+| [`TBLBUTCEPARAM`](#tblbutceparam) | Budget parameters |
+| [`TBLBUTCEROLTRA`](#tblbutceroltra) | Budget roles |
 | [`TBLURETKAYGRUP`](#tbluretkaygrup) | Production resource groups |
 | [`TBLURETMAKGRUP`](#tbluretmakgrup) | Machine groups |
 | [`TBLURETOPGRUP`](#tbluretopgrup) | Operator groups |
 | [`TBLURETVARDIYAPLANIVARDIYA`](#tbluretvardiyaplanivardiya) | Shifts in the shift plan |
 | [`TBLURETOPKAYES`](#tbluretopkayes) | Operation and resource mappings |
-| [`TBLURETMAKKAYES`](#tbluretmakkayes) | Machine and resource mappings * |
+| [`TBLURETMAKKAYES`](#tbluretmakkayes) | Machine and resource mappings |
 | [`TBLURETKAYNAKHAR`](#tbluretkaynakhar) | Resource movements |
 | [`TBLURETVARDIYA`](#tbluretvardiya) | Shift definitions |
 | [`TBLURETVARDIYAETKINLIK`](#tbluretvardiyaetkinlik) | Shift details |
@@ -60,6 +60,10 @@
 | [`TBLURMSUBEDEPOFABRIKA`](#tblurmsubedepofabrika) | Factory, branch and warehouse mappings in production |
 | [`TBLURETHAT`](#tblurethat) | Production lines |
 | [`TBLURETOPMAKES`](#tbluretopmakes) | Operation and machine mappings |
+| [`TBLBCK_MGPMAS`](#tblbck_mgpmas) | Backup of requirements plan (MGP) headers |
+| [`TBLBCK_MPSMAS`](#tblbck_mpsmas) | Backup of master production schedule (MPS) headers |
+| [`TBLBCK_MPSTRA`](#tblbck_mpstra) | Backup of master production schedule (MPS) lines |
+| [`TBLBCK_MPSTRADETAIL`](#tblbck_mpstradetail) | Backup of master production schedule (MPS) line details |
 
 ## TBLOPERATIONS_KATALOG
 
@@ -92,6 +96,7 @@ Production operations
 | `PARTIMIKTARITIPI` | char | 1 | Lot quantity type |
 | `GECISSURETIPI` | char | 1 | Move time type |
 | `GECISMIKTIPI` | char | 1 | Move quantity type † |
+| `GECISMIK_TANIMTIPI` | char | 1 | Definition type of the transfer quantity |
 | `C_YEDEK1` | char | 1 | Reserved field |
 | `C_YEDEK2` | char | 1 | Reserved field |
 | `I_YEDEK1` | TDBINTEGER | 4 | Reserved field |
@@ -266,6 +271,8 @@ Stored production plans
 | `YAPKOD` | varchar | 15 | Flexible configuration code |
 | `MPSFLAG` | char | 1 | Master production schedule flag † |
 | `SIPKONT` | TDBSMALLINT | 2 | Line number on the order |
+| `FABRIKA_KODU` | varchar | 35 | Factory code |
+| `INCKEYNO` | TDBINTEGER | 4 | Auto-increment record number |
 | `YEDEK` | varchar | 11 | Reserved field |
 
 ## TBLBCK_MRP_DETAIL
@@ -357,6 +364,11 @@ Orders included in MRP
 | `YAPKOD` | varchar | 15 | Flexible configuration code |
 | `TEPEMAMYAPKOD` | varchar | 15 | Configuration code of the main finished product |
 | `TEPESIPKONT` | TDBSMALLINT | 2 | Not used |
+| `INCKEYNO` | TDBINTEGER | 4 | Auto-increment record number |
+| `FABRIKA_KODU` | varchar | 35 | Factory code |
+| `RECETENO` | varchar | 120 | BOM number † |
+| `CONFIGMAS_ID` | TDBINTEGER | 4 | Number of the TBLCONFIGMAS record |
+| `ALTRECNO` | TDBINTEGER | 4 | Alternative recipe number † |
 | `YEDEK1` | TDBFLOAT | 13 | Reserved field |
 | `YEDEK2` | TDBFLOAT | 13 | Reserved field |
 | `YEDEK3` | TDBFLOAT | 13 | Reserved field |
@@ -384,6 +396,11 @@ Requirements planning records
 | `YAPKOD` | varchar | 15 | Flexible configuration code |
 | `MPSFLAG` | char | 1 | Master production schedule flag † |
 | `SIPKONT` | TDBSMALLINT | 2 | Line number on the order |
+| `FABRIKA_KODU` | varchar | 35 | Factory code |
+| `SIRA` | int | 4 | Sequence number |
+| `ALTRECNO` | TDBINTEGER | 4 | Alternative recipe number † |
+| `INCKEYNO` | TDBINTEGER | 4 | Auto-increment record number |
+| `YENI_SIPARIS` | char | 1 | New order number |
 | `YEDEK` | varchar | 11 | Reserved field |
 
 ## TBLMPS
@@ -439,6 +456,27 @@ Material requirements plan (MRP) definitions
 | `BACKUPFLAG` | TDBBYTE | 1 | Backup flag (0) |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | User who created the record |
 | `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
+| `FABRIKA_KODU` | varchar | 35 | Factory code |
+| `MINSTOKBAK` | char | 1 | Consider the minimum stock † |
+| `MAXSTOKTAMAMLA` | char | 1 | Fill up to the maximum stock † |
+| `ISEMRIRECKONTROL` | char | 1 | Check the work order recipe † |
+| `BASTARIHONCESI` | char | 1 | Include needs before the start date † |
+| `KAPASITEKONTROL` | char | 1 | Check capacity † |
+| `ISEMNO1` | nvarchar | 30 | Work order number, from † |
+| `ISEMNO2` | nvarchar | 30 | Work order number, to † |
+| `KAPASITEDENGE` | TDBSMALLINT | 2 | Balance capacity † |
+| `KAPASITEIHTIYACBOL` | char | 1 | Split needs by capacity † |
+| `PERIOD` | TDBSMALLINT | 2 | Period † |
+| `FAZLAMESAIKULLAN` | char | 1 | Use overtime † |
+| `VARDIYAPLANITASLAK_ID` | TDBINTEGER | 4 | Draft shift plan (TBLURETVARDIYAPLANITASLAK.INCKEYNO) |
+| `IHTIYACTIPI` | TDBSMALLINT | 2 | Need type † |
+| `ACIKLAMA` | varchar | 150 | Description |
+| `MRPCALISTI` | char | 1 | Was MRP run † |
+| `ISEMRIOLUSTURULDU` | char | 1 | Were work orders created † |
+| `SATSIPOLUSTURULDU` | char | 1 | Were purchase orders created † |
+| `TALEPOLUSTURULDU` | char | 1 | Were requests created † |
+| `CALISMABITISZAMANI` | TDBDATETIME | 8 | End time of the run † |
+| `BCKNO` | varchar | 50 | Backup plan number |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
 | `F_YEDEK1` | TDBFLOAT | 13 | Reserved field |
@@ -528,6 +566,39 @@ MRP parameters
 | `SATICISECMEYONTEMI` | char | 1 | Vendor selection method when creating the MRP |
 | `ISEMRITAKVIMKONTROL` | char | 1 | Whether the factory calendar is checked for work orders in the MRP (E: yes) |
 | `SIPARISTAKVIMKONTROL` | char | 1 | Whether the company calendar is checked for purchase orders in the MRP (E: yes) |
+| `SATICIMUSSIPBAZPLAN` | char | 1 | Plan purchase orders by customer order |
+| `SATICIMUSSIPSATIRBAZPLAN` | char | 1 | Plan purchase orders by customer order line |
+| `SATICIMUSSIPBILGISAHA` | TDBBYTE | 1 | Field of the purchase order that holds the customer order |
+| `SAT_SIP_DENGELE` | char | 1 | Use purchase order balancing |
+| `ISEMRI_DENGELE` | char | 1 | Use the work order balancing screen |
+| `MAMUL_ISEMRIBAZ_TAKIP` | char | 1 | Work orders and planning by finished item |
+| `PLAN_SIRALAMA_KRITERI` | char | 1 | Sort order of the plan † |
+| `FORECAST_MISSING` | char | 1 | Number of forecast factors |
+| `FORECAST_HAR_UZUNLUK` | TDBINTEGER | 4 | Number of periods in the moving average |
+| `FORECAST_SEZON_DONEM` | TDBINTEGER | 4 | Number of periods in a season |
+| `FORECAST_OUTLIER` | char | 1 | Remove outliers |
+| `MPS_IHTIYAC_BELIRLEME` | TDBINTEGER | 4 | Method for working out needs |
+| `MPS_DONDURULACAK_PERIYOT` | TDBINTEGER | 4 | Number of frozen periods |
+| `MPS_SIPARIS_PARCALAMA` | TDBINTEGER | 4 | Order splitting method |
+| `MPS_BACKWARD_SIPARIS_DUZLEME` | TDBINTEGER | 4 | Order leveling method |
+| `MPS_DUZLEME_PERIYOT` | TDBINTEGER | 4 | Number of periods to level |
+| `KAPASITE_PLAN_VERISI` | char | 1 | Data used for the capacity plan |
+| `KAPASITE_IHTIYAC_BOL` | char | 1 | Allow splitting needs |
+| `KAPASITE_DENGE_POL` | char | 1 | Capacity balancing policy |
+| `CIZELGE_REZERVASYON_KONTROL` | char | 1 | Check reservations in scheduling |
+| `VARSAYILAN_SATSIP_YONTEM` | char | 1 | Default purchase order planning method |
+| `VARSAYILAN_ISEMRI_YONTEM` | char | 1 | Default work order planning method |
+| `IRSALIYELER_DAHIL` | char | 1 | Include delivery notes that are not invoiced |
+| `IADELER_DAHIL` | char | 1 | Include returns |
+| `IADE_YONTEMI` | TDBSMALLINT | 2 | Method for distributing returns |
+| `DENGE_URETDEPO` | char | 1 | Check the receiving warehouse when balancing |
+| `RECETESI_OLMAYANLAR_DAHIL` | char | 1 | Include items without a recipe |
+| `IUP_GANTT_MAKGORUNUM_TIPI` | TDBSMALLINT | 2 | How machines are shown in the Gantt chart |
+| `MGP_YANURUN` | char | 1 | Consider by-products in planning |
+| `MGP_TAMAMLANMAMIS_SA_BEL_DAHIL` | char | 1 | Include incomplete purchase documents in the plan |
+| `DDMRP_AYUK` | TDBFLOAT | 13 | Spike horizon factor |
+| `DDMRP_AYUS` | TDBFLOAT | 13 | Fixed value of the spike horizon |
+| `DDMRP_AYEK` | TDBFLOAT | 13 | Spike threshold factor |
 | `IUPC_YEDEK1` | char | 1 | Reserved field |
 | `IUPC_YEDEK2` | char | 1 | Reserved field |
 | `IUPC_YEDEK3` | char | 1 | Reserved field |
@@ -576,6 +647,7 @@ Production personnel
 | `ORT_BAKIM_SURESI_BR` | char | 1 | Unit of average maintenance time |
 | `MAX_BAKIM_SAYISI` | TDBSMALLINT | 2 | Maximum number of maintenances |
 | `BAKIMDA_YIPRANMA_PAYI` | TDBFLOAT | 13 | Wear share per maintenance (%) |
+| `ISEMRI_BOYUNCA_REZERVE` | char | 1 | Reserve the resource for all operations of the work order |
 | `C_YEDEK1` | char | 1 | Reserved field |
 | `C_YEDEK2` | char | 1 | Reserved field |
 | `I_YEDEK3` | TDBINTEGER | 4 | Reserved field |
@@ -636,6 +708,7 @@ Production machines
 | `MAX_CALIS_KAY` | TDBINTEGER | 4 | Maximum number of working resources |
 | `KAZAN_FARKLI_URUN_YAPILSIN` | char | 1 | Allow different products in the same vat |
 | `MIN_DOLULUK_ORANI` | TDBFLOAT | 13 | Minimum fill rate |
+| `GRUPLAMA_SECENEGI` | TDBINTEGER | 4 | Grouping option for the machine |
 | `C_YEDEK1` | char | 1 | Reserved field |
 | `C_YEDEK2` | char | 1 | Reserved field |
 | `I_YEDEK3` | TDBINTEGER | 4 | Reserved field |
@@ -697,7 +770,7 @@ Work center capacities
 
 ## TBLFORECAST
 
-Sales forecast records *
+Sales forecast records
 
 **Fields**
 
@@ -727,7 +800,7 @@ Sales forecast records *
 
 ## TBLFORECASTHAZIRLIK
 
-Forecast preparation data *
+Forecast preparation data
 
 **Fields**
 
@@ -744,6 +817,16 @@ Forecast preparation data *
 | `FIRMA_DOVTUT` | TDBFLOAT | 13 | Quantity delivered on the order |
 | `YILKODU` | varchar | 4 | Year code |
 | `FLAG` | char | 1 | Type (1 purchase, 2 sales, 3 consumption, 4 production) |
+| `ROOTID` | TDBINTEGER | 4 | Root record number † |
+| `PLANID` | TDBINTEGER | 4 | Plan number |
+| `MIKTAR2` | TDBFLOAT | 13 | Quantity threshold 2 |
+| `OLCUBR_MIKTAR2` | TDBSMALLINT | 2 | Quantity in the second unit † |
+| `ISMISSING` | char | 1 | Is the data missing † |
+| `MISSING_MIKTAR` | TDBFLOAT | 13 | Quantity of the missing data † |
+| `SIRKET` | varchar | 30 | Company |
+| `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
+| `ISDECIMAL` | int | 4 | Is the quantity decimal † |
+| `GUNCELSATIS` | TDBBYTE | 1 | Include current sales in the forecast |
 | `C_YEDEK1` | char | 1 | Reserved field |
 | `C_YEDEK2` | char | 1 | Reserved field |
 | `I_YEDEK1` | TDBINTEGER | 4 | Reserved field |
@@ -757,7 +840,7 @@ Forecast preparation data *
 
 ## TBLFORECASTTIP
 
-Forecast types *
+Forecast types
 
 **Fields**
 
@@ -786,7 +869,7 @@ Forecast types *
 
 ## TBLMRPSIPEKRTRA
 
-MRP order screen lines *
+MRP order screen lines
 
 **Fields**
 
@@ -816,7 +899,7 @@ MRP order screen lines *
 
 ## TBLMRPSIPEKRMAS
 
-MRP order screen headers *
+MRP order screen headers
 
 **Fields**
 
@@ -846,7 +929,7 @@ MRP order screen headers *
 
 ## TBLMRPSIPBELGELOG
 
-Logs of documents created from MRP *
+Logs of documents created from MRP
 
 **Fields**
 
@@ -888,7 +971,7 @@ Logs of documents created from MRP *
 
 ## TBLMRPSIPBAGLANTI
 
-MRP order links *
+MRP order links
 
 **Fields**
 
@@ -906,6 +989,7 @@ MRP order links *
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
 | `YENIBELGENO` | TDBINTEGER | 4 | New document number |
 | `BELGE_TIPI` | char | 1 | Document type |
+| `IUP_ISEMRINO` | TDBBELGENO | 15 | Work order number in scheduling |
 | `I_YEDEK1` | TDBINTEGER | 4 | Reserved field |
 | `I_YEDEK2` | TDBINTEGER | 4 | Reserved field |
 | `I_YEDEK3` | TDBINTEGER | 4 | Reserved field |
@@ -921,7 +1005,7 @@ MRP order links *
 
 ## TBLMRPDENGELEMESABLON
 
-MRP balancing templates *
+MRP balancing templates
 
 **Fields**
 
@@ -952,7 +1036,7 @@ MRP balancing templates *
 
 ## TBLBELGESABLON
 
-Document templates *
+Document templates
 
 **Fields**
 
@@ -984,7 +1068,7 @@ Document templates *
 
 ## TBLBUTCEBILANCODEGER
 
-Budget balance sheet values *
+Budget balance sheet values
 
 **Fields**
 
@@ -1020,7 +1104,7 @@ Budget balance sheet values *
 
 ## TBLBUTCEBILESENMAS
 
-Budget components *
+Budget components
 
 **Fields**
 
@@ -1081,7 +1165,7 @@ Budget components *
 
 ## TBLBUTCEBILESENROLTRA
 
-Budget component and role mappings *
+Budget component and role mappings
 
 **Fields**
 
@@ -1114,7 +1198,7 @@ Budget component and role mappings *
 
 ## TBLBUTCEDONEMTRA
 
-Budget periods *
+Budget periods
 
 **Fields**
 
@@ -1149,7 +1233,7 @@ Budget periods *
 
 ## TBLBUTCEKURTAHMIN
 
-Budget exchange rate forecasts *
+Budget exchange rate forecasts
 
 **Fields**
 
@@ -1182,7 +1266,7 @@ Budget exchange rate forecasts *
 
 ## TBLBUTCEMAS
 
-Budget headers *
+Budget headers
 
 **Fields**
 
@@ -1219,7 +1303,7 @@ Budget headers *
 
 ## TBLBUTCENAKITAKIM
 
-Budget cash flow *
+Budget cash flow
 
 **Fields**
 
@@ -1254,7 +1338,7 @@ Budget cash flow *
 
 ## TBLBUTCEODEPLANMAS
 
-Budget payment plan headers *
+Budget payment plan headers
 
 **Fields**
 
@@ -1283,7 +1367,7 @@ Budget payment plan headers *
 
 ## TBLBUTCEODEPLANTRA
 
-Budget payment plan lines *
+Budget payment plan lines
 
 **Fields**
 
@@ -1315,7 +1399,7 @@ Budget payment plan lines *
 
 ## TBLBUTCEPARAM
 
-Budget parameters *
+Budget parameters
 
 **Fields**
 
@@ -1354,7 +1438,7 @@ Budget parameters *
 
 ## TBLBUTCEROLTRA
 
-Budget roles *
+Budget roles
 
 **Fields**
 
@@ -1488,6 +1572,7 @@ Operation and resource mappings
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
 | `YAPKOD` | varchar | 15 | Flexible configuration code |
 | `OMUR_TUKETIMI` | TDBFLOAT | 13 | Life consumption |
+| `SADECE_HAZIRLIK_ICIN` | char | 1 | Use the resource only for setup |
 | `C_YEDEK1` | char | 1 | Reserved field |
 | `C_YEDEK2` | char | 1 | Reserved field |
 | `C_YEDEK3` | char | 1 | Reserved field |
@@ -1503,7 +1588,7 @@ Operation and resource mappings
 
 ## TBLURETMAKKAYES
 
-Machine and resource mappings *
+Machine and resource mappings
 
 **Fields**
 
@@ -1710,6 +1795,7 @@ Production setup times
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
 | `SOURCE_YAPKOD` | varchar | 15 | Configuration code of the current product |
 | `DEST_YAPKOD` | varchar | 15 | Configuration code of the next product |
+| `SADECE_ILK_OPR_ICIN` | char | 1 | Setup time only for the first operation |
 | `C_YEDEK1` | char | 1 | Reserved field |
 | `C_YEDEK2` | char | 1 | Reserved field |
 | `C_YEDEK3` | char | 1 | Reserved field |
@@ -1905,6 +1991,11 @@ Operation and machine mappings
 | `YAPKOD` | varchar | 15 | Flexible configuration code |
 | `MIN_CALIS_KAY` | TDBINTEGER | 4 | Minimum number of working resources |
 | `MAX_CALIS_KAY` | TDBINTEGER | 4 | Maximum number of working resources |
+| `GECISSURE` | TDBFLOAT | 13 | Move time |
+| `GECISSURETIPI` | char | 1 | Move time type |
+| `ONCELIK` | TDBINTEGER | 4 | Priority |
+| `OPNO` | varchar | 8 | Operation number |
+| `GECISMIK_TANIMTIPI` | char | 1 | Definition type of the transfer quantity |
 | `C_YEDEK1` | char | 1 | Reserved field |
 | `C_YEDEK2` | char | 1 | Reserved field |
 | `C_YEDEK3` | char | 1 | Reserved field |
@@ -1917,3 +2008,183 @@ Operation and machine mappings
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
+
+## TBLBCK_MGPMAS
+
+Backup of requirements plan (MGP) headers
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `ISLETME_KODU` | TDBSMALLINT | 2 | Enterprise code |
+| `BASTARIH` | TDBDATETIME | 8 | Start date |
+| `BITTARIH` | TDBDATETIME | 8 | End date |
+| `CALISMAZAMANI` | TDBDATETIME | 8 | Not used |
+| `BACKUPFLAG` | TDBBYTE | 1 | Backup flag (0) |
+| `BCKNO` | varchar | 50 | Backup plan number |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | User who created the record |
+| `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
+| `FABRIKA_KODU` | varchar | 35 | Factory code |
+| `MINSTOKBAK` | char | 1 | Consider the minimum stock † |
+| `MAXSTOKTAMAMLA` | char | 1 | Fill up to the maximum stock † |
+| `ISEMRIRECKONTROL` | char | 1 | Check the work order recipe † |
+| `BASTARIHONCESI` | char | 1 | Include needs before the start date † |
+| `KAPASITEKONTROL` | char | 1 | Check capacity † |
+| `ISEMNO1` | nvarchar | 30 | Work order number, from † |
+| `ISEMNO2` | nvarchar | 30 | Work order number, to † |
+| `KAPASITEDENGE` | TDBSMALLINT | 2 | Balance capacity † |
+| `KAPASITEIHTIYACBOL` | char | 1 | Split needs by capacity † |
+| `PERIOD` | TDBSMALLINT | 2 | Period † |
+| `FAZLAMESAIKULLAN` | char | 1 | Use overtime † |
+| `VARDIYAPLANITASLAK_ID` | TDBINTEGER | 4 | Draft shift plan (TBLURETVARDIYAPLANITASLAK.INCKEYNO) |
+| `IHTIYACTIPI` | TDBSMALLINT | 2 | Need type † |
+| `ACIKLAMA` | varchar | 150 | Description |
+| `MRPCALISTI` | char | 1 | Was MRP run † |
+| `ISEMRIOLUSTURULDU` | char | 1 | Were work orders created † |
+| `SATSIPOLUSTURULDU` | char | 1 | Were purchase orders created † |
+| `TALEPOLUSTURULDU` | char | 1 | Were requests created † |
+| `CALISMABITISZAMANI` | TDBDATETIME | 8 | End time of the run † |
+| `S_YEDEK1` | varchar | 50 | Reserved field |
+| `S_YEDEK2` | varchar | 50 | Reserved field |
+| `F_YEDEK1` | TDBFLOAT | 13 | Reserved field |
+| `F_YEDEK2` | TDBFLOAT | 13 | Reserved field |
+| `C_YEDEK1` | char | 1 | Reserved field |
+| `C_YEDEK2` | char | 1 | Reserved field |
+| `I_YEDEK1` | TDBSMALLINT | 2 | Reserved field |
+| `I_YEDEK2` | TDBSMALLINT | 2 | Reserved field |
+| `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
+| `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
+
+## TBLBCK_MPSMAS
+
+Backup of master production schedule (MPS) headers
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `ISLETME_KODU` | TDBINTEGER | 4 | Enterprise code |
+| `SUBE_KODU` | TDBINTEGER | 4 | Branch code |
+| `SESSIONNO` | varchar | 19 | Session number |
+| `INCKEYNO` | TDBINTEGER | 4 | Auto-increment record number |
+| `STOK_KODU` | TDBSTOKKOD | 35 | Stock code |
+| `YAPKOD` | TDBSTOKKOD | 35 | Flexible configuration code |
+| `MPS_PERIYOT_TIPI` | char | 1 | Master production schedule period type |
+| `MPS_IHTIYAC_BELIRLEME` | TDBSMALLINT | 2 | Method for working out needs |
+| `BASLAMA_TARIHI` | TDBDATETIME | 8 | Start date |
+| `BITIS_TARIHI` | TDBDATETIME | 8 | End date |
+| `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | User who created the record |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
+| `OLCUBR` | TDBSMALLINT | 2 | Unit of measure |
+| `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
+| `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
+| `S_YEDEK1` | varchar | 25 | Reserved field |
+| `S_YEDEK2` | varchar | 25 | Reserved field |
+| `S_YEDEK3` | varchar | 8 | Reserved field |
+| `S_YEDEK4` | varchar | 8 | Reserved field |
+| `F_YEDEK1` | TDBFLOAT | 13 | Reserved field |
+| `F_YEDEK2` | TDBFLOAT | 13 | Reserved field |
+| `I_YEDEK1` | TDBSMALLINT | 2 | Reserved field |
+| `I_YEDEK2` | TDBSMALLINT | 2 | Reserved field |
+| `B_YEDEK1` | TDBBYTE | 1 | Reserved field |
+| `B_YEDEK2` | TDBBYTE | 1 | Reserved field |
+| `C_YEDEK1` | char | 1 | Reserved field |
+| `C_YEDEK2` | char | 1 | Reserved field |
+
+## TBLBCK_MPSTRA
+
+Backup of master production schedule (MPS) lines
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `ISLETME_KODU` | TDBINTEGER | 4 | Enterprise code |
+| `SUBE_KODU` | TDBINTEGER | 4 | Branch code |
+| `SESSIONNO` | varchar | 19 | Session number |
+| `INCKEYNO` | TDBINTEGER | 4 | Auto-increment record number |
+| `MPSMASID` | TDBINTEGER | 4 | Record number of the MPS header |
+| `KOD` | TDBSTOKKOD | 35 | Code |
+| `STOK_KODU` | TDBSTOKKOD | 35 | Stock code |
+| `YAPKOD` | TDBSTOKKOD | 35 | Flexible configuration code |
+| `YILKODU` | TDBSMALLINT | 2 | Year code |
+| `PERIYOT` | TDBSMALLINT | 2 | Period |
+| `YILPERIYOT` | TDBSMALLINT | 2 | Year and period |
+| `MIKTAR` | TDBFLOAT | 13 | Quantity |
+| `KAYIT_TIPI` | char | 1 | Record type (D carried forward) |
+| `MIKTAR2` | TDBFLOAT | 13 | Quantity threshold 2 |
+| `OLCUBR_MIKTAR2` | TDBSMALLINT | 2 | Quantity in the second unit † |
+| `BASLAMA_TARIHI` | TDBDATETIME | 8 | Start date |
+| `BITIS_TARIHI` | TDBDATETIME | 8 | End date |
+| `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | User who created the record |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
+| `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
+| `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
+| `S_YEDEK1` | varchar | 25 | Reserved field |
+| `S_YEDEK2` | varchar | 25 | Reserved field |
+| `S_YEDEK3` | varchar | 8 | Reserved field |
+| `S_YEDEK4` | varchar | 8 | Reserved field |
+| `F_YEDEK1` | TDBFLOAT | 13 | Reserved field |
+| `F_YEDEK2` | TDBFLOAT | 13 | Reserved field |
+| `I_YEDEK1` | TDBSMALLINT | 2 | Reserved field |
+| `I_YEDEK2` | TDBSMALLINT | 2 | Reserved field |
+| `B_YEDEK1` | TDBBYTE | 1 | Reserved field |
+| `B_YEDEK2` | TDBBYTE | 1 | Reserved field |
+| `C_YEDEK1` | char | 1 | Reserved field |
+| `C_YEDEK2` | char | 1 | Reserved field |
+
+## TBLBCK_MPSTRADETAIL
+
+Backup of master production schedule (MPS) line details
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `ISLETME_KODU` | TDBINTEGER | 4 | Enterprise code |
+| `SUBE_KODU` | TDBINTEGER | 4 | Branch code |
+| `SESSIONNO` | varchar | 19 | Session number |
+| `INCKEYNO` | TDBINTEGER | 4 | Auto-increment record number |
+| `MPSMASID` | TDBINTEGER | 4 | Record number of the MPS header |
+| `MPSTRAID` | TDBINTEGER | 4 | Record number of the MPS line |
+| `STOKKODU` | TDBSTOKKOD | 35 | Stock code |
+| `YAPKOD` | TDBSTOKKOD | 35 | Flexible configuration code |
+| `YILKODU` | TDBSMALLINT | 2 | Year code |
+| `PERIYOTNO` | TDBINTEGER | 4 | Period number |
+| `PERIYOTTIP` | char | 1 | Period type † |
+| `MIKTAR` | TDBFLOAT | 13 | Quantity |
+| `MIKTAR2` | TDBFLOAT | 13 | Quantity threshold 2 |
+| `OLCUBR2` | TDBSMALLINT | 2 | Unit of measure 2 |
+| `KAYIT_TIPI` | char | 1 | Record type (D carried forward) |
+| `FORECAST_BASTAR` | TDBDATETIME | 8 | Forecast start date |
+| `FORECAST_BITTAR` | TDBDATETIME | 8 | Forecast end date |
+| `BELGE_NO` | TDBBELGENO | 15 | Document number |
+| `SIPKONT` | TDBINTEGER | 4 | Line number on the order |
+| `STHAR_TESTAR` | TDBDATETIME | 8 | Delivery date |
+| `IRSALIYE_TARIH` | TDBDATETIME | 8 | Delivery note date |
+| `PROJE_KODU` | TDBPROJEKOD | 15 | Project code |
+| `CARIKOD` | TDBCARIKOD | 15 | Account code |
+| `STHAR_TARIH` | TDBDATETIME | 8 | Movement date |
+| `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | User who created the record |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
+| `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
+| `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
+| `S_YEDEK1` | varchar | 25 | Reserved field |
+| `S_YEDEK2` | varchar | 25 | Reserved field |
+| `S_YEDEK3` | varchar | 8 | Reserved field |
+| `S_YEDEK4` | varchar | 8 | Reserved field |
+| `F_YEDEK1` | TDBFLOAT | 13 | Reserved field |
+| `F_YEDEK2` | TDBFLOAT | 13 | Reserved field |
+| `I_YEDEK1` | TDBSMALLINT | 2 | Reserved field |
+| `I_YEDEK2` | TDBSMALLINT | 2 | Reserved field |
+| `B_YEDEK1` | TDBBYTE | 1 | Reserved field |
+| `B_YEDEK2` | TDBBYTE | 1 | Reserved field |
+| `C_YEDEK1` | char | 1 | Reserved field |
+| `C_YEDEK2` | char | 1 | Reserved field |

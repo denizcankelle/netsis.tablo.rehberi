@@ -213,6 +213,18 @@ Requisition/quotation parameters
 | `TUTARONDALIK` | TDBBYTE | 1 | Not used in this table (Amount decimal places) |
 | `TECTEROTVKODU` | varchar | 35 | Deferral-cancellation special consumption tax account |
 | `BORCLUOTVKODU` | varchar | 35 | Special consumption tax debit account of export-registered invoices |
+| `ALISTANSATISBELGE` | char | 1 | Create sales documents from purchase documents |
+| `SIPKAPA` | char | 1 | Open the order closing screen in linked documents |
+| `KDVHARICBRUTNET` | char | 1 | Work out VAT before the discount on net price invoices |
+| `KKEGMASRAFORAN` | TDBFLOAT | 13 | Rate of non-deductible expenses † |
+| `KKEGKIRASINIR` | TDBFLOAT | 13 | Rent limit for non-deductible expenses † |
+| `KKEGKDVOTVSINIR` | TDBFLOAT | 13 | VAT and excise tax limit for non-deductible expenses † |
+| `HALFATURASI` | char | 1 | Use wholesale market invoices |
+| `FAT_ALTM3_VARMI` | char | 1 | Use additional cost 3 |
+| `FAT_ALTM3_TANIM` | varchar | 20 | Name of additional cost 3 |
+| `GEKAP` | char | 1 | Use the recycling contribution (GEKAP) |
+| `HIZLIODEME` | char | 1 | Quick payment by company credit card |
+| `STOPAJUYGULAMASI` | TDBSMALLINT | 2 | Withholding tax method |
 | `C_YEDEK1` | char | 1 | Reserved field |
 | `C_YEDEK2` | char | 1 | Reserved field |
 | `C_YEDEK3` | char | 1 | Reserved field |
@@ -313,6 +325,15 @@ Requisition/quotation headers
 | `BRMALIYET` | TDBFLOAT | 13 | Unit cost |
 | `KOSVADEGUNU` | TDBSMALLINT | 2 | Payment term days of the condition |
 | `YAPKOD` | varchar | 15 | Flexible configuration code |
+| `GIB_FATIRS_NO` | varchar | 16 | e-Document number (not used on order headers) |
+| `EBELGE` | TDBINTEGER | 4 | E-document number |
+| `EXTERNALAPPID` | VarChar | 50 | External application ID (not used in orders) |
+| `EXTERNALREFID` | VarChar | 50 | External reference ID (not used in orders) |
+| `HALFAT` | TDBINTEGER | 4 | Is it a wholesale market invoice † |
+| `FAT_ALTM3` | TDBFLOAT | 13 | Additional cost 3 |
+| `DOVBAZTAR` | TDBDATETIME | 8 | Base date of the exchange rate |
+| `OTVTEVTUTAR` | TDBFLOAT | 13 | Excise tax withheld |
+| `TOPGIRDEPO` | TDBSMALLINT | 2 | Receiving warehouse for all lines |
 | `YEDEK22` | varchar | 2 | Reserved field |
 | `YEDEK` | char | 1 | Reserved field |
 | `YEDEK2` | varchar | 7 | Reserved field |

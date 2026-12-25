@@ -2,6 +2,13 @@
 
 [← Home](README.md) · [Türkçe](../DEGISIKLIKLER.md)
 
+## 1.7.0 (2026-12-25)
+
+- 42 new tables: e-delivery notes, e-producer receipts, KVKK, company credit cards, insurance policies, cash flow, document locks and others
+- Fields written for 14 tables that had no field list, and new fields added to existing tables; 18,432 fields in total
+- The `*` mark was removed from 90 tables and `†` from 13 fields
+- 10 new reports: trial balance, cash, bank, checks and notes, minimum stock, salespeople, delivery notes not invoiced, stock by warehouse, account statement, VAT list; 21 in total
+
 ## 1.6.0 (2026-12-23)
 
 - Field lists added for 3 tables: `TBLMALIYETDETAIL`, `TBLEFATURALOG`, `TBLEFATOLCUBIRIM`

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TBLFATUIRS tablosu: Fatura ve irsaliye başlıkları | Logo Netsis</title>
-<meta name="description" content="Logo Netsis TBLFATUIRS tablosu: Fatura ve irsaliye başlıkları. 84 alanın Türkçe açıklaması ve tipi: SUBE_KODU, FTIRSIP, FATIRS_NO, CARI_KODU, TARIH, TIPI.">
+<meta name="description" content="Logo Netsis TBLFATUIRS tablosu: Fatura ve irsaliye başlıkları. 93 alanın Türkçe açıklaması ve tipi: SUBE_KODU, FTIRSIP, FATIRS_NO, CARI_KODU, TARIH, TIPI.">
 <link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLFATUIRS.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLFATUIRS.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLFATUIRS.html">
@@ -91,6 +91,15 @@
 <tr><td><code>BRMALIYET</code></td><td>Birim maliyet</td><td>TDBFLOAT (13)</td></tr>
 <tr><td><code>KOSVADEGUNU</code></td><td>Koşul vade günü</td><td>TDBSMALLINT (2)</td></tr>
 <tr><td><code>YAPKOD</code></td><td>Esnek yapılandırma kodu</td><td>varchar (15)</td></tr>
+<tr><td><code>GIB_FATIRS_NO</code></td><td>e-Belge numarası (sipariş başlığında kullanılmaz)</td><td>varchar (16)</td></tr>
+<tr><td><code>EXTERNALAPPID</code></td><td>Dış uygulama numarası (siparişte kullanılmaz)</td><td>varchar (50)</td></tr>
+<tr><td><code>EXTERNALREFID</code></td><td>Dış referans numarası (siparişte kullanılmaz)</td><td>varchar (50)</td></tr>
+<tr><td><code>EBELGE</code></td><td>e-Belge numarası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>HALFAT</code></td><td>Hal faturası mı †</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>FAT_ALTM3</code></td><td>Ek maliyet 3</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>DOVBAZTAR</code></td><td>Döviz baz tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>OTVTEVTUTAR</code></td><td>ÖTV tevkifat tutarı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>TOPGIRDEPO</code></td><td>Toplu giriş deposu</td><td>TDBSMALLINT (2)</td></tr>
 <tr><td><code>YEDEK22</code></td><td>Yedek alan</td><td>varchar (2)</td></tr>
 <tr><td><code>YEDEK</code></td><td>Yedek alan</td><td>char (1)</td></tr>
 <tr><td><code>YEDEK2</code></td><td>Yedek alan</td><td>varchar (7)</td></tr>

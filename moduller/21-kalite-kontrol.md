@@ -6,18 +6,18 @@
 |---|---|---|
 | [`TBLKKTRA`](#tblkktra) | Kalite kontrol satırları | 37 |
 | [`TBLKKREDKABUL`](#tblkkredkabul) | Kabul ve ret kodları | 18 |
-| [`TBLKKPARAM`](#tblkkparam) | Kalite kontrol parametreleri | 27 |
+| [`TBLKKPARAM`](#tblkkparam) | Kalite kontrol parametreleri | 39 |
 | [`TBLKKOLCUM`](#tblkkolcum) | Kalite ölçüm tanımları | 20 |
 | [`TBLKKOLCUMGRP`](#tblkkolcumgrp) | Grup bazında ölçüm tanımları | 22 |
 | [`TBLKKMYNTIP`](#tblkkmyntip) | Muayene tipleri | 7 |
-| [`TBLKKDEP`](#tblkkdep) | Kalite kontrol departmanları | 23 |
+| [`TBLKKDEP`](#tblkkdep) | Kalite kontrol departmanları | 28 |
 | [`TBLKKARIZA`](#tblkkariza) | Kalite arıza kayıtları | 18 |
 | [`TBLKKCARISTOK`](#tblkkcaristok) | Cari/stok ile kalite grubu eşleşmeleri | 23 |
 | [`TBLKKGRP`](#tblkkgrp) | Kalite grupları | 20 |
 | [`TBLKKGRPARALIK`](#tblkkgrparalik) | Kalite gruplarının muayene aralıkları | 21 |
 | [`TBLKKMAS`](#tblkkmas) | Kalite kontrol başlıkları | 51 |
 | [`TBLKKOLCUMTRA`](#tblkkolcumtra) | Kaydedilen ölçüm sonuçları | 35 |
-| [`TBLFAILUREPREQUISITION`](#tblfailureprequisition) | Üretim hata ön koşulları * | 27 |
+| [`TBLFAILUREPREQUISITION`](#tblfailureprequisition) | Makine bakım taleplerinin onayları | 29 |
 | [`TBLKKCARISTOKMUAYENE`](#tblkkcaristokmuayene) | Cari, stok ve muayene eşleşmeleri | 24 |
 | [`TBLKKHAREKET`](#tblkkhareket) | Kalite kontrol hareketleri | 18 |
 | [`TBLKKMIKTARKOD`](#tblkkmiktarkod) | ISO 2859 miktar kodları | 20 |
@@ -68,7 +68,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 
 **Varsayılan değerler:** `KKISCI` = 0
 
-
 ## TBLKKREDKABUL
 
 Kabul ve ret kodları
@@ -99,7 +98,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBSMALLINT
 | `TBLKKREDKABUL_IND3` | `ISLETME_KODU`, `KOD` | evet | nonclustered |
 | `TBLKKREDKABULPKEY` | `KOD` | evet | clustered |
 
-
 ## TBLKKPARAM
 
 Kalite kontrol parametreleri
@@ -123,6 +121,18 @@ Kalite kontrol parametreleri
 | `SPC_AMOUNT` | TDBINTEGER | 4 | hayır |  | Kontrol grafiği süre değeri |
 | `SPC_RANGE` | char | 1 | hayır |  | Kontrol grafiği süre birimi |
 | `ONDALIK_DEGER` | char | 1 | hayır |  | Ölçüm tanımındaki ondalık değerler kullanılsın mı (E: evet) |
+| `KURAL1` | char | 1 | hayır |  | 1. kontrol kuralı † |
+| `KURAL2` | char | 1 | hayır |  | 2. kontrol kuralı † |
+| `KURAL3` | char | 1 | hayır |  | 3. kontrol kuralı † |
+| `KURAL4` | char | 1 | hayır |  | 4. kontrol kuralı † |
+| `KURAL5` | char | 1 | hayır |  | 5. kontrol kuralı † |
+| `KURAL6` | char | 1 | hayır |  | 6. kontrol kuralı † |
+| `KURAL7` | char | 1 | hayır |  | 7. kontrol kuralı † |
+| `KURAL8` | char | 1 | hayır |  | 8. kontrol kuralı † |
+| `KK_GRUP_ESLESME_KONTROL` | char | 1 | evet |  | Kalite kontrolde grup eşleşmesi kontrol edilsin |
+| `KK_KAPAMA_SERILOT_KONTROL` | char | 1 | evet |  | Kapamada seri/lot girişleri kontrol edilsin |
+| `OTOTALEP` | char | 1 | evet |  | Proses sınır dışına çıkınca bakım talebi açılsın |
+| `IRS_KKONT_ZORUNLU` | char | 1 | hayır |  | Kalite kontrolü kapanmayan alış irsaliyesi faturalanamasın |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C_YEDEK4` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `D_YEDEK5` (TDBDATETIME 8), `D_YEDEK6` (TDBDATETIME 8), `V_YEDEK7` (varchar 50), `V_YEDEK8` (varchar 50)
 
@@ -133,7 +143,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C
 | `TBLKKPARAM_PKEY` | `SUBE_KODU` |  | clustered |
 
 **Varsayılan değerler:** `IADEDEKK` = 'H', `KKSERINEREDE` = 'A', `SATINALMADAKK` = 'H', `URETIMDEKK` = 'H'
-
 
 ## TBLKKOLCUM
 
@@ -169,7 +178,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 | `TBLKKOLCUMPKEY` | `KOD` | evet | clustered |
 
 **Varsayılan değerler:** `ONDALIK` = 0, `SAYISAL` = 'H'
-
 
 ## TBLKKOLCUMGRP
 
@@ -210,7 +218,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 | `KKOLCUMGRPKKOLCUMGRPFKEY1` | `KOD` |
 | `KKOLCUMGRPKKOLCUMGRPFKEY2` | `KOD` |
 
-
 ## TBLKKMYNTIP
 
 Muayene tipleri
@@ -241,7 +248,6 @@ Muayene tipleri
 |---|---|
 | `TBLKKMYNTIP_FKEY` | `ISLETME_KODU` |
 
-
 ## TBLKKDEP
 
 Kalite kontrol departmanları
@@ -265,6 +271,11 @@ Kalite kontrol departmanları
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 | `HURDADEPOKODU` | TDBSMALLINT | 2 | evet |  | Hurda depo kodu |
+| `SKABULDEPOKODU` | TDBSMALLINT | 2 | evet |  | Şartlı kabul deposu |
+| `KABULSERIKARAKTER` | char | 1 | evet |  | Kabul serisinin ön eki |
+| `REDSERIKARAKTER` | char | 1 | evet |  | Ret serisinin ön eki |
+| `HURDASERIKARAKTER` | char | 1 | evet |  | Hurda serisinin ön eki |
+| `SKABULSERIKARAKTER` | char | 1 | evet |  | Şartlı kabul serisinin ön eki |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `D_YEDEK7` (TDBDATETIME 8), `D_YEDEK8` (TDBDATETIME 8), `V_YEDEK10` (varchar 50), `V_YEDEK11` (varchar 50)
 
@@ -277,7 +288,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 | `TBLKKDEPPKEY` | `KOD` | evet | clustered |
 
 **Varsayılan değerler:** `DEPOKODU` = 0, `KABULDEPOKODU` = 0, `REDDEPOKODU` = 0, `SERIKARAKTER` = 'A', `SUBE_KODU` = 0
-
 
 ## TBLKKARIZA
 
@@ -313,7 +323,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 | Ad | Alanlar |
 |---|---|
 | `TBLKKARIZAFKEY1` | `KOD` ‡ |
-
 
 ## TBLKKCARISTOK
 
@@ -356,7 +365,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 | `TBLKKCARISTOKFKEY3` | `KOD` ‡ |
 | `TBLKKCARISTOKFKEY4` | `KOD` ‡ |
 
-
 ## TBLKKGRP
 
 Kalite grupları
@@ -388,7 +396,6 @@ Yedek alanlar: `C_YEDEK1` (TDBDATETIME 8), `C_YEDEK2` (char 1), `I_YEDEK3` (char
 | `TBLKKGRPPKEY` | `KOD` | evet | clustered |
 
 **Varsayılan değerler:** `KKORAN` = 0, `YENIORNEKLEMMIK` = 0
-
 
 ## TBLKKGRPARALIK
 
@@ -431,7 +438,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 | `TBLKKGRPARALIK_FKEY2` | `MYNKODU` ‡ |
 
 **Varsayılan değerler:** `KKORAN` = 0, `MIKTAR` = 0, `SABITMIKTAR` = 0, `YENIORNEKLEMMIK` = 0
-
 
 ## TBLKKMAS
 
@@ -512,7 +518,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 
 **Varsayılan değerler:** `DATYAPILDI` = 'H', `KKISCI` = 0, `REDDATYAPILDI` = 'H', `SERIIRSTASINDI` = 'H', `TUM_PARTI_KABUL_RED` = 'H', `USKYAPILDI` = 'H'
 
-
 ## TBLKKOLCUMTRA
 
 Kaydedilen ölçüm sonuçları
@@ -563,10 +568,9 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 
 **Varsayılan değerler:** `KKISCI` = 0, `OLCUMSIRA` = 1
 
-
 ## TBLFAILUREPREQUISITION
 
-Üretim hata ön koşulları *
+Makine bakım taleplerinin onayları
 
 **Birincil anahtar:** `INCKEYNO`
 
@@ -591,6 +595,8 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 | `KATEGORI` | TDBBYTE | 1 | hayır |  | Kategori † |
 | `ONCELIK` | TDBBYTE | 1 | hayır |  | Öncelik |
 | `ARIZAKODU` | varchar | 8 | evet |  | Arıza kodu |
+| `PERINCKEYNO` | TDBINTEGER | 4 | evet |  | Personel kayıt numarası |
+| `MAKTIP` | TDBINTEGER | 4 | hayır |  | Makine tipi † |
 
 Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (TDBINTEGER 4), `IYEDEK2` (TDBINTEGER 4), `FYEDEK1` (TDBFLOAT 13), `FYEDEK2` (TDBFLOAT 13), `DYEDEK1` (TDBDATETIME 8), `DYEDEK2` (TDBDATETIME 8), `STRYEDEK1` (varchar 50), `STRYEDEK2` (varchar 50)
 
@@ -611,7 +617,6 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (TDBINTEGER 4),
 | `TBLFAILUREPREQUISITION_FKEY2` | `SUBE_KODU` |
 
 **Varsayılan değerler:** `KATEGORI` = 0, `ONCELIK` = 0, `STATUS` = 0
-
 
 ## TBLKKCARISTOKMUAYENE
 
@@ -638,7 +643,6 @@ Cari, stok ve muayene eşleşmeleri
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
-
 ## TBLKKHAREKET
 
 Kalite kontrol hareketleri
@@ -657,7 +661,6 @@ Kalite kontrol hareketleri
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
-
 
 ## TBLKKMIKTARKOD
 
@@ -680,7 +683,6 @@ ISO 2859 miktar kodları
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
-
 ## TBLKKSEVIYE
 
 ISO 2859 muayene seviyeleri
@@ -699,7 +701,6 @@ ISO 2859 muayene seviyeleri
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
-
 ## TBLKKSTANDART_ISO
 
 ISO 2859 örnekleme miktarları
@@ -717,4 +718,3 @@ ISO 2859 örnekleme miktarları
 | `ISO_STANDART` | TDBINTEGER | 4 | evet |  | ISO standardı |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
-

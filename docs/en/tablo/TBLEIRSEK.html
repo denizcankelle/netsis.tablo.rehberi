@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLEIRSEK table: Extra e-delivery note data (carrier, driver, plate) | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLEIRSEK: Extra e-delivery note data (carrier, driver, plate). Descriptions and types of its 27 fields: GIB_FATIRS_NO, LICENSEPLATEID.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLEIRSEK.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLEIRSEK.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLEIRSEK.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLEIRSEK", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLEIRSEK.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m3">Invoices and Orders</a></nav>
+<h1><code>TBLEIRSEK</code> table</h1>
+<p>Extra e-delivery note data (carrier, driver, plate). Part of the Invoices and Orders module in the Logo Netsis database.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>GIB_FATIRS_NO</code></td><td>e-Document number (not used on order headers)</td><td>varchar (16)</td></tr>
+<tr><td><code>LICENSEPLATEID</code></td><td>Vehicle license plate</td><td>varchar (20)</td></tr>
+<tr><td><code>CARRIERVKN</code></td><td>Tax number of the carrier</td><td>varchar (15)</td></tr>
+<tr><td><code>CARRIERNAME</code></td><td>Name of the carrier</td><td>varchar (100)</td></tr>
+<tr><td><code>CARRIERSUBCITY</code></td><td>District of the carrier</td><td>varchar (50)</td></tr>
+<tr><td><code>CARRIERCITY</code></td><td>City of the carrier</td><td>varchar (50)</td></tr>
+<tr><td><code>CARRIERCOUNTRY</code></td><td>Country of the carrier</td><td>varchar (50)</td></tr>
+<tr><td><code>CARRIERPOSTAL</code></td><td>Postal code of the carrier</td><td>varchar (8)</td></tr>
+<tr><td><code>DPERSON1FIRSTNAME</code></td><td>Driver 1: first name</td><td>varchar (50)</td></tr>
+<tr><td><code>DPERSON1FAMILYNAME</code></td><td>Driver 1: surname</td><td>varchar (50)</td></tr>
+<tr><td><code>DPERSON1TITLE</code></td><td>Driver 1: description</td><td>varchar (50)</td></tr>
+<tr><td><code>DPERSON1NID</code></td><td>Driver 1: national ID number</td><td>varchar (20)</td></tr>
+<tr><td><code>DPERSON2FIRSTNAME</code></td><td>Driver 2: first name</td><td>varchar (50)</td></tr>
+<tr><td><code>DPERSON2FAMILYNAME</code></td><td>Driver 2: surname</td><td>varchar (50)</td></tr>
+<tr><td><code>DPERSON2TITLE</code></td><td>Driver 2: description</td><td>varchar (50)</td></tr>
+<tr><td><code>DPERSON2NID</code></td><td>Driver 2: national ID number</td><td>varchar (20)</td></tr>
+<tr><td><code>DPERSON3FIRSTNAME</code></td><td>Driver 3: first name</td><td>varchar (50)</td></tr>
+<tr><td><code>DPERSON3FAMILYNAME</code></td><td>Driver 3: surname</td><td>varchar (50)</td></tr>
+<tr><td><code>DPERSON3TITLE</code></td><td>Driver 3: description</td><td>varchar (50)</td></tr>
+<tr><td><code>DPERSON3NID</code></td><td>Driver 3: national ID number</td><td>varchar (20)</td></tr>
+<tr><td><code>SEVKTAR</code></td><td>Dispatch date and time</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DORSEPLAKA1</code></td><td>Trailer plate 1</td><td>varchar (20)</td></tr>
+<tr><td><code>DORSEPLAKA2</code></td><td>Trailer plate 2</td><td>varchar (20)</td></tr>
+<tr><td><code>DORSEPLAKA3</code></td><td>Trailer plate 3</td><td>varchar (20)</td></tr>
+<tr><td><code>MATBUKULLANILSIN</code></td><td>Use a preprinted form</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>MATBUNO</code></td><td>Preprinted form number</td><td>varchar (50)</td></tr>
+<tr><td><code>MATBUTARIH</code></td><td>Preprinted form date</td><td>TDBDATETIME (8)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/04-fatura-ve-siparis.md#tbleirsek">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLEIRSEK.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

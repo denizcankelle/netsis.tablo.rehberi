@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TBLCARIEMAIL tablosu: Cari e-posta adresleri | Logo Netsis</title>
-<meta name="description" content="Logo Netsis TBLCARIEMAIL tablosu: Cari e-posta adresleri. 17 alanın Türkçe açıklaması ve tipi: CARI_KOD, YETKILIKISI, UNVAN, DAHILITEL, CEPTEL, ADRES.">
+<meta name="description" content="Logo Netsis TBLCARIEMAIL tablosu: Cari e-posta adresleri. 36 alanın Türkçe açıklaması ve tipi: CARI_KOD, YETKILIKISI, UNVAN, DAHILITEL, CEPTEL, ADRES.">
 <link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLCARIEMAIL.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLCARIEMAIL.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLCARIEMAIL.html">
@@ -36,6 +36,25 @@
 <tr><td><code>TEL</code></td><td>Telefon</td><td>TDBTELFAX (20)</td></tr>
 <tr><td><code>CRMDEN</code></td><td>CRM&#x27;den mi geldi</td><td>char (1)</td></tr>
 <tr><td><code>SMSISLEMTIPI</code></td><td>SMS gönderilecek işlem tipleri</td><td>varchar (255)</td></tr>
+<tr><td><code>DIZAYNBILGILERI</code></td><td>Dizayn bilgileri</td><td>text (16)</td></tr>
+<tr><td><code>ULKETELKODU</code></td><td>Telefonun ülke kodu †</td><td>varchar (5)</td></tr>
+<tr><td><code>RECID</code></td><td>Kayıt numarası</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>EKBILGI</code></td><td>Ek bilgi</td><td>varchar (200)</td></tr>
+<tr><td><code>AKTIF</code></td><td>Aktiflik bilgisi</td><td>bit (1)</td></tr>
+<tr><td><code>CEPTEL2</code></td><td>2. cep telefonu</td><td>varchar (20)</td></tr>
+<tr><td><code>TEL2</code></td><td>2. telefon</td><td>TDBTELFAX (20)</td></tr>
+<tr><td><code>ULKETEL2KODU</code></td><td>2. telefonun ülke kodu †</td><td>varchar (5)</td></tr>
+<tr><td><code>DAHILITEL2</code></td><td>2. dahili telefon</td><td>varchar (5)</td></tr>
+<tr><td><code>DIREKTTEL</code></td><td>Direkt telefon</td><td>TDBTELFAX (20)</td></tr>
+<tr><td><code>ULKEDIREKTTELKODU</code></td><td>Direkt telefonun ülke kodu †</td><td>varchar (5)</td></tr>
+<tr><td><code>OZELEMAIL</code></td><td>Özel e-posta adresi †</td><td>varchar (70)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>Kaydı oluşturan kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Kaydın oluşturulma tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Son düzelten kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Son düzeltme tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>EMUTABAKATEMAIL</code></td><td>e-Mutabakat e-posta adresleri</td><td>varchar (255)</td></tr>
+<tr><td><code>BAMUTABAKATEMAIL</code></td><td>BA mutabakatının e-posta adresi</td><td>varchar (255)</td></tr>
+<tr><td><code>BSMUTABAKATEMAIL</code></td><td>BS mutabakatının e-posta adresi</td><td>varchar (255)</td></tr>
 </tbody></table>
 <h2>İndeksler</h2>
 <table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>

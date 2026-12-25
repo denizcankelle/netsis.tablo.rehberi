@@ -62,7 +62,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `S
 
 **Varsayılan değerler:** `DISTARTIM` = 0, `IRSALIYE_KESILDI` = 'H', `ILK` = 0, `SON` = 0
 
-
 ## TBLKANTPRM
 
 Kantar parametreleri
@@ -120,4 +119,3 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C
 | `TBLKANTPRM_FKEY` | `SUBE_KODU` |
 
 **Varsayılan değerler:** `COMPORT` = -1, `DARA_AKTARILSIN` = 'H', `DATABIT` = -8, `FATURA_BAS` = 'H', `FIRE_GIRILSIN` = 'H', `FIS_BASILSIN` = 'H', `FIS_BASILSIN2` = 'E', `FIS_PORTU` = 0, `MIKTAR_SORGULA` = 'H', `MIKTAR_DUZELT` = 'H', `PARITY` = 'N', `SIP_BOS_GECSIN` = 'H', `SIPARIS_ENTEGRE` = 'H', `SON_TARTIM` = 'H', `STOPBIT` = -1, `TESLIMAT_SORGULANSIN` = 'H', `BPS` = -9600
-

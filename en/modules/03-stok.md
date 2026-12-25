@@ -1,6 +1,6 @@
 # Stock
 
-[← Home](../README.md) · [Türkçe](../../moduller/03-stok.md) · 59 tables
+[← Home](../README.md) · [Türkçe](../../moduller/03-stok.md) · 60 tables
 
 | Table | Description |
 |---|---|
@@ -50,19 +50,20 @@
 | [`TBLBARKODPRM`](#tblbarkodprm) | Barcode parameters |
 | [`TBLFIATGRUP`](#tblfiatgrup) | Price groups |
 | [`TBLSTOKURE`](#tblstokure) | Stock production records * |
-| [`TBLSTOKASORTITRA`](#tblstokasortitra) | Stock assortment lines * |
-| [`TBLHIZMETMALIYETDAGITIMANAHTAR`](#tblhizmetmaliyetdagitimanahtar) | Service cost allocation keys * |
-| [`TBLHIZMETMALIYETFISMAS`](#tblhizmetmaliyetfismas) | Service cost slip headers * |
-| [`TBLHIZMETMALIYETFISTRA`](#tblhizmetmaliyetfistra) | Service cost slip lines * |
-| [`TBLHIZMETMALIYETMAS`](#tblhizmetmaliyetmas) | Service cost definitions * |
-| [`TBLHIZMETMALIYETSTHARFISTRA`](#tblhizmetmaliyetstharfistra) | Stock movement links of service costs * |
-| [`TBLHIZMETMALIYETTRA`](#tblhizmetmaliyettra) | Service cost details * |
+| [`TBLSTOKASORTITRA`](#tblstokasortitra) | Stock assortment lines |
+| [`TBLHIZMETMALIYETDAGITIMANAHTAR`](#tblhizmetmaliyetdagitimanahtar) | Service cost allocation keys |
+| [`TBLHIZMETMALIYETFISMAS`](#tblhizmetmaliyetfismas) | Service cost slip headers |
+| [`TBLHIZMETMALIYETFISTRA`](#tblhizmetmaliyetfistra) | Service cost slip lines |
+| [`TBLHIZMETMALIYETMAS`](#tblhizmetmaliyetmas) | Service cost definitions |
+| [`TBLHIZMETMALIYETSTHARFISTRA`](#tblhizmetmaliyetstharfistra) | Stock movement links of service costs |
+| [`TBLHIZMETMALIYETTRA`](#tblhizmetmaliyettra) | Service cost details |
 | [`TBLHIZMETPRIMTANIM`](#tblhizmetprimtanim) | Service bonus definitions |
 | [`TBLHIZMETTUTARKAPSAMMAS`](#tblhizmettutarkapsammas) | Service bonus scope definitions * |
 | [`TBLHIZMETTUTARKAPSAMTRA`](#tblhizmettutarkapsamtra) | Service bonus quotas |
 | [`TBLASORTIMAS`](#tblasortimas) | Assortment definitions |
 | [`TBLASORTITRA`](#tblasortitra) | Assortment details |
 | [`TBLFIYATLISTINFO`](#tblfiyatlistinfo) | Feature price list definitions |
+| [`TBLREPALNISH`](#tblrepalnish) | Records created by the order suggestion |
 
 ## TBLSTSABIT
 
@@ -189,6 +190,9 @@ Stock cards
 | `SBOMVARMI` | char | 1 | Whether there is a super BOM |
 | `BAGLISTOKKOD` | TDBSTOKKOD | 35 | Linked stock code |
 | `YAPKOD` | varchar | 15 | Flexible configuration code |
+| `ALISTALTEKKILIT` | char | 1 | Locked for purchase requests and quotations |
+| `SATISTALTEKKILIT` | char | 1 | Locked for sales requests and quotations |
+| `STOKMEVZUAT` | TDBSMALLINT | 2 | Regulation type of the item |
 | `S_YEDEK1` | varchar | 15 | Reserved field |
 | `S_YEDEK2` | TDBGRUPKOD | 8 | Reserved field |
 | `F_YEDEK3` | TDBFLOAT | 13 | Reserved field |
@@ -199,6 +203,7 @@ Stock cards
 | `I_YEDEK8` | TDBSMALLINT | 2 | Reserved field |
 | `L_YEDEK9` | TDBINTEGER | 4 | Reserved field |
 | `D_YEDEK10` | TDBDATETIME | 8 | Reserved field |
+| `S_YEDEK3` | varchar | 50 | Reserved field |
 
 ## TBLSTOKBIL
 
@@ -363,6 +368,15 @@ Stock price list
 | `FIYATGRUBU` | varchar | 15 | Price group |
 | `KAYITKULLID` | TDBSMALLINT | 2 | User who saved it |
 | `DEGISIKLIKKULLID` | TDBSMALLINT | 2 | User who changed it |
+| `ONAYTIPI` | char | 1 | Approval status |
+| `ONAYNUM` | TDBINTEGER | 4 | Approval number |
+| `FIYATLISTEKODU` | varchar | 15 | Price list code |
+| `FIYATLISTEACIK` | varchar | 255 | Price list description |
+| `YAPKOD` | varchar | 15 | Flexible configuration code |
+| `OLCUBR` | TDBSMALLINT | 2 | Unit of measure |
+| `ISLETME_KODU` | TDBSMALLINT | 2 | Enterprise code |
+| `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
+| `KAYIT_SUBE_KODU` | TDBSMALLINT | 2 | Branch where the record was entered |
 
 ## TBLSTOKKOLI
 
@@ -675,6 +689,20 @@ Serial tracking parameters
 | `SERIAY` | char | 1 | Include the month in the serial |
 | `SERIGUN` | char | 1 | Include the day in the serial |
 | `SERIUZ` | TDBBYTE | 1 | Serial length |
+| `OPSIYONEL_SAHALAR` | TDBSMALLINT | 2 | Optional fields |
+| `TARIHSEL` | char | 1 | Check serial balances by date |
+| `SERIZORUNLU` | char | 1 | Serial numbers are required |
+| `MALFAZSERI` | char | 1 | Enter serial numbers on lines without a quantity |
+| `FIFOSIRA` | varchar | 25 | Sort order in FIFO serials |
+| `OTOKAPAMA` | char | 1 | Close the serial screen when the quantity is entered |
+| `FIFOPROJE` | char | 1 | Check the project code in FIFO serials |
+| `IADESERI` | char | 1 | Enter serial numbers on returns |
+| `ISEMRISERI` | char | 1 | Enter serial numbers in the work order recipe |
+| `MIKTARBIR` | char | 1 | Take a quantity of 1 from the serial list |
+| `GIRISLERI_OTOMATIK_BOL` | char | 1 | Assign serial numbers automatically on receipts |
+| `CIKISLARI_OTOMATIK_BOL` | char | 1 | Assign serial numbers automatically on issues |
+| `SKT_RISKE_GORE_HESAPLANSIN` | char | 1 | Work out the expiry date from the risk period |
+| `SKT_DEGISTIRILEMESIN` | char | 1 | The expiry date cannot be changed |
 | `C_YEDEK1` | char | 1 | Reserved field |
 | `C_YEDEK2` | char | 1 | Reserved field |
 | `C_YEDEK3` | char | 1 | Reserved field |
@@ -712,6 +740,14 @@ Serial movements linked to stock movements
 | `ONAYTIPI` | char | 1 | Approval status |
 | `ONAYNUM` | TDBINTEGER | 4 | Approval number |
 | `ACIK3` | varchar | 100 | Description 3 |
+| `SERI_NO_3` | varchar | 50 | Third serial number |
+| `SERI_NO_4` | varchar | 50 | Fourth serial number |
+| `ACIKLAMA_4` | varchar | 100 | Description 4 |
+| `ACIKLAMA_5` | varchar | 100 | Description 5 |
+| `SON_KULLANMA_TARIHI` | TDBDATETIME | 8 | Expiry date |
+| `PARENT_ID` | TDBINTEGER | 4 | Serial record number on the delivery note |
+| `INIT_MIKTAR` | TDBFLOAT | 13 | Initial quantity in partial invoicing |
+| `AKTARILAN_MIKTAR` | TDBFLOAT | 13 | Quantity moved to the invoice |
 | `YEDEK1` | varchar | 30 | Reserved field |
 | `YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `YEDEK3` | TDBFLOAT | 13 | Reserved field |
@@ -1166,6 +1202,7 @@ BOM information of the stock card
 | `YAPKODSATISKILIT` | char | 1 | Sales lock |
 | `ONAYTIPI` | char | 1 | Approval status |
 | `ONAYNUM` | TDBINTEGER | 4 | Approval number |
+| `FIREORANI` | TDBFLOAT | 13 | Scrap rate |
 | `C_YEDEK1` | char | 1 | Reserved field |
 | `C_YEDEK2` | char | 1 | Reserved field |
 | `C_YEDEK3` | char | 1 | Reserved field |
@@ -1416,7 +1453,7 @@ Stock production records *
 
 ## TBLSTOKASORTITRA
 
-Stock assortment lines *
+Stock assortment lines
 
 **Fields**
 
@@ -1447,7 +1484,7 @@ Stock assortment lines *
 
 ## TBLHIZMETMALIYETDAGITIMANAHTAR
 
-Service cost allocation keys *
+Service cost allocation keys
 
 **Fields**
 
@@ -1475,7 +1512,7 @@ Service cost allocation keys *
 
 ## TBLHIZMETMALIYETFISMAS
 
-Service cost slip headers *
+Service cost slip headers
 
 **Fields**
 
@@ -1502,7 +1539,7 @@ Service cost slip headers *
 
 ## TBLHIZMETMALIYETFISTRA
 
-Service cost slip lines *
+Service cost slip lines
 
 **Fields**
 
@@ -1530,7 +1567,7 @@ Service cost slip lines *
 
 ## TBLHIZMETMALIYETMAS
 
-Service cost definitions *
+Service cost definitions
 
 **Fields**
 
@@ -1561,7 +1598,7 @@ Service cost definitions *
 
 ## TBLHIZMETMALIYETSTHARFISTRA
 
-Stock movement links of service costs *
+Stock movement links of service costs
 
 **Fields**
 
@@ -1589,7 +1626,7 @@ Stock movement links of service costs *
 
 ## TBLHIZMETMALIYETTRA
 
-Service cost details *
+Service cost details
 
 **Fields**
 
@@ -1644,6 +1681,8 @@ Service bonus definitions
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
 | `KISITTOPLAM` | char | 1 | Sum the constraints together |
 | `GRUPSINIRDEGERALINSIN` | char | 1 | Use the group threshold values |
+| `DOVIZLI` | char | 1 | Not used |
+| `DOVIZTIPI` | TDBBYTE | 1 | Currency type |
 | `C_YEDEK1` | char | 1 | Reserved field |
 | `C_YEDEK2` | char | 1 | Reserved field |
 | `I_YEDEK1` | TDBINTEGER | 4 | Reserved field |
@@ -1800,3 +1839,33 @@ Feature price list definitions
 | `D_YEDEK2` | datetime | 8 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
+
+## TBLREPALNISH
+
+Records created by the order suggestion
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER | 4 | Auto-increment record number |
+| `TARIH` | TDBDATETIME | 8 | Transaction date |
+| `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
+| `DEPO_KODU` | TDBSMALLINT | 2 | Warehouse code |
+| `SATICI_KODU` | TDBCARIKOD | 15 | Vendor account code |
+| `STOK_KODU` | TDBSTOKKOD | 35 | Stock code |
+| `NETSIS_MIK` | TDBFLOAT | 13 | Suggested quantity |
+| `SIP_MIK` | TDBFLOAT | 13 | Order quantity |
+| `MAD` | TDBFLOAT | 13 | Average usage quantity |
+| `ABC_KODU` | varchar | 8 | ABC code |
+| `SOQ` | TDBFLOAT | 13 | Suggested order quantity † |
+| `MUSBAK` | TDBFLOAT | 13 | Sales order balance |
+| `SATBAK` | TDBFLOAT | 13 | Purchase order balance |
+| `STOKBAK` | TDBFLOAT | 13 | Stock balance |
+| `SIPARIS_NO` | varchar | 8 | Order number |
+| `GRKOD` | TDBGRUPKOD | 8 | Group code |
+| `KOD1` | TDBGRUPKOD | 8 | Code 1 |
+| `KOD2` | TDBGRUPKOD | 8 | Code 2 |
+| `FIATKOD` | TDBGRUPKOD | 8 | Price code |
+| `PROJE_KODU` | TDBPROJEKOD | 15 | Project code |
+| `YAPKOD` | varchar | 15 | Flexible configuration code |

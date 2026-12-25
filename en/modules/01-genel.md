@@ -1,6 +1,6 @@
 # General
 
-[← Home](../README.md) · [Türkçe](../../moduller/01-genel.md) · 8 tables
+[← Home](../README.md) · [Türkçe](../../moduller/01-genel.md) · 10 tables
 
 | Table | Description |
 |---|---|
@@ -10,8 +10,10 @@
 | [`TBLEVRAK`](#tblevrak) | Files attached to account and stock cards |
 | [`TBLIMZALOG`](#tblimzalog) | File signing logs |
 | [`TBLKODHARICHAR`](#tblkodharichar) | Excluded branch records |
-| [`TBLKODTANIMMAS`](#tblkodtanimmas) | Code structure definitions * |
-| [`TBLKODTANIMTRA`](#tblkodtanimtra) | Code structure details * |
+| [`TBLKODTANIMMAS`](#tblkodtanimmas) | Code structure definitions |
+| [`TBLKODTANIMTRA`](#tblkodtanimtra) | Code structure details |
+| [`TBLSCHEDULERTASK`](#tblschedulertask) | Scheduled tasks |
+| [`TBLGECERSIZBELGE`](#tblgecersizbelge) | Invalid or missing documents |
 
 ## TBLNFDMAS
 
@@ -243,6 +245,34 @@ General Netsis parameters
 | `MALDAGSATISKONTOKOD` | char | 1 | Goods distribution sales discount account |
 | `MALDAGSATGELIRKOD` | char | 1 | Goods distribution sales revenue account |
 | `FISBAS` | char | 1 | Print the slip (E yes, H no) |
+| `DOKUMAN` | TDBBYTE | 1 | Document management link |
+| `DETAYLI_FIAT_LISTESI` | char | 1 | Use the detailed price list (E yes, H no) |
+| `YUVARLAMA_KODU_ALACAK` | varchar | 35 | Credit account for rounding differences |
+| `KKEGGIDER` | TDBMUHKOD | 35 | Account for non-deductible expenses |
+| `KKEGKDV` | TDBMUHKOD | 35 | VAT account for non-deductible expenses |
+| `ALISM_HES_KOD_3` | TDBMUHKOD | 35 | G/L account of additional cost 3 on purchases |
+| `SATISM_HES_KOD_3` | TDBMUHKOD | 35 | G/L account of additional cost 3 on sales |
+| `GEKAPALISHES` | TDBMUHKOD | 35 | GEKAP account for purchases |
+| `GEKAPALISIADEHES` | TDBMUHKOD | 35 | GEKAP account for purchase returns |
+| `GEKAPALISAMBALAJHES` | TDBMUHKOD | 35 | GEKAP packaging account for purchases |
+| `GEKAPALISIADEAMBALAJHES` | TDBMUHKOD | 35 | GEKAP packaging account for purchase returns |
+| `GEKAPSATISHES` | TDBMUHKOD | 35 | GEKAP account for sales |
+| `GEKAPSATISIADEHES` | TDBMUHKOD | 35 | GEKAP account for sales returns |
+| `GEKAPSATISAMBALAJHES` | TDBMUHKOD | 35 | GEKAP packaging account for sales |
+| `GEKAPSATISIADEAMBALAJHES` | TDBMUHKOD | 35 | GEKAP packaging account for sales returns |
+| `ONLINE_ONAY_SISTEMI` | char | 1 | Is online approval on |
+| `ALIS_OTV_TEVKIFAT` | TDBMUHKOD | 35 | Account for excise tax withheld on purchases |
+| `ALIS_IADEOTV_TEVKIFAT` | TDBMUHKOD | 35 | Account for excise tax withheld on purchase returns |
+| `SATIS_OTV_TEVKIFAT` | TDBMUHKOD | 35 | Account for excise tax withheld on sales |
+| `SATIS_IADEOTV_TEVKIFAT` | TDBMUHKOD | 35 | Account for excise tax withheld on sales returns |
+| `ISAKIS_ONLINE_ONAY_SISTEMI` | char | 1 | Is online approval on for workflows |
+| `TWO_FACTOR` | TDBBYTE | 1 | Two-step verification value |
+| `KKEGDETAYKDV` | TDBMUHKOD | 35 | VAT detail account for non-deductible expenses |
+| `RAPORSONUCLARI` | char | 1 | Keep report results |
+| `RAPORSAYISI` | TDBBYTE | 1 | Number of reports to keep |
+| `RAPORKAYITYOLU` | varchar | 255 | Folder for saved reports |
+| `TWO_FACTOR_TYPE` | TDBBYTE | 1 | Two-step verification method |
+| `KULHAKDEVIR` | char | 1 | Allow handing over user rights |
 | `YEDEK1` | varchar | 35 | Reserved field |
 | `YEDEK2` | varchar | 35 | Reserved field |
 | `YEDEK3` | varchar | 35 | Reserved field |
@@ -343,7 +373,7 @@ Excluded branch records
 
 ## TBLKODTANIMMAS
 
-Code structure definitions *
+Code structure definitions
 
 **Fields**
 
@@ -369,7 +399,7 @@ Code structure definitions *
 
 ## TBLKODTANIMTRA
 
-Code structure details *
+Code structure details
 
 **Fields**
 
@@ -400,3 +430,45 @@ Code structure details *
 | `D_YEDEK3` | TDBDATETIME | 8 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
+
+## TBLSCHEDULERTASK
+
+Scheduled tasks
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `ID` | int | 4 | Record number |
+| `TITLE` | varchar | 250 | Title |
+| `DESCRIPTION` | varchar | 250 | Description |
+| `MESSAGE` | varchar | -1 | Notification text |
+| `TASKTYPE` | smallint | 2 | Task type |
+| `SSOUSERID` | int | 4 | SSO ID of the user |
+| `STARTTIME` | datetime | 8 | Start time |
+| `ENDTIME` | datetime | 8 | End time |
+| `RECURRENCE` | int | 4 | Is it a recurring task |
+| `RECURRENCETYPE` | int | 4 | Recurrence frequency |
+| `COMPLETED` | bit | 1 | Is it completed |
+| `ACTIVE` | bit | 1 | Is it active |
+| `NOTIFICATIONTYPE` | int | 4 | Notification type (0 in the program, 1 e-mail, 2 SMS) |
+| `BRANCHCODE` | int | 4 | Branch code † |
+| `COMPANYNAME` | varchar | 30 | Company name |
+| `BEFORETASKID` | int | 4 | ID of the previous task |
+| `AFTERTASKID` | int | 4 | ID of the next task † |
+| `SETTINGS` | varbinary | -1 | Settings of the task |
+| `RECORDDATE` | datetime | 8 | Record date |
+
+## TBLGECERSIZBELGE
+
+Invalid or missing documents
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `FTIRSIP` | char | 1 | Document type (1 sales inv., 2 purchase inv., 3 sales del. note, 4 purchase del. note, 6 sales order, 7 purchase order) |
+| `FATIRS_NO` | TDBBELGENO | 15 | Document number |
+| `CARI_KODU` | TDBCARIKOD | 15 | Account code |
+| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |

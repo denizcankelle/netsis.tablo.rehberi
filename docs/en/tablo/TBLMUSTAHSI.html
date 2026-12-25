@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TBLMUSTAHSI table: Producer receipts (müstahsil) | Logo Netsis</title>
-<meta name="description" content="Logo Netsis table TBLMUSTAHSI: Producer receipts (müstahsil). Descriptions and types of its 49 fields: SUBE_KODU, FATIRS_NO, TIPI, CARI_ISIM, CARI_ADRES, CARI_IL.">
+<meta name="description" content="Logo Netsis table TBLMUSTAHSI: Producer receipts (müstahsil). Descriptions and types of its 56 fields: SUBE_KODU, FATIRS_NO, TIPI, CARI_ISIM, CARI_ADRES.">
 <link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLMUSTAHSI.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLMUSTAHSI.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLMUSTAHSI.html">
@@ -59,6 +59,13 @@
 <tr><td><code>DUZELTMETARIHI</code></td><td>Last modification date</td><td>TDBDATETIME (8)</td></tr>
 <tr><td><code>PROJE_KODU</code></td><td>Project code</td><td>TDBPROJEKOD (15)</td></tr>
 <tr><td><code>TCNO</code></td><td>National ID number</td><td>varchar (15)</td></tr>
+<tr><td><code>KESINTI_DAHIL</code></td><td>Is the deduction included</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>CARI_SOYAD</code></td><td>Surname of the account</td><td>varchar (50)</td></tr>
+<tr><td><code>ODEME_TURU</code></td><td>Payment type</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>OZELKESTOP</code></td><td>Total of special deductions</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>GIB_FATIRS_NO</code></td><td>e-Document number (not used on order headers)</td><td>varchar (16)</td></tr>
+<tr><td><code>EBELGE</code></td><td>E-document number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>ODEKOD</code></td><td>Payment plan code</td><td>TDBGRUPKOD (8)</td></tr>
 <tr><td><code>S_YEDEK1</code></td><td>Reserved field</td><td>varchar (8)</td></tr>
 <tr><td><code>S_YEDEK2</code></td><td>Reserved field</td><td>varchar (8)</td></tr>
 <tr><td><code>F_YEDEK3</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>

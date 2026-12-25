@@ -13,7 +13,7 @@
 | [`TBLCRMANKICERIK`](#tblcrmankicerik) | Anket soruları ve içerikleri | 28 |
 | [`TBLCRMANKSECENEK`](#tblcrmanksecenek) | Anket sorularının seçenekleri | 20 |
 | [`TBLCRMANKSABIT`](#tblcrmanksabit) | Anket sabit bilgileri | 28 |
-| [`TBLCRMSABITEK`](#tblcrmsabitek) | CRM ek sabit bilgileri * | 1 |
+| [`TBLCRMSABITEK`](#tblcrmsabitek) | CRM ek sabit bilgileri | 1 |
 | [`TBLCRMANKCEVAPMAS`](#tblcrmankcevapmas) | Anket katılım kayıtları | 21 |
 | [`TBLCRMANKCEVAPTRA`](#tblcrmankcevaptra) | Anket cevapları | 24 |
 | [`TBLCRMCASABIT`](#tblcrmcasabit) | Cari kartın CRM ek alanları | 1 |
@@ -23,7 +23,7 @@
 | [`TBLCRMFORECAST`](#tblcrmforecast) | Satış tahminleri | 32 |
 | [`TBLCRMHEDEF`](#tblcrmhedef) | Satış hedefleri | 17 |
 | [`TBLCRMKAYIPNEDEN`](#tblcrmkayipneden) | Fırsat kayıp nedenleri | 17 |
-| [`TBLCRMKISIT`](#tblcrmkisit) | CRM kısıtları * | 3 |
+| [`TBLCRMKISIT`](#tblcrmkisit) | CRM kısıtları | 3 |
 | [`TBLCRMKULLANP`](#tblcrmkullanp) | CRM kullanıcı parametreleri | 22 |
 | [`TBLCRMPAZAKT`](#tblcrmpazakt) | Pazarlama aktiviteleri | 30 |
 | [`TBLCRMPAZAKTTIP`](#tblcrmpazakttip) | Pazarlama aktivite türleri | 17 |
@@ -63,7 +63,7 @@ Adayın ilgilendiği ürünler
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
-| `DOVFIAT` | decimal | 13 | evet |  | Döviz fiyatı † |
+| `DOVFIAT` | decimal | 13 | evet |  | Döviz fiyatı |
 | `DOVIZTIPI` | TDBBYTE | 1 | evet |  | Döviz tipi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `I_YEDEK5` (TDBINTEGER 4), `I_YEDEK6` (TDBINTEGER 4), `F_YEDEK7` (TDBFLOAT 13), `F_YEDEK8` (TDBFLOAT 13), `F_YEDEK9` (TDBFLOAT 13), `F_YEDEK10` (TDBFLOAT 13), `D_YEDEK11` (TDBDATETIME 8), `D_YEDEK12` (TDBDATETIME 8), `D_YEDEK13` (TDBDATETIME 8), `D_YEDEK14` (TDBDATETIME 8), `V_YEDEK15` (varchar 50), `V_YEDEK16` (varchar 50)
@@ -82,7 +82,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 | `TBLCRMADAYURUN_FKEY2` | `STOK_KODU` |
 
 **Varsayılan değerler:** `DOVFIAT` = 0, `DOVIZTIPI` = 0, `FIYAT` = 0, `MIKTAR` = 0
-
 
 ## TBLCRMADAY
 
@@ -145,7 +144,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 | `TBLCRMADAY_FKEY5` | `OLASILIK` |
 
 **Varsayılan değerler:** `DOVIZTIPI` = 0, `DURUM` = 'O', `GIZLI` = 'H', `KAYITDEGTIP` = 'W', `OLASILIK` = 0
-
 
 ## TBLCRMPARAM
 
@@ -252,7 +250,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C
 
 **Varsayılan değerler:** `ADAYFIRSATAYRIEKIP` = 'H', `ADAYGRUPBILPAY` = 'H', `ADAYGIZONDEGER` = 'H', `ADAYKULBAZGIZ` = 'H', `ADAYKAYDUZTIPONDEGER` = 'W', `ADAYKAPATMAGUN` = 0, `ADAYOTOFIYAT` = 'H', `ADAYOLASILIK` = 0, `AKTGIZONDEGER` = 'H', `AKTGRUPBILPAY` = 'H', `AKTKAYDUZTIPONDEGER` = 'W', `AKTKAPATMAGUN` = 0, `AKTKULBAZGIZ` = 'H', `CARINCSAHATAN` = 'H', `DOVIZTAKIBI` = 'H', `DOVIZTIPI` = 0, `DOVIZ_CEVRIM` = 0, `FIRSATGRUPBILPAY` = 'H', `FIRSATKULBAZGIZ` = 'H', `FIRSATGIZONDEGER` = 'H', `FIRSATKAYDUZTIPONDEGER` = 'W', `FIRSATOTOFIYAT` = 'H', `FIRSATKAPATMAGUN` = 0, `FIRSATOLASILIK` = 0, `GUNUGECMISACIKSKYCOLOR` = 0, `GUNUGECMEMISACIKSKYCOLOR` = 0, `GUNUGECMISKAPALISKYCOLOR` = 0, `GUNUGECMEMISKAPALISKYCOLOR` = 0, `GUNUGECMISSKYCOLOR` = 0, `GUNUGECMEMISSKYCOLOR` = 0, `HARSATORGTAK` = 'H', `HEDEFORAN1` = 0, `HEDEFORAN2` = 0, `HEDEFORAN3` = 0, `HEDEFORAN4` = 0, `HEDEFORAN5` = 0, `HEDEFORAN6` = 0, `HEDEFORAN7` = 0, `HEDEFORAN8` = 0, `HEDEFORAN9` = 0, `HEDEFORAN10` = 0, `HEDEFORAN11` = 0, `HEDEFORAN12` = 0, `IADEKONTROL` = 'H', `KOTASISTEMI` = 'H', `MALIYILBASMI` = 'E', `OTOFIRSAT` = 'H', `OTOSIP` = 'H', `SIPOTOFIYAT` = 'H', `SKYAKTSERIVAR` = 'H', `SKYCEVAPSUREGUN` = 0, `SKYKODSERIVAR` = 'H', `TEKSEVHEDEF` = 'H', `TOPACIKSKYCOLOR` = 0, `TOPKAPALISKYCOLOR` = 0, `TOPSKYCOLOR` = 0
 
-
 ## TBLCRMANK
 
 Anketler
@@ -293,7 +290,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBSMALLINT
 
 **Varsayılan değerler:** `ONAYNUM` = 0, `ONAYTIPI` = 'A'
 
-
 ## TBLCRMANKICERIKGRUP
 
 Anket içerik grupları
@@ -329,7 +325,6 @@ Yedek alanlar: `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `F_YEDEK1` (TDB
 | `TBLCRMANKICERIKGRUP_FKEY1` | `SUBE_KODU` |
 | `TBLCRMANKICERIKGRUP_FKEY2` | `ISLETME_KODU` |
 
-
 ## TBLCRMANKGRUP
 
 Anket kategorileri
@@ -364,7 +359,6 @@ Yedek alanlar: `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `F_YEDEK1` (TDB
 |---|---|
 | `TBLCRMANKGRUP_FKEY1` | `SUBE_KODU` |
 | `TBLCRMANKGRUP_FKEY2` | `ISLETME_KODU` |
-
 
 ## TBLCRMANKICERIK
 
@@ -419,7 +413,6 @@ Yedek alanlar: `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `F_YEDEK1` (TDB
 
 **Varsayılan değerler:** `AGIRLIK` = 0, `CEVAPTIPI` = 1, `DURUM` = 'U', `KATEGORITIPI` = 1, `ONAYNUM` = 0, `ONAYTIPI` = 'A'
 
-
 ## TBLCRMANKSECENEK
 
 Anket sorularının seçenekleri
@@ -458,7 +451,6 @@ Yedek alanlar: `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `F_YEDEK1` (TDB
 | `TBLCRMANKSECENEK_FKEY` | `ICERIKKODU` |
 
 **Varsayılan değerler:** `AGIRLIK` = 0, `ONAYNUM` = 0, `ONAYTIPI` = 'A'
-
 
 ## TBLCRMANKSABIT
 
@@ -515,10 +507,9 @@ Yedek alanlar: `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `F_YEDEK1` (TDB
 
 **Varsayılan değerler:** `DURUM` = 'U', `ONAYNUM` = 0, `ONAYTIPI` = 'A', `WEBKULLANIM` = 'H'
 
-
 ## TBLCRMSABITEK
 
-CRM ek sabit bilgileri *
+CRM ek sabit bilgileri
 
 **Birincil anahtar:** `ANKETKOD`
 
@@ -539,7 +530,6 @@ CRM ek sabit bilgileri *
 | Ad | Alanlar |
 |---|---|
 | `TBLCRMANKSABITEK_FKEY1` | `ANKETKOD` |
-
 
 ## TBLCRMANKCEVAPMAS
 
@@ -584,7 +574,6 @@ Yedek alanlar: `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `F_YEDEK1` (TDB
 
 **Varsayılan değerler:** `KATILIMCITIPI` = 'M'
 
-
 ## TBLCRMANKCEVAPTRA
 
 Anket cevapları
@@ -623,7 +612,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBSMALLINT
 | `TBLCRMANKCEVAPTRA_FKEY2` | `ICERIKKODU` |
 | `TBLCRMANKCEVAPTRA_FKEY3` | `ICERIKKODU`, `SECENEKKODU` |
 
-
 ## TBLCRMCASABIT
 
 Cari kartın CRM ek alanları
@@ -647,7 +635,6 @@ Cari kartın CRM ek alanları
 | Ad | Alanlar |
 |---|---|
 | `TBLCRMKULALANVERI_FKEY1` | `CARI_KODU` |
-
 
 ## TBLCRMFIRSAT
 
@@ -714,7 +701,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 
 **Varsayılan değerler:** `DOVIZTIPI` = 0, `DURUM` = 'O', `GIZLI` = 'H', `KAYITDEGTIP` = 'W', `OLASILIK` = 0
 
-
 ## TBLCRMFIRSATKRITER
 
 Otomatik fırsat oluşturma kriterleri
@@ -749,7 +735,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 | `TBLCRMFIRSATKRITER_FKEY1` | `ISLETME_KODU` |
 
 **Varsayılan değerler:** `NULLKONTROL` = 'H'
-
 
 ## TBLCRMFIRSATURUN
 
@@ -789,7 +774,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 
 **Varsayılan değerler:** `DOVFIAT` = 0, `DOVIZTIPI` = 0, `FIYAT` = 0, `MIKTAR` = 0
 
-
 ## TBLCRMFORECAST
 
 Satış tahminleri
@@ -826,7 +810,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 
 **Varsayılan değerler:** `AGIRTOPLAM` = 0, `ENIYI` = 0, `ENKOTU` = 0, `GERCEKLESEN` = 0, `HEDEF` = 0, `TAHMIN` = 0, `TOPLAM` = 0
 
-
 ## TBLCRMHEDEF
 
 Satış hedefleri
@@ -860,7 +843,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 | `TBLCRMHEDEF_FKEY1` | `CRMKULKOD` |
 
 **Varsayılan değerler:** `HEDEF` = 0
-
 
 ## TBLCRMKAYIPNEDEN
 
@@ -896,10 +878,9 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 |---|---|
 | `TBLCRMKAYIPNEDEN_FKEY1` | `ISLETME_KODU` |
 
-
 ## TBLCRMKISIT
 
-CRM kısıtları *
+CRM kısıtları
 
 **Birincil anahtar:** `KOD`
 
@@ -916,7 +897,6 @@ CRM kısıtları *
 | İndeks | Alanlar | Benzersiz | Tür |
 |---|---|---|---|
 | `TBLCRMKISIT_PKEY` | `KOD` | evet | clustered |
-
 
 ## TBLCRMKULLANP
 
@@ -964,7 +944,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 | `TBLCRMKULLANP_FKEY3` | `SUBE_KODU` |
 
 **Varsayılan değerler:** `HARSATORG` = 'H'
-
 
 ## TBLCRMPAZAKT
 
@@ -1021,7 +1000,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 
 **Varsayılan değerler:** `BEKLENENBUTCE` = 0, `DOVBEKLENENBUTCE` = 0, `DOVGERCEKBUTCE` = 0, `DOVIZTIPI` = 0, `DOVPLANBUTCE` = 0, `DURUM` = 'G', `GERCEKBUTCE` = 0, `PLANBUTCE` = 0
 
-
 ## TBLCRMPAZAKTTIP
 
 Pazarlama aktivite türleri
@@ -1055,7 +1033,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 | Ad | Alanlar |
 |---|---|
 | `TBLCRMPAZAKTTIP_FKEY1` | `ISLETME_KODU` |
-
 
 ## TBLCRMPAZALTAKT
 
@@ -1099,7 +1076,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 | `TBLCRMPAZALTAKT_FKEY2` | `SUBE_KODU`, `KULLANICI_NO` |
 | `TBLCRMPAZALTAKT_FKEY3` | `SUBE_KODU` |
 
-
 ## TBLCRMSABLON
 
 CRM şablonları
@@ -1132,7 +1108,6 @@ CRM şablonları
 | Ad | Alanlar |
 |---|---|
 | `TBLCRMSABLON_FKEY3` | `SUBE_KODU` |
-
 
 ## TBLCRMSATAKT
 
@@ -1193,7 +1168,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 
 **Varsayılan değerler:** `DURUM` = 'A', `GIZLI` = 'H', `KAYITDEGTIP` = 'W', `SATAKTYAPILAN` = 'C'
 
-
 ## TBLCRMSATAKTTIP
 
 Satış aktivite türleri
@@ -1228,7 +1202,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 |---|---|
 | `TBLCRMSATAKTTIP_FKEY1` | `ISLETME_KODU` |
 
-
 ## TBLCRMSATASAMASI
 
 Satış aşamaları
@@ -1262,7 +1235,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 | Ad | Alanlar |
 |---|---|
 | `TBLCRMSATASAMASI_FKEY1` | `ISLETME_KODU` |
-
 
 ## TBLCRMSKYSABIT
 
@@ -1320,7 +1292,6 @@ Yedek alanlar: `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `F_YEDEK1` (TDB
 
 **Varsayılan değerler:** `DURUMU` = 'A', `ONAYNUM` = 0, `ONAYTIPI` = 'A', `SIKAYET_TARIHI` = getdate()
 
-
 ## TBLCRMSKYSABITEK
 
 Şikâyetin kullanıcı tanımlı alanları
@@ -1344,7 +1315,6 @@ Yedek alanlar: `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `F_YEDEK1` (TDB
 | Ad | Alanlar |
 |---|---|
 | `TBLCRMSKYSABITEK_FKEY1` | `SIKAYETKOD` |
-
 
 ## TBLCRMSKYTEMSILCI
 
@@ -1380,7 +1350,6 @@ Yedek alanlar: `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `F_YEDEK1` (TDB
 |---|---|
 | `TBLCRMSKYTEMSILCI_FKEY` | `SUBE_KODU`, `MUSTERITEMSILCISI` |
 
-
 ## TBLCRMSKYAKTTIP
 
 Şikâyet aktivite türleri
@@ -1415,7 +1384,6 @@ Yedek alanlar: `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `F_YEDEK1` (TDB
 |---|---|
 | `TBLCRMSKYAKTTIP_FKEY1` | `ISLETME_KODU` |
 | `TBLCRMSKYAKTTIP_FKEY2` | `SUBE_KODU` |
-
 
 ## TBLCRMSIKAYETDELEGE
 
@@ -1457,7 +1425,6 @@ Yedek alanlar: `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `F_YEDEK1` (TDB
 | `TBLCRMSIKAYETDELEGE_FKEY2` | `DURUMKODU` |
 
 **Varsayılan değerler:** `TARIH` = getdate()
-
 
 ## TBLCRMSKYAKT
 
@@ -1509,7 +1476,6 @@ Yedek alanlar: `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `F_YEDEK1` (TDB
 
 **Varsayılan değerler:** `DURUMU` = 'A', `SURETIPI` = 1, `TARIH` = getdate(), `SURE` = 0
 
-
 ## TBLCRMSKYAKTEK
 
 Şikâyet aktivitesinin ek alanları
@@ -1533,7 +1499,6 @@ Yedek alanlar: `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `F_YEDEK1` (TDB
 | Ad | Alanlar |
 |---|---|
 | `TBLCRMSKYAKTEK_FKEY1` | `AKTIVITEKOD` |
-
 
 ## TBLCRMSKYDURUM
 
@@ -1571,7 +1536,6 @@ Yedek alanlar: `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `F_YEDEK1` (TDB
 | `TBLCRMSKYDURUM_FKEY1` | `ISLETME_KODU` |
 | `TBLCRMSKYDURUM_FKEY2` | `SUBE_KODU` |
 
-
 ## TBLCRMSKYGRUP
 
 Şikâyet grupları
@@ -1606,7 +1570,6 @@ Yedek alanlar: `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `F_YEDEK1` (TDB
 |---|---|
 | `TBLCRMSKYGRUP_FKEY1` | `SUBE_KODU` |
 | `TBLCRMSKYGRUP_FKEY2` | `ISLETME_KODU` |
-
 
 ## TBLCRMYENIALAN
 
@@ -1648,7 +1611,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 |---|---|
 | `TBLCRMYENIALAN_FKEY1` | `ISLETME_KODU` |
 
-
 ## TBLCRMYENIALANDEGER
 
 Kullanıcı tanımlı alanların ön değerleri
@@ -1681,7 +1643,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 | Ad | Alanlar |
 |---|---|
 | `TBLCRMKULALANDEGER_FKEY1` | `ALANADI` |
-
 
 ## TBLCRMYENIALANTABLO
 
@@ -1721,4 +1682,3 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 | `TBLCRMYENIALANTABLO_FKEY1` | `ALANADI` |
 
 **Varsayılan değerler:** `AKTIF` = 'H', `VTDEGISTI` = 'H', `ZORUNLU` = 'H'
-

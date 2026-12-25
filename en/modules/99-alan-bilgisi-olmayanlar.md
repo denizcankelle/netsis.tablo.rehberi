@@ -1,6 +1,6 @@
 # No field information
 
-[← Home](../README.md) · [Türkçe](../../moduller/99-alan-bilgisi-olmayanlar.md) · 225 tables
+[← Home](../README.md) · [Türkçe](../../moduller/99-alan-bilgisi-olmayanlar.md) · 211 tables
 
 | Table | Description |
 |---|---|
@@ -19,32 +19,21 @@
 | [`TBLCRMIRTIBATEK`](#tblcrmirtibatek) | Additional contact information |
 | [`TBLCRMWIZARDDATA`](#tblcrmwizarddata) | CRM wizard data |
 | [`TBLEFATTMPZARF`](#tblefattmpzarf) | Temporary data for e-invoice envelopes |
-| [`TBLDBSFATURATRA`](#tbldbsfaturatra) | Direct debit system (DBS) invoice lines |
 | [`TBLTMPDBSFATURATRA`](#tbltmpdbsfaturatra) | Temporary data for DBS invoice lines |
 | [`DEKONTUPDATERESULT`](#dekontupdateresult) | Voucher update results * |
 | [`LOGQUERYINFO`](#logqueryinfo) | Log query information * |
 | [`NETQUERYINFO`](#netqueryinfo) | Netsis query information * |
 | [`TBLAPPRIGHTS`](#tblapprights) | Application permissions * |
-| [`TBLBCK_MGPMAS`](#tblbck_mgpmas) | Backup of MRP headers * |
-| [`TBLBCK_MPSMAS`](#tblbck_mpsmas) | Backup of master production schedule (MPS) headers * |
-| [`TBLBCK_MPSTRA`](#tblbck_mpstra) | Backup of master production schedule (MPS) lines * |
-| [`TBLBCK_MPSTRADETAIL`](#tblbck_mpstradetail) | Backup of master production schedule (MPS) line details * |
 | [`TBLBCK_MRP_REZERVE_BAKIYE`](#tblbck_mrp_rezerve_bakiye) | Backup of MRP reserved balances * |
 | [`TBLBCK_MRPKAPASITEDETAY`](#tblbck_mrpkapasitedetay) | Backup of MRP capacity details * |
 | [`TBLBCK_MRPSIP_DETAIL_BAGDATA`](#tblbck_mrpsip_detail_bagdata) | Backup of MRP order detail links * |
-| [`TBLBFORMMASEK`](#tblbformmasek) | Additional information of B form headers * |
 | [`TBLBILESENDONEMDEGERTRA`](#tblbilesendonemdegertra) | Periodic value lines of components * |
 | [`TBLBNKSCENTEGREMAS`](#tblbnkscentegremas) | Bank check/note integration headers * |
 | [`TBLBNKSCENTEGRETRA`](#tblbnkscentegretra) | Bank check/note integration lines * |
 | [`TBLCIZELGETASLAK`](#tblcizelgetaslak) | Production schedule drafts * |
 | [`TBLCONFIGBIRLIKKALEMMAS`](#tblconfigbirlikkalemmas) | Items used together in configuration, header * |
 | [`TBLCONFIGBIRLIKKALEMTRA`](#tblconfigbirlikkalemtra) | Items used together in configuration, line * |
-| [`TBLDBSFATURAMAS`](#tbldbsfaturamas) | Direct debit system (DBS) invoice headers * |
-| [`TBLDBSLIMITRISK`](#tbldbslimitrisk) | DBS limit and risk information * |
-| [`TBLDEPSAYIMSERI`](#tbldepsayimseri) | Serial numbers in the warehouse count * |
 | [`TBLDOCNUMBER`](#tbldocnumber) | Document numbers * |
-| [`TBLEMUTABAKATPARAM`](#tblemutabakatparam) | E-reconciliation parameters * |
-| [`TBLEMUTABAKATTRADETAY`](#tblemutabakattradetay) | E-reconciliation line details * |
 | [`TBLENETKULKISIT`](#tblenetkulkisit) | e-Net user constraints * |
 | [`TBLENETSEPET`](#tblenetsepet) | e-Net shopping cart * |
 | [`TBLESNSTMASEK`](#tblesnstmasek) | Additional information of the flexible configuration stock header * |
@@ -55,13 +44,11 @@
 | [`TBLFORECASTHAZIRLIK_YEDEK`](#tblforecasthazirlik_yedek) | Backup of demand forecast preparation data * |
 | [`TBLFORECASTMAS`](#tblforecastmas) | Demand forecast headers * |
 | [`TBLFORECASTTIP_YEDEK`](#tblforecasttip_yedek) | Backup of demand forecast types * |
-| [`TBLGECERSIZBELGE`](#tblgecersizbelge) | Invalid documents * |
 | [`TBLGENPOSAKTARILANLAR`](#tblgenposaktarilanlar) | Records transferred from the general POS * |
 | [`TBLGENPOSODEME`](#tblgenposodeme) | General POS payments * |
 | [`TBLGENPOSPARAM`](#tblgenposparam) | General POS parameters * |
 | [`TBLGENRAPPRN`](#tblgenrapprn) | General report printing data * |
 | [`TBLISEMRIBAGLANTI`](#tblisemribaglanti) | Links between work orders * |
-| [`TBLISEMRIRECEK`](#tblisemrirecek) | Additional information of the work order BOM * |
 | [`TBLISEMRIREF`](#tblisemriref) | Work order references * |
 | [`TBLIUPCZG`](#tbliupczg) | Advanced production planning schedule * |
 | [`TBLIUPCZGDTY`](#tbliupczgdty) | Advanced production planning schedule details * |
@@ -154,7 +141,6 @@
 | [`TBLURETCIZELGEMODEL`](#tbluretcizelgemodel) | Production schedule models * |
 | [`TBLURETFASONLOJISTIK`](#tbluretfasonlojistik) | Logistics information of subcontracted production * |
 | [`TBLURETIM_TOLERANS_LOG`](#tbluretim_tolerans_log) | Production tolerance logs * |
-| [`TBLURETKAYMAMES`](#tbluretkaymames) | Resource and finished product mappings * |
 | [`TBLURETTABLOPRM`](#tblurettabloprm) | Production table parameters * |
 | [`TBLUSTISEMRI`](#tblustisemri) | Parent work orders * |
 | [`TEMP_MUHAGEC`](#temp_muhagec) | Temporary data for accounting integration * |
@@ -290,10 +276,6 @@ CRM wizard data
 
 Temporary data for e-invoice envelopes
 
-## TBLDBSFATURATRA
-
-Direct debit system (DBS) invoice lines
-
 ## TBLTMPDBSFATURATRA
 
 Temporary data for DBS invoice lines
@@ -314,22 +296,6 @@ Netsis query information *
 
 Application permissions *
 
-## TBLBCK_MGPMAS
-
-Backup of MRP headers *
-
-## TBLBCK_MPSMAS
-
-Backup of master production schedule (MPS) headers *
-
-## TBLBCK_MPSTRA
-
-Backup of master production schedule (MPS) lines *
-
-## TBLBCK_MPSTRADETAIL
-
-Backup of master production schedule (MPS) line details *
-
 ## TBLBCK_MRP_REZERVE_BAKIYE
 
 Backup of MRP reserved balances *
@@ -341,10 +307,6 @@ Backup of MRP capacity details *
 ## TBLBCK_MRPSIP_DETAIL_BAGDATA
 
 Backup of MRP order detail links *
-
-## TBLBFORMMASEK
-
-Additional information of B form headers *
 
 ## TBLBILESENDONEMDEGERTRA
 
@@ -370,29 +332,9 @@ Items used together in configuration, header *
 
 Items used together in configuration, line *
 
-## TBLDBSFATURAMAS
-
-Direct debit system (DBS) invoice headers *
-
-## TBLDBSLIMITRISK
-
-DBS limit and risk information *
-
-## TBLDEPSAYIMSERI
-
-Serial numbers in the warehouse count *
-
 ## TBLDOCNUMBER
 
 Document numbers *
-
-## TBLEMUTABAKATPARAM
-
-E-reconciliation parameters *
-
-## TBLEMUTABAKATTRADETAY
-
-E-reconciliation line details *
 
 ## TBLENETKULKISIT
 
@@ -434,10 +376,6 @@ Demand forecast headers *
 
 Backup of demand forecast types *
 
-## TBLGECERSIZBELGE
-
-Invalid documents *
-
 ## TBLGENPOSAKTARILANLAR
 
 Records transferred from the general POS *
@@ -457,10 +395,6 @@ General report printing data *
 ## TBLISEMRIBAGLANTI
 
 Links between work orders *
-
-## TBLISEMRIRECEK
-
-Additional information of the work order BOM *
 
 ## TBLISEMRIREF
 
@@ -829,10 +763,6 @@ Logistics information of subcontracted production *
 ## TBLURETIM_TOLERANS_LOG
 
 Production tolerance logs *
-
-## TBLURETKAYMAMES
-
-Resource and finished product mappings *
 
 ## TBLURETTABLOPRM
 

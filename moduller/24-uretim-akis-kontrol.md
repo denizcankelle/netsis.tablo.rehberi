@@ -6,7 +6,7 @@
 |---|---|---|
 | [`TBLUAKAKTIVITESABIT`](#tbluakaktivitesabit) | Üretim akış aktiviteleri | 19 |
 | [`TBLUAKARIZASABIT`](#tbluakarizasabit) | Üretim akış arıza tanımları | 19 |
-| [`TBLUAKPARAM`](#tbluakparam) | Üretim akış kontrol parametreleri | 20 |
+| [`TBLUAKPARAM`](#tbluakparam) | Üretim akış kontrol parametreleri | 25 |
 | [`TBLUAKMAS`](#tbluakmas) | Üretim akış kayıtları | 44 |
 
 ## TBLUAKAKTIVITESABIT
@@ -46,7 +46,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 
 **Varsayılan değerler:** `AKTIF` = 'E', `AKTIVITETIPI` = 0
 
-
 ## TBLUAKARIZASABIT
 
 Üretim akış arıza tanımları
@@ -84,7 +83,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 
 **Varsayılan değerler:** `AKTIF` = 'E', `SUREDAHIL` = 'E'
 
-
 ## TBLUAKPARAM
 
 Üretim akış kontrol parametreleri
@@ -105,6 +103,11 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 | `ARIZABAKIM` | char | 1 | hayır |  | Arıza bakım; varsayılan değeri H |
 | `ZAMAN_KONTROL` | char | 1 | evet |  | Makine bazında zaman çakışması denetlensin mi (E: evet) |
 | `UAKTA_KKONT_YAPILSIN` | char | 1 | evet |  | Üretim akışında kalite kontrol yapılsın |
+| `FAB_SONDURUM_TAR_LIMIT` | TDBINTEGER | 4 | hayır |  | OEE hesabının tarih sınırı |
+| `FAB_SONDURUM_TAR_LIMIT_TIPI` | char | 1 | hayır |  | OEE tarih sınırının birimi |
+| `FAB_SONDURUM_GUNCEL_SIK` | TDBINTEGER | 4 | hayır |  | Fabrika durum grafiğinin güncelleme sıklığı |
+| `FAB_SONDURUM_GUNCEL_SIK_TIPI` | char | 1 | hayır |  | Güncelleme sıklığının birimi |
+| `FAB_SONDURUM_KUL_MAK` | char | 1 | hayır |  | Kullanılmayan makineler rapora alınmasın |
 
 Yedek alanlar: `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `D_YEDEK5` (TDBDATETIME 8), `D_YEDEK6` (TDBDATETIME 8), `V_YEDEK7` (varchar 50), `V_YEDEK8` (varchar 50)
 
@@ -119,7 +122,6 @@ Yedek alanlar: `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK3` 
 | Ad | Alanlar |
 |---|---|
 | `TBLUAKARIZASABIT_FKEY` | `ISLETME_KODU` |
-
 
 ## TBLUAKMAS
 
@@ -191,4 +193,3 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 | `TBLUAKMASFKEY8` | `ISEMRINO` |
 
 **Varsayılan değerler:** `BASLANGICVARDIYA` = 0, `FIREMIKTAR` = 0, `ISLENDI` = 'H', `SIMULTANEOPR` = -1, `SURE` = 0, `SURETIPI` = 0, `URETILENMIKTAR` = 0, `USKDEPOKODU` = 0
-

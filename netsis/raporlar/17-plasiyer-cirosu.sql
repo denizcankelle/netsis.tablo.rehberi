@@ -1,0 +1,19 @@
+-- Plasiyer bazında net satış, KDV hariç
+-- Satıştan iadeler (iade tipli alış faturaları) düşülür. Plasiyer fatura başlığındaki PLA_KODU alanından alınır.
+WITH P AS (
+    SELECT CAST('2026-01-01' AS date) AS BAS, CAST('2026-12-31' AS date) AS BIT
+), C AS (
+    SELECT f.PLA_KODU, COUNT(*) AS FATURA,
+           SUM(CASE WHEN f.FTIRSIP = '1' THEN f.GENELTOPLAM - f.KDV ELSE f.KDV - f.GENELTOPLAM END) AS CIRO
+    FROM TBLFATUIRS f
+    JOIN P ON f.TARIH BETWEEN P.BAS AND P.BIT
+    WHERE (f.FTIRSIP = '1' AND ISNULL(f.TIPI, 0) NOT IN (4, 5))
+       OR (f.FTIRSIP = '2' AND f.TIPI IN (4, 5))
+    GROUP BY f.PLA_KODU
+)
+SELECT COALESCE(c.PLA_KODU, '-') AS PLASIYER_KODU, COALESCE(s.PLASIYER_ACIKLAMA, 'Belirtilmemiş') AS PLASIYER_ADI,
+       c.FATURA AS FATURA_SAYISI, c.CIRO AS NET_SATIS,
+       ROUND(100.0 * c.CIRO / NULLIF(SUM(c.CIRO) OVER (), 0), 2) AS PAY_YUZDESI
+FROM C c
+LEFT JOIN TBLCARIPLASIYER s ON s.PLASIYER_KODU = c.PLA_KODU
+ORDER BY c.CIRO DESC;

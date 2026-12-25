@@ -1,6 +1,6 @@
 # Producer Receipts (Müstahsil)
 
-[← Home](../README.md) · [Türkçe](../../moduller/22-mustahsil.md) · 5 tables
+[← Home](../README.md) · [Türkçe](../../moduller/22-mustahsil.md) · 9 tables
 
 | Table | Description |
 |---|---|
@@ -8,7 +8,11 @@
 | [`TBLMUSTNO`](#tblmustno) | Producer receipt numbers |
 | [`TBLMUSTPRM`](#tblmustprm) | Producer receipt parameters |
 | [`TBLTEMPBAG`](#tbltempbag) | Temporary account data of producer receipts |
-| [`TBLMUSTAHSIEK`](#tblmustahsiek) | Additional information of producer receipts * |
+| [`TBLMUSTAHSIEK`](#tblmustahsiek) | Additional information of producer receipts |
+| [`TBLEMUSSERI`](#tblemusseri) | E-producer receipt series |
+| [`TBLEMUSTAHSIL`](#tblemustahsil) | E-producer receipts |
+| [`TBLEMUSTAHSILPRM`](#tblemustahsilprm) | E-producer receipt parameters |
+| [`TBLTEMBAG`](#tbltembag) | Temporary data used in producer receipt entry |
 
 ## TBLMUSTAHSI
 
@@ -57,6 +61,13 @@ Producer receipts (müstahsil)
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
 | `PROJE_KODU` | TDBPROJEKOD | 15 | Project code |
 | `TCNO` | varchar | 15 | National ID number |
+| `KESINTI_DAHIL` | TDBBYTE | 1 | Is the deduction included |
+| `CARI_SOYAD` | varchar | 50 | Surname of the account |
+| `ODEME_TURU` | TDBSMALLINT | 2 | Payment type |
+| `OZELKESTOP` | TDBFLOAT | 13 | Total of special deductions |
+| `GIB_FATIRS_NO` | varchar | 16 | e-Document number (not used on order headers) |
+| `EBELGE` | TDBINTEGER | 4 | E-document number |
+| `ODEKOD` | TDBGRUPKOD | 8 | Payment plan code |
 | `S_YEDEK1` | varchar | 8 | Reserved field |
 | `S_YEDEK2` | varchar | 8 | Reserved field |
 | `F_YEDEK3` | TDBFLOAT | 13 | Reserved field |
@@ -109,6 +120,7 @@ Producer receipt parameters
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
 | `EMANETSIRANO` | char | 1 | Consignment tracking setting/sequence number |
+| `CARIDE_BOLUNSUN` | char | 1 | Post to the account split by due dates |
 | `YEDEK1` | TDBBYTE | 1 | Reserved field |
 | `YEDEK2` | TDBSMALLINT | 2 | Reserved field |
 | `YEDEK3` | TDBINTEGER | 4 | Reserved field |
@@ -137,7 +149,7 @@ Temporary account data of producer receipts
 
 ## TBLMUSTAHSIEK
 
-Additional information of producer receipts *
+Additional information of producer receipts
 
 **Fields**
 
@@ -162,3 +174,111 @@ Additional information of producer receipts *
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK3` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK4` | TDBDATETIME | 8 | Reserved field |
+
+## TBLEMUSSERI
+
+E-producer receipt series
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
+| `SERI` | varchar | 3 | Series |
+| `ACIKLAMA` | varchar | 50 | Description |
+| `C_YEDEK1` | char | 1 | Reserved field |
+| `C_YEDEK2` | char | 1 | Reserved field |
+| `I_YEDEK1` | TDBINTEGER | 4 | Reserved field |
+| `I_YEDEK2` | TDBINTEGER | 4 | Reserved field |
+| `F_YEDEK1` | TDBFLOAT | 13 | Reserved field |
+| `F_YEDEK2` | TDBFLOAT | 13 | Reserved field |
+| `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
+| `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
+| `S_YEDEK1` | varchar | 50 | Reserved field |
+| `S_YEDEK2` | varchar | 50 | Reserved field |
+
+## TBLEMUSTAHSIL
+
+E-producer receipts
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER | 4 | Auto-increment record number |
+| `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
+| `GIB_FATIRS_NO` | varchar | 16 | e-Document number (not used on order headers) |
+| `FTIRSIP` | char | 1 | Document type (1 sales inv., 2 purchase inv., 3 sales del. note, 4 purchase del. note, 6 sales order, 7 purchase order) |
+| `TIP` | TDBBYTE | 1 | Type |
+| `FATIRS_NO` | TDBBELGENO | 15 | Document number |
+| `CARI_KODU` | TDBCARIKOD | 15 | Account code |
+| `TARIH` | TDBDATETIME | 8 | Transaction date |
+| `GUNCELLEMETARIHI` | TDBDATETIME | 8 | Update date |
+| `XMLBYTES` | varbinary | -1 | Envelope content |
+| `DURUM` | TDBBYTE | 1 | Status |
+| `KAYITYAPANKUL` | varchar | 12 | User who created the record |
+| `KAYITTARIHI` | datetime | 8 | Record creation date |
+| `DUZELTMEYAPANKUL` | varchar | 12 | Last modified by |
+| `DUZELTMETARIHI` | datetime | 8 | Last modification date |
+| `UUID` | varchar | 200 | Unique number of the e-document (ETTN) |
+| `RESPONSECODE` | TDBINTEGER | 4 | Reply code |
+| `RESPONSEDESC` | varchar | 1000 | Status description |
+| `EARSIVID` | TDBINTEGER | 4 | E-archive number |
+| `YEDEK1` | char | 1 | Reserved field |
+| `YEDEK2` | char | 1 | Reserved field |
+| `YEDEK3` | int | 4 | Reserved field |
+| `YEDEK4` | int | 4 | Reserved field |
+| `YEDEK5` | float | 8 | Reserved field |
+| `YEDEK6` | float | 8 | Reserved field |
+| `YEDEK7` | datetime | 8 | Reserved field |
+| `YEDEK8` | datetime | 8 | Reserved field |
+| `YEDEK9` | varchar | 250 | Reserved field |
+| `YEDEK10` | varchar | 250 | Reserved field |
+| `YEDEK11` | varchar | 250 | Reserved field |
+| `YEDEK12` | varchar | 250 | Reserved field |
+
+## TBLEMUSTAHSILPRM
+
+E-producer receipt parameters
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER | 4 | Auto-increment record number |
+| `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
+| `SERTIFIKASERINO` | varchar | 50 | Certificate serial number |
+| `EMUSTENTEG` | varchar | 1 | Use e-producer receipts (E yes, H no) |
+| `PATH` | varchar | 200 | Document directory |
+| `BIRIMKOD` | varchar | 3 | Document unit code |
+| `BIRIMETIKET` | varchar | 200 | Sender unit label |
+| `COKLUBIRIM` | char | 1 | Use multiple units of measure |
+| `C_YEDEK1` | char | 1 | Reserved field |
+| `C_YEDEK2` | char | 1 | Reserved field |
+| `C_YEDEK3` | char | 1 | Reserved field |
+| `C_YEDEK4` | char | 1 | Reserved field |
+| `I_YEDEK1` | TDBINTEGER | 4 | Reserved field |
+| `I_YEDEK2` | TDBINTEGER | 4 | Reserved field |
+| `F_YEDEK1` | TDBFLOAT | 13 | Reserved field |
+| `F_YEDEK2` | TDBFLOAT | 13 | Reserved field |
+| `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
+| `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
+| `S_YEDEK1` | varchar | 50 | Reserved field |
+| `S_YEDEK2` | varchar | 50 | Reserved field |
+
+## TBLTEMBAG
+
+Temporary data used in producer receipt entry
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
+| `ADSOY` | varchar | 50 | First and last name |
+| `VERGID` | varchar | 50 | Tax office |
+| `VERGIS` | varchar | 50 | Tax number † |
+| `ADRES` | varchar | 50 | Address |
+| `DONEM` | varchar | 50 | Period † |
+| `YEDEK1` | varchar | 50 | Reserved field |
+| `YEDEK2` | varchar | 50 | Reserved field |

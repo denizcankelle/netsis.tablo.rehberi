@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TBLSERIPARAM table: Serial tracking parameters | Logo Netsis</title>
-<meta name="description" content="Logo Netsis table TBLSERIPARAM: Serial tracking parameters. Descriptions and types of its 16 fields: ISLETME_KODU, URUN_BAZINDA, GIRIS_OTOMATIK, CIKIS_OTOMATIK, STOKKOD_BASLANGIC, SERIYIL.">
+<meta name="description" content="Logo Netsis table TBLSERIPARAM: Serial tracking parameters. Descriptions and types of its 30 fields: ISLETME_KODU, URUN_BAZINDA, GIRIS_OTOMATIK.">
 <link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLSERIPARAM.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLSERIPARAM.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLSERIPARAM.html">
@@ -29,6 +29,20 @@
 <tr><td><code>SERIAY</code></td><td>Include the month in the serial</td><td>char (1)</td></tr>
 <tr><td><code>SERIGUN</code></td><td>Include the day in the serial</td><td>char (1)</td></tr>
 <tr><td><code>SERIUZ</code></td><td>Serial length</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>OPSIYONEL_SAHALAR</code></td><td>Optional fields</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>TARIHSEL</code></td><td>Check serial balances by date</td><td>char (1)</td></tr>
+<tr><td><code>SERIZORUNLU</code></td><td>Serial numbers are required</td><td>char (1)</td></tr>
+<tr><td><code>MALFAZSERI</code></td><td>Enter serial numbers on lines without a quantity</td><td>char (1)</td></tr>
+<tr><td><code>FIFOSIRA</code></td><td>Sort order in FIFO serials</td><td>varchar (25)</td></tr>
+<tr><td><code>OTOKAPAMA</code></td><td>Close the serial screen when the quantity is entered</td><td>char (1)</td></tr>
+<tr><td><code>FIFOPROJE</code></td><td>Check the project code in FIFO serials</td><td>char (1)</td></tr>
+<tr><td><code>IADESERI</code></td><td>Enter serial numbers on returns</td><td>char (1)</td></tr>
+<tr><td><code>ISEMRISERI</code></td><td>Enter serial numbers in the work order recipe</td><td>char (1)</td></tr>
+<tr><td><code>MIKTARBIR</code></td><td>Take a quantity of 1 from the serial list</td><td>char (1)</td></tr>
+<tr><td><code>GIRISLERI_OTOMATIK_BOL</code></td><td>Assign serial numbers automatically on receipts</td><td>char (1)</td></tr>
+<tr><td><code>CIKISLARI_OTOMATIK_BOL</code></td><td>Assign serial numbers automatically on issues</td><td>char (1)</td></tr>
+<tr><td><code>SKT_RISKE_GORE_HESAPLANSIN</code></td><td>Work out the expiry date from the risk period</td><td>char (1)</td></tr>
+<tr><td><code>SKT_DEGISTIRILEMESIN</code></td><td>The expiry date cannot be changed</td><td>char (1)</td></tr>
 <tr><td><code>C_YEDEK1</code></td><td>Reserved field</td><td>char (1)</td></tr>
 <tr><td><code>C_YEDEK2</code></td><td>Reserved field</td><td>char (1)</td></tr>
 <tr><td><code>C_YEDEK3</code></td><td>Reserved field</td><td>char (1)</td></tr>

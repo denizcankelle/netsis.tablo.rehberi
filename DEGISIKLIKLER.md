@@ -2,6 +2,13 @@
 
 Sürüm numarası: ilk sayı yapı değişince, ikinci sayı içerik eklenince, üçüncü sayı küçük düzeltmelerde artar.
 
+## 1.7.0 (2026-12-25)
+
+- 42 yeni tablo: e-İrsaliye, e-Müstahsil, KVKK, firma kredi kartı, sigorta poliçesi, nakit akış, belge kilitleme ve diğerleri
+- Alan listesi olmayan 14 tablonun alanları yazıldı, var olan tablolara yeni alanlar eklendi; toplam 18.432 alan
+- 90 tablonun `*`, 13 alanın `†` işareti kalktı
+- 10 yeni rapor: mizan, kasa, banka, çek ve senet, asgari stok, plasiyer, faturalanmamış irsaliyeler, depo bazında stok, cari ekstre, KDV listesi; toplam 21
+
 ## 1.6.0 (2026-12-23)
 
 - 3 tablonun alan listesi eklendi: `TBLMALIYETDETAIL`, `TBLEFATURALOG`, `TBLEFATOLCUBIRIM`

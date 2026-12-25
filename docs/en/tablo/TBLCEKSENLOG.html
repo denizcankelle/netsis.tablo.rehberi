@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TBLCEKSENLOG table: Movement history of checks and promissory notes | Logo Netsis</title>
-<meta name="description" content="Logo Netsis table TBLCEKSENLOG: Movement history of checks and promissory notes. Descriptions and types of its 10 fields: TURU, SC_NO, SC_YERI, SC_SONDUR, TARIH, KOD.">
+<meta name="description" content="Logo Netsis table TBLCEKSENLOG: Movement history of checks and promissory notes. Descriptions and types of its 16 fields: TURU, SC_NO, SC_YERI, SC_SONDUR.">
 <link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLCEKSENLOG.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLCEKSENLOG.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLCEKSENLOG.html">
@@ -29,6 +29,12 @@
 <tr><td><code>ISLEM</code></td><td>Operation</td><td>TDBBYTE (1)</td></tr>
 <tr><td><code>SC_ALB_NO</code></td><td>Receipt payroll slip number</td><td>varchar (15)</td></tr>
 <tr><td><code>SC_VERB_NO</code></td><td>Issue payroll slip number</td><td>varchar (15)</td></tr>
+<tr><td><code>DEVIR</code></td><td>Set if the record is an opening entry *</td><td>char (1)</td></tr>
+<tr><td><code>SC_NEREDEN</code></td><td>Where the check or note came from</td><td>char (1)</td></tr>
+<tr><td><code>SC_NEREYE</code></td><td>Where the check or note went</td><td>char (1)</td></tr>
+<tr><td><code>TUTAR</code></td><td>Amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>User who created the record</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Record creation date</td><td>TDBDATETIME (8)</td></tr>
 </tbody></table>
 <h2>Indexes</h2>
 <table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>

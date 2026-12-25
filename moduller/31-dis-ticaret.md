@@ -4,23 +4,23 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`TBLIHRODEMETIP`](#tblihrodemetip) | Dış ticaret ödeme tipleri | 13 |
+| [`TBLIHRODEMETIP`](#tblihrodemetip) | Dış ticaret ödeme tipleri | 14 |
 | [`TBLIHRODEMEACIK`](#tblihrodemeacik) | Dış ticaret ödeme açıklamaları | 14 |
-| [`TBLIHRGUMRUKMAS`](#tblihrgumrukmas) | Gümrük ofisleri | 18 |
+| [`TBLIHRGUMRUKMAS`](#tblihrgumrukmas) | Gümrük ofisleri | 19 |
 | [`TBLPAKETMAS`](15-yardimci-programlar.md#tblpaketmas) | Paket (ambalaj) tanımları | 22 |
-| [`TBLIHRKONTEYNIRTIP`](#tblihrkonteynirtip) | Konteyner tipleri | 18 |
+| [`TBLIHRKONTEYNIRTIP`](#tblihrkonteynirtip) | Konteyner tipleri | 19 |
 | [`TBLIHRKASE`](#tblihrkase) | Cari kaşe bilgileri | 18 |
 | [`TBLCARIIHRSOZLESME`](02-cari.md#tblcariihrsozlesme) | Carinin ihracat sözleşmeleri | 20 |
 | [`TBLCARIIHRINFO`](02-cari.md#tblcariihrinfo) | Carinin ihracat bilgileri | 32 |
 | [`TBLIHRDIIBMAS`](#tblihrdiibmas) | DİİB ve yatırım teşvik belgeleri | 24 |
 | [`TBLIHRMASRAFTIP`](#tblihrmasraftip) | Dış ticaret masraf tipleri | 25 |
 | [`TBLDISTICOLCUBIRIM`](#tbldisticolcubirim) | Dış ticaret ölçü birimi eşleşmeleri | 17 |
-| [`TBLDISTICPARAM`](#tbldisticparam) | Dış ticaret parametreleri | 31 |
+| [`TBLDISTICPARAM`](#tbldisticparam) | Dış ticaret parametreleri | 34 |
 | [`TBLIHRAKREDATIF`](#tblihrakredatif) | İhracat akreditif/ödeme bilgileri | 31 |
 | [`TBLIHRBANKA`](#tblihrbanka) | İhracat banka bilgileri | 25 |
 | [`TBLIHRBEYANNAMEKALEM`](#tblihrbeyannamekalem) | İhracat beyannamesi kalemleri | 26 |
 | [`TBLIHRDOSYAMAS`](#tblihrdosyamas) | İhracat dosyaları | 27 |
-| [`TBLIHRGUMRUKBEYANNAME`](#tblihrgumrukbeyanname) | İhracat gümrük beyannameleri | 35 |
+| [`TBLIHRGUMRUKBEYANNAME`](#tblihrgumrukbeyanname) | İhracat gümrük beyannameleri | 40 |
 | [`TBLIHRKONSIMENTO`](#tblihrkonsimento) | İhracat konşimentoları | 27 |
 | [`TBLIHRLOG`](#tblihrlog) | İptal edilen ihracat belgelerinin logları | 21 |
 | [`TBLIHRMASRAFDEKONT`](#tblihrmasrafdekont) | İhracat masraf dekontları | 35 |
@@ -33,11 +33,11 @@
 | [`TBLITHGUMRUKBEYANNAME`](#tblithgumrukbeyanname) | İthalat gümrük beyannameleri | 41 |
 | [`TBLITHKONSIMENTO`](#tblithkonsimento) | İthalat konşimentoları | 35 |
 | [`TBLITHNAKLIYETRA`](#tblithnakliyetra) | İthalat nakliye bilgileri | 61 |
-| [`TBLKONSIMENTODETAY`](#tblkonsimentodetay) | İthalat konşimento detayları | 24 |
+| [`TBLKONSIMENTODETAY`](#tblkonsimentodetay) | İthalat konşimento detayları | 28 |
 | [`TBLITHODEMETRA`](#tblithodemetra) | İthalat ödemeleri | 44 |
-| [`TBLPROFORMAMAS`](#tblproformamas) | Proforma fatura başlıkları | 85 |
+| [`TBLPROFORMAMAS`](#tblproformamas) | Proforma fatura başlıkları | 93 |
 | [`TBLPROFORMATRA`](#tblproformatra) | Proforma fatura kalemleri | 86 |
-| [`TBLCEKILIST`](#tblcekilist) | Çeki listeleri | 38 |
+| [`TBLCEKILIST`](#tblcekilist) | Çeki listeleri | 39 |
 | [`TBLFATUIRSDOVINFO`](#tblfatuirsdovinfo) | Belge üst döviz bilgileri | 21 |
 
 ## TBLIHRODEMETIP
@@ -56,9 +56,9 @@ Dış ticaret ödeme tipleri
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
+| `ISLETME_KODU` | TDBSMALLINT | 2 | hayır |  | İşletme kodu |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `D_YEDEK1` (TDBDATETIME 8), `F_YEDEK1` (TDBFLOAT 13), `I_YEDEK1` (TDBINTEGER 4), `S_YEDEK1` (varchar 50)
-
 
 ## TBLIHRODEMEACIK
 
@@ -80,7 +80,6 @@ Dış ticaret ödeme açıklamaları
 
 Yedek alanlar: `C_YEDEK1` (char 1), `D_YEDEK1` (TDBDATETIME 8), `F_YEDEK1` (TDBFLOAT 13), `I_YEDEK1` (TDBINTEGER 4), `S_YEDEK1` (varchar 50)
 
-
 ## TBLIHRGUMRUKMAS
 
 Gümrük ofisleri
@@ -97,9 +96,9 @@ Gümrük ofisleri
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
+| `ISLETME_KODU` | TDBSMALLINT | 2 | hayır |  | İşletme kodu |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (datetime 8), `D_YEDEK2` (datetime 8), `F_YEDEK1` (decimal 13), `F_YEDEK2` (decimal 13), `I_YEDEK1` (int 4), `I_YEDEK2` (int 4), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
-
 
 ## TBLIHRKONTEYNIRTIP
 
@@ -117,9 +116,9 @@ Konteyner tipleri
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
+| `ISLETME_KODU` | TDBSMALLINT | 2 | hayır |  | İşletme kodu |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
-
 
 ## TBLIHRKASE
 
@@ -139,7 +138,6 @@ Cari kaşe bilgileri
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8)
-
 
 ## TBLIHRDIIBMAS
 
@@ -165,7 +163,6 @@ DİİB ve yatırım teşvik belgeleri
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8)
-
 
 ## TBLIHRMASRAFTIP
 
@@ -193,7 +190,6 @@ Dış ticaret masraf tipleri
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
-
 ## TBLDISTICOLCUBIRIM
 
 Dış ticaret ölçü birimi eşleşmeleri
@@ -211,7 +207,6 @@ Dış ticaret ölçü birimi eşleşmeleri
 | `DUZELTMETARIHI` | datetime | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (int 4), `YEDEK4` (int 4), `YEDEK5` (float 8), `YEDEK6` (float 8), `YEDEK7` (datetime 8), `YEDEK8` (datetime 8), `YEDEK9` (varchar 50), `YEDEK10` (varchar 50)
-
 
 ## TBLDISTICPARAM
 
@@ -246,9 +241,11 @@ Dış ticaret parametreleri
 | `DIIBBAKIYEKONT` | char | 1 | evet |  | DİİB bakiye kontrolü yapılsın mı (E: evet) |
 | `CEKILIST2IRSIPMAKEKUMULE` | char | 1 | evet |  | Çeki listesinden belge kümüle oluşturulsun |
 | `MASRAFKUMULE` | char | 1 | evet |  | Masraf dekontları kümüle edilsin |
+| `COKLUDIIB` | char | 1 | evet |  | Birden çok DİİB kullanılsın |
+| `IHRKAPALI` | char | 1 | evet |  | Kapatması yapılan ihracat dosyası kapalı sayılsın |
+| `TEKLIFCEKILIST` | char | 1 | evet |  | Tekliften ön çeki listesi oluşturulsun |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C_YEDEK4` (char 1), `C_YEDEK5` (char 1), `C_YEDEK6` (char 1)
-
 
 ## TBLIHRAKREDATIF
 
@@ -282,7 +279,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8)
 
-
 ## TBLIHRBANKA
 
 İhracat banka bilgileri
@@ -308,7 +304,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `S_YEDEK1` (varchar 50)
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8)
-
 
 ## TBLIHRBEYANNAMEKALEM
 
@@ -337,7 +332,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `S_YEDEK1` (varchar 50)
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8)
 
-
 ## TBLIHRDOSYAMAS
 
 İhracat dosyaları
@@ -365,7 +359,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `S_YEDEK1` (varchar 50)
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
-
 
 ## TBLIHRGUMRUKBEYANNAME
 
@@ -400,9 +393,11 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (TDBDATETIME
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
+| `KATI_GB_NO` | varchar | 50 | evet |  | Kati beyanname numarası |
+| `KATI_GB_TARIH` | TDBDATETIME | 8 | evet |  | Kati beyanname tarihi |
+| `PARCALI_DOSYANO` | varchar | 50 | evet |  | Parçalı ithalatta dosya numaraları |
 
-Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8)
-
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK3` (varchar 255), `S_YEDEK4` (varchar 255)
 
 ## TBLIHRKONSIMENTO
 
@@ -432,7 +427,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `S_YEDEK1` (varchar 50)
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8)
 
-
 ## TBLIHRLOG
 
 İptal edilen ihracat belgelerinin logları
@@ -454,7 +448,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `S_YEDEK1` (varchar 50)
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
-
 
 ## TBLIHRMASRAFDEKONT
 
@@ -491,7 +484,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (TDBDATETIME
 | `BELGE_TIPI` | varchar | 15 | evet |  | Belge tipi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
-
 
 ## TBLIHRNAKLIYETRA
 
@@ -553,7 +545,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (TDBDATETIME
 
 Yedek alanlar: `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `C_YEDEK1` (char 1), `C_YEDEK2` (char 1)
 
-
 ## TBLIHRSIGORTATRA
 
 İhracat sigorta bilgileri
@@ -580,7 +571,6 @@ Yedek alanlar: `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `F_YEDEK1
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `C_YEDEK1` (char 1), `C_YEDEK2` (char 1)
-
 
 ## TBLITHBEYANNAMEKALEM
 
@@ -612,7 +602,6 @@ Yedek alanlar: `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `F_YEDEK1
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8)
 
-
 ## TBLITHDEBITCREDIT
 
 İthalat debit/credit note kayıtları
@@ -640,7 +629,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `S_YEDEK1` (varchar 50)
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
-
 
 ## TBLITHDOSYAMAS
 
@@ -671,7 +659,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (TDBDATETIME
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
-
 ## TBLITHEKMALIYET
 
 İthalat ek maliyetleri
@@ -696,7 +683,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (TDBDATETIME
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `C_YEDEK1` (char 1), `C_YEDEK2` (char 1)
-
 
 ## TBLITHGUMRUKBEYANNAME
 
@@ -738,7 +724,6 @@ Yedek alanlar: `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `F_YEDEK1
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `S_YEDEK3` (varchar 50), `S_YEDEK4` (varchar 50), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8)
 
-
 ## TBLITHKONSIMENTO
 
 İthalat konşimentoları
@@ -774,7 +759,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `S_YEDEK1` (varchar 50)
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8)
-
 
 ## TBLITHNAKLIYETRA
 
@@ -838,7 +822,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `S_YEDEK1` (varchar 50)
 
 Yedek alanlar: `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `C_YEDEK1` (char 1), `C_YEDEK2` (char 1)
 
-
 ## TBLKONSIMENTODETAY
 
 İthalat konşimento detayları
@@ -861,9 +844,12 @@ Yedek alanlar: `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `F_YEDEK1
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
+| `DOSYANO` | TDBBELGENO | 15 | hayır |  | Dosya numarası |
+| `FATIRS_NO` | TDBBELGENO | 15 | hayır |  | Belge numarası |
+| `FTIRSIP` | char | 1 | hayır |  | Belge tipi (1 satış fat., 2 alış fat., 3 satış irs., 4 alış irs., 6 müşteri sip., 7 satıcı sip.) |
+| `CARI_KOD` | TDBCARIKOD | 15 | hayır |  | Cari kodu |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8)
-
 
 ## TBLITHODEMETRA
 
@@ -905,7 +891,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `S_YEDEK1` (varchar 50)
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `D_YEDEK3` (TDBDATETIME 8), `D_YEDEK4` (TDBDATETIME 8), `D_YEDEK5` (TDBDATETIME 8), `D_YEDEK6` (TDBDATETIME 8), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
-
 
 ## TBLPROFORMAMAS
 
@@ -987,9 +972,16 @@ Proforma fatura başlıkları
 | `KOSVADEGUNU` | TDBSMALLINT | 2 | evet |  | Koşul vade günü |
 | `YAPKOD` | varchar | 15 | evet |  | Esnek yapılandırma kodu |
 | `GIB_FATIRS_NO` | varchar | 16 | evet |  | e-Belge numarası (sipariş başlığında kullanılmaz) |
+| `EBELGE` | TDBINTEGER | 4 | evet |  | e-Belge numarası |
+| `EXTERNALAPPID` | VarChar | 50 | evet |  | Dış uygulama numarası (siparişte kullanılmaz) |
+| `EXTERNALREFID` | VarChar | 50 | evet |  | Dış referans numarası (siparişte kullanılmaz) |
+| `HALFAT` | TDBINTEGER | 4 | evet |  | Hal faturası mı † |
+| `FAT_ALTM3` | TDBFLOAT | 13 | evet |  | Ek maliyet 3 |
+| `DOVBAZTAR` | TDBDATETIME | 8 | evet |  | Döviz baz tarihi |
+| `OTVTEVTUTAR` | TDBFLOAT | 13 | evet |  | ÖTV tevkifat tutarı |
+| `TOPGIRDEPO` | TDBSMALLINT | 2 | evet |  | Toplu giriş deposu |
 
 Yedek alanlar: `YEDEK22` (varchar 2), `YEDEK` (char 1), `YEDEK2` (varchar 7), `S_YEDEK1` (TDBBELGENO 15), `S_YEDEK2` (varchar 8), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `F_YEDEK5` (TDBFLOAT 13), `C_YEDEK6` (char 1), `B_YEDEK7` (TDBBYTE 1), `I_YEDEK8` (TDBSMALLINT 2), `L_YEDEK9` (TDBINTEGER 4), `D_YEDEK10` (TDBDATETIME 8)
-
 
 ## TBLPROFORMATRA
 
@@ -1078,7 +1070,6 @@ Proforma fatura kalemleri
 
 Yedek alanlar: `S_YEDEK1` (TDBREFKOD 15), `S_YEDEK2` (varchar 8), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `F_YEDEK5` (TDBFLOAT 13), `C_YEDEK6` (char 1), `B_YEDEK7` (TDBBYTE 1), `I_YEDEK8` (TDBSMALLINT 2), `L_YEDEK9` (TDBINTEGER 4), `D_YEDEK10` (TDBDATETIME 8)
 
-
 ## TBLCEKILIST
 
 Çeki listeleri
@@ -1115,9 +1106,9 @@ Yedek alanlar: `S_YEDEK1` (TDBREFKOD 15), `S_YEDEK2` (varchar 8), `F_YEDEK3` (TD
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 | `BRT_AGIRLIK2` | TDBFLOAT | 13 | evet |  | 2. brüt ağırlık |
 | `NET_AGIRLIK2` | TDBFLOAT | 13 | evet |  | 2. net ağırlık |
+| `PAKET_HACIM` | TDBFLOAT | 13 | evet |  | Paket hacmi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
-
 
 ## TBLFATUIRSDOVINFO
 

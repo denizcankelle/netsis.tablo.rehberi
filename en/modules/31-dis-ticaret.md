@@ -53,6 +53,7 @@ Foreign trade payment types
 | `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+| `ISLETME_KODU` | TDBSMALLINT | 2 | Enterprise code |
 | `C_YEDEK1` | char | 1 | Reserved field |
 | `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
 | `F_YEDEK1` | TDBFLOAT | 13 | Reserved field |
@@ -98,6 +99,7 @@ Customs offices
 | `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+| `ISLETME_KODU` | TDBSMALLINT | 2 | Enterprise code |
 | `C_YEDEK1` | char | 1 | Reserved field |
 | `C_YEDEK2` | char | 1 | Reserved field |
 | `D_YEDEK1` | datetime | 8 | Reserved field |
@@ -125,6 +127,7 @@ Container types
 | `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+| `ISLETME_KODU` | TDBSMALLINT | 2 | Enterprise code |
 | `C_YEDEK1` | char | 1 | Reserved field |
 | `C_YEDEK2` | char | 1 | Reserved field |
 | `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
@@ -289,6 +292,9 @@ Foreign trade parameters
 | `DIIBBAKIYEKONT` | char | 1 | Whether the DIIB balance is checked (E: yes) |
 | `CEKILIST2IRSIPMAKEKUMULE` | char | 1 | Create documents from the packing list cumulatively |
 | `MASRAFKUMULE` | char | 1 | Accumulate the expense vouchers |
+| `COKLUDIIB` | char | 1 | Use several inward processing certificates |
+| `IHRKAPALI` | char | 1 | Mark settled export files as closed |
+| `TEKLIFCEKILIST` | char | 1 | Create a preliminary packing list from the quotation |
 | `C_YEDEK1` | char | 1 | Reserved field |
 | `C_YEDEK2` | char | 1 | Reserved field |
 | `C_YEDEK3` | char | 1 | Reserved field |
@@ -474,6 +480,9 @@ Export customs declarations
 | `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+| `KATI_GB_NO` | varchar | 50 | Final declaration number |
+| `KATI_GB_TARIH` | TDBDATETIME | 8 | Final declaration date |
+| `PARCALI_DOSYANO` | varchar | 50 | File numbers for partial imports |
 | `C_YEDEK1` | char | 1 | Reserved field |
 | `C_YEDEK2` | char | 1 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
@@ -484,6 +493,8 @@ Export customs declarations
 | `F_YEDEK2` | TDBFLOAT | 13 | Reserved field |
 | `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
+| `S_YEDEK3` | varchar | 255 | Reserved field |
+| `S_YEDEK4` | varchar | 255 | Reserved field |
 
 ## TBLIHRKONSIMENTO
 
@@ -1028,6 +1039,10 @@ Import bill of lading details
 | `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+| `DOSYANO` | TDBBELGENO | 15 | File number |
+| `FATIRS_NO` | TDBBELGENO | 15 | Document number |
+| `FTIRSIP` | char | 1 | Document type (1 sales inv., 2 purchase inv., 3 sales del. note, 4 purchase del. note, 6 sales order, 7 purchase order) |
+| `CARI_KOD` | TDBCARIKOD | 15 | Account code |
 | `C_YEDEK1` | char | 1 | Reserved field |
 | `C_YEDEK2` | char | 1 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
@@ -1172,6 +1187,14 @@ Pro forma invoice headers
 | `KOSVADEGUNU` | TDBSMALLINT | 2 | Payment term days of the condition |
 | `YAPKOD` | varchar | 15 | Flexible configuration code |
 | `GIB_FATIRS_NO` | varchar | 16 | e-Document number (not used on order headers) |
+| `EBELGE` | TDBINTEGER | 4 | E-document number |
+| `EXTERNALAPPID` | VarChar | 50 | External application ID (not used in orders) |
+| `EXTERNALREFID` | VarChar | 50 | External reference ID (not used in orders) |
+| `HALFAT` | TDBINTEGER | 4 | Is it a wholesale market invoice † |
+| `FAT_ALTM3` | TDBFLOAT | 13 | Additional cost 3 |
+| `DOVBAZTAR` | TDBDATETIME | 8 | Base date of the exchange rate |
+| `OTVTEVTUTAR` | TDBFLOAT | 13 | Excise tax withheld |
+| `TOPGIRDEPO` | TDBSMALLINT | 2 | Receiving warehouse for all lines |
 | `YEDEK22` | varchar | 2 | Reserved field |
 | `YEDEK` | char | 1 | Reserved field |
 | `YEDEK2` | varchar | 7 | Reserved field |
@@ -1317,6 +1340,7 @@ Packing lists
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
 | `BRT_AGIRLIK2` | TDBFLOAT | 13 | Gross weight 2 |
 | `NET_AGIRLIK2` | TDBFLOAT | 13 | Net weight 2 |
+| `PAKET_HACIM` | TDBFLOAT | 13 | Package volume |
 | `C_YEDEK1` | char | 1 | Reserved field |
 | `C_YEDEK2` | char | 1 | Reserved field |
 | `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |

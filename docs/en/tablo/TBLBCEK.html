@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TBLBCEK table: Own checks | Logo Netsis</title>
-<meta name="description" content="Logo Netsis table TBLBCEK: Own checks. Descriptions and types of its 52 fields: SUBE_KODU, SC_NO, SC_GIRTRH, VADETRH, SC_CIKTRH, SC_ODETRH.">
+<meta name="description" content="Logo Netsis table TBLBCEK: Own checks. Descriptions and types of its 63 fields: SUBE_KODU, SC_NO, SC_GIRTRH, VADETRH, SC_CIKTRH, SC_ODETRH.">
 <link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLBCEK.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLBCEK.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLBCEK.html">
@@ -62,6 +62,16 @@
 <tr><td><code>ONAYNUM</code></td><td>Approval number</td><td>TDBINTEGER (4)</td></tr>
 <tr><td><code>VONAYNUM</code></td><td>Exit approval number</td><td>TDBINTEGER (4)</td></tr>
 <tr><td><code>VONAYTIPI</code></td><td>Exit approval status</td><td>char (1)</td></tr>
+<tr><td><code>CEK_SUBE</code></td><td>Bank branch of the check</td><td>varchar (50)</td></tr>
+<tr><td><code>CEK_IL</code></td><td>City of the check</td><td>varchar (50)</td></tr>
+<tr><td><code>CEK_ILCE</code></td><td>District of the check</td><td>varchar (50)</td></tr>
+<tr><td><code>IBANNO</code></td><td>IBAN</td><td>varchar (30)</td></tr>
+<tr><td><code>ACIKLAMA1</code></td><td>Description 1</td><td>varchar (50)</td></tr>
+<tr><td><code>ACIKLAMA2</code></td><td>Description 2</td><td>varchar (50)</td></tr>
+<tr><td><code>ACIKLAMA3</code></td><td>Description 3</td><td>varchar (50)</td></tr>
+<tr><td><code>TAHSILODENENTUT</code></td><td>Amount paid</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ASILBORCLUTCKIMLIKNO</code></td><td>National ID number of the principal debtor</td><td>varchar (15)</td></tr>
+<tr><td><code>ASILBORCLUVERGI_NUMARASI</code></td><td>Tax number of the principal debtor</td><td>varchar (15)</td></tr>
 <tr><td><code>YEDEK1</code></td><td>Reserved field</td><td>varchar (8)</td></tr>
 <tr><td><code>YEDEK2</code></td><td>Reserved field</td><td>varchar (8)</td></tr>
 <tr><td><code>YEDEK3</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
@@ -72,6 +82,7 @@
 <tr><td><code>YEDEK8</code></td><td>Reserved field</td><td>TDBSMALLINT (2)</td></tr>
 <tr><td><code>YEDEK9</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
 <tr><td><code>YEDEK10</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>YEDEK11</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
 </tbody></table>
 <h2>Indexes</h2>
 <table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>

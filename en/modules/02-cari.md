@@ -1,6 +1,6 @@
 # Customer/Vendor Accounts
 
-[← Home](../README.md) · [Türkçe](../../moduller/02-cari.md) · 45 tables
+[← Home](../README.md) · [Türkçe](../../moduller/02-cari.md) · 56 tables
 
 | Table | Description |
 |---|---|
@@ -44,11 +44,22 @@
 | [`TBLKOSVADEGUN`](#tblkosvadegun) | Payment term discount values |
 | [`TBLKOSVADEMAS`](#tblkosvademas) | Payment term discount codes |
 | [`TBLDUYURU`](#tblduyuru) | Account e-mail announcements |
-| [`TBLCARIGORUNURLUK`](#tblcarigorunurluk) | Account details used in foreign trade documents * |
+| [`TBLCARIGORUNURLUK`](#tblcarigorunurluk) | Account details used in foreign trade documents |
 | [`TBLCARIIHRINFO`](#tblcariihrinfo) | Export information of the account |
 | [`TBLCARIIHRSOZLESME`](#tblcariihrsozlesme) | Export contracts of the account |
 | [`TBLEMUTABAKATMAS`](#tblemutabakatmas) | E-reconciliation headers |
 | [`TBLEMUTABAKATTRA`](#tblemutabakattra) | E-reconciliation documents |
+| [`TBLCARIKUR`](#tblcarikur) | Exchange rates specific to an account |
+| [`TBLEMUTABAKATLOG`](#tblemutabakatlog) | E-reconciliation logs |
+| [`TBLEMUTABAKATSUBETANIM`](#tblemutabakatsubetanim) | Branch settings for e-reconciliation |
+| [`TBLNAKITAKISMAS`](#tblnakitakismas) | Cash flow report definitions |
+| [`TBLNAKITAKIS_GELIRGIDERTIP`](#tblnakitakis_gelirgidertip) | Income and expense types for the cash flow |
+| [`TBLPOLICEGIDER`](#tblpolicegider) | Expense accounts of insurance policies |
+| [`TBLPOLICEMAS`](#tblpolicemas) | Insurance policies |
+| [`TBLPOLICEODEME`](#tblpoliceodeme) | Insurance policy payments |
+| [`TBLPOLICETIP`](#tblpolicetip) | Insurance policy types |
+| [`TBLEMUTABAKATPARAM`](#tblemutabakatparam) | E-reconciliation parameters |
+| [`TBLEMUTABAKATTRADETAY`](#tblemutabakattradetay) | E-reconciliation line details |
 
 ## TBLADRESMAS
 
@@ -425,6 +436,25 @@ Account e-mail addresses
 | `TEL` | TDBTELFAX | 20 | Phone |
 | `CRMDEN` | char | 1 | Whether it came from the CRM |
 | `SMSISLEMTIPI` | varchar | 255 | Transaction types that trigger an SMS |
+| `DIZAYNBILGILERI` | text | 16 | Design settings |
+| `ULKETELKODU` | varchar | 5 | Country code of the phone † |
+| `RECID` | TDBINTEGER | 4 | Record number |
+| `EKBILGI` | varchar | 200 | Additional information |
+| `AKTIF` | bit | 1 | Active status |
+| `CEPTEL2` | varchar | 20 | Second mobile phone |
+| `TEL2` | TDBTELFAX | 20 | Phone 2 |
+| `ULKETEL2KODU` | varchar | 5 | Country code of the second phone † |
+| `DAHILITEL2` | varchar | 5 | Second extension number |
+| `DIREKTTEL` | TDBTELFAX | 20 | Direct phone |
+| `ULKEDIREKTTELKODU` | varchar | 5 | Country code of the direct phone † |
+| `OZELEMAIL` | varchar | 70 | Private e-mail address † |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | User who created the record |
+| `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
+| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+| `EMUTABAKATEMAIL` | varchar | 255 | E-mail addresses for e-reconciliation |
+| `BAMUTABAKATEMAIL` | varchar | 255 | E-mail address for BA reconciliation |
+| `BSMUTABAKATEMAIL` | varchar | 255 | E-mail address for BS reconciliation |
 
 ## TBLCARIKOD1
 
@@ -556,6 +586,14 @@ Customer/vendor account module parameters
 | `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+| `CARISORGU_KAYNAGI` | TDBBYTE | 1 | Source used to look up company titles |
+| `NPS_KULLANICI_AD` | varchar | 50 | User name for the notaries' union service |
+| `NPS_KULLANICI_SIFRE` | varchar | 20 | Password for the notaries' union service |
+| `CARIKUR_DEGIS` | char | 1 | Account-specific rate cannot be changed in documents |
+| `OZHES_SABITGUN` | TDBINTEGER | 4 | Fixed grace days when matching items |
+| `OZHES_DOVTIP` | char | 1 | Check the currency when matching items |
+| `OZHES_OPSIYON` | varchar | 15 | Grace day option when matching items |
+| `OZHES_CIKILMASIN` | char | 1 | Screen cannot be left before items are matched |
 | `C_YEDEK1` | char | 1 | Reserved field |
 | `C_YEDEK2` | char | 1 | Reserved field |
 | `C_YEDEK3` | char | 1 | Reserved field |
@@ -724,6 +762,12 @@ Account-specific stock codes and planning information
 | `KESINLESEN_GUNCELLENMESIN` | char | 1 | Do not update firmed records |
 | `SIPARIS_ONAYLI` | char | 1 | Whether the order is approved |
 | `REC_ISEM_OLUS` | char | 1 | Whether it is included when creating work orders from the BOM |
+| `URET_GIRIS_DEPO` | TDBSMALLINT | 2 | Warehouse for production receipts |
+| `URET_CIKIS_DEPO` | TDBSMALLINT | 2 | Warehouse for production issues |
+| `URETIM_TRANSFER_SURESI` | TDBFLOAT | 13 | Production transfer time |
+| `MRP_POLITIKA` | char | 1 | Demand-driven MRP policy |
+| `DDMRP_GECMIS_HAFTA` | TDBINTEGER | 4 | Past weeks used for average daily usage |
+| `DDMRP_GELECEK_HAFTA` | TDBINTEGER | 4 | Future weeks used for average daily usage |
 | `YEDEK1` | varchar | 15 | Reserved field |
 | `YEDEK2` | char | 1 | Reserved field |
 
@@ -795,6 +839,12 @@ Customer/vendor account cards
 | `ONAYNUM` | TDBINTEGER | 4 | Approval number |
 | `MUSTERIBAZIKDV` | char | 1 | Different VAT per customer/product |
 | `AGIRLIK_ISK` | TDBFLOAT | 13 | Regional difference discount |
+| `CARI_TEL2` | TDBTELFAX | 20 | Phone 2 |
+| `CARI_TEL3` | TDBTELFAX | 20 | Phone 3 |
+| `FAX2` | TDBTELFAX | 20 | Second fax |
+| `GSM1` | TDBTELFAX | 20 | First mobile phone |
+| `GSM2` | TDBTELFAX | 20 | Second mobile phone |
+| `GEKAPHESAPLANMASIN` | char | 1 | Do not calculate the recycling contribution (GEKAP) |
 | `S_YEDEK1` | varchar | 8 | Reserved field |
 | `S_YEDEK2` | varchar | 8 | Reserved field |
 | `F_YEDEK1` | TDBFLOAT | 13 | Reserved field |
@@ -839,6 +889,13 @@ Additional and user-defined fields of the account card
 | `CIRO_TARIHI` | varchar | 17 | Project-specific field |
 | `ESKI_YENI` | char | 1 | Project-specific field |
 | `ODEKOD` | TDBGRUPKOD | 8 | Payment plan code |
+| `TCKIMLIKNO` | varchar | 15 | National ID number |
+| `CARIALIAS` | varchar | 200 | E-invoice alias of the account |
+| `CARIKOMTIP` | varchar | 15 | Type of foreign trade agent |
+| `CARIEIRSALIAS` | varchar | 200 | E-delivery note alias of the account |
+| `DOVIZ_CEVRIM` | TDBBYTE | 1 | Currency conversion setting |
+| `EIRSSABLONKOD` | varchar | 45 | E-delivery note template code |
+| `MUHASEBAT` | char | 1 | Is it a public sector account |
 | `S_YEDEK1` | varchar | 15 | Reserved field |
 | `S_YEDEK2` | varchar | 15 | Reserved field |
 | `F_YEDEK1` | TDBFLOAT | 13 | Reserved field |
@@ -1022,6 +1079,10 @@ Special account closing records
 | `BORCNO` | TDBINTEGER | 4 | Number of the closed debit record |
 | `ALACAKNO` | TDBINTEGER | 4 | Number of the closed credit record |
 | `TUTAR` | TDBFLOAT | 13 | Amount |
+| `TUTAR_ALACAK` | TDBFLOAT | 13 | Matched credit amount † |
+| `KURBORC` | TDBFLOAT | 13 | Debit exchange rate used for matching |
+| `KURALACAK` | TDBFLOAT | 13 | Credit exchange rate used for matching |
+| `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
 | `F_YEDEK1` | TDBFLOAT | 13 | Reserved field |
 | `F_YEDEK2` | TDBFLOAT | 13 | Reserved field |
 | `S_YEDEK1` | varchar | 8 | Reserved field |
@@ -1040,6 +1101,8 @@ Temporary data for special account closing
 | `BA` | char | 1 | Debit/credit |
 | `KARSILIK_HAREKET` | TDBINTEGER | 4 | Matching transaction number |
 | `TUTAR` | TDBFLOAT | 13 | Amount |
+| `SSOUSERID` | int | 4 | SSO ID of the user |
+| `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
 
 ## TBLODEEMIR
 
@@ -1311,7 +1374,7 @@ Account e-mail announcements
 
 ## TBLCARIGORUNURLUK
 
-Account details used in foreign trade documents *
+Account details used in foreign trade documents
 
 **Fields**
 
@@ -1492,6 +1555,338 @@ E-reconciliation documents
 | `MUTABAKATGUID` | varchar | 50 | Unique ID of the reconciliation |
 | `ATTACHMENT` | varbinary | -1 | Attachment |
 | `ATTACHMENT_NAME` | varchar | 100 | Attachment name |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | User who created the record |
+| `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
+| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+| `C_YEDEK1` | char | 1 | Reserved field |
+| `C_YEDEK2` | char | 1 | Reserved field |
+| `I_YEDEK1` | TDBINTEGER | 4 | Reserved field |
+| `I_YEDEK2` | TDBINTEGER | 4 | Reserved field |
+| `I_YEDEK3` | TDBINTEGER | 4 | Reserved field |
+| `I_YEDEK4` | TDBINTEGER | 4 | Reserved field |
+| `F_YEDEK1` | TDBFLOAT | 13 | Reserved field |
+| `F_YEDEK2` | TDBFLOAT | 13 | Reserved field |
+| `F_YEDEK3` | TDBFLOAT | 13 | Reserved field |
+| `F_YEDEK4` | TDBFLOAT | 13 | Reserved field |
+| `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
+| `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
+| `D_YEDEK3` | TDBDATETIME | 8 | Reserved field |
+| `D_YEDEK4` | TDBDATETIME | 8 | Reserved field |
+
+## TBLCARIKUR
+
+Exchange rates specific to an account
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER | 4 | Auto-increment record number |
+| `ISLETME_KODU` | TDBSMALLINT | 2 | Enterprise code |
+| `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
+| `CARI_KOD` | TDBCARIKOD | 15 | Account code |
+| `DOVIZ_TIPI` | TDBBYTE | 1 | Currency type |
+| `BASTARIH` | datetime | 8 | Start date |
+| `BITTARIH` | datetime | 8 | End date |
+| `DOV_ALIS` | float | 8 | Buying exchange rate |
+| `DOV_SATIS` | float | 8 | Selling exchange rate |
+| `EFF_ALIS` | float | 8 | Cash buying rate |
+| `EFF_SATIS` | float | 8 | Cash selling rate |
+| `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | User who created the record |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
+| `S_YEDEK1` | varchar | 15 | Reserved field |
+| `S_YEDEK2` | varchar | 15 | Reserved field |
+| `F_YEDEK1` | TDBFLOAT | 13 | Reserved field |
+| `F_YEDEK2` | TDBFLOAT | 13 | Reserved field |
+| `C_YEDEK1` | char | 1 | Reserved field |
+| `C_YEDEK2` | char | 1 | Reserved field |
+| `B_YEDEK1` | TDBBYTE | 1 | Reserved field |
+| `I_YEDEK1` | TDBSMALLINT | 2 | Reserved field |
+| `L_YEDEK1` | TDBINTEGER | 4 | Reserved field |
+
+## TBLEMUTABAKATLOG
+
+E-reconciliation logs
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER | 4 | Auto-increment record number |
+| `ISLETME_KODU` | TDBSMALLINT | 2 | Enterprise code |
+| `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
+| `MASINCKEYNO` | TDBINTEGER | 4 | Number of the parent header record |
+| `CARI_KOD` | TDBCARIKOD | 15 | Account code |
+| `TARIH` | TDBDATETIME | 8 | Transaction date |
+| `LOGCONTENT` | varchar | 4000 | Log content |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | User who created the record |
+| `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
+| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+| `C_YEDEK1` | char | 1 | Reserved field |
+| `C_YEDEK2` | char | 1 | Reserved field |
+| `I_YEDEK1` | TDBINTEGER | 4 | Reserved field |
+| `I_YEDEK2` | TDBINTEGER | 4 | Reserved field |
+| `F_YEDEK1` | TDBFLOAT | 13 | Reserved field |
+| `F_YEDEK2` | TDBFLOAT | 13 | Reserved field |
+| `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
+| `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
+| `S_YEDEK1` | varchar | 50 | Reserved field |
+| `S_YEDEK2` | varchar | 50 | Reserved field |
+
+## TBLEMUTABAKATSUBETANIM
+
+Branch settings for e-reconciliation
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
+| `INCKEYNO` | TDBINTEGER | 4 | Auto-increment record number |
+| `WS_KULLANICI_AD` | varchar | 50 | Web service user name † |
+| `WS_KULLANICI_SIFRE` | varchar | 50 | Web service password † |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | User who created the record |
+| `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
+| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+| `C_YEDEK1` | char | 1 | Reserved field |
+| `C_YEDEK2` | char | 1 | Reserved field |
+| `I_YEDEK1` | TDBINTEGER | 4 | Reserved field |
+| `I_YEDEK2` | TDBINTEGER | 4 | Reserved field |
+| `F_YEDEK1` | TDBFLOAT | 13 | Reserved field |
+| `F_YEDEK2` | TDBFLOAT | 13 | Reserved field |
+| `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
+| `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
+| `S_YEDEK1` | varchar | 50 | Reserved field |
+| `S_YEDEK2` | varchar | 50 | Reserved field |
+
+## TBLNAKITAKISMAS
+
+Cash flow report definitions
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `INCKEYNO` | int | 4 | Auto-increment record number |
+| `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
+| `RAPORNO` | TDBBELGENO | 15 | Report number |
+| `ACIKLAMA` | varchar | 150 | Description |
+| `DONEMTIPI` | TDBINTEGER | 4 | Period type (0 monthly, 1 date range) |
+| `BASTAR` | TDBDATETIME | 8 | Start date |
+| `DONEM_UZUNLUK` | TDBINTEGER | 4 | Period length |
+| `DOVIZ_CEVRIM_TIPI` | TDBINTEGER | 4 | Currency conversion type |
+| `SUBELER_DAHIL` | char | 1 | Include all branches |
+| `BELGE_TIP1` | char | 1 | Include cash movements |
+| `BELGE_TIP2` | char | 1 | Include customer checks |
+| `BELGE_TIP3` | char | 1 | Include own checks |
+| `BELGE_TIP4` | char | 1 | Include customer notes |
+| `BELGE_TIP5` | char | 1 | Include own notes |
+| `BELGE_TIP6` | char | 1 | Include customer orders |
+| `BELGE_TIP7` | char | 1 | Include purchase orders |
+| `BELGE_TIP8` | char | 1 | Include account debits |
+| `BELGE_TIP9` | char | 1 | Include account credits |
+| `BELGE_TIP10` | char | 1 | Include bank debits |
+| `BELGE_TIP11` | char | 1 | Include bank credits |
+| `BELGE_TIP12` | char | 1 | Include estimated income and expenses |
+| `KAYITYAPANKUL` | varchar | 12 | User who created the record |
+| `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
+| `DUZELTMEYAPANKUL` | varchar | 12 | Last modified by |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+| `C_YEDEK1` | char | 1 | Reserved field |
+| `C_YEDEK2` | char | 1 | Reserved field |
+| `I_YEDEK3` | TDBINTEGER | 4 | Reserved field |
+| `I_YEDEK4` | TDBINTEGER | 4 | Reserved field |
+| `I_YEDEK5` | TDBINTEGER | 4 | Reserved field |
+| `I_YEDEK6` | TDBINTEGER | 4 | Reserved field |
+| `F_YEDEK5` | TDBFLOAT | 13 | Reserved field |
+| `F_YEDEK7` | TDBFLOAT | 13 | Reserved field |
+| `F_YEDEK8` | TDBFLOAT | 13 | Reserved field |
+| `F_YEDEK6` | TDBFLOAT | 13 | Reserved field |
+| `D_YEDEK7` | TDBDATETIME | 8 | Reserved field |
+| `D_YEDEK8` | TDBDATETIME | 8 | Reserved field |
+| `D_YEDEK9` | TDBDATETIME | 8 | Reserved field |
+| `D_YEDEK10` | TDBDATETIME | 8 | Reserved field |
+
+## TBLNAKITAKIS_GELIRGIDERTIP
+
+Income and expense types for the cash flow
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `INCKEYNO` | int | 4 | Auto-increment record number |
+| `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
+| `TIP_KODU` | varchar | 15 | Type code |
+| `TIP_ACIKLAMA` | varchar | 150 | Description of the type |
+| `GELIRGIDER` | smallint | 2 | Income or expense (1 income, 2 expense) |
+| `AKTIF` | char | 1 | Active status |
+| `KAYITYAPANKUL` | varchar | 12 | User who created the record |
+| `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
+| `DUZELTMEYAPANKUL` | varchar | 12 | Last modified by |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+| `C_YEDEK1` | char | 1 | Reserved field |
+| `C_YEDEK2` | char | 1 | Reserved field |
+| `I_YEDEK3` | TDBINTEGER | 4 | Reserved field |
+| `I_YEDEK4` | TDBINTEGER | 4 | Reserved field |
+| `I_YEDEK5` | TDBINTEGER | 4 | Reserved field |
+| `I_YEDEK6` | TDBINTEGER | 4 | Reserved field |
+| `F_YEDEK5` | TDBFLOAT | 13 | Reserved field |
+| `F_YEDEK7` | TDBFLOAT | 13 | Reserved field |
+| `F_YEDEK8` | TDBFLOAT | 13 | Reserved field |
+| `F_YEDEK6` | TDBFLOAT | 13 | Reserved field |
+| `D_YEDEK7` | TDBDATETIME | 8 | Reserved field |
+| `D_YEDEK8` | TDBDATETIME | 8 | Reserved field |
+| `D_YEDEK9` | TDBDATETIME | 8 | Reserved field |
+| `D_YEDEK10` | TDBDATETIME | 8 | Reserved field |
+
+## TBLPOLICEGIDER
+
+Expense accounts of insurance policies
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER | 4 | Auto-increment record number |
+| `POLICEMAS_ID` | TDBINTEGER | 4 | Record number of the policy |
+| `HESAPKODU` | TDBMUHKOD | 35 | Account code |
+| `ORAN` | TDBFLOAT | 13 | Rate |
+
+## TBLPOLICEMAS
+
+Insurance policies
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER | 4 | Auto-increment record number |
+| `POLICENO` | varchar | 20 | Policy number |
+| `YENILEMENO` | TDBBYTE | 1 | Policy renewal number |
+| `CARIKODU` | TDBCARIKOD | 15 | Account code |
+| `FIRMAKODU` | TDBCARIKOD | 15 | Company code |
+| `POLICETIP_ID` | TDBINTEGER | 4 | Record number of the policy type |
+| `TANZIMTARIHI` | TDBDATETIME | 8 | Issue date |
+| `TANZIMYERI` | varchar | 50 | Place of issue |
+| `BASTAR` | TDBDATETIME | 8 | Start date |
+| `BITTAR` | TDBDATETIME | 8 | End date |
+| `DOVTIP` | TDBSMALLINT | 2 | Currency type |
+| `DOVTUT` | TDBFLOAT | 13 | Foreign currency amount |
+| `DOVKURU` | TDBFLOAT | 13 | Exchange rate |
+| `TUTAR` | TDBFLOAT | 13 | Amount |
+| `AYGIDERHES` | TDBMUHKOD | 35 | Account for expenses of future months |
+| `YILGIDERHES` | TDBMUHKOD | 35 | Account for expenses of future years |
+| `PLASIYER_KODU` | TDBPLASIYER | 8 | Salesperson code |
+| `PROJE_KODU` | TDBPROJEKOD | 15 | Project code |
+| `REFERANS_NO` | varchar | 50 | Reference number |
+| `ACK1` | varchar | 250 | Description 1 |
+| `ACK2` | varchar | 250 | Description 2 |
+| `ACK3` | varchar | 250 | Description 3 |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | User who created the record |
+| `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
+| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+| `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
+| `ISLETME_KODU` | TDBSMALLINT | 2 | Enterprise code |
+| `C_YEDEK1` | char | 1 | Reserved field |
+| `C_YEDEK2` | char | 1 | Reserved field |
+| `I_YEDEK3` | int | 4 | Reserved field |
+| `I_YEDEK4` | int | 4 | Reserved field |
+| `F_YEDEK5` | float | 8 | Reserved field |
+| `F_YEDEK6` | float | 8 | Reserved field |
+| `D_YEDEK7` | datetime | 8 | Reserved field |
+| `D_YEDEK8` | datetime | 8 | Reserved field |
+| `V_YEDEK9` | varchar | 50 | Reserved field |
+| `V_YEDEK10` | varchar | 50 | Reserved field |
+
+## TBLPOLICEODEME
+
+Insurance policy payments
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER | 4 | Auto-increment record number |
+| `POLICEMAS_ID` | TDBINTEGER | 4 | Record number of the policy |
+| `SIRA` | TDBBYTE | 1 | Sequence number |
+| `TARIH` | datetime | 8 | Transaction date |
+| `TUTAR` | TDBFLOAT | 13 | Amount |
+
+## TBLPOLICETIP
+
+Insurance policy types
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER | 4 | Auto-increment record number |
+| `TIPKODU` | varchar | 8 | Type code |
+| `ACK` | varchar | 255 | Description |
+| `BAGLANTITIPI` | TDBBYTE | 1 | Link type (0 fixed asset, 1 employee) |
+| `BAGGIRISIZORUNLU` | char | 1 | Is a link required (E yes, H no) |
+
+## TBLEMUTABAKATPARAM
+
+E-reconciliation parameters
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `ISLETME_KODU` | TDBSMALLINT | 2 | Enterprise code |
+| `CBAK_DETAY_TIPI` | TDBBYTE | 1 | Detail type of the balance reconciliation |
+| `KONTROLSURETIPI` | TDBBYTE | 1 | Unit of the check interval † |
+| `KONTROLSURE` | TDBFLOAT | 13 | Check interval † |
+| `DOSYADIZINI` | varchar | 255 | File directory |
+| `BA_DZNKOD` | TDBINTEGER | 4 | Design code for BA reconciliation |
+| `BS_DZNKOD` | TDBINTEGER | 4 | Design code for BS reconciliation |
+| `CBAK_DZNKOD` | TDBINTEGER | 4 | Design code for the balance reconciliation |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | User who created the record |
+| `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
+| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+| `EMAIL_TIPI` | TDBBYTE | 1 | Take the e-mail address from the contact data |
+| `C_YEDEK1` | char | 1 | Reserved field |
+| `C_YEDEK2` | char | 1 | Reserved field |
+| `C_YEDEK3` | char | 1 | Reserved field |
+| `C_YEDEK4` | char | 1 | Reserved field |
+| `I_YEDEK1` | TDBINTEGER | 4 | Reserved field |
+| `I_YEDEK2` | TDBINTEGER | 4 | Reserved field |
+| `F_YEDEK1` | TDBFLOAT | 13 | Reserved field |
+| `F_YEDEK2` | TDBFLOAT | 13 | Reserved field |
+| `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
+| `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
+| `S_YEDEK1` | varchar | 50 | Reserved field |
+| `S_YEDEK2` | varchar | 50 | Reserved field |
+
+## TBLEMUTABAKATTRADETAY
+
+E-reconciliation line details
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER | 4 | Auto-increment record number |
+| `ISLETME_KODU` | TDBSMALLINT | 2 | Enterprise code |
+| `TRAINCKEYNO` | TDBINTEGER | 4 | Record number of the linked line |
+| `BELGENO` | TDBBELGENO | 15 | Document number |
+| `FTIRSIP` | char | 1 | Document type (1 sales inv., 2 purchase inv., 3 sales del. note, 4 purchase del. note, 6 sales order, 7 purchase order) |
+| `TUTAR` | TDBFLOAT | 13 | Amount |
+| `BORCALACAK` | char | 1 | Debit/credit (B debit, A credit) |
+| `DOVIZTUTAR` | TDBFLOAT | 13 | Foreign currency amount |
+| `TARIH` | TDBDATETIME | 8 | Transaction date |
+| `GIB_FATIRS_NO` | varchar | 16 | e-Document number (not used on order headers) |
+| `MODULNO` | varchar | 50 | Module number |
+| `ULKE_KODU` | varchar | 4 | Country code |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | User who created the record |
 | `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
