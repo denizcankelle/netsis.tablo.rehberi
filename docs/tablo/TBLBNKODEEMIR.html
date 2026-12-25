@@ -49,6 +49,11 @@
 <tr><td><code>BELGETURU</code></td><td>Belge türü</td><td>varchar (50)</td></tr>
 <tr><td><code>REFERANS</code></td><td>Referans</td><td>varchar (15)</td></tr>
 </tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>SATICI_KOD</code></td><td><a href="TBLCASABIT.html"><code>TBLCASABIT</code></a></td><td>CARI_KOD ile eşleşir</td></tr>
+<tr><td><code>PROJE_KODU</code></td><td><a href="TBLPROJE.html"><code>TBLPROJE</code></a></td><td>PROJE_KODU ile eşleşir</td></tr>
+</tbody></table>
 <h2>İndeksler</h2>
 <table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
 <tr><td><code>TBLBNKODEEMIR_IND_1</code></td><td>SUBE_KODU, CH, SATICI_KOD, STATUS</td></tr>

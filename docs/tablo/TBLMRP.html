@@ -46,6 +46,12 @@
 <tr><td><code>YAPKOD</code></td><td>Esnek yapılandırma kodu</td><td>varchar (15)</td></tr>
 <tr><td><code>YEDEK</code></td><td>Yedek alan</td><td>varchar (50)</td></tr>
 </tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>STOK_KODU</code></td><td><a href="TBLSTSABIT.html"><code>TBLSTSABIT</code></a></td><td>STOK_KODU ile eşleşir</td></tr>
+<tr><td><code>SATICI_KODU</code></td><td><a href="TBLCASABIT.html"><code>TBLCASABIT</code></a></td><td>CARI_KOD ile eşleşir</td></tr>
+<tr><td><code>YAPKOD</code></td><td><a href="TBLESNYAPMAS.html"><code>TBLESNYAPMAS</code></a></td><td>YAPKOD ile eşleşir</td></tr>
+</tbody></table>
 <h2>İndeksler</h2>
 <table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
 <tr><td><code>TBLMRP_IDX_YAPKOD1</code></td><td>YAPKOD, STOK_KODU, TARIH</td></tr>

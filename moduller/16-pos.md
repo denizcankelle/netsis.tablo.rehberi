@@ -132,6 +132,31 @@ POS parametreleri
 
 Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4` (char 1), `YEDEK5` (char 1), `YEDEK6` (char 1), `YEDEK7` (char 1), `YEDEK8` (char 1), `YEDEK9` (char 1), `YEDEK10` (char 1)
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ODEME_KOD1` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | HESAP_KODU ile eşleşir |
+| `ODEME_KOD2` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | HESAP_KODU ile eşleşir |
+| `ODEME_KOD3` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | HESAP_KODU ile eşleşir |
+| `ODEME_KOD4` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | HESAP_KODU ile eşleşir |
+| `ODEME_KOD5` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | HESAP_KODU ile eşleşir |
+| `ODEME_KOD6` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | HESAP_KODU ile eşleşir |
+| `ODEME_KOD7` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | HESAP_KODU ile eşleşir |
+| `ODEME_KOD8` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | HESAP_KODU ile eşleşir |
+| `ODEME_KOD9` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | HESAP_KODU ile eşleşir |
+| `ODEME_KOD10` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | HESAP_KODU ile eşleşir |
+| `ODEME_KOD11` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | HESAP_KODU ile eşleşir |
+| `ODEME_KOD12` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | HESAP_KODU ile eşleşir |
+| `ODEME_KOD13` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | HESAP_KODU ile eşleşir |
+| `ODEME_KOD14` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | HESAP_KODU ile eşleşir |
+| `ODEME_KOD15` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | HESAP_KODU ile eşleşir |
+| `ODEME_KOD16` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | HESAP_KODU ile eşleşir |
+| `ODEME_KOD17` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | HESAP_KODU ile eşleşir |
+| `ODEME_KOD18` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | HESAP_KODU ile eşleşir |
+| `ODEME_KOD19` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | HESAP_KODU ile eşleşir |
+| `ODEME_KOD20` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | HESAP_KODU ile eşleşir |
+
 **İndeksler**
 
 | İndeks | Alanlar | Benzersiz | Tür |
@@ -161,6 +186,12 @@ POS muhasebe kodları
 | `KDV` | char | 1 | hayır | PK | KDV |
 
 Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (varchar 100), `YEDEK3` (TDBBYTE 1), `YEDEK4` (TDBFLOAT 13)
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `MUHKOD` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | HESAP_KODU ile eşleşir |
 
 **İndeksler**
 
@@ -228,6 +259,12 @@ POS ödeme tipleri
 
 Yedek alanlar: `SYEDEK` (varchar 20), `CYEDEK` (char 1)
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ODEME_KOD` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | HESAP_KODU ile eşleşir |
+
 **İndeksler**
 
 | İndeks | Alanlar | Benzersiz | Tür |
@@ -265,6 +302,12 @@ POS cihazından aktarılan kayıtlar
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `DEPO_KODU` | [`TBLSTOKDP`](03-stok.md#tblstokdp) | DEPO_KODU ile eşleşir |
+
 **İndeksler**
 
 | İndeks | Alanlar | Benzersiz | Tür |
@@ -298,6 +341,16 @@ Mağaza tanımları
 | `DEPOKODU` | TDBSMALLINT | 2 | evet |  | Depo kodu |
 | `MUHKOD` | TDBMUHKOD | 35 | evet | FK | Muhasebe hesap kodu |
 | `MUHKOD2` | TDBMUHKOD | 35 | evet |  | 2. muhasebe kodu |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `CARIKOD` | [`TBLCASABIT`](02-cari.md#tblcasabit) | CARI_KOD ile eşleşir |
+| `CARIKOD2` | [`TBLCASABIT`](02-cari.md#tblcasabit) | CARI_KOD ile eşleşir |
+| `DEPOKODU` | [`TBLSTOKDP`](03-stok.md#tblstokdp) | DEPO_KODU ile eşleşir |
+| `MUHKOD` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | HESAP_KODU ile eşleşir |
+| `MUHKOD2` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | HESAP_KODU ile eşleşir |
 
 **İndeksler**
 
@@ -337,6 +390,13 @@ Micros stok hareketleri
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
 
 **Otomatik artan:** `INCKEYNO`
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KASAKODU` | [`TBLKASAMAS`](06-kasa.md#tblkasamas) | KSMAS_KOD ile eşleşir |
+| `STOKKODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | STOK_KODU ile eşleşir |
 
 **İndeksler**
 

@@ -17,6 +17,7 @@
 <nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m2">Stock</a></nav>
 <h1><code>TBLSTOKFIAT</code> table</h1>
 <p>Stock price list. Part of the Stock module in the Logo Netsis database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 1</a></p>
 <p>Primary key: <code>INCKEYNO</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -45,6 +46,13 @@
 <tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>TDBSMALLINT (2)</td></tr>
 <tr><td><code>KAYIT_SUBE_KODU</code></td><td>Branch where the record was entered</td><td>TDBSMALLINT (2)</td></tr>
 </tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>STOKKODU</code></td><td><a href="TBLSTSABIT.html"><code>TBLSTSABIT</code></a></td><td>matches STOK_KODU</td></tr>
+<tr><td><code>YAPKOD</code></td><td><a href="TBLESNYAPMAS.html"><code>TBLESNYAPMAS</code></a></td><td>matches YAPKOD</td></tr>
+</tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/netsis-satis-fiyat-listesi.html">Netsis: which table holds sales prices?</a></li></ul>
 <h2>Indexes</h2>
 <table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
 <tr><td><code>TBLSTOKFIAT_IND_1</code></td><td>STOKKODU, FIYATGRUBU, BASTAR (unique)</td></tr>

@@ -36,6 +36,14 @@
 <tr><td><code>TEPEMAMYAPKOD</code></td><td>Ana mamulün yapılandırma kodu</td><td>varchar (15)</td></tr>
 <tr><td><code>TEPESIPKONT</code></td><td>Kullanılmıyor</td><td>TDBSMALLINT (2)</td></tr>
 </tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>HAMKOD</code></td><td><a href="TBLSTSABIT.html"><code>TBLSTSABIT</code></a></td><td>STOK_KODU ile eşleşir</td></tr>
+<tr><td><code>MAMKOD</code></td><td><a href="TBLSTSABIT.html"><code>TBLSTSABIT</code></a></td><td>STOK_KODU ile eşleşir</td></tr>
+<tr><td><code>HAMYAPKOD</code></td><td><a href="TBLESNYAPMAS.html"><code>TBLESNYAPMAS</code></a></td><td>YAPKOD ile eşleşir</td></tr>
+<tr><td><code>MAMYAPKOD</code></td><td><a href="TBLESNYAPMAS.html"><code>TBLESNYAPMAS</code></a></td><td>YAPKOD ile eşleşir</td></tr>
+<tr><td><code>TEPEMAMYAPKOD</code></td><td><a href="TBLESNYAPMAS.html"><code>TBLESNYAPMAS</code></a></td><td>YAPKOD ile eşleşir</td></tr>
+</tbody></table>
 <h2>İndeksler</h2>
 <table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
 <tr><td><code>TBLMRP_DETAIL_IDX_YAPKOD1</code></td><td>HAMYAPKOD, HAMKOD</td></tr>

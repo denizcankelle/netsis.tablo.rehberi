@@ -80,6 +80,12 @@ Products the lead is interested in
 | `V_YEDEK15` | varchar | 50 | Reserved field |
 | `V_YEDEK16` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+
 ## TBLCRMADAY
 
 Leads
@@ -119,6 +125,12 @@ Leads
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARI_KOD` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
 
 ## TBLCRMPARAM
 
@@ -406,6 +418,12 @@ Fixed information of surveys
 | `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
+
 ## TBLCRMSABITEK
 
 Additional fixed CRM information
@@ -445,6 +463,12 @@ Survey participation records
 | `I_YEDEK2` | TDBSMALLINT | 2 | Reserved field |
 | `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KATCARIKODU` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
 
 ## TBLCRMANKCEVAPTRA
 
@@ -489,6 +513,12 @@ Additional CRM fields of the account card
 |---|---|---|---|
 | `CARI_KODU` | TDBCARIKOD | 15 | Account code |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARI_KODU` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+
 ## TBLCRMFIRSAT
 
 Sales opportunities
@@ -529,6 +559,12 @@ Sales opportunities
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARI_KOD` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
 
 ## TBLCRMFIRSATKRITER
 
@@ -591,6 +627,12 @@ Products on the opportunity
 | `D_YEDEK14` | TDBDATETIME | 8 | Reserved field |
 | `V_YEDEK15` | varchar | 50 | Reserved field |
 | `V_YEDEK16` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
 
 ## TBLCRMFORECAST
 
@@ -727,6 +769,12 @@ CRM user parameters
 | `D_YEDEK8` | TDBDATETIME | 8 | Reserved field |
 | `V_YEDEK10` | varchar | 50 | Reserved field |
 | `V_YEDEK11` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PLASIYERKODU` | [`TBLCARIPLASIYER`](02-cari.md#tblcariplasiyer) | matches PLASIYER_KODU |
 
 ## TBLCRMPAZAKT
 
@@ -878,6 +926,12 @@ Sales activities
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARI_KOD` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+
 ## TBLCRMSATAKTTIP
 
 Sales activity types
@@ -966,6 +1020,13 @@ Customer complaints
 | `I_YEDEK2` | TDBSMALLINT | 2 | Reserved field |
 | `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARI_KOD` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
 
 ## TBLCRMSKYSABITEK
 

@@ -17,6 +17,7 @@
 <nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m4">Checks and Promissory Notes</a></nav>
 <h1><code>TBLMSEN</code> table</h1>
 <p>Customer promissory notes. Part of the Checks and Promissory Notes module in the Logo Netsis database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 2</a></p>
 <p>Primary key: <code>SC_NO</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -84,6 +85,14 @@
 <tr><td><code>YEDEK10</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
 <tr><td><code>YEDEK11</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
 </tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>SC_VERILENK</code></td><td><a href="TBLMUPLAN.html"><code>TBLMUPLAN</code></a></td><td>matches HESAP_KODU</td></tr>
+<tr><td><code>PLASIYER_KODU</code></td><td><a href="TBLCARIPLASIYER.html"><code>TBLCARIPLASIYER</code></a></td><td>matches PLASIYER_KODU</td></tr>
+<tr><td><code>PROJE_KODU</code></td><td><a href="TBLPROJE.html"><code>TBLPROJE</code></a></td><td>matches PROJE_KODU</td></tr>
+</tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Checks%20and%20notes%20on%20hand">Checks and notes on hand</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/netsis-cek-senet-portfoyu.html">Netsis: checks and notes on hand SQL query</a></li></ul>
 <h2>Indexes</h2>
 <table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
 <tr><td><code>TBLMSEN_IND_1</code></td><td>SUBE_KODU</td></tr>

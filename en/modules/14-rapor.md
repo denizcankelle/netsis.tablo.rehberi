@@ -62,6 +62,14 @@ Item analysis by customer
 | `F_YEDEK5` | TDBFLOAT | 13 | Reserved field |
 | `F_YEDEK6` | TDBFLOAT | 13 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARI_KOD` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+| `STOK_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `YAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
+
 ## TBLSATMAL
 
 Item analysis by vendor
@@ -88,6 +96,14 @@ Item analysis by vendor
 | `F_YEDEK4` | TDBFLOAT | 13 | Reserved field |
 | `F_YEDEK5` | TDBFLOAT | 13 | Reserved field |
 | `F_YEDEK6` | TDBFLOAT | 13 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARI_KOD` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+| `STOK_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `YAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
 
 ## TBLSAT12
 
@@ -138,6 +154,14 @@ Item analysis by vendor
 | `S_YEDEK1` | varchar | 15 | Reserved field |
 | `S_YEDEK2` | varchar | 25 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARI_KOD` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+| `STOK_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `YAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
+
 ## TBLSAT12DUMY
 
 Grand totals of the 12-month vendor analysis
@@ -186,6 +210,12 @@ Customer turnover analysis
 | `F_YEDEK4` | TDBFLOAT | 13 | Reserved field |
 | `F_YEDEK5` | TDBFLOAT | 13 | Reserved field |
 | `F_YEDEK6` | TDBFLOAT | 13 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARI_KOD` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
 
 ## TBLMUSDUMY
 
@@ -240,6 +270,12 @@ Vendor turnover analysis
 | `F_YEDEK4` | TDBFLOAT | 13 | Reserved field |
 | `F_YEDEK5` | TDBFLOAT | 13 | Reserved field |
 | `F_YEDEK6` | TDBFLOAT | 13 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARI_KOD` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
 
 ## TBLSATDUMY
 
@@ -360,6 +396,14 @@ Receipt/issue analysis by movement type
 | `TCIKMIK2` | TDBFLOAT | 13 | Total issue quantity in unit 2 |
 | `YAPKOD` | varchar | 15 | Flexible configuration code |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `DEPO_KODU` | [`TBLSTOKDP`](03-stok.md#tblstokdp) | matches DEPO_KODU |
+| `STOK_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `YAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
+
 ## TBLSIPDETAY
 
 Detailed order analysis
@@ -399,6 +443,16 @@ Detailed order analysis
 | `F_YEDEK5` | TDBFLOAT | 13 | Reserved field |
 | `F_YEDEK6` | TDBFLOAT | 13 | Reserved field |
 | `D_YEDEK10` | TDBDATETIME | 8 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `CARI_KOD` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+| `TESKOD` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+| `DEPOKODU` | [`TBLSTOKDP`](03-stok.md#tblstokdp) | matches DEPO_KODU |
+| `YAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
 
 ## TBLURETSERI
 
@@ -443,6 +497,14 @@ Shipment planning analysis (detail)
 | `YUKLE_MIK` | TDBFLOAT | 13 | Loaded quantity |
 | `YAPKOD` | varchar | 15 | Flexible configuration code |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `CARI_KODU` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+| `YAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
+
 ## TBLPLANLAMA_RAPORU_ICMAL
 
 Shipment planning analysis (summary)
@@ -473,6 +535,13 @@ Shipment planning analysis (summary)
 | `SEVKSON_MUSTERI_SIP_BAK` | TDBFLOAT | 13 | Sales order balance after shipping |
 | `SEVKSON_STOK_BAK` | TDBFLOAT | 13 | Stock balance after shipping |
 | `YAPKOD` | varchar | 15 | Flexible configuration code |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `YAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
 
 ## TBLSIPMALMUS
 
@@ -509,6 +578,14 @@ Order analysis by customer and item
 | `F_YEDEK5` | TDBFLOAT | 13 | Reserved field |
 | `F_YEDEK6` | TDBFLOAT | 13 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `CARI_KOD` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+| `YAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
+
 ## TBLACIKREC
 
 Results of the exploded BOM analysis
@@ -531,6 +608,17 @@ Results of the exploded BOM analysis
 | `ANAMAMULYAPKOD` | varchar | 15 | Configuration code of the main finished product † |
 | `MAMULYAPKOD` | varchar | 15 | Configuration code of the finished product |
 | `HAMYAPKOD` | varchar | 15 | Configuration code of the raw material |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ANAMAMUL_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `MAMUL_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `HAM_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `ANAMAMULYAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
+| `MAMULYAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
+| `HAMYAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
 
 ## TBLAL12
 
@@ -580,6 +668,14 @@ Results of the 12-month purchase analysis
 | `F_YEDEK6` | TDBFLOAT | 13 | Reserved field |
 | `S_YEDEK1` | varchar | 15 | Reserved field |
 | `S_YEDEK2` | varchar | 25 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARI_KOD` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+| `STOK_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `YAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
 
 ## TBLAL12DUMY
 
@@ -633,6 +729,14 @@ Item/customer discount analysis
 | `F_YEDEK4` | TDBFLOAT | 13 | Reserved field |
 | `F_YEDEK5` | TDBFLOAT | 13 | Reserved field |
 | `F_YEDEK6` | TDBFLOAT | 13 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `CARI_KOD` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+| `YAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
 
 ## TBLDETMAL
 
@@ -850,6 +954,13 @@ Finance report data
 | `S_YEDEK1` | varchar | 15 | Reserved field |
 | `S_YEDEK2` | varchar | 25 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `YAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
+
 ## TBLMAL12DUMY
 
 Grand totals of the 12-month item analysis
@@ -896,6 +1007,13 @@ Turnover and sales analysis by item
 | `IADESATT` | TDBFLOAT | 13 | Sales return amount |
 | `DUMY` | char | 1 | Link field to the totals table (1) |
 | `YAPKOD` | varchar | 15 | Flexible configuration code |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `YAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
 
 ## TBLMALDUMY
 
@@ -946,6 +1064,14 @@ Raw material manufacturing ledger data
 | `YEDEK11` | TDBSMALLINT | 2 | Reserved field |
 | `YEDEK12` | TDBSMALLINT | 2 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `CARI_KODU` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+| `CIKIS_MAMUL_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+
 ## TBLSIP12TOP
 
 Budget planning totals *
@@ -970,6 +1096,13 @@ Budget planning totals *
 | `MIKTAR_12` | TDBFLOAT | 13 | Quantity of month 12 |
 | `YAPKOD` | varchar | 15 | Flexible configuration code |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `YAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
+
 ## TBLSIPTTOP
 
 Real-time production planning totals *
@@ -990,6 +1123,13 @@ Real-time production planning totals *
 | `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `YAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
 
 ## TBLRAPORTASLAK
 

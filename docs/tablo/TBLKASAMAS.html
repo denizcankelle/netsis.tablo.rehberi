@@ -17,6 +17,7 @@
 <nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m5">Kasa</a></nav>
 <h1><code>TBLKASAMAS</code> tablosu</h1>
 <p>Kasa kartları. Logo Netsis veritabanında, Kasa modülünde yer alır.</p>
+<p><a href="#sorgular">Bu tabloyu kullanan 2 hazır sorgu var</a></p>
 <p>Birincil anahtar: <code>KSMAS_KOD</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -40,6 +41,16 @@
 <tr><td><code>DUZELTMETARIHI</code></td><td>Son düzeltme tarihi</td><td>TDBDATETIME (8)</td></tr>
 <tr><td><code>YEDEK</code></td><td>Yedek alan</td><td>varchar (35)</td></tr>
 </tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>MUH_KOD</code></td><td><a href="TBLMUPLAN.html"><code>TBLMUPLAN</code></a></td><td>HESAP_KODU ile eşleşir</td></tr>
+<tr><td><code>KURFARKIGELIRKODU</code></td><td><a href="TBLMUPLAN.html"><code>TBLMUPLAN</code></a></td><td>HESAP_KODU ile eşleşir</td></tr>
+<tr><td><code>KURFARKIGIDERKODU</code></td><td><a href="TBLMUPLAN.html"><code>TBLMUPLAN</code></a></td><td>HESAP_KODU ile eşleşir</td></tr>
+</tbody></table>
+<h2 id="sorgular">Bu tabloyu kullanan hazır sorgular</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Kasa%20bakiyeleri">Kasa bakiyeleri</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/nasil/netsis-kasa-bakiyesi.html">Netsis kasa bakiyesi SQL sorgusu</a></li></ul>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="TBLCARIPLASIYER.html"><code>TBLCARIPLASIYER</code></a>, <a href="TBLKASANUM.html"><code>TBLKASANUM</code></a>, <a href="TBLKASA.html"><code>TBLKASA</code></a>, <a href="TBLKASAEK.html"><code>TBLKASAEK</code></a>, <a href="TBLMICROSSTHAR.html"><code>TBLMICROSSTHAR</code></a>, <a href="TBLMUSTAHSI.html"><code>TBLMUSTAHSI</code></a></p>
 <h2>İndeksler</h2>
 <table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
 <tr><td><code>TBLKASAMAS_IND_1</code></td><td>KSMAS_KOD, KSSONDEV_D (benzersiz)</td></tr>

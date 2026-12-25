@@ -66,6 +66,15 @@
 <tr><td><code>V_YEDEK15</code></td><td>Reserved field</td><td>varchar (20)</td></tr>
 <tr><td><code>V_YEDEK16</code></td><td>Reserved field</td><td>varchar (20)</td></tr>
 </tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BILESENKODU</code></td><td><a href="TBLSTSABIT.html"><code>TBLSTSABIT</code></a></td><td>matches STOK_KODU</td></tr>
+<tr><td><code>ALTKODU</code></td><td><a href="TBLSTSABIT.html"><code>TBLSTSABIT</code></a></td><td>matches STOK_KODU</td></tr>
+<tr><td><code>MAMULKODU</code></td><td><a href="TBLSTSABIT.html"><code>TBLSTSABIT</code></a></td><td>matches STOK_KODU</td></tr>
+<tr><td><code>MAMYAPKOD</code></td><td><a href="TBLESNYAPMAS.html"><code>TBLESNYAPMAS</code></a></td><td>matches YAPKOD</td></tr>
+<tr><td><code>BILYAPKOD</code></td><td><a href="TBLESNYAPMAS.html"><code>TBLESNYAPMAS</code></a></td><td>matches YAPKOD</td></tr>
+<tr><td><code>ALTYAPKOD</code></td><td><a href="TBLESNYAPMAS.html"><code>TBLESNYAPMAS</code></a></td><td>matches YAPKOD</td></tr>
+</tbody></table>
 <h2>Indexes</h2>
 <table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
 <tr><td><code>TBLSTOKURMALT_IND_1</code></td><td>BILESENKODU, ALTKODU, MAMULKODU, ONCELIK (unique)</td></tr>

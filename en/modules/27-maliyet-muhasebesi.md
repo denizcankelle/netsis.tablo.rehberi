@@ -75,6 +75,29 @@ Finished product main groups
 | `YEDEK7` | char | 1 | Reserved field |
 | `YEDEK8` | char | 1 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISCI1KOD` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `ISCI2KOD` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `ENERJI1KOD` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `ENERJI2KOD` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `AMORTISMAN1KOD` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `AMORTISMAN2KOD` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `YARDSER1KOD` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `YARDSER2KOD` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `MALGIDER1_1KOD` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `MALGIDER1_2KOD` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `MALGIDER2_1KOD` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `MALGIDER2_2KOD` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `MALGIDER3_1KOD` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `MALGIDER3_2KOD` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `MALGIDER4_1KOD` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `MALGIDER4_2KOD` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `MALGIDER5_1KOD` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `MALGIDER5_2KOD` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+
 ## TBLMALISIRA
 
 Cost operation order
@@ -131,6 +154,13 @@ Raw material consumption
 | `YEDEK10` | char | 1 | Reserved field |
 | `YEDEK11` | TDBSMALLINT | 2 | Reserved field |
 | `YEDEK12` | TDBSMALLINT | 2 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `HAMKOD` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `MAMKOD` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
 
 ## TBLMALIGRUP
 
@@ -198,6 +228,31 @@ Finished product groups
 | `YEDEK11` | char | 1 | Reserved field |
 | `YEDEK12` | char | 1 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `YARIMAMULHESKOD` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `MAMULHESKOD` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `HAMMADSARFHES` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `AMBALAJHES` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `SATMALMALIYET` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `ILKMADMALZYANS` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `AMBALAJYANS` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `ISCIYANS1` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `ISCIYANS2` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `ENERJIYANS` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `AMORTYANS` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `YARDSERYANS` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `MALGIDER1_YANS` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `MALGIDER2_YANS` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `MALGIDER3_YANS` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `MALGIDER4_YANS` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `MALGIDER5_YANS` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
+| `MAMULTRANSHESAP` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `EXPSATMALMALIYET` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+
 ## TBLMALIPRM
 
 Cost accounting parameters
@@ -248,6 +303,15 @@ Cost accounting parameters
 | `YEDEK13` | char | 1 | Reserved field |
 | `YEDEK14` | char | 1 | Reserved field |
 | `YEDEK15` | char | 1 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `X151KOD` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `X710KOD` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `X711KOD` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `STOKMUHKOD` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
 
 ## TBLMALIYET
 
@@ -352,6 +416,13 @@ Temporary data for the cost calculation *
 | `BA` | char | 1 | Debit/credit |
 | `CURTUTAR` | TDBFLOAT | 13 | Amount in foreign currency |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `MAMKOD` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `MUHKOD` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+
 ## TBLSTMGRUP
 
 Cost product groups of stock items
@@ -366,6 +437,12 @@ Cost product groups of stock items
 | `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOKKODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
 
 ## TBLMALIYETDETAIL
 
@@ -450,6 +527,14 @@ Cost details
 | `YEDEK5` | TDBFLOAT |  | Reserved field |
 | `YEDEK6` | TDBFLOAT |  | Reserved field |
 | `YEDEK7` | TDBFLOAT |  | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
+| `YAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
 
 ## TBLDETMAL_RENK
 

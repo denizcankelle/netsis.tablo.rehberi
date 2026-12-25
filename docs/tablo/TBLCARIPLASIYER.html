@@ -17,6 +17,7 @@
 <nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m1">Cari</a></nav>
 <h1><code>TBLCARIPLASIYER</code> tablosu</h1>
 <p>Plasiyer (satış temsilcisi) kartları. Logo Netsis veritabanında, Cari modülünde yer alır.</p>
+<p><a href="#sorgular">Bu tabloyu kullanan 2 hazır sorgu var</a></p>
 <p>Birincil anahtar: <code>PLASIYER_KODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -66,6 +67,15 @@
 <tr><td><code>S_YEDEK2</code></td><td>Yedek alan</td><td>varchar (50)</td></tr>
 <tr><td><code>C_YEDEK3</code></td><td>Yedek alan</td><td>char (1)</td></tr>
 </tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>KASAKODU</code></td><td><a href="TBLKASAMAS.html"><code>TBLKASAMAS</code></a></td><td>KSMAS_KOD ile eşleşir</td></tr>
+<tr><td><code>PROJE_KODU</code></td><td><a href="TBLPROJE.html"><code>TBLPROJE</code></a></td><td>PROJE_KODU ile eşleşir</td></tr>
+</tbody></table>
+<h2 id="sorgular">Bu tabloyu kullanan hazır sorgular</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Plasiyer%20cirosu">Plasiyer cirosu</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/nasil/netsis-plasiyer-cirosu.html">Netsis plasiyer cirosu SQL sorgusu</a></li></ul>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="TBLCAHAR.html"><code>TBLCAHAR</code></a>, <a href="TBLBAGLANTI.html"><code>TBLBAGLANTI</code></a>, <a href="TBLCASABIT.html"><code>TBLCASABIT</code></a>, <a href="TBLPOLICEMAS.html"><code>TBLPOLICEMAS</code></a>, <a href="TBLSTHAR.html"><code>TBLSTHAR</code></a>, <a href="TBLSIPATRA.html"><code>TBLSIPATRA</code></a>, <a href="TBLTAHSILAT.html"><code>TBLTAHSILAT</code></a>, <a href="TBLFATUIRS.html"><code>TBLFATUIRS</code></a>, <a href="TBLBCEK.html"><code>TBLBCEK</code></a>, <a href="TBLCEKSENDEK.html"><code>TBLCEKSENDEK</code></a>, <a href="TBLMSEN.html"><code>TBLMSEN</code></a>, <a href="TBLMCEK.html"><code>TBLMCEK</code></a>, <a href="TBLMSENPARCA.html"><code>TBLMSENPARCA</code></a>, <a href="TBLMCEKPARCA.html"><code>TBLMCEKPARCA</code></a>, <a href="TBLBCEKPARCA.html"><code>TBLBCEKPARCA</code></a>, <a href="TBLBSENPARCA.html"><code>TBLBSENPARCA</code></a>, <a href="TBLKASA.html"><code>TBLKASA</code></a>, <a href="TBLBNKHESTRA.html"><code>TBLBNKHESTRA</code></a>, <a href="TBLBNKTEMSABIT.html"><code>TBLBNKTEMSABIT</code></a>, <a href="TBLBNKLOGTRA.html"><code>TBLBNKLOGTRA</code></a>, <a href="TBLBNKONLOTMODEME.html"><code>TBLBNKONLOTMODEME</code></a>, <a href="TBLKRTTHSLT.html"><code>TBLKRTTHSLT</code></a>, <a href="TBLKRTODEME.html"><code>TBLKRTODEME</code></a>, <a href="TBLTEKLIFTRA.html"><code>TBLTEKLIFTRA</code></a>, <a href="TBLDEKOTRA.html"><code>TBLDEKOTRA</code></a>, <a href="TBLCRMKULLANP.html"><code>TBLCRMKULLANP</code></a>, <a href="TBLTMPDISSIPATRA.html"><code>TBLTMPDISSIPATRA</code></a>, <a href="TBLDAGVASITABILGI.html"><code>TBLDAGVASITABILGI</code></a>, <a href="TBLDAGSTGRUP.html"><code>TBLDAGSTGRUP</code></a>, <a href="TBLDAGZIYARETFREKANS.html"><code>TBLDAGZIYARETFREKANS</code></a>, <a href="TBLDAGDISPATCH.html"><code>TBLDAGDISPATCH</code></a>, <a href="TBLDAGPLASZIYARET.html"><code>TBLDAGPLASZIYARET</code></a>, <a href="TBLDAGZIYRAPORDETAY.html"><code>TBLDAGZIYRAPORDETAY</code></a>, <a href="TBLDAGKMTAKIP.html"><code>TBLDAGKMTAKIP</code></a>, <a href="TBLDAGPENETRASYON.html"><code>TBLDAGPENETRASYON</code></a>, <a href="TBLDAGAKTARIMLOG.html"><code>TBLDAGAKTARIMLOG</code></a>, <a href="TBLDAGROTASABIT.html"><code>TBLDAGROTASABIT</code></a>, <a href="TBLDAGDISPATCHING.html"><code>TBLDAGDISPATCHING</code></a>, <a href="TBLBKMPRM.html"><code>TBLBKMPRM</code></a>, <a href="TBLPROFORMATRA.html"><code>TBLPROFORMATRA</code></a></p>
 <h2>İndeksler</h2>
 <table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
 <tr><td><code>TBLCARIPLASIYER_IND_1</code></td><td>ISLETME_KODU</td></tr>

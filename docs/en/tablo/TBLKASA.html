@@ -17,6 +17,7 @@
 <nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m5">Cash</a></nav>
 <h1><code>TBLKASA</code> table</h1>
 <p>Cash transactions. Part of the Cash module in the Logo Netsis database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 2</a></p>
 <p>Primary key: <code>SIRA</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -66,6 +67,15 @@
 <tr><td><code>YEDEK9</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
 <tr><td><code>YEDEK10</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
 </tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>KSMAS_KOD</code></td><td><a href="TBLKASAMAS.html"><code>TBLKASAMAS</code></a></td><td>matches KSMAS_KOD</td></tr>
+<tr><td><code>PLASIYER_KODU</code></td><td><a href="TBLCARIPLASIYER.html"><code>TBLCARIPLASIYER</code></a></td><td>matches PLASIYER_KODU</td></tr>
+<tr><td><code>PROJE_KODU</code></td><td><a href="TBLPROJE.html"><code>TBLPROJE</code></a></td><td>matches PROJE_KODU</td></tr>
+<tr><td><code>BFORMCARIKODU</code></td><td><a href="TBLCASABIT.html"><code>TBLCASABIT</code></a></td><td>matches CARI_KOD</td></tr>
+</tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Cash%20balances">Cash balances</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/netsis-kasa-bakiyesi.html">Netsis: cash balance SQL query</a></li></ul>
 <h2>Indexes</h2>
 <table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
 <tr><td><code>KASAPKEY</code></td><td>SIRA (unique)</td></tr>

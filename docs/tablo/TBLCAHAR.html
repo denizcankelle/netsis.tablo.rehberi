@@ -17,6 +17,7 @@
 <nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m1">Cari</a></nav>
 <h1><code>TBLCAHAR</code> tablosu</h1>
 <p>Cari hesap hareketleri. Logo Netsis veritabanında, Cari modülünde yer alır.</p>
+<p><a href="#sorgular">Bu tabloyu kullanan 6 hazır sorgu var</a></p>
 <p>Birincil anahtar: <code>INC_KEY_NUMBER</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -61,6 +62,14 @@
 <tr><td><code>L_YEDEK1</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
 <tr><td><code>D_YEDEK1</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
 </tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>CARI_KOD</code></td><td><a href="TBLCASABIT.html"><code>TBLCASABIT</code></a></td><td>CARI_KOD ile eşleşir</td></tr>
+<tr><td><code>PLASIYER_KODU</code></td><td><a href="TBLCARIPLASIYER.html"><code>TBLCARIPLASIYER</code></a></td><td>PLASIYER_KODU ile eşleşir</td></tr>
+<tr><td><code>PROJE_KODU</code></td><td><a href="TBLPROJE.html"><code>TBLPROJE</code></a></td><td>PROJE_KODU ile eşleşir</td></tr>
+</tbody></table>
+<h2 id="sorgular">Bu tabloyu kullanan hazır sorgular</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Vadesi%20ge%C3%A7en%20alacaklar">Vadesi geçen alacaklar</a></li><li><a href="../?g=sorgular&amp;q=Cari%20ya%C5%9Fland%C4%B1rma">Cari yaşlandırma</a></li><li><a href="../?g=sorgular&amp;q=Cari%20ekstre">Cari ekstre</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/nasil/netsis-cari-bakiye.html">Netsis cari bakiye sorgusu</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/nasil/netsis-cari-ekstre.html">Netsis cari ekstre sorgusu (yürüyen bakiyeli)</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/nasil/netsis-vadesi-gecen-alacaklar.html">Netsis vadesi geçen alacaklar sorgusu</a></li></ul>
 <h2>İndeksler</h2>
 <table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
 <tr><td><code>TBLCAHAR_1</code></td><td>CARI_KOD</td></tr>

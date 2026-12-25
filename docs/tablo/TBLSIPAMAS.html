@@ -17,6 +17,7 @@
 <nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m3">Fatura ve Sipariş</a></nav>
 <h1><code>TBLSIPAMAS</code> tablosu</h1>
 <p>Sipariş başlıkları. Logo Netsis veritabanında, Fatura ve Sipariş modülünde yer alır.</p>
+<p><a href="#sorgular">Bu tabloyu kullanan 3 hazır sorgu var</a></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>TDBSMALLINT (2)</td></tr>
@@ -113,6 +114,18 @@
 <tr><td><code>L_YEDEK9</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
 <tr><td><code>D_YEDEK10</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
 </tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>CARI_KODU</code></td><td><a href="TBLCASABIT.html"><code>TBLCASABIT</code></a></td><td>CARI_KOD ile eşleşir</td></tr>
+<tr><td><code>CARI_KOD2</code></td><td><a href="TBLCASABIT.html"><code>TBLCASABIT</code></a></td><td>CARI_KOD ile eşleşir</td></tr>
+<tr><td><code>PROJE_KODU</code></td><td><a href="TBLPROJE.html"><code>TBLPROJE</code></a></td><td>PROJE_KODU ile eşleşir</td></tr>
+<tr><td><code>ODEKOD</code></td><td><a href="TBLCAODEMAS.html"><code>TBLCAODEMAS</code></a></td><td>ODEKOD ile eşleşir</td></tr>
+<tr><td><code>YAPKOD</code></td><td><a href="TBLESNYAPMAS.html"><code>TBLESNYAPMAS</code></a></td><td>YAPKOD ile eşleşir</td></tr>
+</tbody></table>
+<h2 id="sorgular">Bu tabloyu kullanan hazır sorgular</h2>
+<ul><li><a href="../?g=sorgular&amp;q=A%C3%A7%C4%B1k%20sipari%C5%9Fler">Açık siparişler</a></li><li><a href="../?g=sorgular&amp;q=Sat%C4%B1nalma%20performans%C4%B1">Satınalma performansı</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/nasil/netsis-acik-siparisler.html">Netsis açık siparişler sorgusu (bakiye sipariş)</a></li></ul>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="TBLSIPATRA.html"><code>TBLSIPATRA</code></a></p>
 <p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/04-fatura-ve-siparis.md#tblsipamas">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>

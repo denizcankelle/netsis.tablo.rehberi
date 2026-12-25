@@ -17,6 +17,7 @@
 <nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m2">Stok</a></nav>
 <h1><code>TBLSTOKDP</code> tablosu</h1>
 <p>Depo tanımları. Logo Netsis veritabanında, Stok modülünde yer alır.</p>
+<p><a href="#sorgular">Bu tabloyu kullanan 2 hazır sorgu var</a></p>
 <p>Birincil anahtar: <code>DEPO_KODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -40,6 +41,14 @@
 <tr><td><code>C_YEDEK2</code></td><td>Yedek alan</td><td>char (1)</td></tr>
 <tr><td><code>D_YEDEK1</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
 </tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>CARI_KODU</code></td><td><a href="TBLCASABIT.html"><code>TBLCASABIT</code></a></td><td>CARI_KOD ile eşleşir</td></tr>
+</tbody></table>
+<h2 id="sorgular">Bu tabloyu kullanan hazır sorgular</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Depo%20baz%C4%B1nda%20stok">Depo bazında stok</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/nasil/netsis-stok-bakiyesi.html">Netsis stok bakiyesi hangi tabloda?</a></li></ul>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="TBLSTSABIT.html"><code>TBLSTSABIT</code></a>, <a href="TBLSTOKPH.html"><code>TBLSTOKPH</code></a>, <a href="TBLSAYIM.html"><code>TBLSAYIM</code></a>, <a href="TBLSERITRA.html"><code>TBLSERITRA</code></a>, <a href="TBLSTOK_MADABC.html"><code>TBLSTOK_MADABC</code></a>, <a href="TBLSAYIMSERI.html"><code>TBLSAYIMSERI</code></a>, <a href="TBLSTHAR.html"><code>TBLSTHAR</code></a>, <a href="TBLREPLANISH.html"><code>TBLREPLANISH</code></a>, <a href="TBLREPALNISH.html"><code>TBLREPALNISH</code></a>, <a href="TBLSIPATRA.html"><code>TBLSIPATRA</code></a>, <a href="TBLISEMRI.html"><code>TBLISEMRI</code></a>, <a href="TBLTEKLIFTRA.html"><code>TBLTEKLIFTRA</code></a>, <a href="TBLTIPDETAY.html"><code>TBLTIPDETAY</code></a>, <a href="TBLSIPDETAY.html"><code>TBLSIPDETAY</code></a>, <a href="TBLPOSAKTARILANLAR.html"><code>TBLPOSAKTARILANLAR</code></a>, <a href="TBLMAGAZALAR.html"><code>TBLMAGAZALAR</code></a>, <a href="TBLKKDEP.html"><code>TBLKKDEP</code></a>, <a href="TBLDEPMAS.html"><code>TBLDEPMAS</code></a>, <a href="TBLDEPSAYIMSERI.html"><code>TBLDEPSAYIMSERI</code></a>, <a href="TBLTMPDISSIPATRA.html"><code>TBLTMPDISSIPATRA</code></a>, <a href="TBLDAGVASITABILGI.html"><code>TBLDAGVASITABILGI</code></a>, <a href="TBLDAGPARAM.html"><code>TBLDAGPARAM</code></a>, <a href="TBLBKMPRM.html"><code>TBLBKMPRM</code></a>, <a href="TBLPROFORMATRA.html"><code>TBLPROFORMATRA</code></a></p>
 <h2>İndeksler</h2>
 <table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
 <tr><td><code>TBLSTOKDP_IND_1</code></td><td>CARI_KODU</td></tr>

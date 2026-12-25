@@ -35,6 +35,11 @@
 <tr><td><code>MIKTAR_12</code></td><td>Quantity of month 12</td><td>TDBFLOAT (13)</td></tr>
 <tr><td><code>YAPKOD</code></td><td>Flexible configuration code</td><td>varchar (15)</td></tr>
 </tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>STOK_KODU</code></td><td><a href="TBLSTSABIT.html"><code>TBLSTSABIT</code></a></td><td>matches STOK_KODU</td></tr>
+<tr><td><code>YAPKOD</code></td><td><a href="TBLESNYAPMAS.html"><code>TBLESNYAPMAS</code></a></td><td>matches YAPKOD</td></tr>
+</tbody></table>
 <h2>Indexes</h2>
 <table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
 <tr><td><code>TBLSIP12TOP_IDX_YAPKOD1</code></td><td>YAPKOD, STOK_KODU</td></tr>

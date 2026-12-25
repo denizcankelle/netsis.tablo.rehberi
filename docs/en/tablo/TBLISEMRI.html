@@ -67,6 +67,15 @@
 <tr><td><code>YEDEK4</code></td><td>Reserved field</td><td>varchar (10)</td></tr>
 <tr><td><code>YEDEK5</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
 </tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>STOK_KODU</code></td><td><a href="TBLSTSABIT.html"><code>TBLSTSABIT</code></a></td><td>matches STOK_KODU</td></tr>
+<tr><td><code>PROJE_KODU</code></td><td><a href="TBLPROJE.html"><code>TBLPROJE</code></a></td><td>matches PROJE_KODU</td></tr>
+<tr><td><code>YAPKOD</code></td><td><a href="TBLESNYAPMAS.html"><code>TBLESNYAPMAS</code></a></td><td>matches YAPKOD</td></tr>
+<tr><td><code>DEPO_KODU</code></td><td><a href="TBLSTOKDP.html"><code>TBLSTOKDP</code></a></td><td>matches DEPO_KODU</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="TBLTEMPHAIS.html"><code>TBLTEMPHAIS</code></a>, <a href="TBLISEMRIREC.html"><code>TBLISEMRIREC</code></a>, <a href="TBLISEMRIREZERVESTOK.html"><code>TBLISEMRIREZERVESTOK</code></a>, <a href="TBLMRPSIPBAGLANTI.html"><code>TBLMRPSIPBAGLANTI</code></a>, <a href="TBLKKMAS.html"><code>TBLKKMAS</code></a>, <a href="TBLUAKMAS.html"><code>TBLUAKMAS</code></a></p>
 <h2>Indexes</h2>
 <table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
 <tr><td><code>TBLISEMRI_IDX_YAPKOD1</code></td><td>YAPKOD, STOK_KODU</td></tr>

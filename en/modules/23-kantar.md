@@ -48,6 +48,12 @@ Weighbridge weighing records
 | `F_YEDEK2` | TDBFLOAT | 13 | Reserved field |
 | `F_YEDEK3` | TDBFLOAT | 13 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARI_KODU` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+
 ## TBLKANTPRM
 
 Weighbridge parameters

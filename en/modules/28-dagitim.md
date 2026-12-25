@@ -105,6 +105,17 @@ Temporary order data for dispatching
 | `IRSMIK` | TDBINTEGER | 4 | Delivery note quantity † |
 | `BELGE_NO` | varchar | 15 | Document number |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `DEPO_KODU` | [`TBLSTOKDP`](03-stok.md#tblstokdp) | matches DEPO_KODU |
+| `STHAR_CARIKOD` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+| `PLASIYER_KODU` | [`TBLCARIPLASIYER`](02-cari.md#tblcariplasiyer) | matches PLASIYER_KODU |
+| `MUH_KODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
+
 ## TBLDAGBOLGESABIT
 
 Distribution regions
@@ -166,6 +177,13 @@ Distribution information of accounts
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARIKOD` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+| `MERKEZCARIKOD` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+
 ## TBLDAGVASITABILGI
 
 Distribution vehicles
@@ -198,6 +216,13 @@ Distribution vehicles
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `DEPOKOD` | [`TBLSTOKDP`](03-stok.md#tblstokdp) | matches DEPO_KODU |
+| `PLASIYERKOD` | [`TBLCARIPLASIYER`](02-cari.md#tblcariplasiyer) | matches PLASIYER_KODU |
 
 ## TBLDAGNEDENKOD
 
@@ -308,6 +333,13 @@ Distribution information of stock items
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOKKOD` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `MUADILURUNKOD` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+
 ## TBLDAGSTGRUP
 
 Salesperson and stock group mappings
@@ -332,6 +364,12 @@ Salesperson and stock group mappings
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PLASIYERKOD` | [`TBLCARIPLASIYER`](02-cari.md#tblcariplasiyer) | matches PLASIYER_KODU |
 
 ## TBLDAGKAMYONYUKLEMEBAGLANTI
 
@@ -410,6 +448,13 @@ Account visit frequencies
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARIKOD` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+| `PLASIYERKOD` | [`TBLCARIPLASIYER`](02-cari.md#tblcariplasiyer) | matches PLASIYER_KODU |
+
 ## TBLDAGCARISTOKFILTRE
 
 Stock filters by account
@@ -437,6 +482,12 @@ Stock filters by account
 | `F_YEDEK2` | TDBFLOAT | 13 | Reserved field |
 | `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARIDEGER` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
 
 ## TBLDAGFUNCLIST
 
@@ -560,6 +611,12 @@ Distribution module parameters
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `DEPOKOD` | [`TBLSTOKDP`](03-stok.md#tblstokdp) | matches DEPO_KODU |
+
 ## TBLDAGDISPATCH
 
 Distribution (dispatching) records
@@ -599,6 +656,12 @@ Distribution (dispatching) records
 | `D_YEDEK4` | TDBDATETIME | 8 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PLSKOD` | [`TBLCARIPLASIYER`](02-cari.md#tblcariplasiyer) | matches PLASIYER_KODU |
 
 ## TBLDAGYUKNO
 
@@ -647,6 +710,13 @@ Salesperson visits
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PLASIYERKOD` | [`TBLCARIPLASIYER`](02-cari.md#tblcariplasiyer) | matches PLASIYER_KODU |
+| `CARIKOD` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+
 ## TBLDAGZIYRAPORDETAY
 
 Detailed visit report data
@@ -677,6 +747,13 @@ Detailed visit report data
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PLSKOD` | [`TBLCARIPLASIYER`](02-cari.md#tblcariplasiyer) | matches PLASIYER_KODU |
+| `CARIKOD` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+
 ## TBLDAGKMTAKIP
 
 Vehicle mileage tracking
@@ -704,6 +781,12 @@ Vehicle mileage tracking
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PLSKOD` | [`TBLCARIPLASIYER`](02-cari.md#tblcariplasiyer) | matches PLASIYER_KODU |
 
 ## TBLDAGFUNCHIST
 
@@ -797,6 +880,14 @@ Distribution market penetration records
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOKKOD` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `CARIKOD` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+| `PLASIYERKOD` | [`TBLCARIPLASIYER`](02-cari.md#tblcariplasiyer) | matches PLASIYER_KODU |
+
 ## TBLDAGFUNCSCRIPT
 
 Default values of function fields
@@ -849,6 +940,12 @@ Distribution transfer logs
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PLASIYERKOD` | [`TBLCARIPLASIYER`](02-cari.md#tblcariplasiyer) | matches PLASIYER_KODU |
 
 ## TBLDAGITIM
 
@@ -937,6 +1034,12 @@ Route definitions
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PLASIYERKODU` | [`TBLCARIPLASIYER`](02-cari.md#tblcariplasiyer) | matches PLASIYER_KODU |
+
 ## TBLDAGROTAZIYARETFREKANS
 
 Visit frequencies of routes
@@ -989,6 +1092,12 @@ Visit frequencies of routes
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARIKOD` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+
 ## TBLDAGDISPATCHING
 
 Dispatching records of the distribution system
@@ -1028,3 +1137,9 @@ Dispatching records of the distribution system
 | `D_YEDEK4` | TDBDATETIME | 8 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PLSKOD` | [`TBLCARIPLASIYER`](02-cari.md#tblcariplasiyer) | matches PLASIYER_KODU |

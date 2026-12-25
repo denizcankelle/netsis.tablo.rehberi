@@ -138,6 +138,31 @@ POS parameters
 | `YEDEK9` | char | 1 | Reserved field |
 | `YEDEK10` | char | 1 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ODEME_KOD1` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `ODEME_KOD2` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `ODEME_KOD3` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `ODEME_KOD4` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `ODEME_KOD5` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `ODEME_KOD6` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `ODEME_KOD7` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `ODEME_KOD8` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `ODEME_KOD9` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `ODEME_KOD10` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `ODEME_KOD11` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `ODEME_KOD12` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `ODEME_KOD13` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `ODEME_KOD14` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `ODEME_KOD15` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `ODEME_KOD16` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `ODEME_KOD17` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `ODEME_KOD18` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `ODEME_KOD19` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `ODEME_KOD20` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+
 ## TBLMUHASEBEKODLAR
 
 POS accounting codes
@@ -153,6 +178,12 @@ POS accounting codes
 | `YEDEK2` | varchar | 100 | Reserved field |
 | `YEDEK3` | TDBBYTE | 1 | Reserved field |
 | `YEDEK4` | TDBFLOAT | 13 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `MUHKOD` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
 
 ## TBLTERAZIPARAM
 
@@ -212,6 +243,12 @@ POS payment types
 | `SYEDEK` | varchar | 20 | Reserved field |
 | `CYEDEK` | char | 1 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ODEME_KOD` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+
 ## TBLPOSAKTARILANLAR
 
 Records transferred from POS devices
@@ -233,6 +270,12 @@ Records transferred from POS devices
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `DEPO_KODU` | [`TBLSTOKDP`](03-stok.md#tblstokdp) | matches DEPO_KODU |
+
 ## TBLMAGAZALAR
 
 Store definitions
@@ -248,6 +291,16 @@ Store definitions
 | `DEPOKODU` | TDBSMALLINT | 2 | Warehouse code |
 | `MUHKOD` | TDBMUHKOD | 35 | G/L account code |
 | `MUHKOD2` | TDBMUHKOD | 35 | G/L account code 2 |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARIKOD` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+| `CARIKOD2` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+| `DEPOKODU` | [`TBLSTOKDP`](03-stok.md#tblstokdp) | matches DEPO_KODU |
+| `MUHKOD` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `MUHKOD2` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
 
 ## TBLMICROSSTHAR
 
@@ -267,3 +320,10 @@ Micros stock movements
 | `SUBE` | TDBSMALLINT | 2 | Branch |
 | `KDV` | decimal | 5 | KDV |
 | `INCKEYNO` | TDBINTEGER | 4 | Auto-increment record number |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KASAKODU` | [`TBLKASAMAS`](06-kasa.md#tblkasamas) | matches KSMAS_KOD |
+| `STOKKODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |

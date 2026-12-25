@@ -141,6 +141,13 @@ Salesperson cards
 | `S_YEDEK2` | varchar | 50 | Reserved field |
 | `C_YEDEK3` | char | 1 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KASAKODU` | [`TBLKASAMAS`](06-kasa.md#tblkasamas) | matches KSMAS_KOD |
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
+
 ## TBLCABNKSABIT
 
 Bank details of customer/vendor accounts
@@ -169,6 +176,12 @@ Bank details of customer/vendor accounts
 | `YEDEK8` | TDBDATETIME | 8 | Reserved field |
 | `YEDEK9` | varchar | 50 | Reserved field |
 | `YEDEK10` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARIKODU` | [`TBLCASABIT`](#tblcasabit) | matches CARI_KOD |
 
 ## TBLCAGRUP
 
@@ -202,6 +215,12 @@ Links between accounts and group codes
 | `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARI_KOD` | [`TBLCASABIT`](#tblcasabit) | matches CARI_KOD |
 
 ## TBLCAHAR
 
@@ -251,6 +270,14 @@ Customer/vendor account transactions
 | `I_YEDEK1` | TDBSMALLINT | 2 | Reserved field |
 | `L_YEDEK1` | TDBINTEGER | 4 | Reserved field |
 | `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARI_KOD` | [`TBLCASABIT`](#tblcasabit) | matches CARI_KOD |
+| `PLASIYER_KODU` | [`TBLCARIPLASIYER`](#tblcariplasiyer) | matches PLASIYER_KODU |
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
 
 ## TBLCAODEMAS
 
@@ -315,6 +342,12 @@ Payment plan lines
 | `V_YEDEK7` | varchar | 50 | Reserved field |
 | `V_YEDEK8` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ODEKOD` | [`TBLCAODEMAS`](#tblcaodemas) | matches ODEKOD |
+
 ## TBLBAGLANTI
 
 Account contract (agreement) records
@@ -363,6 +396,14 @@ Account contract (agreement) records
 | `D_YEDEK11` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK12` | TDBDATETIME | 8 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARI_KOD` | [`TBLCASABIT`](#tblcasabit) | matches CARI_KOD |
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
+| `PLASIYER_KODU` | [`TBLCARIPLASIYER`](#tblcariplasiyer) | matches PLASIYER_KODU |
+
 ## TBLCARIALTKOD
 
 Account sub-codes
@@ -389,6 +430,12 @@ Account sub-codes
 | `D_YEDEK11` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK12` | TDBDATETIME | 8 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARI_KOD` | [`TBLCASABIT`](#tblcasabit) | matches CARI_KOD |
+
 ## TBLCARIBARKOD
 
 Account-specific barcodes
@@ -410,6 +457,12 @@ Account-specific barcodes
 | `B_YEDEK1` | TDBBYTE | 1 | Reserved field |
 | `I_YEDEK1` | TDBSMALLINT | 2 | Reserved field |
 | `L_YEDEK1` | TDBINTEGER | 4 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARI_KOD` | [`TBLCASABIT`](#tblcasabit) | matches CARI_KOD |
 
 ## TBLCARIEMAIL
 
@@ -455,6 +508,12 @@ Account e-mail addresses
 | `EMUTABAKATEMAIL` | varchar | 255 | E-mail addresses for e-reconciliation |
 | `BAMUTABAKATEMAIL` | varchar | 255 | E-mail address for BA reconciliation |
 | `BSMUTABAKATEMAIL` | varchar | 255 | E-mail address for BS reconciliation |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARI_KOD` | [`TBLCASABIT`](#tblcasabit) | matches CARI_KOD |
 
 ## TBLCARIKOD1
 
@@ -551,6 +610,12 @@ Free notes written on the account card
 |---|---|---|---|
 | `CARI_KOD` | TDBCARIKOD | 15 | Account code |
 | `MEKTUP` | TDBMEMO | 16 | Free note text |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARI_KOD` | [`TBLCASABIT`](#tblcasabit) | matches CARI_KOD |
 
 ## TBLCARIPARAM
 
@@ -651,6 +716,12 @@ Account risk records
 | `C_YEDEK1` | char | 1 | Reserved field |
 | `C_YEDEK2` | char | 1 | Reserved field |
 | `INT_YEDEK1` | TDBBYTE | 1 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARIKOD` | [`TBLCASABIT`](#tblcasabit) | matches CARI_KOD |
 
 ## TBLCARISKPRM
 
@@ -771,6 +842,14 @@ Account-specific stock codes and planning information
 | `YEDEK1` | varchar | 15 | Reserved field |
 | `YEDEK2` | char | 1 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `CARI_KOD` | [`TBLCASABIT`](#tblcasabit) | matches CARI_KOD |
+| `YAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
+
 ## TBLCASABIT
 
 Customer/vendor account cards
@@ -855,6 +934,12 @@ Customer/vendor account cards
 | `I_YEDEK1` | TDBSMALLINT | 2 | Reserved field |
 | `L_YEDEK1` | TDBINTEGER | 4 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PLASIYER_KODU` | [`TBLCARIPLASIYER`](#tblcariplasiyer) | matches PLASIYER_KODU |
+
 ## TBLCASABITEK
 
 Additional and user-defined fields of the account card
@@ -906,6 +991,13 @@ Additional and user-defined fields of the account card
 | `I_YEDEK1` | TDBSMALLINT | 2 | Reserved field |
 | `L_YEDEK1` | TDBINTEGER | 4 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARI_KOD` | [`TBLCASABIT`](#tblcasabit) | matches CARI_KOD |
+| `ODEKOD` | [`TBLCAODEMAS`](#tblcaodemas) | matches ODEKOD |
+
 ## TBLCIROPRIMHAKEDIS
 
 Earned turnover bonuses
@@ -934,6 +1026,12 @@ Earned turnover bonuses
 | `YEDEK8` | TDBDATETIME | 8 | Reserved field |
 | `YEDEK9` | varchar | 50 | Reserved field |
 | `YEDEK10` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARIRAPORKODU` | [`TBLCASABIT`](#tblcasabit) | matches CARI_KOD |
 
 ## TBLKOSDETAY
 
@@ -1005,6 +1103,13 @@ Condition details
 | `FIREISKONTOTIPI` | TDBSMALLINT | 2 | Wastage discount type |
 | `ISLEMTIPI` | char | 1 | Transaction type |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOKKODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `MALFSTOKKODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+
 ## TBLKOSGENEL
 
 General conditions
@@ -1068,6 +1173,12 @@ General conditions
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
 | `ODEKOD` | TDBGRUPKOD | 8 | Payment plan code |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ODEKOD` | [`TBLCAODEMAS`](#tblcaodemas) | matches ODEKOD |
+
 ## TBLOZELHESAP
 
 Special account closing records
@@ -1103,6 +1214,12 @@ Temporary data for special account closing
 | `TUTAR` | TDBFLOAT | 13 | Amount |
 | `SSOUSERID` | int | 4 | SSO ID of the user |
 | `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARI_KOD` | [`TBLCASABIT`](#tblcasabit) | matches CARI_KOD |
 
 ## TBLODEEMIR
 
@@ -1153,6 +1270,13 @@ Account payment orders
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SATICI_KOD` | [`TBLCASABIT`](#tblcasabit) | matches CARI_KOD |
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
+
 ## TBLTMPFIFOM
 
 Temporary data for currency FIFO cost
@@ -1166,6 +1290,12 @@ Temporary data for currency FIFO cost
 | `INCKEY` | TDBINTEGER | 4 | Record number |
 | `DOVTUT` | TDBFLOAT | 13 | Foreign currency amount |
 | `KUR` | TDBFLOAT | 13 | Exchange rate |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARI_KOD` | [`TBLCASABIT`](#tblcasabit) | matches CARI_KOD |
 
 ## TBLTMPEMIR
 
@@ -1194,6 +1324,12 @@ Discount types
 | `ACIKLAMA` | varchar | 50 | Description |
 | `MUHASEBEKODU` | TDBMUHKOD | 35 | G/L account code |
 | `KAYITTAR` | TDBDATETIME | 8 | Record date |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `MUHASEBEKODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
 
 ## TBLKOSSCRIPT
 
@@ -1400,6 +1536,17 @@ Account details used in foreign trade documents
 | `SUBE_KODU` | TDBSMALLINT |  | Branch code |
 | `KAYITYAPANKUL` | TDBNETSISKUL |  | User who created the record |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARI_KODU` | [`TBLCASABIT`](#tblcasabit) | matches CARI_KOD |
+| `GOZLEMCI_KODU` | [`TBLCASABIT`](#tblcasabit) | matches CARI_KOD |
+| `ACENTA_KODU` | [`TBLCASABIT`](#tblcasabit) | matches CARI_KOD |
+| `TASIYICI_KODU` | [`TBLCASABIT`](#tblcasabit) | matches CARI_KOD |
+| `TEMSILCI_KODU` | [`TBLCASABIT`](#tblcasabit) | matches CARI_KOD |
+| `SIGORTACI_KODU` | [`TBLCASABIT`](#tblcasabit) | matches CARI_KOD |
+
 ## TBLCARIIHRINFO
 
 Export information of the account
@@ -1441,6 +1588,17 @@ Export information of the account
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARI_KODU` | [`TBLCASABIT`](#tblcasabit) | matches CARI_KOD |
+| `GOZLEMCI_KODU` | [`TBLCASABIT`](#tblcasabit) | matches CARI_KOD |
+| `ACENTA_KODU` | [`TBLCASABIT`](#tblcasabit) | matches CARI_KOD |
+| `TASIYICI_KODU` | [`TBLCASABIT`](#tblcasabit) | matches CARI_KOD |
+| `TEMSILCI_KODU` | [`TBLCASABIT`](#tblcasabit) | matches CARI_KOD |
+| `SIGORTACI_KODU` | [`TBLCASABIT`](#tblcasabit) | matches CARI_KOD |
+
 ## TBLCARIIHRSOZLESME
 
 Export contracts of the account
@@ -1469,6 +1627,12 @@ Export contracts of the account
 | `I_YEDEK2` | TDBINTEGER | 4 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARI_KODU` | [`TBLCASABIT`](#tblcasabit) | matches CARI_KOD |
 
 ## TBLEMUTABAKATMAS
 
@@ -1574,6 +1738,12 @@ E-reconciliation documents
 | `D_YEDEK3` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK4` | TDBDATETIME | 8 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARI_KOD` | [`TBLCASABIT`](#tblcasabit) | matches CARI_KOD |
+
 ## TBLCARIKUR
 
 Exchange rates specific to an account
@@ -1607,6 +1777,12 @@ Exchange rates specific to an account
 | `I_YEDEK1` | TDBSMALLINT | 2 | Reserved field |
 | `L_YEDEK1` | TDBINTEGER | 4 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARI_KOD` | [`TBLCASABIT`](#tblcasabit) | matches CARI_KOD |
+
 ## TBLEMUTABAKATLOG
 
 E-reconciliation logs
@@ -1636,6 +1812,12 @@ E-reconciliation logs
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARI_KOD` | [`TBLCASABIT`](#tblcasabit) | matches CARI_KOD |
 
 ## TBLEMUTABAKATSUBETANIM
 
@@ -1758,6 +1940,12 @@ Expense accounts of insurance policies
 | `HESAPKODU` | TDBMUHKOD | 35 | Account code |
 | `ORAN` | TDBFLOAT | 13 | Rate |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `HESAPKODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+
 ## TBLPOLICEMAS
 
 Insurance policies
@@ -1804,6 +1992,16 @@ Insurance policies
 | `D_YEDEK8` | datetime | 8 | Reserved field |
 | `V_YEDEK9` | varchar | 50 | Reserved field |
 | `V_YEDEK10` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARIKODU` | [`TBLCASABIT`](#tblcasabit) | matches CARI_KOD |
+| `AYGIDERHES` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `YILGIDERHES` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `PLASIYER_KODU` | [`TBLCARIPLASIYER`](#tblcariplasiyer) | matches PLASIYER_KODU |
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
 
 ## TBLPOLICEODEME
 

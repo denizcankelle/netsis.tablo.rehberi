@@ -131,6 +131,29 @@ Accounting parameters
 | `YEDEK9` | char | 1 | Reserved field |
 | `YEDEK10` | char | 1 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KASA_TAHSIL` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `KASA_TEDIYE` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `CEVRIM_GIDER` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `CEVRIM_GELIR` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `ENF_DUZ_HESKOD_BORC` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `ENF_DUZ_HESKOD_ALACAK` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `YUVHESAPKODU` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `AYUVHESAPKODU` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `YUVHESMASKE1` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `YUVHESMASKE2` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `YUVHESMASKE3` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `YUVHESMASKE4` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `YUVHESMASKE5` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `YUVHESMASKE6` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `YUVHESMASKE7` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `YUVHESMASKE8` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `YUVHESMASKE9` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `YUVHESMASKE10` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+
 ## TBLYANS600
 
 Cost reflection accounts
@@ -144,6 +167,13 @@ Cost reflection accounts
 | `YANSITMA_KODU` | TDBMUHKOD | 35 | Reflection account entered for the account |
 | `KONTROL` | char | 1 | Check information |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `MUHASEBE_KODU` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `YANSITMA_KODU` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+
 ## TBLYANS700
 
 Reflection definitions of income accounts
@@ -156,6 +186,13 @@ Reflection definitions of income accounts
 | `MUHASEBE_KODU` | TDBMUHKOD | 35 | G/L account code |
 | `YANSITMA_KODU` | TDBMUHKOD | 35 | Reflection account entered for the account |
 | `KONTROL` | char | 1 | Check information |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `MUHASEBE_KODU` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `YANSITMA_KODU` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
 
 ## TBLNETBIL
 
@@ -294,6 +331,15 @@ Accounting slip lines
 | `YEDEK10` | TDBBYTE | 1 | Reserved field |
 | `YEDEK11` | TDBDATETIME | 8 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `FISNO, AY_KODU` | [`TBLMUHMAS`](#tblmuhmas) | FISNO = MAS_FISNO, same AY_KODU |
+| `HES_KOD` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `PROJE_KODU` | [`TBLPROJE`](#tblproje) | matches PROJE_KODU |
+| `BFORMCARIKODU` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+
 ## TBLMUPLAN
 
 Chart of accounts
@@ -417,6 +463,12 @@ Additional information of projects
 | `ISLETMEKODU` | TDBSMALLINT | 2 | Enterprise code |
 | `PROJEKODU` | TDBPROJEKOD | 15 | Project code |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PROJEKODU` | [`TBLPROJE`](#tblproje) | matches PROJE_KODU |
+
 ## TBLPROJESIRKET
 
 Databases the project is linked to
@@ -443,6 +495,12 @@ Databases the project is linked to
 | `DYEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `DYEDEK3` | TDBDATETIME | 8 | Reserved field |
 | `DYEDEK4` | TDBDATETIME | 8 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PROJE_KODU` | [`TBLPROJE`](#tblproje) | matches PROJE_KODU |
 
 ## TBLPROJEYENIALAN
 
@@ -805,6 +863,12 @@ Monthly trial balance data
 | `I_YEDEK4` | TDBINTEGER | 4 | Reserved field |
 | `I_YEDEK5` | TDBINTEGER | 4 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `HESAP_KODU` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+
 ## TBLSTOKHESDEG
 
 Stock G/L accounts to be adjusted
@@ -839,6 +903,12 @@ Stock G/L accounts to be adjusted
 | `YEDEK9` | TDBDATETIME | 8 | Reserved field |
 | `YEDEK10` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `HESAPKODU` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+
 ## TBLTMPDAGIT
 
 Temporary data for auxiliary service allocation
@@ -861,6 +931,13 @@ Temporary data for auxiliary service allocation
 | `TUTARDZLT` | TDBFLOAT | 13 | Reserved field |
 | `FIRMADOVTUTVADE` | TDBFLOAT | 13 | Reserved field |
 | `FIRMADOVTUTDZLT` | TDBFLOAT | 13 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `DAGITIMPROJE` | [`TBLPROJE`](#tblproje) | matches PROJE_KODU |
+| `ALACAKPROJE` | [`TBLPROJE`](#tblproje) | matches PROJE_KODU |
 
 ## TBLTMPPRJKUMULE
 
@@ -1221,6 +1298,49 @@ VAT return data
 | `EMAIL` | varchar | 39 | E-mail address |
 | `BEYAN_TCKIMLIKNO` | varchar | 11 | National ID number on the tax return † |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KDV1_MKOD` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `KDV2_MKOD` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `KDV3_MKOD` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `KDV4_MKOD` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `KDV5_MKOD` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `ILAVE_KDV_MKOD` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `BU_DONEM_INDIRILECEK_MKOD` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `SATISTAN_IADE_INDIRILECEK_MKOD` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `T_IKAMET_ETM_YOLCU_IADE_MKOD` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `OZEL_MATRAH_DAHIL_OLMAYAN_MKOD` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `KISMI_ISTISNA_MKOD` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `IHRACAT_ISTISNA_MKOD` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `IHRACAT_ISTISNA_KDV_MKOD` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `D_HAV_DEMYOL_ISTISNA_MKOD` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `D_HAV_DEMYOL_ISTISNA_KDV_MKOD` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `LIMAN_HAV_HIZM_IST_MKOD` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `LIMAN_HAV_HIZM_IST_KDV_MKOD` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `PETROL_ARAMA_ISTISNA_MKOD` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `PETROL_ARAMA_ISTISNA_KDV_MKOD` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `TES_MALLAR_ISTISNA_MKOD` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `TES_MALLAR_ISTISNA_KDV_MKOD` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `TRAN_TASIMA_ISTISNA_MKOD` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `TRAN_TASIMA_ISTISNA_KDV_MKOD` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `T_IKA_ETMYOLCU_ISTISNA_MKOD` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `T_IKA_ETMYOLCU_ISTISNA_KDVMKOD` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `DIPL_KURULUS_ISTISNA_MKOD` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `DIPL_KURULUS_ISTISNA_KDV_MKOD` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `SHURDA_TESLIM_ISTISNA_MKOD` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `SHURDA_TESLIM_ISTISNA_KDVMKOD` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `IHRAC1_MAT_MKOD` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `IHRAC1_MKOD` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `IHRAC2_MAT_MKOD` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `IHRAC2_MKOD` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `IHRAC3_MAT_MKOD` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `IHRAC3_MKOD` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `IHRAC4_MAT_MKOD` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `IHRAC4_MKOD` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+| `KREDIKARTMKOD` | [`TBLMUPLAN`](#tblmuplan) | matches HESAP_KODU |
+
 ## TBLKDVTEVKIFATTUR
 
 VAT withholding types
@@ -1538,6 +1658,12 @@ Business unit and project codes
 |---|---|---|---|
 | `ISLETMEKODU` | TDBSMALLINT | 2 | Enterprise code |
 | `PROJEKODU` | TDBPROJEKOD | 15 | Project code |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PROJEKODU` | [`TBLPROJE`](#tblproje) | matches PROJE_KODU |
 
 ## TBLBFORMMASEK
 

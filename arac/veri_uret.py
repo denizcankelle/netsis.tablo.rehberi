@@ -5,7 +5,7 @@ import glob, json, os, re
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
-def oku(kok=KOK, indeks=None):
+def oku(kok=KOK, indeks=None, iliski=None):
     """[(modül, tablo, açıklama, [[alan, tip, uzunluk, boş, anahtar, açıklama], ...], dosya)]
     indeks olarak boş bir sözlük verilirse (modül, tablo) -> [[ad, alanlar, benzersiz, tür], ...] ile doldurulur."""
     sonuc = []
@@ -35,6 +35,10 @@ def oku(kok=KOK, indeks=None):
                     if indeks is not None:
                         h = [x.strip().replace("`", "") for x in m.group(2).split("|")]
                         indeks.setdefault((modul, tablo), []).append([m.group(1)] + h)
+                elif m and bolum == "İlişkiler":
+                    if iliski is not None:
+                        h = [x.strip() for x in m.group(2).split("|")]
+                        iliski.setdefault((modul, tablo), []).append([m.group(1), re.search(r"`(\w+)`", h[0]).group(1), h[1].replace("`", "")])
                 elif m and bolum == "Alanlar":
                     h = [x.strip() for x in m.group(2).split("|")]
                     alanlar.append([m.group(1)] + (h + [""] * 5)[:5])
@@ -46,8 +50,8 @@ def oku(kok=KOK, indeks=None):
 
 
 if __name__ == "__main__":
-    indeks = {}
-    kayitlar = oku(indeks=indeks)
+    indeks, iliski = {}, {}
+    kayitlar = oku(indeks=indeks, iliski=iliski)
     moduller = list(dict.fromkeys(k[0] for k in kayitlar))
     dizin = os.path.join(KOK, "netsis", "raporlar")
     with open(os.path.join(dizin, "README.md"), encoding="utf-8") as f:
@@ -58,7 +62,7 @@ if __name__ == "__main__":
             raporlar.append([ad, ozet, f.read().strip()])
     with open(os.path.join(KOK, "DEGISIKLIKLER.md"), encoding="utf-8") as f:
         surum = re.search(r"^## (\d+\.\d+\.\d+)", f.read(), re.M).group(1)
-    veri = {"s": surum, "r": raporlar, "m": moduller, "t": [[t, moduller.index(m), a, d, c] + ([indeks[m, t]] if (m, t) in indeks else []) for m, t, a, c, d in kayitlar]}
+    veri = {"s": surum, "r": raporlar, "m": moduller, "t": [[t, moduller.index(m), a, d, c] + ([indeks.get((m, t), [])] if (m, t) in indeks or (m, t) in iliski else []) + ([iliski[m, t]] if (m, t) in iliski else []) for m, t, a, c, d in kayitlar]}
     hedef = os.path.join(KOK, "docs", "veri.json")
     with open(hedef, "w", encoding="utf-8", newline="\n") as f:
         json.dump(veri, f, ensure_ascii=False, separators=(",", ":"))

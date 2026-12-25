@@ -17,6 +17,7 @@
 <nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m8">Banka</a></nav>
 <h1><code>TBLBNKHESTRA</code> tablosu</h1>
 <p>Banka hesap hareketleri. Logo Netsis veritabanında, Banka modülünde yer alır.</p>
+<p><a href="#sorgular">Bu tabloyu kullanan 2 hazır sorgu var</a></p>
 <p>Birincil anahtar: <code>OTOSIRANO</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -62,6 +63,14 @@
 <tr><td><code>YEDEK15</code></td><td>Yedek alan</td><td>varchar (50)</td></tr>
 <tr><td><code>YEDEK16</code></td><td>Yedek alan</td><td>varchar (50)</td></tr>
 </tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>NETHESKODU</code></td><td><a href="TBLBNKHESSABIT.html"><code>TBLBNKHESSABIT</code></a></td><td>NETHESKODU ile eşleşir</td></tr>
+<tr><td><code>PLASIYERKODU</code></td><td><a href="TBLCARIPLASIYER.html"><code>TBLCARIPLASIYER</code></a></td><td>PLASIYER_KODU ile eşleşir</td></tr>
+<tr><td><code>PROJEKODU</code></td><td><a href="TBLPROJE.html"><code>TBLPROJE</code></a></td><td>PROJE_KODU ile eşleşir</td></tr>
+</tbody></table>
+<h2 id="sorgular">Bu tabloyu kullanan hazır sorgular</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Banka%20bakiyeleri">Banka bakiyeleri</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/nasil/netsis-banka-bakiyeleri.html">Netsis banka bakiyesi SQL sorgusu</a></li></ul>
 <h2>İndeksler</h2>
 <table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
 <tr><td><code>TBLBNKHESTRA_IND_1</code></td><td>NETHESKODU</td></tr>

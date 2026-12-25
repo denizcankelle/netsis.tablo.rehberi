@@ -145,6 +145,12 @@ General credit agreements
 | `YEDEK9` | varchar | 50 | Reserved field |
 | `YEDEK10` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `NETBANKAKODU` | [`TBLBNKSABIT`](#tblbnksabit) | matches NETBANKAKODU |
+
 ## TBLBNKHESSABIT
 
 Bank account cards
@@ -199,6 +205,16 @@ Bank account cards
 | `YEDEK8` | TDBDATETIME | 8 | Reserved field |
 | `YEDEK9` | varchar | 50 | Reserved field |
 | `YEDEK10` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `NETBANKAKODU` | [`TBLBNKSABIT`](#tblbnksabit) | matches NETBANKAKODU |
+| `FARKALACAKMUHKODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `FARKBORCMUHKODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `FAIZMUHKODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `FAIZTAHMUHKODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
 
 ## TBLBNKSABIT
 
@@ -276,6 +292,12 @@ Bank branches
 | `YEDEK9` | varchar | 50 | Reserved field |
 | `YEDEK10` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `NETBANKAKODU` | [`TBLBNKSABIT`](#tblbnksabit) | matches NETBANKAKODU |
+
 ## TBLBNKPARAMGENEL
 
 General parameters of the bank module
@@ -348,6 +370,22 @@ Bank parameters per branch
 | `YEDEK14` | varchar | 35 | Reserved field |
 | `YEDEK15` | varchar | 35 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BSMVMUHKODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `KKDFMUHKODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `SSDFMUHKODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `DAMGAMUHKODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `ISMASMUHKODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `TEMMEKKOMMUHKODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `FAIZGIDERMUHKODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `FAIZGELIRMUHKODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `MSIGVMUHKODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `KRFAIZKOMMUHKODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `OZISLEMVERMUHKODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+
 ## TBLBNKTEMTIPSABIT
 
 Collateral types
@@ -408,6 +446,12 @@ Bank credit limits
 | `YEDEK15` | varchar | 50 | Reserved field |
 | `YEDEK16` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `NETBANKAKODU` | [`TBLBNKSABIT`](#tblbnksabit) | matches NETBANKAKODU |
+
 ## TBLBNKYETSABIT
 
 Bank contacts
@@ -450,6 +494,12 @@ Bank contacts
 | `YEDEK8` | TDBDATETIME | 8 | Reserved field |
 | `YEDEK9` | varchar | 50 | Reserved field |
 | `YEDEK10` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `NETBANKAKODU` | [`TBLBNKSABIT`](#tblbnksabit) | matches NETBANKAKODU |
 
 ## TBLBNKYETEMAIL
 
@@ -544,6 +594,14 @@ Bank deduction definitions
 | `V_YEDEK1` | varchar | 50 | Reserved field |
 | `V_YEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `MASRAFMUHKODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `TAHAKKUKMUHKODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `NETBANKAKODU` | [`TBLBNKSABIT`](#tblbnksabit) | matches NETBANKAKODU |
+
 ## TBLBNKHESTRA
 
 Bank account transactions
@@ -593,6 +651,14 @@ Bank account transactions
 | `YEDEK14` | TDBDATETIME | 8 | Reserved field |
 | `YEDEK15` | varchar | 50 | Reserved field |
 | `YEDEK16` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `NETHESKODU` | [`TBLBNKHESSABIT`](#tblbnkhessabit) | matches NETHESKODU |
+| `PLASIYERKODU` | [`TBLCARIPLASIYER`](02-cari.md#tblcariplasiyer) | matches PLASIYER_KODU |
+| `PROJEKODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
 
 ## TBLBNKHESTRASIRA
 
@@ -654,6 +720,17 @@ Letters of guarantee received and given
 | `YEDEK8` | TDBDATETIME | 8 | Reserved field |
 | `YEDEK9` | varchar | 50 | Reserved field |
 | `YEDEK10` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `NETHESKODU` | [`TBLBNKHESSABIT`](#tblbnkhessabit) | matches NETHESKODU |
+| `MUHKODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `CARIKODU` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+| `KARSIMUHKODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `PROJEKODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
+| `PLASIYERKODU` | [`TBLCARIPLASIYER`](02-cari.md#tblcariplasiyer) | matches PLASIYER_KODU |
 
 ## TBLBNKKURUMMAS
 
@@ -819,6 +896,22 @@ Transaction records of the bank module (log)
 | `YEDEK15` | varchar | 50 | Reserved field |
 | `YEDEK16` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `NETHESKODU` | [`TBLBNKHESSABIT`](#tblbnkhessabit) | matches NETHESKODU |
+| `GELGIDMUHKODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `VERGIMUHKODU1` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `VERGIMUHKODU2` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `YEDMASMUHKODU1` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `YEDMASMUHKODU2` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `PROJEKODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
+| `PLASIYERKODU` | [`TBLCARIPLASIYER`](02-cari.md#tblcariplasiyer) | matches PLASIYER_KODU |
+| `MUHREFKOD` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
+| `CEZAMUHKODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `STOPAJMUHKODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+
 ## TBLBNKMSRF
 
 Deductions arising from loan collections
@@ -846,6 +939,13 @@ Deductions arising from loan collections
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `V_YEDEK1` | varchar | 50 | Reserved field |
 | `V_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `MUHKODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `PROJEKODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
 
 ## TBLBNKODEEMIR
 
@@ -884,6 +984,13 @@ Bank payment orders
 | `ACIKLAMA` | varchar | 100 | Description |
 | `BELGETURU` | varchar | 50 | Document type |
 | `REFERANS` | varchar | 15 | Reference |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SATICI_KOD` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
 
 ## TBLBNKONLINEFONK
 
@@ -961,6 +1068,23 @@ Online automatic payment records
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PROJEKODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
+| `ONPROJEKODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
+| `GIDERHESKODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `KDVHESKODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `GIDERPROJEKOD` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
+| `OZILETHESKOD` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `OZILETPROJEKOD` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
+| `OZISLEMHESKOD` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `OZISLEMPROJEKOD` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
+| `FARKHESKOD` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `FARKPROJEKOD` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
+| `PLASIYERKOD` | [`TBLCARIPLASIYER`](02-cari.md#tblcariplasiyer) | matches PLASIYER_KODU |
 
 ## TBLBNKONLOTMTRANS
 
@@ -1043,6 +1167,18 @@ Letter of guarantee commission transactions
 | `YEDEK15` | varchar | 50 | Reserved field |
 | `YEDEK16` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `NETHESKODU` | [`TBLBNKHESSABIT`](#tblbnkhessabit) | matches NETHESKODU |
+| `KOMMUHKODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `KOMPROJEKODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
+| `DAMGAMUHKODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `DAMGAPROJEKODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
+| `BSMVMUHKODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `BSMVPROJEKODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
+
 ## TBLBNKTMPEMIR
 
 Temporary records for online payment orders
@@ -1085,6 +1221,12 @@ Credit card definitions
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `V_YEDEK1` | varchar | 50 | Reserved field |
 | `V_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `NETBANKAKODU` | [`TBLBNKSABIT`](#tblbnksabit) | matches NETBANKAKODU |
 
 ## TBLKRTSOZKST
 
@@ -1239,6 +1381,13 @@ Credit card collections
 | `V_YEDEK1` | varchar | 50 | Reserved field |
 | `V_YEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
+| `PLASIYERKODU` | [`TBLCARIPLASIYER`](02-cari.md#tblcariplasiyer) | matches PLASIYER_KODU |
+
 ## TBLKRTTHSLTEK
 
 Additional information of credit card collections
@@ -1304,6 +1453,12 @@ Bank payment plans
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK3` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK4` | TDBDATETIME | 8 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOKKODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
 
 ## TBLBNKONLINEPRM
 
@@ -1585,6 +1740,12 @@ Additional descriptions of MT940 transactions
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
+
 ## TBLBNKDESENMAS
 
 Bank file pattern headers
@@ -1687,6 +1848,12 @@ Investment fund definitions
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
 | `DUZELTMEYAPANKUL` | varchar | 12 | Last modified by |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `NETBANKAKODU` | [`TBLBNKSABIT`](#tblbnksabit) | matches NETBANKAKODU |
+
 ## TBLKRTMASFIRMA
 
 Company credit cards
@@ -1724,6 +1891,13 @@ Company credit cards
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `V_YEDEK1` | varchar | 50 | Reserved field |
 | `V_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `HESOZETMUHKODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `FAIZMUHKODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
 
 ## TBLKRTODEME
 
@@ -1768,6 +1942,13 @@ Company credit card payments
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `V_YEDEK1` | varchar | 50 | Reserved field |
 | `V_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
+| `PLASIYERKODU` | [`TBLCARIPLASIYER`](02-cari.md#tblcariplasiyer) | matches PLASIYER_KODU |
 
 ## TBLDBSFATURATRA
 
@@ -1835,6 +2016,13 @@ Direct debit system (DBS) invoice headers
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARI_KOD` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+| `NETHESKODU` | [`TBLBNKHESSABIT`](#tblbnkhessabit) | matches NETHESKODU |
+
 ## TBLDBSLIMITRISK
 
 DBS limit and risk information
@@ -1868,3 +2056,9 @@ DBS limit and risk information
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARI_KOD` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |

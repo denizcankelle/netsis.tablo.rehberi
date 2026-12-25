@@ -73,6 +73,13 @@
 <tr><td><code>S_YEDEK1</code></td><td>Reserved field</td><td>varchar (50)</td></tr>
 <tr><td><code>S_YEDEK2</code></td><td>Reserved field</td><td>varchar (50)</td></tr>
 </tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>HESAP_KODU</code></td><td><a href="TBLMUPLAN.html"><code>TBLMUPLAN</code></a></td><td>matches HESAP_KODU</td></tr>
+<tr><td><code>BILANCO_HESAP_KODU</code></td><td><a href="TBLMUPLAN.html"><code>TBLMUPLAN</code></a></td><td>matches HESAP_KODU</td></tr>
+<tr><td><code>NAKIT_HESAP_KODU</code></td><td><a href="TBLMUPLAN.html"><code>TBLMUPLAN</code></a></td><td>matches HESAP_KODU</td></tr>
+<tr><td><code>KDV_HESAP_KODU</code></td><td><a href="TBLMUPLAN.html"><code>TBLMUPLAN</code></a></td><td>matches HESAP_KODU</td></tr>
+</tbody></table>
 <h2>Indexes</h2>
 <table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
 <tr><td><code>TBLBUTCEBILESENMAS_IND_1</code></td><td>BUTCE_ID, BILESEN_TIPI</td></tr>

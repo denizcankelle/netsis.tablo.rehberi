@@ -37,6 +37,14 @@
 <tr><td><code>BILESENISKONTO</code></td><td>Bileşen iskontodan etkilenmesin</td><td>char (1)</td></tr>
 <tr><td><code>INCKEYNO</code></td><td>Otomatik artan kayıt numarası</td><td>TDBINTEGER (4)</td></tr>
 </tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>KOLISTOK_KODU</code></td><td><a href="TBLSTSABIT.html"><code>TBLSTSABIT</code></a></td><td>STOK_KODU ile eşleşir</td></tr>
+<tr><td><code>KOLIYAPKOD</code></td><td><a href="TBLESNYAPMAS.html"><code>TBLESNYAPMAS</code></a></td><td>YAPKOD ile eşleşir</td></tr>
+<tr><td><code>BILESENSTOK_KODU</code></td><td><a href="TBLSTSABIT.html"><code>TBLSTSABIT</code></a></td><td>STOK_KODU ile eşleşir</td></tr>
+<tr><td><code>BILESENYAPKOD</code></td><td><a href="TBLESNYAPMAS.html"><code>TBLESNYAPMAS</code></a></td><td>YAPKOD ile eşleşir</td></tr>
+<tr><td><code>PROJE_KODU</code></td><td><a href="TBLPROJE.html"><code>TBLPROJE</code></a></td><td>PROJE_KODU ile eşleşir</td></tr>
+</tbody></table>
 <h2>İndeksler</h2>
 <table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
 <tr><td><code>TBLSTOKKOLI_IND_1</code></td><td>KOLISTOK_KODU, KOLIYAPKOD, BILESENSTOK_KODU, BILESENYAPKOD (benzersiz)</td></tr>

@@ -22,6 +22,12 @@ Cash slip numbers
 | `TIP` | char | 1 | Type |
 | `FISNO` | TDBBELGENO | 15 | Slip / document number |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KSMAS_KOD` | [`TBLKASAMAS`](#tblkasamas) | matches KSMAS_KOD |
+
 ## TBLKASA
 
 Cash transactions
@@ -76,6 +82,15 @@ Cash transactions
 | `YEDEK9` | TDBINTEGER | 4 | Reserved field |
 | `YEDEK10` | TDBDATETIME | 8 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KSMAS_KOD` | [`TBLKASAMAS`](#tblkasamas) | matches KSMAS_KOD |
+| `PLASIYER_KODU` | [`TBLCARIPLASIYER`](02-cari.md#tblcariplasiyer) | matches PLASIYER_KODU |
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
+| `BFORMCARIKODU` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+
 ## TBLKASAMAS
 
 Cash account cards
@@ -103,6 +118,14 @@ Cash account cards
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
 | `YEDEK` | varchar | 35 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `MUH_KOD` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `KURFARKIGELIRKODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `KURFARKIGIDERKODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
 
 ## TBLKASAEK
 
@@ -141,3 +164,9 @@ Additional information of cash transactions
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KSMAS_KOD` | [`TBLKASAMAS`](#tblkasamas) | matches KSMAS_KOD |

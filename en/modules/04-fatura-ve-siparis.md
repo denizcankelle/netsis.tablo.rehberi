@@ -99,6 +99,12 @@ Document line descriptions
 | `I_YEDEK10` | TDBSMALLINT | 2 | Reserved field |
 | `G_YEDEK11` | TDBINTEGER | 4 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CKOD` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+
 ## TBLSIPAMAS
 
 Order headers
@@ -201,6 +207,16 @@ Order headers
 | `L_YEDEK9` | TDBINTEGER | 4 | Reserved field |
 | `D_YEDEK10` | TDBDATETIME | 8 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARI_KODU` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+| `CARI_KOD2` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
+| `ODEKOD` | [`TBLCAODEMAS`](02-cari.md#tblcaodemas) | matches ODEKOD |
+| `YAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
+
 ## TBLSEVKMAS
 
 Shipping and loading order headers
@@ -278,6 +294,14 @@ Shipping and loading order lines
 | `F_YEDEK2` | TDBFLOAT | 13 | Reserved field |
 | `F_YEDEK3` | TDBFLOAT | 13 | Reserved field |
 | `T_YEDEK1` | TDBDATETIME | 8 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `TESCARI` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+| `STOKKODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `YAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
 
 ## TBLSFATUPRM
 
@@ -540,6 +564,12 @@ Sales invoice parameters
 | `C_YEDEK19` | char | 1 | Reserved field |
 | `C_YEDEK20` | char | 1 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
+
 ## TBLSIPATRA
 
 Order lines
@@ -634,6 +664,20 @@ Order lines
 | `L_YEDEK9` | TDBINTEGER | 4 | Reserved field |
 | `D_YEDEK10` | TDBDATETIME | 8 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `FISNO, STHAR_FTIRSIP, SUBE_KODU` | [`TBLSIPAMAS`](#tblsipamas) | FISNO = FATIRS_NO, STHAR_FTIRSIP = FTIRSIP, same SUBE_KODU |
+| `STOK_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `DEPO_KODU` | [`TBLSTOKDP`](03-stok.md#tblstokdp) | matches DEPO_KODU |
+| `STHAR_CARIKOD` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+| `PLASIYER_KODU` | [`TBLCARIPLASIYER`](02-cari.md#tblcariplasiyer) | matches PLASIYER_KODU |
+| `MUH_KODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
+| `YAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
+| `MAMYAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
+
 ## TBLTAHSILAT
 
 Quick collection records
@@ -658,6 +702,13 @@ Quick collection records
 | `PLASIYER_KODU` | TDBPLASIYER | 8 | Salesperson code |
 | `REFERANS_KODU` | TDBREFKOD | 15 | Reference code |
 | `ENTEGREFKEY` | TDBENTKEY | 50 | Integration reference key |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
+| `PLASIYER_KODU` | [`TBLCARIPLASIYER`](02-cari.md#tblcariplasiyer) | matches PLASIYER_KODU |
 
 ## TBLNAKLIYE
 
@@ -703,6 +754,12 @@ Transport records
 | `V_YEDEK10` | varchar | 50 | Reserved field |
 | `V_YEDEK11` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `NAKCARKOD` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+
 ## TBLNAKLIYEBELGELINK
 
 Documents linked to transport
@@ -725,6 +782,12 @@ Documents linked to transport
 | `D_YEDEK8` | TDBDATETIME | 8 | Reserved field |
 | `V_YEDEK10` | varchar | 50 | Reserved field |
 | `V_YEDEK11` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARI_KOD` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
 
 ## TBLKAMYONSB
 
@@ -816,6 +879,13 @@ Additional descriptions of invoices/delivery notes
 | `I_YEDEK10` | TDBSMALLINT | 2 | Reserved field |
 | `G_YEDEK11` | TDBINTEGER | 4 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `FATIRSNO, FKOD, CKOD` | [`TBLFATUIRS`](#tblfatuirs) | FATIRSNO = FATIRS_NO, FKOD = FTIRSIP, CKOD = CARI_KODU |
+| `CKOD` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+
 ## TBLFATUSERI
 
 Invoice series
@@ -851,6 +921,13 @@ Split due dates of the invoice
 | `F_YEDEK3` | TDBFLOAT | 13 | Reserved field |
 | `I_YEDEK4` | TDBSMALLINT | 2 | Reserved field |
 | `I_YEDEK5` | TDBSMALLINT | 2 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CKOD` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
 
 ## TBLAFATUPRM
 
@@ -1113,6 +1190,12 @@ Purchase invoice parameters
 | `C_YEDEK19` | char | 1 | Reserved field |
 | `C_YEDEK20` | char | 1 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
+
 ## TBLARACTIP
 
 Vehicle types used for transport
@@ -1172,6 +1255,13 @@ Cost centers
 | `S_YEDEK3` | varchar | 35 | Reserved field |
 | `S_YEDEK4` | varchar | 35 | Reserved field |
 | `S_YEDEK5` | varchar | 35 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `MUHKOD` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `SATMUHKOD` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
 
 ## TBLFATKALEMILISKI
 
@@ -1292,6 +1382,17 @@ Invoice and delivery note headers
 | `L_YEDEK9` | TDBINTEGER | 4 | Reserved field |
 | `D_YEDEK10` | TDBDATETIME | 8 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARI_KODU` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+| `CARI_KOD2` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+| `PLA_KODU` | [`TBLCARIPLASIYER`](02-cari.md#tblcariplasiyer) | matches PLASIYER_KODU |
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
+| `ODEKOD` | [`TBLCAODEMAS`](02-cari.md#tblcaodemas) | matches ODEKOD |
+| `YAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
+
 ## TBLFARKLITESLIM
 
 Documents issued for a different delivery place
@@ -1316,6 +1417,13 @@ Documents issued for a different delivery place
 | `F_YEDEK1` | TDBFLOAT | 13 | Reserved field |
 | `F_YEDEK2` | TDBFLOAT | 13 | Reserved field |
 | `F_YEDEK3` | decimal | 13 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARI_KOD` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+| `STOK_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
 
 ## TBLKALEMDETAY
 
@@ -1500,6 +1608,12 @@ E-invoice records
 | `YEDEK11` | varchar | 250 | Reserved field |
 | `YEDEK12` | varchar | 250 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARI_KODU` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+
 ## TBLEFATZARF
 
 E-invoice and reply envelopes
@@ -1536,6 +1650,12 @@ E-invoice and reply envelopes
 | `YEDEK8` | datetime | 8 | Reserved field |
 | `YEDEK9` | varchar | 50 | Reserved field |
 | `YEDEK10` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARI_KODU` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
 
 ## TBLEFATYANIT
 
@@ -1680,6 +1800,12 @@ Additional deductible VAT information of the document
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARI_KODU` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+
 ## TBLEFATPRM
 
 E-invoice parameters
@@ -1748,6 +1874,12 @@ E-archive invoices
 | `YEDEK10` | varchar | 250 | Reserved field |
 | `YEDEK11` | varchar | 250 | Reserved field |
 | `YEDEK12` | varchar | 250 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARI_KODU` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
 
 ## TBLEARSIVPRM
 
@@ -1843,6 +1975,12 @@ E-invoice lines
 | `I_YEDEK2` | TDBINTEGER | 4 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
 
 ## TBLEFATKALEMDELIVERY
 
@@ -2040,6 +2178,13 @@ Withholding codes and rates
 | `S_YEDEK9` | varchar | 50 | Reserved field |
 | `S_YEDEK10` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SATIS_HESAP_KODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `ALIS_HESAP_KODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+
 ## TBLEFATURALOG
 
 E-invoice logs
@@ -2220,6 +2365,12 @@ E-delivery note lines
 | `SIPARIS_TARIH` | TDBDATETIME | 8 | Order date |
 | `SIRA` | TDBINTEGER | 4 | Sequence number |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+
 ## TBLEIRSMAS
 
 E-delivery note headers; sender and recipient data
@@ -2386,3 +2537,9 @@ Expenses of wholesale market invoices
 | `HKSDIGERKDVORAN` | TDBFLOAT | 13 | Other expense VAT rate |
 | `HKSDIGERTUTAR` | TDBFLOAT | 13 | Other expense amount |
 | `HKSDIGERKDVTUTAR` | TDBFLOAT | 13 | Other expense VAT amount |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CKOD` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |

@@ -154,6 +154,12 @@ Work centers
 | `AKISTIPLI` | char | 1 | Whether it is a flow-type work center |
 | `AKISTIPLIILKMAKINE_ID` | TDBINTEGER | 4 | First machine of the flow-type work center |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARI_KOD` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+
 ## TBLISTASYON_TAKVIM
 
 Work center calendar
@@ -214,6 +220,14 @@ MRP results of stored plans
 | `YAPKOD` | varchar | 15 | Flexible configuration code |
 | `YEDEK` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `SATICI_KODU` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+| `YAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
+
 ## TBLBCK_MRPSIP
 
 Order records of stored plans
@@ -250,6 +264,14 @@ Order records of stored plans
 | `YEDEK5` | char | 1 | Reserved field |
 | `YEDEK6` | TDBDATETIME | 8 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `YAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
+| `TEPEMAMYAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
+
 ## TBLBCK_MRPPLAN
 
 Stored production plans
@@ -274,6 +296,13 @@ Stored production plans
 | `FABRIKA_KODU` | varchar | 35 | Factory code |
 | `INCKEYNO` | TDBINTEGER | 4 | Auto-increment record number |
 | `YEDEK` | varchar | 11 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `MAMUL_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `YAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
 
 ## TBLBCK_MRP_DETAIL
 
@@ -300,6 +329,16 @@ MRP details of stored plans
 | `ISEMMIK` | TDBFLOAT | 13 | Work order quantity |
 | `TEPESIPNO` | varchar | 15 | Not used |
 | `TEPESIPKONT` | TDBSMALLINT | 2 | Not used |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `HAMKOD` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `HAMYAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
+| `MAMKOD` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `MAMYAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
+| `TEPEMAMYAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
 
 ## TBLMRP
 
@@ -335,6 +374,14 @@ MRP results
 | `BUGUNISEMGIRIS` | TDBFLOAT | 13 | Work order receipts today |
 | `YAPKOD` | varchar | 15 | Flexible configuration code |
 | `YEDEK` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `SATICI_KODU` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+| `YAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
 
 ## TBLMRPSIP
 
@@ -376,6 +423,15 @@ Orders included in MRP
 | `YEDEK5` | char | 1 | Reserved field |
 | `YEDEK6` | TDBDATETIME | 8 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `SATICI_KODU` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+| `YAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
+| `TEPEMAMYAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
+
 ## TBLMRPPLAN
 
 Requirements planning records
@@ -402,6 +458,13 @@ Requirements planning records
 | `INCKEYNO` | TDBINTEGER | 4 | Auto-increment record number |
 | `YENI_SIPARIS` | char | 1 | New order number |
 | `YEDEK` | varchar | 11 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `MAMUL_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `YAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
 
 ## TBLMPS
 
@@ -440,6 +503,13 @@ Master production schedule forecasts by period
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `V_YEDEK1` | varchar | 50 | Reserved field |
 | `V_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `YAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
 
 ## TBLMGPMAS
 
@@ -512,6 +582,16 @@ MRP details
 | `MAMYAPKOD` | varchar | 15 | Configuration code of the finished product |
 | `TEPEMAMYAPKOD` | varchar | 15 | Configuration code of the main finished product |
 | `TEPESIPKONT` | TDBSMALLINT | 2 | Not used |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `HAMKOD` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `MAMKOD` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `HAMYAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
+| `MAMYAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
+| `TEPEMAMYAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
 
 ## TBLMRP2PARAM
 
@@ -720,6 +800,12 @@ Production machines
 | `V_YEDEK10` | varchar | 50 | Reserved field |
 | `V_YEDEK11` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARI_KOD` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+
 ## TBLMPSKAPASITE
 
 Master production schedule capacity calculations
@@ -768,6 +854,13 @@ Work center capacities
 | `OPNO` | varchar | 8 | Operation number |
 | `YAPKOD` | varchar | 15 | Flexible configuration code |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `MAMULKODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `YAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
+
 ## TBLFORECAST
 
 Sales forecast records
@@ -797,6 +890,13 @@ Sales forecast records
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `V_YEDEK1` | varchar | 50 | Reserved field |
 | `V_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `YAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
 
 ## TBLFORECASTHAZIRLIK
 
@@ -837,6 +937,13 @@ Forecast preparation data
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `YAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
 
 ## TBLFORECASTTIP
 
@@ -1003,6 +1110,12 @@ MRP order links
 | `D_YEDEK3` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK4` | TDBDATETIME | 8 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISEMRINO` | [`TBLISEMRI`](10-uretim.md#tblisemri) | matches ISEMRINO |
+
 ## TBLMRPDENGELEMESABLON
 
 MRP balancing templates
@@ -1102,6 +1215,12 @@ Budget balance sheet values
 | `D_YEDEK3` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK4` | TDBDATETIME | 8 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `HESAP_KODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+
 ## TBLBUTCEBILESENMAS
 
 Budget components
@@ -1162,6 +1281,15 @@ Budget components
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `HESAP_KODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `BILANCO_HESAP_KODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `NAKIT_HESAP_KODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `KDV_HESAP_KODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
 
 ## TBLBUTCEBILESENROLTRA
 
@@ -1336,6 +1464,12 @@ Budget cash flow
 | `D_YEDEK3` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK4` | TDBDATETIME | 8 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `HESAP_KODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+
 ## TBLBUTCEODEPLANMAS
 
 Budget payment plan headers
@@ -1435,6 +1569,16 @@ Budget parameters
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BIL_NAKIT_HESAP_KODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `BORC_BIL_TAKIP_HES_KODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `ALACAK_BIL_TAKIP_HES_KODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `BORC_KDV_HES_KODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
+| `ALACAK_KDV_HES_KODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
 
 ## TBLBUTCEROLTRA
 
@@ -1586,6 +1730,12 @@ Operation and resource mappings
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `YAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
+
 ## TBLURETMAKKAYES
 
 Machine and resource mappings
@@ -1624,6 +1774,12 @@ Machine and resource mappings
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `YAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
 
 ## TBLURETKAYNAKHAR
 
@@ -1808,6 +1964,13 @@ Production setup times
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SOURCE_YAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
+| `DEST_YAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
 
 ## TBLURETKEYVALUE
 
@@ -2009,6 +2172,12 @@ Operation and machine mappings
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `YAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
+
 ## TBLBCK_MGPMAS
 
 Backup of requirements plan (MGP) headers
@@ -2094,6 +2263,13 @@ Backup of master production schedule (MPS) headers
 | `C_YEDEK1` | char | 1 | Reserved field |
 | `C_YEDEK2` | char | 1 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `YAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
+
 ## TBLBCK_MPSTRA
 
 Backup of master production schedule (MPS) lines
@@ -2137,6 +2313,13 @@ Backup of master production schedule (MPS) lines
 | `B_YEDEK2` | TDBBYTE | 1 | Reserved field |
 | `C_YEDEK1` | char | 1 | Reserved field |
 | `C_YEDEK2` | char | 1 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOK_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `YAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
 
 ## TBLBCK_MPSTRADETAIL
 
@@ -2188,3 +2371,12 @@ Backup of master production schedule (MPS) line details
 | `B_YEDEK2` | TDBBYTE | 1 | Reserved field |
 | `C_YEDEK1` | char | 1 | Reserved field |
 | `C_YEDEK2` | char | 1 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOKKODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `YAPKOD` | [`TBLESNYAPMAS`](03-stok.md#tblesnyapmas) | matches YAPKOD |
+| `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
+| `CARIKOD` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |

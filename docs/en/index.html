@@ -61,7 +61,7 @@ td:nth-child(3){color:var(--mut);white-space:nowrap}
 <p id="d" role="status">Loading…</p>
 <div id="s"></div>
 <p>* table description, † field description inferred only from the name. Not official Logo documentation; check in your own database.</p>
-<p><a href="tablolar.html">All tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/sema/netsis.html">relationship diagram</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/">search all programs at once</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/guide/code-lists.md">code lists</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a>, <a href="https://denizcankelle.github.io/tiger.tablo.rehberi/">Tiger table guide</a>, <a href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/">SAP table guide</a></p>
+<p><a href="tablolar.html">All tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/sema/netsis.html">relationship diagram</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/kod/netsis.html">most used codes</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/">search all programs at once</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/guide/code-lists.md">code lists</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a>, <a href="https://denizcankelle.github.io/tiger.tablo.rehberi/">Tiger table guide</a>, <a href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/">SAP table guide</a></p>
 <p><a id="sur" href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/CHANGELOG.md">Version and changes</a></p>
 </main>
 <script>
@@ -95,7 +95,8 @@ function tabloKart(t,a,k,p){
   c.innerHTML=`<div class="ust"><button type="button" class="kp">Copy table name</button>${t.a.length?`<a href="${'tablo/'+t.t.replace(/^\/|\/$/g,'').replace(/\W+/g,'_')+'.html'}">Table page</a>`:""}<a href="${DEPO}/blob/main/en/modules/${t.f}#${t.a.length?t.t.toLowerCase():''}">Open on GitHub</a></div>`
   +(x?`<p>Key: <code>${kac(x)}</code></p>`:'')
   +(t.a.length?`<table><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>${t.a.map(({v})=>`<tr><td><code>${vurgu(v[0],k)}</code></td><td>${vurgu(v[5],k)}</td><td>${kac(v[1])}${v[2]?` (${kac(v[2])})`:''}${v[3]==='hayır'?', required':''}</td></tr>`).join('')}</tbody></table>`:'<p>This table has no field list yet.</p>')
-  +(t.i?`<h2>Indexes</h2><ul>${t.i.map(x=>`<li><code>${kac(x[0])}</code>: ${kac(x[1])}${x[2]==='evet'?' (unique)':''}</li>`).join('')}</ul>`:'');
+  +(t.r&&t.r.length?`<h2>Related tables</h2><ul>${t.r.map(x=>`<li><code>${kac(x[0])}</code> → <a href="?q=${encodeURIComponent(x[1])}"><code>${kac(x[1])}</code></a> (${kac(x[2])})</li>`).join('')}</ul>`:'')
+  +(t.i&&t.i.length?`<h2>Indexes</h2><ul>${t.i.map(x=>`<li><code>${kac(x[0])}</code>: ${kac(x[1])}${x[2]==='evet'?' (unique)':''}</li>`).join('')}</ul>`:'');
   c.querySelector('.kp').onclick=e=>kopya(e.target,t.t)})}
 function ara(){
  const ham=$('q').value.trim(),k=ifade(sade(ham)).split(/[\s.~"-]+/).filter(w=>w&&w!=='dbo'),m=$('m').value;
@@ -127,7 +128,7 @@ function ara(){
  tekil='';
 }
 fetch('veri.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(v=>{
- V=v;if(v.s)$('sur').textContent=`Version ${v.s} and changes`;T=v.t.map(([t,m,d,f,c,i])=>{const a=c.map(x=>({v:x,s:ara_(x[0]+' '+x[5])}));return{t,m,d,f,a,i,ad:sade(t),s:ara_(t+' '+d),h:a.map(x=>x.s).join(' ')}});
+ V=v;if(v.s)$('sur').textContent=`Version ${v.s} and changes`;T=v.t.map(([t,m,d,f,c,i,r])=>{const a=c.map(x=>({v:x,s:ara_(x[0]+' '+x[5])}));return{t,m,d,f,a,i,r,ad:sade(t),s:ara_(t+' '+d),h:a.map(x=>x.s).join(' ')}});
  R=v.r.map(x=>({v:x,s:ara_(x.join(' '))}));
  v.m.forEach((x,i)=>$('m').add(new Option(x,i)));
  const u=new URLSearchParams(location.search);$('q').value=u.get('q')||'';const i=v.m.indexOf(u.get('m'));if(i>=0)$('m').value=i;if(u.get('g')==='queries')gor='r';

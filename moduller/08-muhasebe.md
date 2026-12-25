@@ -125,6 +125,29 @@ Muhasebe parametreleri
 
 Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4` (char 1), `YEDEK5` (char 1), `YEDEK6` (char 1), `YEDEK7` (char 1), `YEDEK8` (char 1), `YEDEK9` (char 1), `YEDEK10` (char 1)
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KASA_TAHSIL` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `KASA_TEDIYE` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `CEVRIM_GIDER` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `CEVRIM_GELIR` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `ENF_DUZ_HESKOD_BORC` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `ENF_DUZ_HESKOD_ALACAK` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `YUVHESAPKODU` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `AYUVHESAPKODU` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `YUVHESMASKE1` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `YUVHESMASKE2` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `YUVHESMASKE3` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `YUVHESMASKE4` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `YUVHESMASKE5` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `YUVHESMASKE6` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `YUVHESMASKE7` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `YUVHESMASKE8` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `YUVHESMASKE9` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `YUVHESMASKE10` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+
 **İndeksler**
 
 | İndeks | Alanlar | Benzersiz | Tür |
@@ -154,6 +177,13 @@ Yansıtma hesapları
 | `YANSITMA_KODU` | TDBMUHKOD | 35 | evet |  | Hesap için girilen yansıtma hesabı |
 | `KONTROL` | char | 1 | evet |  | Kontrol bilgisi |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `MUHASEBE_KODU` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `YANSITMA_KODU` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+
 **İndeksler**
 
 | İndeks | Alanlar | Benzersiz | Tür |
@@ -180,6 +210,13 @@ Gelir hesapları yansıtma tanımları
 | `MUHASEBE_KODU` | TDBMUHKOD | 35 | hayır | PK | Muhasebe hesap kodu |
 | `YANSITMA_KODU` | TDBMUHKOD | 35 | evet |  | Hesap için girilen yansıtma hesabı |
 | `KONTROL` | char | 1 | evet |  | Kontrol bilgisi |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `MUHASEBE_KODU` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `YANSITMA_KODU` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
 
 **İndeksler**
 
@@ -363,6 +400,15 @@ Muhasebe fiş satırları
 | `EDEFTER_SIRA` | TDBINTEGER | 4 | evet |  | e-Defterdeki sıra † |
 
 Yedek alanlar: `YEDEK1` (varchar 8), `YEDEK2` (varchar 8), `YEDEK3` (TDBFLOAT 13), `YEDEK4` (TDBFLOAT 13), `YEDEK5` (TDBSMALLINT 2), `YEDEK6` (TDBSMALLINT 2), `YEDEK7` (TDBINTEGER 4), `YEDEK8` (char 1), `YEDEK9` (char 1), `YEDEK10` (TDBBYTE 1), `YEDEK11` (TDBDATETIME 8)
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `FISNO, AY_KODU` | [`TBLMUHMAS`](#tblmuhmas) | FISNO = MAS_FISNO, AY_KODU eşit |
+| `HES_KOD` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `PROJE_KODU` | [`TBLPROJE`](#tblproje) | PROJE_KODU ile eşleşir |
+| `BFORMCARIKODU` | [`TBLCASABIT`](02-cari.md#tblcasabit) | CARI_KOD ile eşleşir |
 
 **İndeksler**
 
@@ -564,6 +610,12 @@ Proje ek bilgileri
 | `ISLETMEKODU` | TDBSMALLINT | 2 | hayır |  | İşletme kodu |
 | `PROJEKODU` | TDBPROJEKOD | 15 | hayır | PK | Proje kodu |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `PROJEKODU` | [`TBLPROJE`](#tblproje) | PROJE_KODU ile eşleşir |
+
 **İndeksler**
 
 | İndeks | Alanlar | Benzersiz | Tür |
@@ -594,6 +646,12 @@ Projenin bağlı olduğu veritabanları
 | `YIL` | TDBSMALLINT | 2 | evet |  | Bağlı veritabanının ait olduğu yıl |
 
 Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (TDBINTEGER 4), `IYEDEK2` (TDBINTEGER 4), `IYEDEK3` (TDBINTEGER 4), `IYEDEK4` (TDBINTEGER 4), `FYEDEK1` (TDBFLOAT 13), `FYEDEK2` (TDBFLOAT 13), `FYEDEK3` (TDBFLOAT 13), `FYEDEK4` (TDBFLOAT 13), `DYEDEK1` (TDBDATETIME 8), `DYEDEK2` (TDBDATETIME 8), `DYEDEK3` (TDBDATETIME 8), `DYEDEK4` (TDBDATETIME 8)
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `PROJE_KODU` | [`TBLPROJE`](#tblproje) | PROJE_KODU ile eşleşir |
 
 **İndeksler**
 
@@ -1028,6 +1086,12 @@ Aylık mizan verileri
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `F_YEDEK5` (TDBFLOAT 13), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `I_YEDEK5` (TDBINTEGER 4)
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `HESAP_KODU` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+
 **İndeksler**
 
 | İndeks | Alanlar | Benzersiz | Tür |
@@ -1072,6 +1136,12 @@ Düzeltilecek stok muhasebe hesapları
 
 Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `YEDEK4` (TDBINTEGER 4), `YEDEK5` (TDBFLOAT 13), `YEDEK6` (TDBFLOAT 13), `YEDEK7` (TDBFLOAT 13), `YEDEK8` (TDBFLOAT 13), `YEDEK9` (TDBDATETIME 8), `YEDEK10` (varchar 50)
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `HESAPKODU` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+
 **İndeksler**
 
 | İndeks | Alanlar | Benzersiz | Tür |
@@ -1110,6 +1180,13 @@ Yardımcı servis dağıtımı geçici verileri
 | `TUTARDZLT` | TDBFLOAT | 13 | evet |  | Yedek alan |
 | `FIRMADOVTUTVADE` | TDBFLOAT | 13 | evet |  | Yedek alan |
 | `FIRMADOVTUTDZLT` | TDBFLOAT | 13 | evet |  | Yedek alan |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `DAGITIMPROJE` | [`TBLPROJE`](#tblproje) | PROJE_KODU ile eşleşir |
+| `ALACAKPROJE` | [`TBLPROJE`](#tblproje) | PROJE_KODU ile eşleşir |
 
 **İndeksler**
 
@@ -1553,6 +1630,49 @@ KDV beyanı verileri
 | `EMAIL` | varchar | 39 | evet |  | E-posta adresi |
 | `BEYAN_TCKIMLIKNO` | varchar | 11 | evet |  | Beyannamedeki TC kimlik numarası † |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KDV1_MKOD` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `KDV2_MKOD` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `KDV3_MKOD` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `KDV4_MKOD` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `KDV5_MKOD` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `ILAVE_KDV_MKOD` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `BU_DONEM_INDIRILECEK_MKOD` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `SATISTAN_IADE_INDIRILECEK_MKOD` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `T_IKAMET_ETM_YOLCU_IADE_MKOD` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `OZEL_MATRAH_DAHIL_OLMAYAN_MKOD` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `KISMI_ISTISNA_MKOD` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `IHRACAT_ISTISNA_MKOD` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `IHRACAT_ISTISNA_KDV_MKOD` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `D_HAV_DEMYOL_ISTISNA_MKOD` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `D_HAV_DEMYOL_ISTISNA_KDV_MKOD` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `LIMAN_HAV_HIZM_IST_MKOD` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `LIMAN_HAV_HIZM_IST_KDV_MKOD` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `PETROL_ARAMA_ISTISNA_MKOD` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `PETROL_ARAMA_ISTISNA_KDV_MKOD` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `TES_MALLAR_ISTISNA_MKOD` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `TES_MALLAR_ISTISNA_KDV_MKOD` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `TRAN_TASIMA_ISTISNA_MKOD` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `TRAN_TASIMA_ISTISNA_KDV_MKOD` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `T_IKA_ETMYOLCU_ISTISNA_MKOD` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `T_IKA_ETMYOLCU_ISTISNA_KDVMKOD` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `DIPL_KURULUS_ISTISNA_MKOD` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `DIPL_KURULUS_ISTISNA_KDV_MKOD` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `SHURDA_TESLIM_ISTISNA_MKOD` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `SHURDA_TESLIM_ISTISNA_KDVMKOD` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `IHRAC1_MAT_MKOD` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `IHRAC1_MKOD` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `IHRAC2_MAT_MKOD` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `IHRAC2_MKOD` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `IHRAC3_MAT_MKOD` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `IHRAC3_MKOD` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `IHRAC4_MAT_MKOD` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `IHRAC4_MKOD` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+| `KREDIKARTMKOD` | [`TBLMUPLAN`](#tblmuplan) | HESAP_KODU ile eşleşir |
+
 **İndeksler**
 
 | İndeks | Alanlar | Benzersiz | Tür |
@@ -1876,6 +1996,12 @@ Beyannamede kullanılan vergi daireleri
 |---|---|---|---|---|---|
 | `ISLETMEKODU` | TDBSMALLINT | 2 | hayır |  | İşletme kodu |
 | `PROJEKODU` | TDBPROJEKOD | 15 | hayır | PK | Proje kodu |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `PROJEKODU` | [`TBLPROJE`](#tblproje) | PROJE_KODU ile eşleşir |
 
 ## TBLBFORMMASEK
 

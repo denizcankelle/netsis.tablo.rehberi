@@ -17,6 +17,7 @@
 <nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m2">Stock</a></nav>
 <h1><code>TBLSTOKDP</code> table</h1>
 <p>Warehouse definitions. Part of the Stock module in the Logo Netsis database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 2</a></p>
 <p>Primary key: <code>DEPO_KODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -40,6 +41,14 @@
 <tr><td><code>C_YEDEK2</code></td><td>Reserved field</td><td>char (1)</td></tr>
 <tr><td><code>D_YEDEK1</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
 </tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>CARI_KODU</code></td><td><a href="TBLCASABIT.html"><code>TBLCASABIT</code></a></td><td>matches CARI_KOD</td></tr>
+</tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Stock%20by%20warehouse">Stock by warehouse</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/netsis-stok-bakiyesi.html">Netsis: which table holds the stock balance?</a></li></ul>
+<h2>Tables that refer to this table</h2>
+<p><a href="TBLSTSABIT.html"><code>TBLSTSABIT</code></a>, <a href="TBLSTOKPH.html"><code>TBLSTOKPH</code></a>, <a href="TBLSAYIM.html"><code>TBLSAYIM</code></a>, <a href="TBLSERITRA.html"><code>TBLSERITRA</code></a>, <a href="TBLSTOK_MADABC.html"><code>TBLSTOK_MADABC</code></a>, <a href="TBLSAYIMSERI.html"><code>TBLSAYIMSERI</code></a>, <a href="TBLSTHAR.html"><code>TBLSTHAR</code></a>, <a href="TBLREPLANISH.html"><code>TBLREPLANISH</code></a>, <a href="TBLREPALNISH.html"><code>TBLREPALNISH</code></a>, <a href="TBLSIPATRA.html"><code>TBLSIPATRA</code></a>, <a href="TBLISEMRI.html"><code>TBLISEMRI</code></a>, <a href="TBLTEKLIFTRA.html"><code>TBLTEKLIFTRA</code></a>, <a href="TBLTIPDETAY.html"><code>TBLTIPDETAY</code></a>, <a href="TBLSIPDETAY.html"><code>TBLSIPDETAY</code></a>, <a href="TBLPOSAKTARILANLAR.html"><code>TBLPOSAKTARILANLAR</code></a>, <a href="TBLMAGAZALAR.html"><code>TBLMAGAZALAR</code></a>, <a href="TBLKKDEP.html"><code>TBLKKDEP</code></a>, <a href="TBLDEPMAS.html"><code>TBLDEPMAS</code></a>, <a href="TBLDEPSAYIMSERI.html"><code>TBLDEPSAYIMSERI</code></a>, <a href="TBLTMPDISSIPATRA.html"><code>TBLTMPDISSIPATRA</code></a>, <a href="TBLDAGVASITABILGI.html"><code>TBLDAGVASITABILGI</code></a>, <a href="TBLDAGPARAM.html"><code>TBLDAGPARAM</code></a>, <a href="TBLBKMPRM.html"><code>TBLBKMPRM</code></a>, <a href="TBLPROFORMATRA.html"><code>TBLPROFORMATRA</code></a></p>
 <h2>Indexes</h2>
 <table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
 <tr><td><code>TBLSTOKDP_IND_1</code></td><td>CARI_KODU</td></tr>
