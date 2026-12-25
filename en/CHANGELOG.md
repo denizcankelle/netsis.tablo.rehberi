@@ -2,6 +2,11 @@
 
 [← Home](README.md) · [Türkçe](../DEGISIKLIKLER.md)
 
+## 1.7.1 (2026-12-25)
+
+- Field types that were shifted by one row in `TBLKKGRP`, `TBLMSENNO` and `TBLCONFIGACIKLAMALAR` were corrected; types that could not be confirmed were left empty
+- The relationship diagrams are now on the site too, with the linking field and a description of each table
+
 ## 1.7.0 (2026-12-25)
 
 - 42 new tables: e-delivery notes, e-producer receipts, KVKK, company credit cards, insurance policies, cash flow, document locks and others

@@ -813,30 +813,30 @@ Product configuration descriptions
 
 | Field | Type | Length | Description |
 |---|---|---|---|
-| `INCKEYNO` | TDBSMALLINT | 2 | Auto-increment record number |
-| `ISLETME_KODU` | TDBINTEGER | 4 | Enterprise code |
-| `SUBE_KODU` | TDBINTEGER | 4 | Branch code |
-| `CONFIGMAS_ID` | varchar | 5 | Number of the TBLCONFIGMAS record |
-| `ACIKLAMA` | varchar | 30 | Description |
-| `SYSTEM_MESSAGE` | TDBSTOKKOD | 35 | Whether it is a system message |
-| `KAYITYAPANKUL` | varchar | 30 | User who created the record |
-| `KAYITTARIHI` | TDBCARIKOD | 15 | Record creation date |
-| `DUZELTMEYAPANKUL` | TDBBELGENO | 15 | Last modified by |
-| `DUZELTMETARIHI` | char | 1 | Last modification date |
-| `C_YEDEK1` | varchar | 15 | Reserved field |
-| `C_YEDEK2` | varchar | 35 | Reserved field |
-| `I_YEDEK1` | TDBFLOAT | 13 | Reserved field |
-| `I_YEDEK2` | TDBDATETIME | 8 | Reserved field |
-| `I_YEDEK3` | TDBDATETIME | 8 | Reserved field |
-| `I_YEDEK4` | TDBDATETIME | 8 | Reserved field |
-| `F_YEDEK1` | TDBDATETIME | 8 | Reserved field |
-| `F_YEDEK2` | TDBBELGENO | 15 | Reserved field |
-| `F_YEDEK3` | TDBFLOAT | 13 | Reserved field |
-| `F_YEDEK4` | TDBDATETIME | 8 | Reserved field |
-| `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
-| `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
-| `D_YEDEK3` | TDBDATETIME | 8 | Reserved field |
-| `D_YEDEK4` | varchar | 5 | Reserved field |
+| `INCKEYNO` |  |  | Auto-increment record number |
+| `ISLETME_KODU` |  |  | Enterprise code |
+| `SUBE_KODU` |  |  | Branch code |
+| `CONFIGMAS_ID` |  |  | Number of the TBLCONFIGMAS record |
+| `ACIKLAMA` |  |  | Description |
+| `SYSTEM_MESSAGE` |  |  | Whether it is a system message |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | User who created the record |
+| `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
+| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+| `C_YEDEK1` |  |  | Reserved field |
+| `C_YEDEK2` |  |  | Reserved field |
+| `I_YEDEK1` |  |  | Reserved field |
+| `I_YEDEK2` |  |  | Reserved field |
+| `I_YEDEK3` |  |  | Reserved field |
+| `I_YEDEK4` |  |  | Reserved field |
+| `F_YEDEK1` |  |  | Reserved field |
+| `F_YEDEK2` |  |  | Reserved field |
+| `F_YEDEK3` |  |  | Reserved field |
+| `F_YEDEK4` |  |  | Reserved field |
+| `D_YEDEK1` |  |  | Reserved field |
+| `D_YEDEK2` |  |  | Reserved field |
+| `D_YEDEK3` |  |  | Reserved field |
+| `D_YEDEK4` |  |  | Reserved field |
 
 ## TBLCONFIGALTERNATIFGRUP
 

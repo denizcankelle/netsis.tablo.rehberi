@@ -2,6 +2,11 @@
 
 Sürüm numarası: ilk sayı yapı değişince, ikinci sayı içerik eklenince, üçüncü sayı küçük düzeltmelerde artar.
 
+## 1.7.1 (2026-12-25)
+
+- `TBLKKGRP`, `TBLMSENNO` ve `TBLCONFIGACIKLAMALAR` tablolarında bir satır kaymış olan alan tipleri düzeltildi; doğrulanamayan tipler boş bırakıldı
+- İlişki şemaları artık sitede de var: her bağlantının alanı ve tablonun açıklamasıyla
+
 ## 1.7.0 (2026-12-25)
 
 - 42 yeni tablo: e-İrsaliye, e-Müstahsil, KVKK, firma kredi kartı, sigorta poliçesi, nakit akış, belge kilitleme ve diğerleri
