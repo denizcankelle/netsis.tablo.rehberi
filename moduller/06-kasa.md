@@ -7,7 +7,7 @@
 | [`TBLKASANUM`](#tblkasanum) | Kasa fiş numaraları | 4 |
 | [`TBLKASA`](#tblkasa) | Kasa hareketleri | 45 |
 | [`TBLKASAMAS`](#tblkasamas) | Kasa kartları | 19 |
-| [`TBLKASAEK`](#tblkasaek) | Kasa hareketi ek bilgileri * | 29 |
+| [`TBLKASAEK`](#tblkasaek) | Kasa hareketi ek bilgileri | 29 |
 
 ## TBLKASANUM
 
@@ -111,7 +111,6 @@ Yedek alanlar: `YEDEK1` (varchar 8), `YEDEK2`, `YEDEK3`, `YEDEK4`, `YEDEK5`, `YE
 
 **Varsayılan değerler:** `DOVIZTUT` = 0, `KUR` = 0, `ONAYNUM` = 0, `ONAYTIPI` = 'A', `TUTAR` = 0
 
-
 ## TBLKASAMAS
 
 Kasa kartları
@@ -159,10 +158,9 @@ Yedek alanlar: `YEDEK` (varchar 35)
 
 **Varsayılan değerler:** `CEVRIMTIPI` = 0, `DOVIZTIPI` = 0, `KSSONDEV_T` = 0, `KSSONDEV_DOVIZ` = 0
 
-
 ## TBLKASAEK
 
-Kasa hareketi ek bilgileri *
+Kasa hareketi ek bilgileri
 
 **Birincil anahtar:** `INCKEY_NO`
 
@@ -206,4 +204,3 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 | Ad | Alanlar |
 |---|---|
 | `TBLKASAEK_FKEY` | `SUBE_KODU` |
-

@@ -11,8 +11,8 @@
 | [`TBLDEKOTRA`](#tbldekotra) | Voucher lines |
 | [`TBLDEKPRM`](#tbldekprm) | Income tax withholding details of general vouchers |
 | [`TBLDEKSERI`](#tbldekseri) | Voucher series |
-| [`TBLDEKOMAS`](#tbldekomas) | Voucher headers * |
-| [`TBLDEKOTRAEK`](#tbldekotraek) | Additional information of voucher lines * |
+| [`TBLDEKOMAS`](#tbldekomas) | Voucher headers |
+| [`TBLDEKOTRAEK`](#tbldekotraek) | Additional information of voucher lines |
 
 ## TBLDEKONO
 
@@ -215,7 +215,7 @@ Voucher series
 
 ## TBLDEKOMAS
 
-Voucher headers *
+Voucher headers
 
 **Fields**
 
@@ -240,7 +240,7 @@ Voucher headers *
 
 ## TBLDEKOTRAEK
 
-Additional information of voucher lines *
+Additional information of voucher lines
 
 **Fields**
 

@@ -1,17 +1,19 @@
 # Kullanıcı İşlemleri Modülü
 
-[← Ana sayfa](../README.md) · 8 tablo
+[← Ana sayfa](../README.md) · 10 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
 | [`TBLSATIRGUVENLIK`](#tblsatirguvenlik) | Satır bazı güvenlik tanımları | 19 |
-| [`TBLKULEMAIL`](#tblkulemail) | Kullanıcı e-posta tanımları | 5 |
-| [`TBLKULLANHAKP`](#tblkullanhakp) | Kullanıcı modül yetkileri | 17 |
-| [`TBLKULLANP`](#tblkullanp) | Kullanıcılar | 47 |
-| [`TBLKULLANPROGP`](#tblkullanprogp) | Kullanıcı program yetkileri | 18 |
+| [`TBLKULEMAIL`](#tblkulemail) | Kullanıcı e-posta tanımları | 7 |
+| [`TBLKULLANHAKP`](#tblkullanhakp) | Kullanıcı modül yetkileri | 19 |
+| [`TBLKULLANP`](#tblkullanp) | Kullanıcılar | 50 |
+| [`TBLKULLANPROGP`](#tblkullanprogp) | Kullanıcı program yetkileri | 20 |
 | [`TBLKULPARAM`](#tblkulparam) | Kullanıcı parametreleri | 27 |
 | [`TBLKULLANENET`](#tblkullanenet) | e-Netsis kullanıcı güvenlik sorusu bilgileri | 18 |
 | [`TBLKOLONGUVENLIK`](#tblkolonguvenlik) | Kolon bazında geçerli değerler | 22 |
+| [`TBLLOCKEDDATAMAS`](#tbllockeddatamas) | Kilitlenen belgeler | 18 |
+| [`TBLLOCKEDDATAYETKILILER`](#tbllockeddatayetkililer) | Kilitli belgeyi açabilen kullanıcılar | 19 |
 
 ## TBLSATIRGUVENLIK
 
@@ -51,6 +53,8 @@ Kullanıcı e-posta tanımları
 | `EMAILKULID` | varchar | 100 | evet |  | E-posta gönderilecek kullanıcı |
 | `CCMAILKULID` | varchar | 100 | evet |  | CC'ye eklenecek kullanıcı |
 | `SMSKULID` | varchar | 100 | evet |  | SMS gönderilecek kullanıcı |
+| `NOTIF_SSO_USERID` | varchar | 100 | evet |  | Bildirim gönderilecek kullanıcının SSO numarası |
+| `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
 
 **İndeksler**
 
@@ -66,7 +70,6 @@ Kullanıcı e-posta tanımları
 | `TBLKULEMAIL_FKEY` | `ISLETME_KODU` |
 
 **Varsayılan değerler:** `ISLEMTIPI` = 'A'
-
 
 ## TBLKULLANHAKP
 
@@ -89,6 +92,8 @@ Kullanıcı modül yetkileri
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
+| `TRH_KILIT_GUNGECMIS` | TDBINTEGER | 4 | hayır |  | Tarih kilidinde izin verilen geçmiş gün |
+| `TRH_KILIT_GUNGELECEK` | TDBINTEGER | 4 | hayır |  | Tarih kilidinde izin verilen gelecek gün |
 
 Yedek alanlar: `YEDEK1` (TDBINTEGER 4), `YEDEK2` (TDBINTEGER 4), `YEDEK3` (char 1), `YEDEK4` (char 1), `YEDEK5` (TDBDATETIME 8), `YEDEK6` (TDBDATETIME 8)
 
@@ -104,7 +109,6 @@ Yedek alanlar: `YEDEK1` (TDBINTEGER 4), `YEDEK2` (TDBINTEGER 4), `YEDEK3` (char 
 |---|---|
 | `TBLKULLANHAKP_FKEY` | `SUBE_KODU`, `KULLANICI_NO` |
 | `TBLKULLANHAKP_FKEY1` | `SUBE_KODU` |
-
 
 ## TBLKULLANP
 
@@ -157,6 +161,9 @@ Kullanıcılar
 | `FORCECARD` | TDBBYTE | 1 | evet |  | Girişte kart zorunlu |
 | `CARDID` | varchar | 30 | evet |  | Kart seri numarası |
 | `CEPTEL` | varchar | 20 | evet |  | Cep telefonu |
+| `SSOUSERID` | TDBINTEGER | 4 | evet |  | Kullanıcının SSO numarası |
+| `TRH_KILIT_GUNGECMIS` | TDBINTEGER | 4 | hayır |  | Tarih kilidinde izin verilen geçmiş gün |
+| `TRH_KILIT_GUNGELECEK` | TDBINTEGER | 4 | hayır |  | Tarih kilidinde izin verilen gelecek gün |
 
 Yedek alanlar: `YEDEK1` (varchar 8), `YEDEK2` (char 1), `YEDEK3` (TDBBYTE 1), `YEDEK4` (TDBSMALLINT 2), `YEDEK5` (TDBINTEGER 4), `YEDEK6` (TDBDATETIME 8)
 
@@ -175,7 +182,6 @@ Yedek alanlar: `YEDEK1` (varchar 8), `YEDEK2` (char 1), `YEDEK3` (TDBBYTE 1), `Y
 | `TBLKULLANP_FKEY` | `SUBE_KODU` |
 
 **Varsayılan değerler:** `ADMINMI` = 'H', `CONNECTION` = 0, `EXPPERIOD` = 0, `GRUPKODU` = -1, `GSIZ_LOGIN_SAYISI` = 0
-
 
 ## TBLKULLANPROGP
 
@@ -199,6 +205,8 @@ Kullanıcı program yetkileri
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
+| `TRH_KILIT_GUNGECMIS` | TDBINTEGER | 4 | hayır |  | Tarih kilidinde izin verilen geçmiş gün |
+| `TRH_KILIT_GUNGELECEK` | TDBINTEGER | 4 | hayır |  | Tarih kilidinde izin verilen gelecek gün |
 
 Yedek alanlar: `YEDEK1` (TDBINTEGER 4), `YEDEK2` (TDBINTEGER 4), `YEDEK3` (char 1), `YEDEK4` (char 1), `YEDEK5` (TDBDATETIME 8), `YEDEK6` (TDBDATETIME 8)
 
@@ -214,7 +222,6 @@ Yedek alanlar: `YEDEK1` (TDBINTEGER 4), `YEDEK2` (TDBINTEGER 4), `YEDEK3` (char 
 |---|---|
 | `TBLKULLANPROGP_FKEY` | `SUBE_KODU`, `KULLANICI_NO`, `MODUL_NO` |
 | `TBLKULLANPROGP_FKEY1` | `SUBE_KODU` |
-
 
 ## TBLKULPARAM
 
@@ -260,7 +267,6 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4`
 
 **Varsayılan değerler:** `GSIZ_LOG_ARA_IP_SURE` = 0, `IZINSIZ_GIRIS` = 'E', `KACGUN` = 0, `KACSAAT` = 0, `LOGIN_KILIT_SURE` = 0, `MAX_GIRIS_SAYI` = 0, `MAX_GSIZ_LOG_SAY` = 0, `MAX_SIFRE_DS` = 0, `MIN_KUL_ISMI` = 0, `MIN_SIFRE_UZ` = 0
 
-
 ## TBLKULLANENET
 
 e-Netsis kullanıcı güvenlik sorusu bilgileri
@@ -293,7 +299,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 | Ad | Alanlar |
 |---|---|
 | `TBLKULLANENET_FKEY1` | `SUBE_KODU`, `KULLANICI_NO` |
-
 
 ## TBLKOLONGUVENLIK
 
@@ -334,3 +339,39 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 
 **Varsayılan değerler:** `NULLKONTROLYAPILSINMI` = 'H'
 
+## TBLLOCKEDDATAMAS
+
+Kilitlenen belgeler
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER | 4 | hayır |  | Otomatik artan kayıt numarası |
+| `ISLETME_KODU` | TDBSMALLINT | 2 | hayır |  | İşletme kodu |
+| `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
+| `MODUL_NO` | TDBINTEGER | 4 | evet |  | Modül numarası |
+| `PROGRAM_NO` | TDBINTEGER | 4 | evet |  | Program numarası |
+| `KEYDATA` | varchar | 255 | evet |  | Kilitlenen belgenin anahtarı |
+| `USERID` | TDBINTEGER | 4 | hayır |  | Kullanıcı numarası |
+| `KILIT_DURUMU` | TDBSMALLINT | 2 | evet |  | Kilit durumu |
+
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
+
+## TBLLOCKEDDATAYETKILILER
+
+Kilitli belgeyi açabilen kullanıcılar
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER | 4 | hayır |  | Otomatik artan kayıt numarası |
+| `LOCKEDDATAMAS_ID` | TDBINTEGER | 4 | hayır |  | Bağlı kilit kaydının numarası |
+| `YETKILI_KULLANICI_NO` | TDBSMALLINT | 2 | evet |  | Yetkili kullanıcının numarası |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
+| `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
+| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
+
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C_YEDEK4` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)

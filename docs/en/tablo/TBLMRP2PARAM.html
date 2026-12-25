@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TBLMRP2PARAM table: MRP parameters | Logo Netsis</title>
-<meta name="description" content="Logo Netsis table TBLMRP2PARAM: MRP parameters. Descriptions and types of its 55 fields: ISLETME_KODU, VARDIYA1BAS, VARDIYA2BAS, VARDIYA3BAS, VARDIYA4BAS, VARDIYA1SURE.">
+<meta name="description" content="Logo Netsis table TBLMRP2PARAM: MRP parameters. Descriptions and types of its 88 fields: ISLETME_KODU, VARDIYA1BAS, VARDIYA2BAS, VARDIYA3BAS, VARDIYA4BAS.">
 <link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLMRP2PARAM.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLMRP2PARAM.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLMRP2PARAM.html">
@@ -65,6 +65,39 @@
 <tr><td><code>SATICISECMEYONTEMI</code></td><td>Vendor selection method when creating the MRP</td><td>char (1)</td></tr>
 <tr><td><code>ISEMRITAKVIMKONTROL</code></td><td>Whether the factory calendar is checked for work orders in the MRP (E: yes)</td><td>char (1)</td></tr>
 <tr><td><code>SIPARISTAKVIMKONTROL</code></td><td>Whether the company calendar is checked for purchase orders in the MRP (E: yes)</td><td>char (1)</td></tr>
+<tr><td><code>SATICIMUSSIPBAZPLAN</code></td><td>Plan purchase orders by customer order</td><td>char (1)</td></tr>
+<tr><td><code>SATICIMUSSIPSATIRBAZPLAN</code></td><td>Plan purchase orders by customer order line</td><td>char (1)</td></tr>
+<tr><td><code>SATICIMUSSIPBILGISAHA</code></td><td>Field of the purchase order that holds the customer order</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>SAT_SIP_DENGELE</code></td><td>Use purchase order balancing</td><td>char (1)</td></tr>
+<tr><td><code>ISEMRI_DENGELE</code></td><td>Use the work order balancing screen</td><td>char (1)</td></tr>
+<tr><td><code>MAMUL_ISEMRIBAZ_TAKIP</code></td><td>Work orders and planning by finished item</td><td>char (1)</td></tr>
+<tr><td><code>PLAN_SIRALAMA_KRITERI</code></td><td>Sort order of the plan †</td><td>char (1)</td></tr>
+<tr><td><code>FORECAST_MISSING</code></td><td>Number of forecast factors</td><td>char (1)</td></tr>
+<tr><td><code>FORECAST_HAR_UZUNLUK</code></td><td>Number of periods in the moving average</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>FORECAST_SEZON_DONEM</code></td><td>Number of periods in a season</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>FORECAST_OUTLIER</code></td><td>Remove outliers</td><td>char (1)</td></tr>
+<tr><td><code>MPS_IHTIYAC_BELIRLEME</code></td><td>Method for working out needs</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>MPS_DONDURULACAK_PERIYOT</code></td><td>Number of frozen periods</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>MPS_SIPARIS_PARCALAMA</code></td><td>Order splitting method</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>MPS_BACKWARD_SIPARIS_DUZLEME</code></td><td>Order leveling method</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>MPS_DUZLEME_PERIYOT</code></td><td>Number of periods to level</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>KAPASITE_PLAN_VERISI</code></td><td>Data used for the capacity plan</td><td>char (1)</td></tr>
+<tr><td><code>KAPASITE_IHTIYAC_BOL</code></td><td>Allow splitting needs</td><td>char (1)</td></tr>
+<tr><td><code>KAPASITE_DENGE_POL</code></td><td>Capacity balancing policy</td><td>char (1)</td></tr>
+<tr><td><code>CIZELGE_REZERVASYON_KONTROL</code></td><td>Check reservations in scheduling</td><td>char (1)</td></tr>
+<tr><td><code>VARSAYILAN_SATSIP_YONTEM</code></td><td>Default purchase order planning method</td><td>char (1)</td></tr>
+<tr><td><code>VARSAYILAN_ISEMRI_YONTEM</code></td><td>Default work order planning method</td><td>char (1)</td></tr>
+<tr><td><code>IRSALIYELER_DAHIL</code></td><td>Include delivery notes that are not invoiced</td><td>char (1)</td></tr>
+<tr><td><code>IADELER_DAHIL</code></td><td>Include returns</td><td>char (1)</td></tr>
+<tr><td><code>IADE_YONTEMI</code></td><td>Method for distributing returns</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>DENGE_URETDEPO</code></td><td>Check the receiving warehouse when balancing</td><td>char (1)</td></tr>
+<tr><td><code>RECETESI_OLMAYANLAR_DAHIL</code></td><td>Include items without a recipe</td><td>char (1)</td></tr>
+<tr><td><code>IUP_GANTT_MAKGORUNUM_TIPI</code></td><td>How machines are shown in the Gantt chart</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>MGP_YANURUN</code></td><td>Consider by-products in planning</td><td>char (1)</td></tr>
+<tr><td><code>MGP_TAMAMLANMAMIS_SA_BEL_DAHIL</code></td><td>Include incomplete purchase documents in the plan</td><td>char (1)</td></tr>
+<tr><td><code>DDMRP_AYUK</code></td><td>Spike horizon factor</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>DDMRP_AYUS</code></td><td>Fixed value of the spike horizon</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>DDMRP_AYEK</code></td><td>Spike threshold factor</td><td>TDBFLOAT (13)</td></tr>
 <tr><td><code>IUPC_YEDEK1</code></td><td>Reserved field</td><td>char (1)</td></tr>
 <tr><td><code>IUPC_YEDEK2</code></td><td>Reserved field</td><td>char (1)</td></tr>
 <tr><td><code>IUPC_YEDEK3</code></td><td>Reserved field</td><td>char (1)</td></tr>

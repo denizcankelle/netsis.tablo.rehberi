@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TBLPARAM tablosu: Genel Netsis parametreleri | Logo Netsis</title>
-<meta name="description" content="Logo Netsis TBLPARAM tablosu: Genel Netsis parametreleri. 207 alanın Türkçe açıklaması ve tipi: SUBE_KODU, LOCAL_DEPO, PROMOSYON, FIAT_SISTEMI, HES_SEV_SAB, HS_SEV.">
+<meta name="description" content="Logo Netsis TBLPARAM tablosu: Genel Netsis parametreleri. 235 alanın Türkçe açıklaması ve tipi: SUBE_KODU, LOCAL_DEPO, PROMOSYON, FIAT_SISTEMI, HES_SEV_SAB.">
 <link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLPARAM.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLPARAM.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLPARAM.html">
@@ -180,6 +180,34 @@
 <tr><td><code>MALDAGSATISKONTOKOD</code></td><td>Mal dağıtım satış iskonto hesabı</td><td>char (1)</td></tr>
 <tr><td><code>MALDAGSATGELIRKOD</code></td><td>Mal dağıtım satış gelir hesabı</td><td>char (1)</td></tr>
 <tr><td><code>FISBAS</code></td><td>Fiş basılsın (E/H)</td><td>char (1)</td></tr>
+<tr><td><code>DOKUMAN</code></td><td>Doküman yönetimi bağlantısı</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>DETAYLI_FIAT_LISTESI</code></td><td>Detaylı fiyat listesi kullanılsın (E/H)</td><td>char (1)</td></tr>
+<tr><td><code>YUVARLAMA_KODU_ALACAK</code></td><td>Yuvarlama farkının alacak hesabı</td><td>varchar (35)</td></tr>
+<tr><td><code>KKEGGIDER</code></td><td>KKEG gider hesabı</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>KKEGKDV</code></td><td>KKEG KDV hesabı</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ALISM_HES_KOD_3</code></td><td>Alışta 3. ek maliyetin muhasebe hesabı</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>SATISM_HES_KOD_3</code></td><td>Satışta 3. ek maliyetin muhasebe hesabı</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>GEKAPALISHES</code></td><td>Alış GEKAP hesabı</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>GEKAPALISIADEHES</code></td><td>Alış iade GEKAP hesabı</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>GEKAPALISAMBALAJHES</code></td><td>Alış GEKAP ambalaj hesabı</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>GEKAPALISIADEAMBALAJHES</code></td><td>Alış iade GEKAP ambalaj hesabı</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>GEKAPSATISHES</code></td><td>Satış GEKAP hesabı</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>GEKAPSATISIADEHES</code></td><td>Satış iade GEKAP hesabı</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>GEKAPSATISAMBALAJHES</code></td><td>Satış GEKAP ambalaj hesabı</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>GEKAPSATISIADEAMBALAJHES</code></td><td>Satış iade GEKAP ambalaj hesabı</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ONLINE_ONAY_SISTEMI</code></td><td>Çevrim içi onay açık mı</td><td>char (1)</td></tr>
+<tr><td><code>ALIS_OTV_TEVKIFAT</code></td><td>Alış ÖTV tevkifat hesabı</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ALIS_IADEOTV_TEVKIFAT</code></td><td>Alış iade ÖTV tevkifat hesabı</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>SATIS_OTV_TEVKIFAT</code></td><td>Satış ÖTV tevkifat hesabı</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>SATIS_IADEOTV_TEVKIFAT</code></td><td>Satış iade ÖTV tevkifat hesabı</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ISAKIS_ONLINE_ONAY_SISTEMI</code></td><td>İş akışında çevrim içi onay açık mı</td><td>char (1)</td></tr>
+<tr><td><code>TWO_FACTOR</code></td><td>İki adımlı doğrulama değeri</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>KKEGDETAYKDV</code></td><td>KKEG KDV detay hesabı</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>RAPORSONUCLARI</code></td><td>Rapor sonuçları saklansın</td><td>char (1)</td></tr>
+<tr><td><code>RAPORSAYISI</code></td><td>Saklanacak rapor sayısı</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>RAPORKAYITYOLU</code></td><td>Rapor kayıt yolu</td><td>varchar (255)</td></tr>
+<tr><td><code>TWO_FACTOR_TYPE</code></td><td>İki adımlı doğrulama yolu</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>KULHAKDEVIR</code></td><td>Kullanıcı hak devri kullanılsın</td><td>char (1)</td></tr>
 <tr><td><code>YEDEK1</code></td><td>Yedek alan</td><td>varchar (35)</td></tr>
 <tr><td><code>YEDEK2</code></td><td>Yedek alan</td><td>varchar (35)</td></tr>
 <tr><td><code>YEDEK3</code></td><td>Yedek alan</td><td>varchar (35)</td></tr>

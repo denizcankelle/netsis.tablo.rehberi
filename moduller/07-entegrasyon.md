@@ -72,7 +72,6 @@ Yedek alanlar: `YEDEK1` (varchar 15), `YEDEK2` (varchar 15), `YEDEK3` (TDBFLOAT 
 
 **Varsayılan değerler:** `MIKTAR` = 0, `ONAYNUM` = 0, `ONAYTIPI` = 'A', `TUTAR` = 0
 
-
 ## TBLREFERANS
 
 İşlem tipi tanımları
@@ -103,7 +102,6 @@ Yedek alanlar: `YEDEK1` (varchar 8), `YEDEK2` (varchar 8), `YEDEK3` (TDBFLOAT 13
 | Ad | Alanlar |
 |---|---|
 | `TBLREFERANS_FKEY` | `ISLETME_KODU` |
-
 
 ## TBLFATUISK
 
@@ -138,7 +136,6 @@ Yedek alanlar: `YEDEK1` (varchar 8), `YEDEK2` (varchar 8), `YEDEK3` (TDBFLOAT 13
 |---|---|
 | `TBLFATUISK_FKEY` | `SUBE_KODU` |
 
-
 ## TBLENTKUMULASYON
 
 Entegrasyonda toplulaştırılan muhasebe kodları
@@ -170,7 +167,6 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 | Ad | Alanlar |
 |---|---|
 | `TBLENTKUMULASYON_FKEY` | `ISLETME_KODU` |
-
 
 ## TBLHESKODESLES
 
@@ -206,4 +202,3 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 |---|---|
 | `TBLHESKODESLES_FKEY` | `SUBE_KODU` |
 | `TBLHESKODESLES_FKEY1` | `ISLETME_KODU` |
-

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLDBSLIMITRISK table: DBS limit and risk information | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLDBSLIMITRISK: DBS limit and risk information. Descriptions and types of its 25 fields: INCKEYNO, SUBE_KODU, CARI_KOD, BANKID, HESAPNO.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLDBSLIMITRISK.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLDBSLIMITRISK.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLDBSLIMITRISK.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLDBSLIMITRISK", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLDBSLIMITRISK.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m8">Bank</a></nav>
+<h1><code>TBLDBSLIMITRISK</code> table</h1>
+<p>DBS limit and risk information. Part of the Bank module in the Logo Netsis database.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>INCKEYNO</code></td><td>Auto-increment record number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>CARI_KOD</code></td><td>Account code</td><td>TDBCARIKOD (15)</td></tr>
+<tr><td><code>BANKID</code></td><td>Bank number †</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>HESAPNO</code></td><td>Account number</td><td>varchar (30)</td></tr>
+<tr><td><code>LIMITTUT</code></td><td>Limit amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>RISKTUT</code></td><td>Risk amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>TAHSILKABULTUT</code></td><td>Total of accepted collections</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>TOPLAMFATTUT</code></td><td>Total invoice amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KREDIKABULFATTUT</code></td><td>Total of accepted invoices</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KREDIYETERSIZFATTUT</code></td><td>Total of invoices over the limit</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>User who created the record</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Record creation date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Last modified by</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Last modification date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>C_YEDEK1</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK2</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>I_YEDEK1</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>I_YEDEK2</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>F_YEDEK1</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK2</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>D_YEDEK1</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK2</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>S_YEDEK1</code></td><td>Reserved field</td><td>varchar (50)</td></tr>
+<tr><td><code>S_YEDEK2</code></td><td>Reserved field</td><td>varchar (50)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/09-banka.md#tbldbslimitrisk">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLDBSLIMITRISK.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

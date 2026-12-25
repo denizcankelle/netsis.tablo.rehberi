@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLKRTMASFIRMA table: Company credit cards | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLKRTMASFIRMA: Company credit cards. Descriptions and types of its 29 fields: ISLETME_KODU, KRTKODU, KRTNUMARA, EKKART, BAGLIKARTNO.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLKRTMASFIRMA.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLKRTMASFIRMA.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLKRTMASFIRMA.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLKRTMASFIRMA", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLKRTMASFIRMA.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m8">Bank</a></nav>
+<h1><code>TBLKRTMASFIRMA</code> table</h1>
+<p>Company credit cards. Part of the Bank module in the Logo Netsis database.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ISLETME_KODU</code></td><td>Enterprise code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>KRTKODU</code></td><td>Card code</td><td>TDBBELGENO (15)</td></tr>
+<tr><td><code>KRTNUMARA</code></td><td>Card number</td><td>varchar (16)</td></tr>
+<tr><td><code>EKKART</code></td><td>Is it a supplementary card</td><td>char (1)</td></tr>
+<tr><td><code>BAGLIKARTNO</code></td><td>Card it is linked to</td><td>TDBBELGENO (15)</td></tr>
+<tr><td><code>KARTLIMITI</code></td><td>Card limit</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>LIMITKONTROL</code></td><td>Check the limit</td><td>char (1)</td></tr>
+<tr><td><code>SONKULLANMAAY</code></td><td>Expiry month</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>SONKULLANMAYIL</code></td><td>Expiry year</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>HESKESIMGUNU</code></td><td>Statement cut-off day</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>ODEMEGUNU</code></td><td>Payment day</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>HESOZETMUHKODU</code></td><td>G/L account of the statement</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>VERILENPERSONEL</code></td><td>Employee holding the card</td><td>varchar (15)</td></tr>
+<tr><td><code>FAIZMUHKODU</code></td><td>Interest account</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>KREDIKARTBANKAHES</code></td><td>Bank account code of the card</td><td>varchar (15)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>User who created the record</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Record creation date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>DUZELTMEYAPANKUL</code></td><td>Last modified by</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>DUZELTMETARIHI</code></td><td>Last modification date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>C_YEDEK1</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK2</code></td><td>Reserved field</td><td>char (1)</td></tr>
+<tr><td><code>I_YEDEK1</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>I_YEDEK2</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>F_YEDEK1</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK2</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>D_YEDEK1</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK2</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>V_YEDEK1</code></td><td>Reserved field</td><td>varchar (50)</td></tr>
+<tr><td><code>V_YEDEK2</code></td><td>Reserved field</td><td>varchar (50)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/09-banka.md#tblkrtmasfirma">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLKRTMASFIRMA.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

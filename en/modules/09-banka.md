@@ -1,6 +1,6 @@
 # Bank
 
-[← Home](../README.md) · [Türkçe](../../moduller/09-banka.md) · 45 tables
+[← Home](../README.md) · [Türkçe](../../moduller/09-banka.md) · 51 tables
 
 | Table | Description |
 |---|---|
@@ -25,9 +25,9 @@
 | [`TBLBNKLOGTRA`](#tblbnklogtra) | Transaction records of the bank module (log) |
 | [`TBLBNKMSRF`](#tblbnkmsrf) | Deductions arising from loan collections |
 | [`TBLBNKODEEMIR`](#tblbnkodeemir) | Bank payment orders |
-| [`TBLBNKONLINEFONK`](#tblbnkonlinefonk) | Online banking functions * |
-| [`TBLBNKONLOTMODEME`](#tblbnkonlotmodeme) | Online automatic payment records * |
-| [`TBLBNKONLOTMTRANS`](#tblbnkonlotmtrans) | Online automatic transfer records * |
+| [`TBLBNKONLINEFONK`](#tblbnkonlinefonk) | Online banking functions |
+| [`TBLBNKONLOTMODEME`](#tblbnkonlotmodeme) | Online automatic payment records |
+| [`TBLBNKONLOTMTRANS`](#tblbnkonlotmtrans) | Online automatic transfer records |
 | [`TBLBNKTEMTRA`](#tblbnktemtra) | Letter of guarantee commission transactions |
 | [`TBLBNKTMPEMIR`](#tblbnktmpemir) | Temporary records for online payment orders |
 | [`TBLKRTMAS`](#tblkrtmas) | Credit card definitions |
@@ -36,10 +36,10 @@
 | [`TBLKRTSOZTRA`](#tblkrtsoztra) | Card contract details |
 | [`TBLKRTTIP`](#tblkrttip) | Credit card types |
 | [`TBLKRTTHSLT`](#tblkrtthslt) | Credit card collections |
-| [`TBLKRTTHSLTEK`](#tblkrtthsltek) | Additional information of credit card collections * |
-| [`TBLBNKODEPLAN`](#tblbnkodeplan) | Bank payment plans * |
-| [`TBLBNKONLINEPRM`](#tblbnkonlineprm) | Online banking parameters * |
-| [`TBLONLINEBANKLOG`](#tblonlinebanklog) | Online banking logs * |
+| [`TBLKRTTHSLTEK`](#tblkrtthsltek) | Additional information of credit card collections |
+| [`TBLBNKODEPLAN`](#tblbnkodeplan) | Bank payment plans |
+| [`TBLBNKONLINEPRM`](#tblbnkonlineprm) | Online banking parameters |
+| [`TBLONLINEBANKLOG`](#tblonlinebanklog) | Online banking logs |
 | [`TBLSWIFTPARAM`](#tblswiftparam) | MT940 parameters |
 | [`TBLSWIFTISLEMKOD`](#tblswiftislemkod) | MT940 transaction codes |
 | [`TBLSWIFTKURAL`](#tblswiftkural) | MT940 matching rules |
@@ -49,6 +49,12 @@
 | [`TBLSWIFTDOCTRAEK`](#tblswiftdoctraek) | Additional descriptions of MT940 transactions |
 | [`TBLBNKDESENMAS`](#tblbnkdesenmas) | Bank file pattern headers |
 | [`TBLBNKDESENTRA`](#tblbnkdesentra) | Bank file pattern details |
+| [`TBLFONSABIT`](#tblfonsabit) | Investment fund definitions |
+| [`TBLKRTMASFIRMA`](#tblkrtmasfirma) | Company credit cards |
+| [`TBLKRTODEME`](#tblkrtodeme) | Company credit card payments |
+| [`TBLDBSFATURATRA`](#tbldbsfaturatra) | Direct debit system (DBS) invoice lines |
+| [`TBLDBSFATURAMAS`](#tbldbsfaturamas) | Direct debit system (DBS) invoice headers |
+| [`TBLDBSLIMITRISK`](#tbldbslimitrisk) | DBS limit and risk information |
 
 ## TBLTCMBANASABIT
 
@@ -250,7 +256,7 @@ Bank branches
 | `ACIKLAMA3` | varchar | 50 | Description 3 |
 | `CEKSENKREDIORAN` | TDBFLOAT | 13 | Check/note loan rate |
 | `DURUM` | TDBBYTE | 1 | Status |
-| `ILGILI` | varchar | 50 | Person in charge † |
+| `ILGILI` | varchar | 50 | Person in charge |
 | `GENKRDDOVIZTIPI` | TDBBYTE | 1 | Credit limit currency type |
 | `GENELKREDILIMIT` | TDBFLOAT | 13 | General credit limit |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | User who created the record |
@@ -760,6 +766,42 @@ Transaction records of the bank module (log)
 | `ONAYNUM` | TDBINTEGER | 4 | Approval number |
 | `MASRAFTEKCOK` | TDBBYTE | 1 | Single/multiple expense setting |
 | `KAYNAK` | char+C1188 | 1 | Record source |
+| `LIBORORAN` | TDBFLOAT | 13 | Libor rate † |
+| `SPREADORAN` | TDBFLOAT | 13 | Spread rate † |
+| `IHRACAT` | char | 1 | Whether export e-invoice is used |
+| `TAKSIT` | TDBBYTE | 1 | Installment information |
+| `DONEM` | TDBBYTE | 1 | Period † |
+| `TAKSITTUTAR` | TDBFLOAT | 13 | Installment amount |
+| `TAKSITDOVTUTAR` | TDBFLOAT | 13 | Installment amount in foreign currency |
+| `KALANTUTAR` | TDBFLOAT | 13 | Remaining principal |
+| `KALANDOVTUTAR` | TDBFLOAT | 13 | Remaining principal in foreign currency |
+| `HANGITAKSIT` | TDBBYTE | 1 | Installment number † |
+| `KARSIIBANNO` | varchar | 30 | IBAN of the other account † |
+| `BASITFAIZKULLAN` | char | 1 | Use simple interest |
+| `ODEPLAN` | char | 1 | Use a payment plan for the installment loan |
+| `FAIZVERGIDAHIL` | char | 1 | Does the installment loan interest include tax |
+| `CEZABA` | char | 1 | Debit or credit side of the penalty |
+| `CEZAMUHKODU` | TDBMUHKOD | 35 | G/L account of the penalty |
+| `CEZATUTAR` | TDBFLOAT | 13 | Penalty amount |
+| `CEZADOVIZTIPI` | TDBBYTE | 1 | Currency of the penalty |
+| `CEZADOVIZTUTAR` | TDBFLOAT | 13 | Penalty amount in foreign currency |
+| `CEZANETHESKODU` | varchar | 15 | Bank account code of the penalty † |
+| `CEZAPROJEKODU` | varchar | 15 | Project code of the penalty |
+| `CEZAMUHREFKOD` | varchar | 15 | Accounting reference code of the penalty |
+| `CEZAORANI` | TDBFLOAT | 13 | Penalty rate |
+| `ERKENKAPATILMIS` | char | 1 | Is the loan closed early |
+| `ARAODEME` | char | 1 | Interim payment on a revolving loan |
+| `KREDI_NO` | varchar | 50 | Loan number |
+| `BELGE_TURU` | char | 1 | Document type |
+| `STOPAJBA` | char | 1 | Debit or credit side of the withholding tax |
+| `STOPAJMUHKODU` | TDBMUHKOD | 35 | G/L account of the withholding tax |
+| `STOPAJTUTAR` | TDBFLOAT | 13 | Withholding tax amount |
+| `STOPAJDOVIZTIPI` | TDBBYTE | 1 | Currency of the withholding tax |
+| `STOPAJDOVIZTUTAR` | TDBFLOAT | 13 | Withholding tax in foreign currency |
+| `STOPAJNETHESKODU` | varchar | 15 | Bank account code of the withholding tax |
+| `STOPAJPROJEKODU` | varchar | 15 | Project code of the withholding tax |
+| `STOPAJMUHREFKOD` | varchar | 15 | Accounting reference code of the withholding tax |
+| `VADEDENONCE` | char | 1 | Withdrawal from a time deposit before maturity |
 | `YEDEK1` | varchar | 15 | Reserved field |
 | `YEDEK2` | char | 1 | Reserved field |
 | `YEDEK3` | TDBINTEGER | 4 | Reserved field |
@@ -793,7 +835,7 @@ Deductions arising from loan collections
 | `BNKKSTINCKEYNO` | TDBINTEGER | 4 | Record number of the bank deduction |
 | `TUTAR` | TDBFLOAT | 13 | Amount |
 | `DOVIZTIPI` | TDBBYTE | 1 | Currency type |
-| `DOVIZTUTARI` | TDBFLOAT | 13 | Foreign currency amount † |
+| `DOVIZTUTARI` | TDBFLOAT | 13 | Foreign currency amount |
 | `C_YEDEK1` | char | 1 | Reserved field |
 | `C_YEDEK2` | char | 1 | Reserved field |
 | `I_YEDEK1` | TDBINTEGER | 4 | Reserved field |
@@ -845,7 +887,7 @@ Bank payment orders
 
 ## TBLBNKONLINEFONK
 
-Online banking functions *
+Online banking functions
 
 **Fields**
 
@@ -872,7 +914,7 @@ Online banking functions *
 
 ## TBLBNKONLOTMODEME
 
-Online automatic payment records *
+Online automatic payment records
 
 **Fields**
 
@@ -922,7 +964,7 @@ Online automatic payment records *
 
 ## TBLBNKONLOTMTRANS
 
-Online automatic transfer records *
+Online automatic transfer records
 
 **Fields**
 
@@ -1181,10 +1223,10 @@ Credit card collections
 | `TUTAR` | TDBFLOAT | 13 | Amount |
 | `DUZELTILMISTUTAR` | TDBFLOAT | 13 | New amount if the amount was corrected by hand |
 | `DOVIZTIPI` | TDBBYTE | 1 | Currency type |
-| `DOVIZTUTARI` | TDBFLOAT | 13 | Foreign currency amount † |
+| `DOVIZTUTARI` | TDBFLOAT | 13 | Foreign currency amount |
 | `DUZELTILMISDOVIZTUTAR` | TDBFLOAT | 13 | New amount if the foreign currency amount was corrected by hand |
 | `PROJE_KODU` | TDBPROJEKOD | 15 | Project code |
-| `PLASIYERKODU` | TDBPLASIYER | 8 | Salesperson code † |
+| `PLASIYERKODU` | TDBPLASIYER | 8 | Salesperson code |
 | `ONAY` | char | 1 | Approval information |
 | `C_YEDEK1` | char | 1 | Reserved field |
 | `C_YEDEK2` | char | 1 | Reserved field |
@@ -1199,7 +1241,7 @@ Credit card collections
 
 ## TBLKRTTHSLTEK
 
-Additional information of credit card collections *
+Additional information of credit card collections
 
 **Fields**
 
@@ -1228,7 +1270,7 @@ Additional information of credit card collections *
 
 ## TBLBNKODEPLAN
 
-Bank payment plans *
+Bank payment plans
 
 **Fields**
 
@@ -1265,7 +1307,7 @@ Bank payment plans *
 
 ## TBLBNKONLINEPRM
 
-Online banking parameters *
+Online banking parameters
 
 **Fields**
 
@@ -1277,7 +1319,7 @@ Online banking parameters *
 
 ## TBLONLINEBANKLOG
 
-Online banking logs *
+Online banking logs
 
 **Fields**
 
@@ -1325,6 +1367,7 @@ MT940 parameters
 | `FTP_DOSYA_DIZIN` | varchar | 255 | FTP address |
 | `FTP_KULLANICI_AD` | varchar | 50 | FTP user name |
 | `FTP_KULLANICI_SIFRE` | varchar | 20 | FTP password |
+| `KURAL_UYUM_ESLESTIRILSIN` | char | 1 | Match only the text in MT940 rules |
 | `C_YEDEK1` | char | 1 | Reserved field |
 | `C_YEDEK2` | char | 1 | Reserved field |
 | `C_YEDEK3` | char | 1 | Reserved field |
@@ -1386,6 +1429,8 @@ MT940 matching rules
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
 | `KURAL_AMACI` | TDBBYTE | 1 | Whether it is for information only (1: yes) |
+| `PARA_BIRIM` | varchar | 1 | Currency |
+| `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
 | `C_YEDEK1` | char | 1 | Reserved field |
 | `C_YEDEK2` | char | 1 | Reserved field |
 | `I_YEDEK1` | TDBINTEGER | 4 | Reserved field |
@@ -1527,6 +1572,8 @@ Additional descriptions of MT940 transactions
 | `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+| `PROJE_KODU` | TDBPROJEKOD | 15 | Project code |
+| `REFERANS` | varchar | 15 | Reference |
 | `C_YEDEK1` | char | 1 | Reserved field |
 | `C_YEDEK2` | char | 1 | Reserved field |
 | `I_YEDEK1` | TDBINTEGER | 4 | Reserved field |
@@ -1619,3 +1666,205 @@ Bank file pattern details
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK3` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK4` | TDBDATETIME | 8 | Reserved field |
+
+## TBLFONSABIT
+
+Investment fund definitions
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `KOD` | varchar | 50 | Code |
+| `NETBANKAKODU` | varchar | 10 | Bank code |
+| `ACIKLAMA` | varchar | 200 | Description |
+| `ONAYTIPI` | char | 1 | Approval status |
+| `ONAYNUM` | TDBINTEGER | 4 | Approval number |
+| `ISLETME_KODU` | TDBSMALLINT | 2 | Enterprise code |
+| `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
+| `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
+| `KAYITYAPANKUL` | varchar | 12 | User who created the record |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+| `DUZELTMEYAPANKUL` | varchar | 12 | Last modified by |
+
+## TBLKRTMASFIRMA
+
+Company credit cards
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `ISLETME_KODU` | TDBSMALLINT | 2 | Enterprise code |
+| `KRTKODU` | TDBBELGENO | 15 | Card code |
+| `KRTNUMARA` | varchar | 16 | Card number |
+| `EKKART` | char | 1 | Is it a supplementary card |
+| `BAGLIKARTNO` | TDBBELGENO | 15 | Card it is linked to |
+| `KARTLIMITI` | TDBFLOAT | 13 | Card limit |
+| `LIMITKONTROL` | char | 1 | Check the limit |
+| `SONKULLANMAAY` | TDBINTEGER | 4 | Expiry month |
+| `SONKULLANMAYIL` | TDBINTEGER | 4 | Expiry year |
+| `HESKESIMGUNU` | TDBINTEGER | 4 | Statement cut-off day |
+| `ODEMEGUNU` | TDBINTEGER | 4 | Payment day |
+| `HESOZETMUHKODU` | TDBMUHKOD | 35 | G/L account of the statement |
+| `VERILENPERSONEL` | varchar | 15 | Employee holding the card |
+| `FAIZMUHKODU` | TDBMUHKOD | 35 | Interest account |
+| `KREDIKARTBANKAHES` | varchar | 15 | Bank account code of the card |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | User who created the record |
+| `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
+| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+| `C_YEDEK1` | char | 1 | Reserved field |
+| `C_YEDEK2` | char | 1 | Reserved field |
+| `I_YEDEK1` | TDBINTEGER | 4 | Reserved field |
+| `I_YEDEK2` | TDBINTEGER | 4 | Reserved field |
+| `F_YEDEK1` | TDBFLOAT | 13 | Reserved field |
+| `F_YEDEK2` | TDBFLOAT | 13 | Reserved field |
+| `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
+| `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
+| `V_YEDEK1` | varchar | 50 | Reserved field |
+| `V_YEDEK2` | varchar | 50 | Reserved field |
+
+## TBLKRTODEME
+
+Company credit card payments
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER | 4 | Auto-increment record number |
+| `HESAPOZETTARIHI` | TDBDATETIME | 8 | Statement date |
+| `SONODEMETARIHI` | TDBDATETIME | 8 | Due date |
+| `KARTKODU` | TDBBELGENO | 15 | Card code |
+| `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
+| `ALACAKNETHESKODU` | varchar | 15 | Credit bank account code |
+| `BORCNETHESKODU` | varchar | 15 | Debit bank account code |
+| `HARTURU` | TDBBYTE | 1 | Movement type |
+| `TUTAR` | TDBFLOAT | 13 | Amount |
+| `DUZELTILMISTUTAR` | TDBFLOAT | 13 | New amount if the amount was corrected by hand |
+| `DOVIZTIPI` | TDBBYTE | 1 | Currency type |
+| `DOVIZTUTARI` | TDBFLOAT | 13 | Foreign currency amount † |
+| `DUZELTILMISDOVIZTUTAR` | TDBFLOAT | 13 | New amount if the foreign currency amount was corrected by hand |
+| `PROJE_KODU` | TDBPROJEKOD | 15 | Project code |
+| `PLASIYERKODU` | TDBPLASIYER | 8 | Salesperson code |
+| `HESAPOZETONAY` | char | 1 | Is the statement approved |
+| `ODEMEKAYDIONAY` | char | 1 | Is the payment approved |
+| `KRTODEMETRAINCKEY` | TDBINTEGER | 4 | Record number of the linked payment line † |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | User who created the record |
+| `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
+| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+| `ODENECEKTUTAR` | TDBFLOAT | 13 | Amount to pay |
+| `ODEBNKKODU` | varchar | 15 | Demand deposit account used for payment |
+| `ODEMETARIHI` | TDBDATETIME | 8 | Payment date |
+| `C_YEDEK1` | char | 1 | Reserved field |
+| `C_YEDEK2` | char | 1 | Reserved field |
+| `I_YEDEK1` | TDBINTEGER | 4 | Reserved field |
+| `I_YEDEK2` | TDBINTEGER | 4 | Reserved field |
+| `F_YEDEK1` | TDBFLOAT | 13 | Reserved field |
+| `F_YEDEK2` | TDBFLOAT | 13 | Reserved field |
+| `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
+| `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
+| `V_YEDEK1` | varchar | 50 | Reserved field |
+| `V_YEDEK2` | varchar | 50 | Reserved field |
+
+## TBLDBSFATURATRA
+
+Direct debit system (DBS) invoice lines
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER | 4 | Auto-increment record number |
+| `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
+| `TIP` | char | 1 | Type |
+| `BELGENO` | TDBBELGENO | 15 | Document number |
+| `VADE_TARIHI` | TDBDATETIME | 8 | Due date |
+| `BRUTTUTAR` | TDBFLOAT | 13 | Gross amount |
+| `DEKONT_NO` | TDBINTEGER | 4 | Voucher number |
+| `GONDERILDI` | char | 1 | Whether it was sent |
+| `DURUMU` | varchar | 35 | Status |
+| `MASINCKEYNO` | TDBINTEGER | 4 | Number of the parent header record |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | User who created the record |
+| `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
+| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+| `DESEN_KODU` | varchar | 35 | Pattern code |
+| `AKIBETDESEN_KODU` | varchar | 35 | Format code of the result file from the bank |
+| `C_YEDEK1` | char | 1 | Reserved field |
+| `C_YEDEK2` | char | 1 | Reserved field |
+| `I_YEDEK1` | TDBSMALLINT | 2 | Reserved field |
+| `I_YEDEK2` | TDBSMALLINT | 2 | Reserved field |
+| `I_YEDEK3` | TDBSMALLINT | 2 | Reserved field |
+| `I_YEDEK4` | TDBSMALLINT | 2 | Reserved field |
+| `F_YEDEK1` | TDBFLOAT | 13 | Reserved field |
+| `F_YEDEK2` | TDBFLOAT | 13 | Reserved field |
+| `F_YEDEK3` | TDBFLOAT | 13 | Reserved field |
+| `F_YEDEK4` | TDBFLOAT | 13 | Reserved field |
+| `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
+| `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
+| `D_YEDEK3` | TDBDATETIME | 8 | Reserved field |
+| `D_YEDEK4` | TDBDATETIME | 8 | Reserved field |
+
+## TBLDBSFATURAMAS
+
+Direct debit system (DBS) invoice headers
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER | 4 | Auto-increment record number |
+| `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
+| `CARI_KOD` | TDBCARIKOD | 15 | Account code |
+| `NETHESKODU` | varchar | 15 | G/L account code of the bank |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | User who created the record |
+| `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
+| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+| `C_YEDEK1` | char | 1 | Reserved field |
+| `C_YEDEK2` | char | 1 | Reserved field |
+| `I_YEDEK1` | TDBINTEGER | 4 | Reserved field |
+| `I_YEDEK2` | TDBINTEGER | 4 | Reserved field |
+| `F_YEDEK1` | TDBFLOAT | 13 | Reserved field |
+| `F_YEDEK2` | TDBFLOAT | 13 | Reserved field |
+| `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
+| `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
+| `S_YEDEK1` | varchar | 50 | Reserved field |
+| `S_YEDEK2` | varchar | 50 | Reserved field |
+
+## TBLDBSLIMITRISK
+
+DBS limit and risk information
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER | 4 | Auto-increment record number |
+| `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
+| `CARI_KOD` | TDBCARIKOD | 15 | Account code |
+| `BANKID` | TDBBYTE | 1 | Bank number † |
+| `HESAPNO` | varchar | 30 | Account number |
+| `LIMITTUT` | TDBFLOAT | 13 | Limit amount |
+| `RISKTUT` | TDBFLOAT | 13 | Risk amount |
+| `TAHSILKABULTUT` | TDBFLOAT | 13 | Total of accepted collections |
+| `TOPLAMFATTUT` | TDBFLOAT | 13 | Total invoice amount |
+| `KREDIKABULFATTUT` | TDBFLOAT | 13 | Total of accepted invoices |
+| `KREDIYETERSIZFATTUT` | TDBFLOAT | 13 | Total of invoices over the limit |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | User who created the record |
+| `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
+| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+| `C_YEDEK1` | char | 1 | Reserved field |
+| `C_YEDEK2` | char | 1 | Reserved field |
+| `I_YEDEK1` | TDBINTEGER | 4 | Reserved field |
+| `I_YEDEK2` | TDBINTEGER | 4 | Reserved field |
+| `F_YEDEK1` | TDBFLOAT | 13 | Reserved field |
+| `F_YEDEK2` | TDBFLOAT | 13 | Reserved field |
+| `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
+| `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
+| `S_YEDEK1` | varchar | 50 | Reserved field |
+| `S_YEDEK2` | varchar | 50 | Reserved field |

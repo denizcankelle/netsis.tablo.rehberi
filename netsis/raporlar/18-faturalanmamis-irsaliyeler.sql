@@ -1,0 +1,10 @@
+-- Faturalanmamış satış irsaliyeleri
+-- Satış irsaliyesinin FTIRSIP değeri 3'tür; faturalanınca A olur. Alış irsaliyeleri için 4 yazın.
+SELECT f.FATIRS_NO AS IRSALIYE_NO, f.TARIH AS IRSALIYE_TARIHI,
+       f.CARI_KODU AS CARI_KOD, c.CARI_ISIM AS CARI_ADI,
+       f.FATKALEM_ADEDI AS KALEM_SAYISI, f.GENELTOPLAM AS TUTAR,
+       DATEDIFF(DAY, f.TARIH, CAST(GETDATE() AS DATE)) AS BEKLEME_GUN
+FROM TBLFATUIRS f
+LEFT JOIN TBLCASABIT c ON c.CARI_KOD = f.CARI_KODU
+WHERE f.FTIRSIP = '3'
+ORDER BY f.TARIH, f.FATIRS_NO;

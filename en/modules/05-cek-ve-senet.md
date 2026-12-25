@@ -26,10 +26,10 @@
 | [`TBLMSENNO`](#tblmsenno) | Customer promissory note number changes |
 | [`TBLKAMBMSEN`](#tblkambmsen) | Bills ledger: customer promissory notes |
 | [`TBLFAIZORAN`](#tblfaizoran) | Promissory note interest rates |
-| [`TBLMSENPARCA`](#tblmsenparca) | Customer promissory note part information * |
-| [`TBLMCEKPARCA`](#tblmcekparca) | Customer check part information * |
-| [`TBLBCEKPARCA`](#tblbcekparca) | Own check part information * |
-| [`TBLBSENPARCA`](#tblbsenparca) | Own promissory note part information * |
+| [`TBLMSENPARCA`](#tblmsenparca) | Customer promissory note part information |
+| [`TBLMCEKPARCA`](#tblmcekparca) | Customer check part information |
+| [`TBLBCEKPARCA`](#tblbcekparca) | Own check part information |
+| [`TBLBSENPARCA`](#tblbsenparca) | Own promissory note part information |
 | [`TBLCSISLEMTIP`](#tblcsislemtip) | Check/note transaction types |
 
 ## TBLKAMBBSEN
@@ -95,6 +95,16 @@ Own checks
 | `ONAYNUM` | TDBINTEGER | 4 | Approval number |
 | `VONAYNUM` | TDBINTEGER | 4 | Exit approval number |
 | `VONAYTIPI` | char | 1 | Exit approval status |
+| `CEK_SUBE` | varchar | 50 | Bank branch of the check |
+| `CEK_IL` | varchar | 50 | City of the check |
+| `CEK_ILCE` | varchar | 50 | District of the check |
+| `IBANNO` | varchar | 30 | IBAN |
+| `ACIKLAMA1` | varchar | 50 | Description 1 |
+| `ACIKLAMA2` | varchar | 50 | Description 2 |
+| `ACIKLAMA3` | varchar | 50 | Description 3 |
+| `TAHSILODENENTUT` | TDBFLOAT | 13 | Amount paid |
+| `ASILBORCLUTCKIMLIKNO` | varchar | 15 | National ID number of the principal debtor |
+| `ASILBORCLUVERGI_NUMARASI` | varchar | 15 | Tax number of the principal debtor |
 | `YEDEK1` | varchar | 8 | Reserved field |
 | `YEDEK2` | varchar | 8 | Reserved field |
 | `YEDEK3` | TDBFLOAT | 13 | Reserved field |
@@ -105,6 +115,7 @@ Own checks
 | `YEDEK8` | TDBSMALLINT | 2 | Reserved field |
 | `YEDEK9` | TDBINTEGER | 4 | Reserved field |
 | `YEDEK10` | TDBDATETIME | 8 | Reserved field |
+| `YEDEK11` | TDBDATETIME | 8 | Reserved field |
 
 ## TBLBCEKNO
 
@@ -179,6 +190,12 @@ Movement history of checks and promissory notes
 | `ISLEM` | TDBBYTE | 1 | Operation |
 | `SC_ALB_NO` | varchar | 15 | Receipt payroll slip number |
 | `SC_VERB_NO` | varchar | 15 | Issue payroll slip number |
+| `DEVIR` | char | 1 | Set if the record is an opening entry * |
+| `SC_NEREDEN` | char | 1 | Where the check or note came from |
+| `SC_NEREYE` | char | 1 | Where the check or note went |
+| `TUTAR` | TDBFLOAT | 13 | Amount |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | User who created the record |
+| `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
 
 ## TBLBSEN
 
@@ -230,6 +247,16 @@ Own promissory notes
 | `ONAYNUM` | TDBINTEGER | 4 | Approval number |
 | `VONAYNUM` | TDBINTEGER | 4 | Exit approval number |
 | `VONAYTIPI` | char | 1 | Exit approval status |
+| `CEK_SUBE` | varchar | 50 | Bank branch of the check |
+| `CEK_IL` | varchar | 50 | City of the check |
+| `CEK_ILCE` | varchar | 50 | District of the check |
+| `IBANNO` | varchar | 30 | IBAN |
+| `ACIKLAMA1` | varchar | 50 | Description 1 |
+| `ACIKLAMA2` | varchar | 50 | Description 2 |
+| `ACIKLAMA3` | varchar | 50 | Description 3 |
+| `TAHSILODENENTUT` | TDBFLOAT | 13 | Amount paid |
+| `ASILBORCLUTCKIMLIKNO` | varchar | 15 | National ID number of the principal debtor |
+| `ASILBORCLUVERGI_NUMARASI` | varchar | 15 | Tax number of the principal debtor |
 | `YEDEK1` | varchar | 8 | Reserved field |
 | `YEDEK2` | varchar | 8 | Reserved field |
 | `YEDEK3` | TDBFLOAT | 13 | Reserved field |
@@ -240,6 +267,7 @@ Own promissory notes
 | `YEDEK8` | TDBSMALLINT | 2 | Reserved field |
 | `YEDEK9` | TDBINTEGER | 4 | Reserved field |
 | `YEDEK10` | TDBDATETIME | 8 | Reserved field |
+| `YEDEK11` | TDBDATETIME | 8 | Reserved field |
 
 ## TBLBSENNO
 
@@ -427,6 +455,16 @@ Customer promissory notes
 | `ONAYNUM` | TDBINTEGER | 4 | Approval number |
 | `VONAYNUM` | TDBINTEGER | 4 | Exit approval number |
 | `VONAYTIPI` | char | 1 | Exit approval status |
+| `CEK_SUBE` | varchar | 50 | Bank branch of the check |
+| `CEK_IL` | varchar | 50 | City of the check |
+| `CEK_ILCE` | varchar | 50 | District of the check |
+| `IBANNO` | varchar | 30 | IBAN |
+| `ACIKLAMA1` | varchar | 50 | Description 1 |
+| `ACIKLAMA2` | varchar | 50 | Description 2 |
+| `ACIKLAMA3` | varchar | 50 | Description 3 |
+| `TAHSILODENENTUT` | TDBFLOAT | 13 | Amount paid |
+| `ASILBORCLUTCKIMLIKNO` | varchar | 15 | National ID number of the principal debtor |
+| `ASILBORCLUVERGI_NUMARASI` | varchar | 15 | Tax number of the principal debtor |
 | `YEDEK1` | varchar | 8 | Reserved field |
 | `YEDEK2` | varchar | 8 | Reserved field |
 | `YEDEK3` | TDBFLOAT | 13 | Reserved field |
@@ -437,6 +475,7 @@ Customer promissory notes
 | `YEDEK8` | TDBSMALLINT | 2 | Reserved field |
 | `YEDEK9` | TDBINTEGER | 4 | Reserved field |
 | `YEDEK10` | TDBDATETIME | 8 | Reserved field |
+| `YEDEK11` | TDBDATETIME | 8 | Reserved field |
 
 ## TBLMSENPAR
 
@@ -574,6 +613,16 @@ Customer checks
 | `ONAYNUM` | TDBINTEGER | 4 | Approval number |
 | `VONAYNUM` | TDBINTEGER | 4 | Exit approval number |
 | `VONAYTIPI` | char | 1 | Exit approval status |
+| `CEK_SUBE` | varchar | 50 | Bank branch of the check |
+| `CEK_IL` | varchar | 50 | City of the check |
+| `CEK_ILCE` | varchar | 50 | District of the check |
+| `IBANNO` | varchar | 30 | IBAN |
+| `ACIKLAMA1` | varchar | 50 | Description 1 |
+| `ACIKLAMA2` | varchar | 50 | Description 2 |
+| `ACIKLAMA3` | varchar | 50 | Description 3 |
+| `TAHSILODENENTUT` | TDBFLOAT | 13 | Amount paid |
+| `ASILBORCLUTCKIMLIKNO` | varchar | 15 | National ID number of the principal debtor |
+| `ASILBORCLUVERGI_NUMARASI` | varchar | 15 | Tax number of the principal debtor |
 | `YEDEK1` | varchar | 8 | Reserved field |
 | `YEDEK2` | varchar | 8 | Reserved field |
 | `YEDEK3` | TDBFLOAT | 13 | Reserved field |
@@ -584,6 +633,7 @@ Customer checks
 | `YEDEK8` | TDBSMALLINT | 2 | Reserved field |
 | `YEDEK9` | TDBINTEGER | 4 | Reserved field |
 | `YEDEK10` | TDBDATETIME | 8 | Reserved field |
+| `YEDEK11` | TDBDATETIME | 8 | Reserved field |
 
 ## TBLMCEKNO
 
@@ -665,6 +715,8 @@ Customer check blacklist
 | `SEHIR` | varchar | 15 | City |
 | `ACIKLAMA` | varchar | 50 | Description |
 | `INCKEYNO` | TDBINTEGER | 4 | Auto-increment record number |
+| `TCKIMLIKNO` | varchar | 15 | National ID number |
+| `VERGI_NUMARASI` | varchar | 15 | Tax number |
 
 ## TBLKAMBMCEK
 
@@ -724,7 +776,7 @@ Promissory note interest rates
 
 ## TBLMSENPARCA
 
-Customer promissory note part information *
+Customer promissory note part information
 
 **Fields**
 
@@ -770,7 +822,7 @@ Customer promissory note part information *
 
 ## TBLMCEKPARCA
 
-Customer check part information *
+Customer check part information
 
 **Fields**
 
@@ -816,7 +868,7 @@ Customer check part information *
 
 ## TBLBCEKPARCA
 
-Own check part information *
+Own check part information
 
 **Fields**
 
@@ -862,7 +914,7 @@ Own check part information *
 
 ## TBLBSENPARCA
 
-Own promissory note part information *
+Own promissory note part information
 
 **Fields**
 

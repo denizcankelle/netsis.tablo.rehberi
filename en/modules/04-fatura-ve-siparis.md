@@ -1,6 +1,6 @@
 # Invoices and Orders
 
-[← Home](../README.md) · [Türkçe](../../moduller/04-fatura-ve-siparis.md) · 47 tables
+[← Home](../README.md) · [Türkçe](../../moduller/04-fatura-ve-siparis.md) · 56 tables
 
 | Table | Description |
 |---|---|
@@ -26,9 +26,9 @@
 | [`TBLFATUIRS`](#tblfatuirs) | Invoice and delivery note headers |
 | [`TBLFARKLITESLIM`](#tblfarkliteslim) | Documents issued for a different delivery place |
 | [`TBLKALEMDETAY`](#tblkalemdetay) | Export invoice line details |
-| [`TBLFASTREPORTDATA`](#tblfastreportdata) | FastReport data * |
-| [`TBLKAMYONSOFOR`](#tblkamyonsofor) | Vehicle drivers * |
-| [`TBLFASTREPORTDIZAYN`](#tblfastreportdizayn) | FastReport designs * |
+| [`TBLFASTREPORTDATA`](#tblfastreportdata) | FastReport data |
+| [`TBLKAMYONSOFOR`](#tblkamyonsofor) | Vehicle drivers |
+| [`TBLFASTREPORTDIZAYN`](#tblfastreportdizayn) | FastReport designs |
 | [`TBLEFATURA`](#tblefatura) | E-invoice records |
 | [`TBLEFATZARF`](#tblefatzarf) | E-invoice and reply envelopes |
 | [`TBLEFATYANIT`](#tblefatyanit) | E-invoice application and system responses |
@@ -51,6 +51,15 @@
 | [`TBLTEVKIFATKOD`](#tbltevkifatkod) | Withholding codes and rates |
 | [`TBLEFATURALOG`](#tblefaturalog) | E-invoice logs |
 | [`TBLEFATOLCUBIRIM`](#tblefatolcubirim) | E-invoice unit of measure mappings |
+| [`TBLEATIK`](#tbleatik) | Electronic waste records |
+| [`TBLEIRSABLON`](#tbleirsablon) | Templates for extra e-delivery note data |
+| [`TBLEIRSEK`](#tbleirsek) | Extra e-delivery note data (carrier, driver, plate) |
+| [`TBLEIRSKALEM`](#tbleirskalem) | E-delivery note lines |
+| [`TBLEIRSMAS`](#tbleirsmas) | E-delivery note headers; sender and recipient data |
+| [`TBLEIRSNOTES`](#tbleirsnotes) | E-delivery note remarks |
+| [`TBLEIRSSERI`](#tbleirsseri) | E-delivery note series |
+| [`TBLEIRSYANITNO`](#tbleirsyanitno) | Responses to e-delivery notes |
+| [`TBLHALMASRAFEK`](#tblhalmasrafek) | Expenses of wholesale market invoices |
 
 ## TBLSSATIRAC
 
@@ -170,6 +179,14 @@ Order headers
 | `KOSVADEGUNU` | TDBSMALLINT | 2 | Payment term days of the condition |
 | `YAPKOD` | varchar | 15 | Flexible configuration code |
 | `GIB_FATIRS_NO` | varchar | 16 | e-Document number (not used on order headers) |
+| `EBELGE` | TDBINTEGER | 4 | E-document number |
+| `EXTERNALAPPID` | VarChar | 50 | External application ID (not used in orders) |
+| `EXTERNALREFID` | VarChar | 50 | External reference ID (not used in orders) |
+| `HALFAT` | TDBINTEGER | 4 | Is it a wholesale market invoice † |
+| `FAT_ALTM3` | TDBFLOAT | 13 | Additional cost 3 |
+| `DOVBAZTAR` | TDBDATETIME | 8 | Base date of the exchange rate |
+| `OTVTEVTUTAR` | TDBFLOAT | 13 | Excise tax withheld |
+| `TOPGIRDEPO` | TDBSMALLINT | 2 | Receiving warehouse for all lines |
 | `YEDEK22` | varchar | 2 | Reserved field |
 | `YEDEK` | char | 1 | Reserved field |
 | `YEDEK2` | varchar | 7 | Reserved field |
@@ -489,6 +506,19 @@ Sales invoice parameters
 | `IHREXPORTREF` | char | 1 | Export reference on delivery notes |
 | `IHR_OTV_HESAPLA` | char | 1 | Calculate special consumption tax on exports |
 | `IHR_OTV_HESAP_KOD2` | char | 1 | Special code used for special consumption tax on exports |
+| `FIYATOLCUBR` | char | 1 | Change the price in the unit it was entered |
+| `ALISTANSATISBELGE` | char | 1 | Create sales documents from purchase documents |
+| `SIPKAPA` | char | 1 | Open the order closing screen in linked documents |
+| `KDVHARICBRUTNET` | char | 1 | Work out VAT before the discount on net price invoices |
+| `KKEGMASRAFORAN` | TDBFLOAT | 13 | Rate of non-deductible expenses † |
+| `KKEGKIRASINIR` | TDBFLOAT | 13 | Rent limit for non-deductible expenses † |
+| `KKEGKDVOTVSINIR` | TDBFLOAT | 13 | VAT and excise tax limit for non-deductible expenses † |
+| `HALFATURASI` | char | 1 | Use wholesale market invoices |
+| `FAT_ALTM3_VARMI` | char | 1 | Use additional cost 3 |
+| `FAT_ALTM3_TANIM` | varchar | 20 | Name of additional cost 3 |
+| `GEKAP` | char | 1 | Use the recycling contribution (GEKAP) |
+| `HIZLIODEME` | char | 1 | Quick payment by company credit card |
+| `STOPAJUYGULAMASI` | TDBSMALLINT | 2 | Withholding tax method |
 | `C_YEDEK1` | char | 1 | Reserved field |
 | `C_YEDEK2` | char | 1 | Reserved field |
 | `C_YEDEK3` | char | 1 | Reserved field |
@@ -1049,6 +1079,19 @@ Purchase invoice parameters
 | `IHREXPORTREF` | char | 1 | Export reference on delivery notes |
 | `IHR_OTV_HESAPLA` | char | 1 | Calculate special consumption tax on exports |
 | `IHR_OTV_HESAP_KOD2` | char | 1 | Special code used for special consumption tax on exports |
+| `FIYATOLCUBR` | char | 1 | Change the price in the unit it was entered |
+| `ALISTANSATISBELGE` | char | 1 | Create sales documents from purchase documents |
+| `SIPKAPA` | char | 1 | Open the order closing screen in linked documents |
+| `KDVHARICBRUTNET` | char | 1 | Work out VAT before the discount on net price invoices |
+| `KKEGMASRAFORAN` | TDBFLOAT | 13 | Rate of non-deductible expenses † |
+| `KKEGKIRASINIR` | TDBFLOAT | 13 | Rent limit for non-deductible expenses † |
+| `KKEGKDVOTVSINIR` | TDBFLOAT | 13 | VAT and excise tax limit for non-deductible expenses † |
+| `HALFATURASI` | char | 1 | Use wholesale market invoices |
+| `FAT_ALTM3_VARMI` | char | 1 | Use additional cost 3 |
+| `FAT_ALTM3_TANIM` | varchar | 20 | Name of additional cost 3 |
+| `GEKAP` | char | 1 | Use the recycling contribution (GEKAP) |
+| `HIZLIODEME` | char | 1 | Quick payment by company credit card |
+| `STOPAJUYGULAMASI` | TDBSMALLINT | 2 | Withholding tax method |
 | `C_YEDEK1` | char | 1 | Reserved field |
 | `C_YEDEK2` | char | 1 | Reserved field |
 | `C_YEDEK3` | char | 1 | Reserved field |
@@ -1226,6 +1269,15 @@ Invoice and delivery note headers
 | `BRMALIYET` | TDBFLOAT | 13 | Unit cost |
 | `KOSVADEGUNU` | TDBSMALLINT | 2 | Payment term days of the condition |
 | `YAPKOD` | varchar | 15 | Flexible configuration code |
+| `GIB_FATIRS_NO` | varchar | 16 | e-Document number (not used on order headers) |
+| `EXTERNALAPPID` | varchar | 50 | External application ID (not used in orders) |
+| `EXTERNALREFID` | varchar | 50 | External reference ID (not used in orders) |
+| `EBELGE` | TDBINTEGER | 4 | E-document number |
+| `HALFAT` | TDBINTEGER | 4 | Is it a wholesale market invoice † |
+| `FAT_ALTM3` | TDBFLOAT | 13 | Additional cost 3 |
+| `DOVBAZTAR` | TDBDATETIME | 8 | Base date of the exchange rate |
+| `OTVTEVTUTAR` | TDBFLOAT | 13 | Excise tax withheld |
+| `TOPGIRDEPO` | TDBSMALLINT | 2 | Receiving warehouse for all lines |
 | `YEDEK22` | varchar | 2 | Reserved field |
 | `YEDEK` | char | 1 | Reserved field |
 | `YEDEK2` | varchar | 7 | Reserved field |
@@ -1294,6 +1346,15 @@ Export invoice line details
 | `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+| `KUNYENO` | varchar | 50 | Product tag number |
+| `MALSAHIBI` | varchar | 100 | Owner of the goods |
+| `MALSAHIBITCKNO` | varchar | 11 | ID or tax number of the owner |
+| `GEKAPTUTAR` | TDBFLOAT | 13 | GEKAP amount |
+| `GEKAPAMBALAJTUTAR` | TDBFLOAT | 13 | GEKAP packaging amount |
+| `OTVTEVTUTAR` | TDBFLOAT | 13 | Excise tax withheld |
+| `STOPAJORAN` | TDBFLOAT | 13 | Income tax withholding rate |
+| `STOPAJTUTAR` | TDBFLOAT | 13 | Withholding tax amount |
+| `STOKURS_INCKEYNO` | TDBINTEGER | 4 | Production completion record (TBLSTOKURS.INCKEYNO) |
 | `C_YEDEK1` | char | 1 | Reserved field |
 | `C_YEDEK3` | char | 1 | Reserved field |
 | `C_YEDEK2` | char | 1 | Reserved field |
@@ -1319,7 +1380,7 @@ Export invoice line details
 
 ## TBLFASTREPORTDATA
 
-FastReport data *
+FastReport data
 
 **Fields**
 
@@ -1346,7 +1407,7 @@ FastReport data *
 
 ## TBLKAMYONSOFOR
 
-Vehicle drivers *
+Vehicle drivers
 
 **Fields**
 
@@ -1370,7 +1431,7 @@ Vehicle drivers *
 
 ## TBLFASTREPORTDIZAYN
 
-FastReport designs *
+FastReport designs
 
 **Fields**
 
@@ -1386,6 +1447,7 @@ FastReport designs *
 | `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+| `SABLON` | varbinary | -1 | Template |
 | `C_YEDEK1` | char | 1 | Reserved field |
 | `C_YEDEK2` | char | 1 | Reserved field |
 | `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
@@ -1565,6 +1627,7 @@ E-invoice header information
 | `TAXEXEMPTIONREASONCODE` | int | 4 | VAT exemption code |
 | `PAYMENTMEANSCODE` | varchar | 5 | Payment method code |
 | `DLVTERMSID` | varchar | 5 | Delivery terms code |
+| `KULSUBEKODU` | TDBSMALLINT | 2 | Branch of the user to be notified |
 | `YEDEK11` | varchar | 250 | Reserved field |
 | `YEDEK12` | varchar | 250 | Reserved field |
 | `C_YEDEK1` | char | 1 | Reserved field |
@@ -1637,6 +1700,14 @@ E-invoice parameters
 | `UBLVERSION` | TDBBYTE | 1 | UBL version |
 | `IHRACAT` | char | 1 | Whether export e-invoice is used |
 | `CHGPROFILEID` | char | 1 | Select the scenario per document |
+| `IRSALIYE` | char | 1 | Use the delivery note link |
+| `ESLFATGOSTERME` | char | 1 | Hide the matching screen in invoice entry |
+| `ESLDEKGOSTERME` | char | 1 | Hide the matching screen in voucher entry |
+| `ALIASSEC` | char | 1 | Allow choosing the account alias |
+| `HARICIFATSIL` | char | 1 | Allow deleting externally cancelled invoices within 8 days |
+| `IRSBIRIMETIKET` | varchar | 200 | Sender unit alias for delivery notes |
+| `CARISABLON` | char | 1 | Use the e-delivery note template of the account |
+| `IRSKABUL` | char | 1 | Do not invoice delivery notes without an acceptance |
 
 ## TBLEARSIV
 
@@ -1956,6 +2027,8 @@ Withholding codes and rates
 | `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+| `ISLETME_KODU` | TDBSMALLINT | 2 | Enterprise code |
+| `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
 | `C_YEDEK1` | char | 1 | Reserved field |
 | `C_YEDEK2` | char | 1 | Reserved field |
 | `I_YEDEK3` | TDBINTEGER | 4 | Reserved field |
@@ -2004,3 +2077,312 @@ E-invoice unit of measure mappings
 | `YEDEK8` | datetime |  | Reserved field |
 | `YEDEK9` | varchar |  | Reserved field |
 | `YEDEK10` | varchar |  | Reserved field |
+
+## TBLEATIK
+
+Electronic waste records
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER | 4 | Auto-increment record number |
+| `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
+| `KAYITTIPI` | char | 1 | Record type |
+| `ATIK_KODU` | varchar | 35 | Item code of the waste |
+| `ATIIK_ADI` | varchar | 100 | Waste name |
+| `ATIK_TARIH` | TDBDATETIME | 8 | Waste date |
+| `ATIK_MIKTAR` | TDBFLOAT | 13 | Waste quantity (pieces) |
+| `ATIK_AGIRLIK` | TDBFLOAT | 13 | Waste weight (grams) |
+| `GERI_DONUSTURULDU` | char | 1 | Recycled or not (E yes, H no) |
+| `ATIK_ACIKLAMA` | varchar | 50 | Waste description |
+| `KAYITYAPANKUL` | varchar | 12 | User who created the record |
+| `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
+| `DUZELTMEYAPANKUL` | varchar | 12 | Last modified by |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+| `C_YEDEK1` | char | 1 | Reserved field |
+| `C_YEDEK2` | char | 1 | Reserved field |
+| `L_YEDEK1` | TDBINTEGER | 4 | Reserved field |
+| `L_YEDEK2` | TDBINTEGER | 4 | Reserved field |
+| `L_YEDEK3` | TDBINTEGER | 4 | Reserved field |
+| `L_YEDEK4` | TDBINTEGER | 4 | Reserved field |
+| `F_YEDEK1` | TDBFLOAT | 13 | Reserved field |
+| `F_YEDEK2` | TDBFLOAT | 13 | Reserved field |
+| `F_YEDEK3` | TDBFLOAT | 13 | Reserved field |
+| `F_YEDEK4` | TDBFLOAT | 13 | Reserved field |
+| `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
+| `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
+| `D_YEDEK3` | TDBDATETIME | 8 | Reserved field |
+| `D_YEDEK4` | TDBDATETIME | 8 | Reserved field |
+| `S_YEDEK1` | varchar | 50 | Reserved field |
+| `S_YEDEK2` | varchar | 50 | Reserved field |
+
+## TBLEIRSABLON
+
+Templates for extra e-delivery note data
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `TEMPLATEID` | varchar | 45 | Template name |
+| `LICENSEPLATEID` | varchar | 20 | Vehicle license plate |
+| `CARRIERVKN` | varchar | 15 | Tax number of the carrier |
+| `CARRIERNAME` | varchar | 50 | Name of the carrier |
+| `CARRIERSUBCITY` | varchar | 50 | District of the carrier |
+| `CARRIERCITY` | varchar | 50 | City of the carrier |
+| `CARRIERCOUNTRY` | varchar | 50 | Country of the carrier |
+| `CARRIERPOSTAL` | varchar | 8 | Postal code of the carrier |
+| `DPERSON1FIRSTNAME` | varchar | 50 | Driver 1: first name |
+| `DPERSON1FAMILYNAME` | varchar | 50 | Driver 1: surname |
+| `DPERSON1TITLE` | varchar | 50 | Driver 1: description |
+| `DPERSON1NID` | varchar | 20 | Driver 1: national ID number |
+| `DPERSON2FIRSTNAME` | varchar | 50 | Driver 2: first name |
+| `DPERSON2FAMILYNAME` | varchar | 50 | Driver 2: surname |
+| `DPERSON2TITLE` | varchar | 50 | Driver 2: description |
+| `DPERSON2NID` | varchar | 20 | Driver 2: national ID number |
+| `DPERSON3FIRSTNAME` | varchar | 50 | Driver 3: first name |
+| `DPERSON3FAMILYNAME` | varchar | 50 | Driver 3: surname |
+| `DPERSON3TITLE` | varchar | 50 | Driver 3: description |
+| `DPERSON3NID` | varchar | 20 | Driver 3: national ID number |
+| `DORSEPLAKA1` | varchar | 20 | Trailer plate 1 |
+| `DORSEPLAKA2` | varchar | 20 | Trailer plate 2 |
+| `DORSEPLAKA3` | varchar | 20 | Trailer plate 3 |
+| `ACIKLAMA` | varchar | 150 | Description |
+| `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | User who created the record |
+| `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
+| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+| `ISLETME_KODU` | TDBSMALLINT | 2 | Enterprise code |
+| `C_YEDEK1` | char | 1 | Reserved field |
+| `C_YEDEK2` | char | 1 | Reserved field |
+| `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
+| `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
+| `F_YEDEK1` | TDBFLOAT | 13 | Reserved field |
+| `F_YEDEK2` | TDBFLOAT | 13 | Reserved field |
+| `I_YEDEK1` | TDBINTEGER | 4 | Reserved field |
+| `I_YEDEK2` | TDBINTEGER | 4 | Reserved field |
+| `S_YEDEK1` | varchar | 50 | Reserved field |
+| `S_YEDEK2` | varchar | 50 | Reserved field |
+
+## TBLEIRSEK
+
+Extra e-delivery note data (carrier, driver, plate)
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `GIB_FATIRS_NO` | varchar | 16 | e-Document number (not used on order headers) |
+| `LICENSEPLATEID` | varchar | 20 | Vehicle license plate |
+| `CARRIERVKN` | varchar | 15 | Tax number of the carrier |
+| `CARRIERNAME` | varchar | 100 | Name of the carrier |
+| `CARRIERSUBCITY` | varchar | 50 | District of the carrier |
+| `CARRIERCITY` | varchar | 50 | City of the carrier |
+| `CARRIERCOUNTRY` | varchar | 50 | Country of the carrier |
+| `CARRIERPOSTAL` | varchar | 8 | Postal code of the carrier |
+| `DPERSON1FIRSTNAME` | varchar | 50 | Driver 1: first name |
+| `DPERSON1FAMILYNAME` | varchar | 50 | Driver 1: surname |
+| `DPERSON1TITLE` | varchar | 50 | Driver 1: description |
+| `DPERSON1NID` | varchar | 20 | Driver 1: national ID number |
+| `DPERSON2FIRSTNAME` | varchar | 50 | Driver 2: first name |
+| `DPERSON2FAMILYNAME` | varchar | 50 | Driver 2: surname |
+| `DPERSON2TITLE` | varchar | 50 | Driver 2: description |
+| `DPERSON2NID` | varchar | 20 | Driver 2: national ID number |
+| `DPERSON3FIRSTNAME` | varchar | 50 | Driver 3: first name |
+| `DPERSON3FAMILYNAME` | varchar | 50 | Driver 3: surname |
+| `DPERSON3TITLE` | varchar | 50 | Driver 3: description |
+| `DPERSON3NID` | varchar | 20 | Driver 3: national ID number |
+| `SEVKTAR` | TDBDATETIME | 8 | Dispatch date and time |
+| `DORSEPLAKA1` | varchar | 20 | Trailer plate 1 |
+| `DORSEPLAKA2` | varchar | 20 | Trailer plate 2 |
+| `DORSEPLAKA3` | varchar | 20 | Trailer plate 3 |
+| `MATBUKULLANILSIN` | TDBSMALLINT | 2 | Use a preprinted form |
+| `MATBUNO` | varchar | 50 | Preprinted form number |
+| `MATBUTARIH` | TDBDATETIME | 8 | Preprinted form date |
+
+## TBLEIRSKALEM
+
+E-delivery note lines
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `EIRSMASINC` | TDBINTEGER | 4 | Record number of the e-delivery note header |
+| `STOK_KODU` | TDBSTOKKOD | 35 | Stock code |
+| `STOK_ADI` | varchar | 100 | Stock name |
+| `STRA_GCMIK` | TDBFLOAT | 13 | Quantity |
+| `OLCUBR` | varchar | 3 | Unit of measure |
+| `SIPARISNO` | varchar | 50 | Order number |
+| `SIPKONT` | TDBINTEGER | 4 | Line number on the order |
+| `SIPARIS_TARIH` | TDBDATETIME | 8 | Order date |
+| `SIRA` | TDBINTEGER | 4 | Sequence number |
+
+## TBLEIRSMAS
+
+E-delivery note headers; sender and recipient data
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER | 4 | Auto-increment record number |
+| `EFATINCKEYNO` | TDBINTEGER | 4 | Linked e-invoice record |
+| `FATIRS_NO` | varchar | 17 | Document number |
+| `CARIKOD` | varchar | 15 | Account code |
+| `FTIRSIP` | char | 1 | Document type (1 sales inv., 2 purchase inv., 3 sales del. note, 4 purchase del. note, 6 sales order, 7 purchase order) |
+| `SUPP_CARI_ISIM` | varchar | 100 | Name of the sender |
+| `TARIH` | TDBDATETIME | 8 | Transaction date |
+| `SUPP_CARI_VERGINUMARASI` | varchar | 15 | Tax number of the sender |
+| `SUPP_CARI_TCKIMLIKNO` | varchar | 15 | National ID number of the sender |
+| `SUPP_CARI_VERGIDAIRESI` | varchar | 50 | Tax office of the sender |
+| `SUPP_CARI_ADRES` | varchar | 100 | Address of the sender |
+| `SUPP_CARI_ULKEKODU` | varchar | 50 | Country code of the sender |
+| `SUPP_CARI_IL` | varchar | 50 | City of the sender |
+| `SUPP_CARI_ILCE` | varchar | 50 | District of the sender |
+| `SUPP_CARI_EMAIL` | varchar | 50 | E-mail address of the sender |
+| `SUPP_CARI_WEBSITEURI` | varchar | 50 | Website of the sender |
+| `DURUM` | TDBBYTE | 1 | Status |
+| `UUID` | varchar | 200 | Unique number of the e-document (ETTN) |
+| `RESPONSECODE` | TDBINTEGER | 4 | Reply code |
+| `SENDERNAME` | varchar | 200 | Sender title |
+| `SENDERVNO` | varchar | 50 | Sender tax number |
+| `CUST_CARI_VERGINUMARASI` | varchar | 15 | Tax number of the recipient |
+| `CUST_CARI_VERGIDAIRESI` | varchar | 50 | Tax office of the recipient |
+| `CUST_CARI_ISIM` | varchar | 100 | Name of the recipient |
+| `CUST_CARI_ADRES` | varchar | 100 | Address of the recipient |
+| `CUST_CARI_ULKEKODU` | varchar | 50 | Country code of the recipient |
+| `CUST_CARI_IL` | varchar | 50 | City of the recipient |
+| `CUST_CARI_ILCE` | varchar | 50 | District of the recipient |
+| `CUST_CARI_WEBSITEURI` | varchar | 50 | Website of the recipient |
+| `CUST_CARI_TCKIMLIKNO` | varchar | 15 | National ID number of the recipient |
+| `SHIP_LICENSEPLATEID` | varchar | 20 | Vehicle license plate |
+| `SHIP_CARRIERVKN` | varchar | 25 | Tax number of the carrier |
+| `SHIP_CARRIERNAME` | varchar | 50 | Name of the carrier |
+| `SHIP_CARRIERSUBCITY` | varchar | 50 | District of the carrier |
+| `SHIP_CARRIERCITY` | varchar | 50 | City of the carrier |
+| `SHIP_CARRIERCOUNTRY` | varchar | 50 | Country of the carrier |
+| `SHIP_CARRIERPOSTAL` | varchar | 8 | Postal code of the carrier |
+| `SHIP_DPERSON1FIRSTNAME` | varchar | 50 | Driver 1: first name |
+| `SHIP_DPERSON1FAMILYNAME` | varchar | 50 | Driver 1: surname |
+| `SHIP_DPERSON1TITLE` | varchar | 50 | Driver 1: description |
+| `SHIP_DPERSON1NID` | varchar | 20 | Driver 1: national ID number |
+| `SHIP_DPERSON2FIRSTNAME` | varchar | 50 | Driver 2: first name |
+| `SHIP_DPERSON2FAMILYNAME` | varchar | 50 | Driver 2: surname |
+| `SHIP_DPERSON2TITLE` | varchar | 50 | Driver 2: description |
+| `SHIP_DPERSON2NID` | varchar | 20 | Driver 2: national ID number |
+| `SHIP_DPERSON3FIRSTNAME` | varchar | 50 | Driver 3: first name |
+| `SHIP_DPERSON3FAMILYNAME` | varchar | 50 | Driver 3: surname |
+| `SHIP_DPERSON3TITLE` | varchar | 50 | Driver 3: description |
+| `SHIP_DPERSON3NID` | varchar | 20 | Driver 3: national ID number |
+| `SHIP_SEVKTAR` | TDBDATETIME | 8 | Dispatch date and time |
+| `SHIPDORSEPLAKA1` | varchar | 20 | Trailer plate 1 |
+| `SHIPDORSEPLAKA2` | varchar | 20 | Trailer plate 2 |
+| `SHIPDORSEPLAKA3` | varchar | 20 | Trailer plate 3 |
+| `PROFILEID` | tinyint | 1 | E-invoice scenario (0 basic, 1 commercial) |
+| `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
+
+## TBLEIRSNOTES
+
+E-delivery note remarks
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `EIRSMASINC` | TDBINTEGER | 4 | Record number of the e-delivery note header |
+| `TAG` | TDBINTEGER | 4 | Label † |
+| `CAPTION` | varchar | 50 | Title |
+| `DESCRIPTION` | varchar | 50 | Description |
+| `NOTE` | varchar | -1 | Note |
+| `INCKEYNO` | TDBINTEGER | 4 | Auto-increment record number |
+
+## TBLEIRSSERI
+
+E-delivery note series
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
+| `SERI` | varchar | 3 | Series |
+| `ACIKLAMA` | varchar | 50 | Description |
+| `C_YEDEK1` | char | 1 | Reserved field |
+| `C_YEDEK2` | char | 1 | Reserved field |
+| `I_YEDEK1` | TDBINTEGER | 4 | Reserved field |
+| `I_YEDEK2` | TDBINTEGER | 4 | Reserved field |
+| `F_YEDEK1` | TDBFLOAT | 13 | Reserved field |
+| `F_YEDEK2` | TDBFLOAT | 13 | Reserved field |
+| `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
+| `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
+| `S_YEDEK1` | varchar | 50 | Reserved field |
+| `S_YEDEK2` | varchar | 50 | Reserved field |
+
+## TBLEIRSYANITNO
+
+Responses to e-delivery notes
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
+| `SERI` | char | 3 | Series |
+| `TIP` | char | 1 | Type |
+| `NUMARA` | varchar | 16 | Document number |
+
+## TBLHALMASRAFEK
+
+Expenses of wholesale market invoices
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
+| `FKOD` | char | 1 | Document type (same as FTIRSIP) |
+| `FATIRSNO` | TDBBELGENO | 15 | Document number |
+| `CKOD` | TDBCARIKOD | 15 | Account code |
+| `HKSKOMISYONORAN` | TDBFLOAT | 13 | Commission rate |
+| `HKSKOMISYONKDVORAN` | TDBFLOAT | 13 | Commission VAT rate |
+| `HKSKOMISYONTUTAR` | TDBFLOAT | 13 | Commission amount |
+| `HKSKOMISYONKDVTUTAR` | TDBFLOAT | 13 | Commission VAT amount |
+| `HKSNAVLUNORAN` | TDBFLOAT | 13 | Freight rate |
+| `HKSNAVLUNKDVORAN` | TDBFLOAT | 13 | Freight VAT rate |
+| `HKSNAVLUNTUTAR` | TDBFLOAT | 13 | Freight amount |
+| `HKSNAVLUNKDVTUTAR` | TDBFLOAT | 13 | Freight VAT amount |
+| `HKSHAMMALIYEORAN` | TDBFLOAT | 13 | Porterage rate |
+| `HKSHAMMALIYEKDVORAN` | TDBFLOAT | 13 | Porterage VAT rate |
+| `HKSHAMMALIYETUTAR` | TDBFLOAT | 13 | Porterage amount |
+| `HKSHAMMALIYEKDVTUTAR` | TDBFLOAT | 13 | Porterage VAT amount |
+| `HKSGELIRVERGORAN` | TDBFLOAT | 13 | Income tax deduction rate |
+| `HKSGELIRVERKDVORAN` | TDBFLOAT | 13 | Income tax deduction VAT rate |
+| `HKSGELIRVERTUTAR` | TDBFLOAT | 13 | Income tax deduction amount |
+| `HKSGELIRVERKDVTUTAR` | TDBFLOAT | 13 | Income tax deduction VAT amount |
+| `HKSBAGTEVGORAN` | TDBFLOAT | 13 | Social security deduction rate |
+| `HKSBAGTEVKDVORAN` | TDBFLOAT | 13 | Social security deduction VAT rate |
+| `HKSBAGTEVTUTAR` | TDBFLOAT | 13 | Social security deduction amount |
+| `HKSBAGTEVKDVTUTAR` | TDBFLOAT | 13 | Social security deduction VAT amount |
+| `HKSRUSUMORAN` | TDBFLOAT | 13 | Market fee rate |
+| `HKSRUSUMKDVORAN` | TDBFLOAT | 13 | Market fee VAT rate |
+| `HKSRUSUMTUTAR` | TDBFLOAT | 13 | Market fee amount |
+| `HKSRUSUMKDVTUTAR` | TDBFLOAT | 13 | Market fee VAT amount |
+| `HKSTICBORSASI` | TDBFLOAT | 13 | Commodity exchange rate |
+| `HKSTICBORSASIKDVORAN` | TDBFLOAT | 13 | Commodity exchange VAT rate |
+| `HKSTICBORSASITUTAR` | TDBFLOAT | 13 | Commodity exchange amount |
+| `HKSTICBORSASIKDVTUTAR` | TDBFLOAT | 13 | Commodity exchange VAT amount |
+| `HKSMILLISAVUNMAFON` | TDBFLOAT | 13 | National defense fund rate |
+| `HKSMILLISAVUNMAFONKDVORAN` | TDBFLOAT | 13 | National defense fund VAT rate |
+| `HKSMILLISAVUNMAFONTUTAR` | TDBFLOAT | 13 | National defense fund amount |
+| `HKSMILLISAVUNMAFONKDVTUTAR` | TDBFLOAT | 13 | National defense fund VAT amount |
+| `HKSNAKLIYE` | TDBFLOAT | 13 | Transport rate |
+| `HKSNAKLIYEKDVORAN` | TDBFLOAT | 13 | Transport VAT rate |
+| `HKSNAKLIYETUTAR` | TDBFLOAT | 13 | Transport amount |
+| `HKSNAKLIYEKDVTUTAR` | TDBFLOAT | 13 | Transport VAT amount |
+| `HKSDIGERFON` | TDBFLOAT | 13 | Other expense rate |
+| `HKSDIGERKDVORAN` | TDBFLOAT | 13 | Other expense VAT rate |
+| `HKSDIGERTUTAR` | TDBFLOAT | 13 | Other expense amount |
+| `HKSDIGERKDVTUTAR` | TDBFLOAT | 13 | Other expense VAT amount |

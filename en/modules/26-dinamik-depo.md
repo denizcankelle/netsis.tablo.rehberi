@@ -1,6 +1,6 @@
 # Dynamic Warehouse
 
-[← Home](../README.md) · [Türkçe](../../moduller/26-dinamik-depo.md) · 9 tables
+[← Home](../README.md) · [Türkçe](../../moduller/26-dinamik-depo.md) · 10 tables
 
 | Table | Description |
 |---|---|
@@ -13,6 +13,7 @@
 | [`TBLDEPPARAM`](#tbldepparam) | Dynamic warehouse parameters |
 | [`TBLDEPSAYIM`](#tbldepsayim) | Dynamic warehouse counts |
 | [`TBLDEPTESAYRIBAKIYE`](#tbldeptesayribakiye) | Dynamic warehouse delivery/balance records * |
+| [`TBLDEPSAYIMSERI`](#tbldepsayimseri) | Serial numbers in the warehouse count |
 
 ## TBLSTHACIM
 
@@ -266,3 +267,42 @@ Dynamic warehouse delivery/balance records *
 | `FIRMA_DOVMAL` | TDBFLOAT | 13 | Company currency cost |
 | `F_YEDEK3` | TDBFLOAT | 13 | Reserved field |
 | `F_YEDEK4` | TDBFLOAT | 13 | Reserved field |
+
+## TBLDEPSAYIMSERI
+
+Serial numbers in the warehouse count
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `KAYIT_TIPI` | char | 1 | Record type (D carried forward) |
+| `SERI_NO` | varchar | 50 | Serial number |
+| `STOK_KODU` | TDBSTOKKOD | 35 | Stock code |
+| `SIRA_NO` | TDBINTEGER | 4 | Sequence number |
+| `STRA_INC` | TDBINTEGER | 4 | Number of the linked stock movement |
+| `HUCREKODU` | varchar | 15 | Bin code |
+| `TARIH` | TDBDATETIME | 8 | Transaction date |
+| `ACIK1` | varchar | 50 | Description 1 |
+| `ACIK2` | varchar | 50 | Description 2 |
+| `GCKOD` | char | 1 | Direction (G in, C out) |
+| `MIKTAR` | TDBFLOAT | 13 | Quantity |
+| `MIKTAR2` | TDBFLOAT | 13 | Quantity threshold 2 |
+| `BELGENO` | TDBBELGENO | 15 | Document number |
+| `BELGETIP` | char | 1 | Document type |
+| `HARACIK` | varchar | 35 | Movement description |
+| `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
+| `DEPOKOD` | TDBSMALLINT | 2 | Warehouse code |
+| `SIPNO` | TDBBELGENO | 15 | Order number |
+| `KARSISERI` | varchar | 50 | Matching serial number of the finished product |
+| `ONAYTIPI` | char | 1 | Approval status |
+| `ONAYNUM` | TDBINTEGER | 4 | Approval number |
+| `ACIK3` | varchar | 100 | Description 3 |
+| `YEDEK1` | varchar | 30 | Reserved field |
+| `YEDEK2` | TDBDATETIME | 8 | Reserved field |
+| `YEDEK3` | TDBFLOAT | 13 | Reserved field |
+| `YEDEK4` | TDBINTEGER | 4 | Reserved field |
+| `YEDEK5` | TDBSMALLINT | 2 | Reserved field |
+| `YEDEK6` | TDBBYTE | 1 | Reserved field |
+| `YEDEK7` | char | 1 | Reserved field |
+| `YEDEK8` | char | 1 | Reserved field |

@@ -17,7 +17,7 @@
 | [`TBLKKGRPARALIK`](#tblkkgrparalik) | Inspection ranges of quality groups |
 | [`TBLKKMAS`](#tblkkmas) | Quality control headers |
 | [`TBLKKOLCUMTRA`](#tblkkolcumtra) | Recorded measurement results |
-| [`TBLFAILUREPREQUISITION`](#tblfailureprequisition) | Production error preconditions * |
+| [`TBLFAILUREPREQUISITION`](#tblfailureprequisition) | Approvals of machine maintenance requests |
 | [`TBLKKCARISTOKMUAYENE`](#tblkkcaristokmuayene) | Account, stock and inspection mappings |
 | [`TBLKKHAREKET`](#tblkkhareket) | Quality control movements |
 | [`TBLKKMIKTARKOD`](#tblkkmiktarkod) | ISO 2859 quantity codes |
@@ -120,6 +120,18 @@ Quality control parameters
 | `SPC_AMOUNT` | TDBINTEGER | 4 | Control chart time value |
 | `SPC_RANGE` | char | 1 | Control chart time unit |
 | `ONDALIK_DEGER` | char | 1 | Whether the decimals in the measurement definition are used (E: yes) |
+| `KURAL1` | char | 1 | Control rule 1 † |
+| `KURAL2` | char | 1 | Control rule 2 † |
+| `KURAL3` | char | 1 | Control rule 3 † |
+| `KURAL4` | char | 1 | Control rule 4 † |
+| `KURAL5` | char | 1 | Control rule 5 † |
+| `KURAL6` | char | 1 | Control rule 6 † |
+| `KURAL7` | char | 1 | Control rule 7 † |
+| `KURAL8` | char | 1 | Control rule 8 † |
+| `KK_GRUP_ESLESME_KONTROL` | char | 1 | Check group matching in quality control |
+| `KK_KAPAMA_SERILOT_KONTROL` | char | 1 | Check serial and lot entries on closing |
+| `OTOTALEP` | char | 1 | Open a maintenance request when the process is out of control |
+| `IRS_KKONT_ZORUNLU` | char | 1 | Purchase delivery notes with open quality control cannot be invoiced |
 | `C_YEDEK1` | char | 1 | Reserved field |
 | `C_YEDEK2` | char | 1 | Reserved field |
 | `C_YEDEK3` | char | 1 | Reserved field |
@@ -230,6 +242,11 @@ Quality control departments
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
 | `HURDADEPOKODU` | TDBSMALLINT | 2 | Scrap warehouse code |
+| `SKABULDEPOKODU` | TDBSMALLINT | 2 | Warehouse for conditional acceptance |
+| `KABULSERIKARAKTER` | char | 1 | Prefix of accepted serial numbers |
+| `REDSERIKARAKTER` | char | 1 | Prefix of rejected serial numbers |
+| `HURDASERIKARAKTER` | char | 1 | Prefix of scrap serial numbers |
+| `SKABULSERIKARAKTER` | char | 1 | Prefix of conditionally accepted serial numbers |
 | `C_YEDEK1` | char | 1 | Reserved field |
 | `C_YEDEK2` | char | 1 | Reserved field |
 | `I_YEDEK3` | TDBINTEGER | 4 | Reserved field |
@@ -465,7 +482,7 @@ Recorded measurement results
 
 ## TBLFAILUREPREQUISITION
 
-Production error preconditions *
+Approvals of machine maintenance requests
 
 **Fields**
 
@@ -488,6 +505,8 @@ Production error preconditions *
 | `KATEGORI` | TDBBYTE | 1 | Category † |
 | `ONCELIK` | TDBBYTE | 1 | Priority |
 | `ARIZAKODU` | varchar | 8 | Failure code |
+| `PERINCKEYNO` | TDBINTEGER | 4 | Personnel record number |
+| `MAKTIP` | TDBINTEGER | 4 | Machine type † |
 | `CYEDEK1` | char | 1 | Reserved field |
 | `CYEDEK2` | char | 1 | Reserved field |
 | `IYEDEK1` | TDBINTEGER | 4 | Reserved field |

@@ -1,6 +1,6 @@
 # Cost Accounting
 
-[← Home](../README.md) · [Türkçe](../../moduller/27-maliyet-muhasebesi.md) · 9 tables
+[← Home](../README.md) · [Türkçe](../../moduller/27-maliyet-muhasebesi.md) · 10 tables
 
 | Table | Description |
 |---|---|
@@ -13,6 +13,7 @@
 | [`TBLMALITEMP`](#tblmalitemp) | Temporary data for the cost calculation * |
 | [`TBLSTMGRUP`](#tblstmgrup) | Cost product groups of stock items |
 | [`TBLMALIYETDETAIL`](#tblmaliyetdetail) | Cost details |
+| [`TBLDETMAL_RENK`](#tbldetmal_renk) | Color codes of the detailed cost analysis |
 
 ## TBLMALIANAG
 
@@ -449,3 +450,17 @@ Cost details
 | `YEDEK5` | TDBFLOAT |  | Reserved field |
 | `YEDEK6` | TDBFLOAT |  | Reserved field |
 | `YEDEK7` | TDBFLOAT |  | Reserved field |
+
+## TBLDETMAL_RENK
+
+Color codes of the detailed cost analysis
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER | 4 | Auto-increment record number |
+| `ISLETME_KODU` | TDBSMALLINT | 2 | Enterprise code |
+| `TIP` | char | 1 | Type |
+| `KOD` | varchar | 20 | Code |
+| `RENK` | varchar | 20 | Color code |

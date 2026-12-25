@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TBLOZELHESAP table: Special account closing records | Logo Netsis</title>
-<meta name="description" content="Logo Netsis table TBLOZELHESAP: Special account closing records. Descriptions and types of its 8 fields: BORCNO, ALACAKNO, TUTAR, F_YEDEK1, F_YEDEK2, S_YEDEK1.">
+<meta name="description" content="Logo Netsis table TBLOZELHESAP: Special account closing records. Descriptions and types of its 12 fields: BORCNO, ALACAKNO, TUTAR, TUTAR_ALACAK, KURBORC.">
 <link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLOZELHESAP.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLOZELHESAP.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLOZELHESAP.html">
@@ -23,6 +23,10 @@
 <tr><td><code>BORCNO</code></td><td>Number of the closed debit record</td><td>TDBINTEGER (4)</td></tr>
 <tr><td><code>ALACAKNO</code></td><td>Number of the closed credit record</td><td>TDBINTEGER (4)</td></tr>
 <tr><td><code>TUTAR</code></td><td>Amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>TUTAR_ALACAK</code></td><td>Matched credit amount †</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KURBORC</code></td><td>Debit exchange rate used for matching</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KURALACAK</code></td><td>Credit exchange rate used for matching</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Record creation date</td><td>TDBDATETIME (8)</td></tr>
 <tr><td><code>F_YEDEK1</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
 <tr><td><code>F_YEDEK2</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
 <tr><td><code>S_YEDEK1</code></td><td>Reserved field</td><td>varchar (8)</td></tr>

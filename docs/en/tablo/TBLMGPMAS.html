@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TBLMGPMAS table: Material requirements plan (MRP) definitions | Logo Netsis</title>
-<meta name="description" content="Logo Netsis table TBLMGPMAS: Material requirements plan (MRP) definitions. Descriptions and types of its 17 fields: ISLETME_KODU, BASTARIH, BITTARIH, CALISMAZAMANI, BACKUPFLAG, KAYITYAPANKUL.">
+<meta name="description" content="Logo Netsis table TBLMGPMAS: Material requirements plan (MRP) definitions. Descriptions and types of its 38 fields: ISLETME_KODU, BASTARIH, BITTARIH.">
 <link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLMGPMAS.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLMGPMAS.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLMGPMAS.html">
@@ -27,6 +27,27 @@
 <tr><td><code>BACKUPFLAG</code></td><td>Backup flag (0)</td><td>TDBBYTE (1)</td></tr>
 <tr><td><code>KAYITYAPANKUL</code></td><td>User who created the record</td><td>TDBNETSISKUL (12)</td></tr>
 <tr><td><code>KAYITTARIHI</code></td><td>Record creation date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>FABRIKA_KODU</code></td><td>Factory code</td><td>varchar (35)</td></tr>
+<tr><td><code>MINSTOKBAK</code></td><td>Consider the minimum stock †</td><td>char (1)</td></tr>
+<tr><td><code>MAXSTOKTAMAMLA</code></td><td>Fill up to the maximum stock †</td><td>char (1)</td></tr>
+<tr><td><code>ISEMRIRECKONTROL</code></td><td>Check the work order recipe †</td><td>char (1)</td></tr>
+<tr><td><code>BASTARIHONCESI</code></td><td>Include needs before the start date †</td><td>char (1)</td></tr>
+<tr><td><code>KAPASITEKONTROL</code></td><td>Check capacity †</td><td>char (1)</td></tr>
+<tr><td><code>ISEMNO1</code></td><td>Work order number, from †</td><td>nvarchar (30)</td></tr>
+<tr><td><code>ISEMNO2</code></td><td>Work order number, to †</td><td>nvarchar (30)</td></tr>
+<tr><td><code>KAPASITEDENGE</code></td><td>Balance capacity †</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>KAPASITEIHTIYACBOL</code></td><td>Split needs by capacity †</td><td>char (1)</td></tr>
+<tr><td><code>PERIOD</code></td><td>Period †</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>FAZLAMESAIKULLAN</code></td><td>Use overtime †</td><td>char (1)</td></tr>
+<tr><td><code>VARDIYAPLANITASLAK_ID</code></td><td>Draft shift plan (TBLURETVARDIYAPLANITASLAK.INCKEYNO)</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>IHTIYACTIPI</code></td><td>Need type †</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Description</td><td>varchar (150)</td></tr>
+<tr><td><code>MRPCALISTI</code></td><td>Was MRP run †</td><td>char (1)</td></tr>
+<tr><td><code>ISEMRIOLUSTURULDU</code></td><td>Were work orders created †</td><td>char (1)</td></tr>
+<tr><td><code>SATSIPOLUSTURULDU</code></td><td>Were purchase orders created †</td><td>char (1)</td></tr>
+<tr><td><code>TALEPOLUSTURULDU</code></td><td>Were requests created †</td><td>char (1)</td></tr>
+<tr><td><code>CALISMABITISZAMANI</code></td><td>End time of the run †</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>BCKNO</code></td><td>Backup plan number</td><td>varchar (50)</td></tr>
 <tr><td><code>S_YEDEK1</code></td><td>Reserved field</td><td>varchar (50)</td></tr>
 <tr><td><code>S_YEDEK2</code></td><td>Reserved field</td><td>varchar (50)</td></tr>
 <tr><td><code>F_YEDEK1</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>

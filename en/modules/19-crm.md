@@ -13,7 +13,7 @@
 | [`TBLCRMANKICERIK`](#tblcrmankicerik) | Survey questions and contents |
 | [`TBLCRMANKSECENEK`](#tblcrmanksecenek) | Options of survey questions |
 | [`TBLCRMANKSABIT`](#tblcrmanksabit) | Fixed information of surveys |
-| [`TBLCRMSABITEK`](#tblcrmsabitek) | Additional fixed CRM information * |
+| [`TBLCRMSABITEK`](#tblcrmsabitek) | Additional fixed CRM information |
 | [`TBLCRMANKCEVAPMAS`](#tblcrmankcevapmas) | Survey participation records |
 | [`TBLCRMANKCEVAPTRA`](#tblcrmankcevaptra) | Survey answers |
 | [`TBLCRMCASABIT`](#tblcrmcasabit) | Additional CRM fields of the account card |
@@ -23,7 +23,7 @@
 | [`TBLCRMFORECAST`](#tblcrmforecast) | Sales forecasts |
 | [`TBLCRMHEDEF`](#tblcrmhedef) | Sales targets |
 | [`TBLCRMKAYIPNEDEN`](#tblcrmkayipneden) | Opportunity loss reasons |
-| [`TBLCRMKISIT`](#tblcrmkisit) | CRM constraints * |
+| [`TBLCRMKISIT`](#tblcrmkisit) | CRM constraints |
 | [`TBLCRMKULLANP`](#tblcrmkullanp) | CRM user parameters |
 | [`TBLCRMPAZAKT`](#tblcrmpazakt) | Marketing activities |
 | [`TBLCRMPAZAKTTIP`](#tblcrmpazakttip) | Marketing activity types |
@@ -61,7 +61,7 @@ Products the lead is interested in
 | `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
-| `DOVFIAT` | decimal | 13 | Foreign currency price † |
+| `DOVFIAT` | decimal | 13 | Foreign currency price |
 | `DOVIZTIPI` | TDBBYTE | 1 | Currency type |
 | `C_YEDEK1` | char | 1 | Reserved field |
 | `C_YEDEK2` | char | 1 | Reserved field |
@@ -408,7 +408,7 @@ Fixed information of surveys
 
 ## TBLCRMSABITEK
 
-Additional fixed CRM information *
+Additional fixed CRM information
 
 **Fields**
 
@@ -687,7 +687,7 @@ Opportunity loss reasons
 
 ## TBLCRMKISIT
 
-CRM constraints *
+CRM constraints
 
 **Fields**
 

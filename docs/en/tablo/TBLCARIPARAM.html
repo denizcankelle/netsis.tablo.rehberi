@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TBLCARIPARAM table: Customer/vendor account module parameters | Logo Netsis</title>
-<meta name="description" content="Logo Netsis table TBLCARIPARAM: Customer/vendor account module parameters. Descriptions and types of its 36 fields: ISLETME_KODU, GRUP_ISIMG, FAIZ, MIKTAR, BASLIK1, BASLIK2.">
+<meta name="description" content="Logo Netsis table TBLCARIPARAM: Customer/vendor account module parameters. Descriptions and types of its 44 fields: ISLETME_KODU, GRUP_ISIMG, FAIZ, MIKTAR.">
 <link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLCARIPARAM.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLCARIPARAM.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLCARIPARAM.html">
@@ -46,6 +46,14 @@
 <tr><td><code>KAYITTARIHI</code></td><td>Record creation date</td><td>TDBDATETIME (8)</td></tr>
 <tr><td><code>DUZELTMEYAPANKUL</code></td><td>Last modified by</td><td>TDBNETSISKUL (12)</td></tr>
 <tr><td><code>DUZELTMETARIHI</code></td><td>Last modification date</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>CARISORGU_KAYNAGI</code></td><td>Source used to look up company titles</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>NPS_KULLANICI_AD</code></td><td>User name for the notaries&#x27; union service</td><td>varchar (50)</td></tr>
+<tr><td><code>NPS_KULLANICI_SIFRE</code></td><td>Password for the notaries&#x27; union service</td><td>varchar (20)</td></tr>
+<tr><td><code>CARIKUR_DEGIS</code></td><td>Account-specific rate cannot be changed in documents</td><td>char (1)</td></tr>
+<tr><td><code>OZHES_SABITGUN</code></td><td>Fixed grace days when matching items</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>OZHES_DOVTIP</code></td><td>Check the currency when matching items</td><td>char (1)</td></tr>
+<tr><td><code>OZHES_OPSIYON</code></td><td>Grace day option when matching items</td><td>varchar (15)</td></tr>
+<tr><td><code>OZHES_CIKILMASIN</code></td><td>Screen cannot be left before items are matched</td><td>char (1)</td></tr>
 <tr><td><code>C_YEDEK1</code></td><td>Reserved field</td><td>char (1)</td></tr>
 <tr><td><code>C_YEDEK2</code></td><td>Reserved field</td><td>char (1)</td></tr>
 <tr><td><code>C_YEDEK3</code></td><td>Reserved field</td><td>char (1)</td></tr>

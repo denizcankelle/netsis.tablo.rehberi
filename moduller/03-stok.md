@@ -1,10 +1,10 @@
 # Stok Modülü
 
-[← Ana sayfa](../README.md) · 59 tablo
+[← Ana sayfa](../README.md) · 60 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`TBLSTSABIT`](#tblstsabit) | Stok kartları | 127 |
+| [`TBLSTSABIT`](#tblstsabit) | Stok kartları | 131 |
 | [`TBLSTOKBIL`](#tblstokbil) | Stok kartına yazılan notlar | 2 |
 | [`TBLSTOKDP`](#tblstokdp) | Depo tanımları | 19 |
 | [`TBLSTOKKOD1`](#tblstokkod1) | Stok kod 1 tanımları | 8 |
@@ -13,7 +13,7 @@
 | [`TBLSTOKKOD4`](#tblstokkod4) | Stok kod 4 tanımları | 8 |
 | [`TBLSTOKKOD5`](#tblstokkod5) | Stok kod 5 tanımları | 8 |
 | [`TBLSTOKFIATKOD`](#tblstokfiatkod) | Özel fiyat kodları | 7 |
-| [`TBLSTOKFIAT`](#tblstokfiat) | Stok fiyat listesi | 15 |
+| [`TBLSTOKFIAT`](#tblstokfiat) | Stok fiyat listesi | 24 |
 | [`TBLSTOKKOLI`](#tblstokkoli) | Karma koli içerikleri | 16 |
 | [`TBLSTOKPARAM`](#tblstokparam) | Stok modülü parametreleri | 38 |
 | [`TBLSTOKPH`](#tblstokph) | Depo bazında stok bakiyeleri (sistem günceller) | 33 |
@@ -25,8 +25,8 @@
 | [`TBLOZELKOD1`](#tblozelkod1) | Özel kod 1 tanımları | 5 |
 | [`TBLOZELKOD2`](#tblozelkod2) | Özel kod 2 tanımları | 5 |
 | [`TBLSAYIM`](#tblsayim) | Stok sayım kayıtları | 23 |
-| [`TBLSERIPARAM`](#tblseriparam) | Seri takibi parametreleri | 16 |
-| [`TBLSERITRA`](#tblseritra) | Stok hareketlerine bağlı seri hareketleri | 29 |
+| [`TBLSERIPARAM`](#tblseriparam) | Seri takibi parametreleri | 30 |
+| [`TBLSERITRA`](#tblseritra) | Stok hareketlerine bağlı seri hareketleri | 37 |
 | [`TBLSERINUM`](#tblserinum) | Seri numarası üretim kayıtları | 3 |
 | [`TBLSAYIMPRM`](#tblsayimprm) | Sayım farkı işleme parametreleri | 14 |
 | [`TBLSTSABITEK`](#tblstsabitek) | Stok kartının ek ve kullanıcı tanımlı alanları | 41 |
@@ -40,7 +40,7 @@
 | [`TBLESNOZFIY`](#tblesnozfiy) | Esnek yapılandırma özellik fiyatları | 31 |
 | [`TBLESNOZMAS`](#tblesnozmas) | Esnek yapılandırma özellikleri | 19 |
 | [`TBLESNOZTRA`](#tblesnoztra) | Esnek yapılandırma özellik değerleri | 22 |
-| [`TBLESNSTMAS`](#tblesnstmas) | Stok kartının reçete bilgileri | 24 |
+| [`TBLESNSTMAS`](#tblesnstmas) | Stok kartının reçete bilgileri | 25 |
 | [`TBLESNYAPMAS`](#tblesnyapmas) | Ürün yapılandırma tanımları | 22 |
 | [`TBLESNYAPNUM`](#tblesnyapnum) | Yapılandırma başlangıç numaraları | 22 |
 | [`TBLESNYAPPROF`](#tblesnyapprof) | Ürün yapılandırma profilleri | 21 |
@@ -50,19 +50,20 @@
 | [`TBLBARKODPRM`](#tblbarkodprm) | Barkod parametreleri | 20 |
 | [`TBLFIATGRUP`](#tblfiatgrup) | Fiyat grupları | 4 |
 | [`TBLSTOKURE`](#tblstokure) | Stok üretim kayıtları * | 11 |
-| [`TBLSTOKASORTITRA`](#tblstokasortitra) | Stok asorti satırları * | 22 |
-| [`TBLHIZMETMALIYETDAGITIMANAHTAR`](#tblhizmetmaliyetdagitimanahtar) | Hizmet maliyeti dağıtım anahtarları * | 19 |
-| [`TBLHIZMETMALIYETFISMAS`](#tblhizmetmaliyetfismas) | Hizmet maliyet fişi başlıkları * | 18 |
-| [`TBLHIZMETMALIYETFISTRA`](#tblhizmetmaliyetfistra) | Hizmet maliyet fişi satırları * | 19 |
-| [`TBLHIZMETMALIYETMAS`](#tblhizmetmaliyetmas) | Hizmet maliyet tanımları * | 22 |
-| [`TBLHIZMETMALIYETSTHARFISTRA`](#tblhizmetmaliyetstharfistra) | Hizmet maliyetinin stok hareketi bağlantıları * | 19 |
-| [`TBLHIZMETMALIYETTRA`](#tblhizmetmaliyettra) | Hizmet maliyet detayları * | 19 |
-| [`TBLHIZMETPRIMTANIM`](#tblhizmetprimtanim) | Hizmet primi tanımları | 31 |
+| [`TBLSTOKASORTITRA`](#tblstokasortitra) | Stok asorti satırları | 22 |
+| [`TBLHIZMETMALIYETDAGITIMANAHTAR`](#tblhizmetmaliyetdagitimanahtar) | Hizmet maliyeti dağıtım anahtarları | 19 |
+| [`TBLHIZMETMALIYETFISMAS`](#tblhizmetmaliyetfismas) | Hizmet maliyet fişi başlıkları | 18 |
+| [`TBLHIZMETMALIYETFISTRA`](#tblhizmetmaliyetfistra) | Hizmet maliyet fişi satırları | 19 |
+| [`TBLHIZMETMALIYETMAS`](#tblhizmetmaliyetmas) | Hizmet maliyet tanımları | 22 |
+| [`TBLHIZMETMALIYETSTHARFISTRA`](#tblhizmetmaliyetstharfistra) | Hizmet maliyetinin stok hareketi bağlantıları | 19 |
+| [`TBLHIZMETMALIYETTRA`](#tblhizmetmaliyettra) | Hizmet maliyet detayları | 19 |
+| [`TBLHIZMETPRIMTANIM`](#tblhizmetprimtanim) | Hizmet primi tanımları | 33 |
 | [`TBLHIZMETTUTARKAPSAMMAS`](#tblhizmettutarkapsammas) | Hizmet primi kapsam tanımları * | 24 |
 | [`TBLHIZMETTUTARKAPSAMTRA`](#tblhizmettutarkapsamtra) | Hizmet primi kotaları | 6 |
 | [`TBLASORTIMAS`](#tblasortimas) | Asorti tanımları | 21 |
 | [`TBLASORTITRA`](#tblasortitra) | Asorti detayları | 26 |
 | [`TBLFIYATLISTINFO`](#tblfiyatlistinfo) | Özellik fiyat listesi tanımları | 24 |
+| [`TBLREPALNISH`](#tblrepalnish) | Netsis sipariş önerisinden oluşan kayıtlar | 21 |
 
 ## TBLSTSABIT
 
@@ -191,8 +192,11 @@ Stok kartları
 | `SBOMVARMI` | char | 1 | evet |  | Süper reçete var mı |
 | `BAGLISTOKKOD` | TDBSTOKKOD | 35 | evet |  | Bağlı stok kodu |
 | `YAPKOD` | varchar | 15 | evet | FK | Esnek yapılandırma kodu |
+| `ALISTALTEKKILIT` | char | 1 | evet |  | Satınalma talep ve teklifine kapalı |
+| `SATISTALTEKKILIT` | char | 1 | evet |  | Satış talep ve teklifine kapalı |
+| `STOKMEVZUAT` | TDBSMALLINT | 2 | evet |  | Stokun mevzuat tipi |
 
-Yedek alanlar: `S_YEDEK1` (varchar 15), `S_YEDEK2` (TDBGRUPKOD 8), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `C_YEDEK5` (char 1), `C_YEDEK6` (char 1), `B_YEDEK7` (TDBBYTE 1), `I_YEDEK8` (TDBSMALLINT 2), `L_YEDEK9` (TDBINTEGER 4), `D_YEDEK10` (TDBDATETIME 8)
+Yedek alanlar: `S_YEDEK1` (varchar 15), `S_YEDEK2` (TDBGRUPKOD 8), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `C_YEDEK5` (char 1), `C_YEDEK6` (char 1), `B_YEDEK7` (TDBBYTE 1), `I_YEDEK8` (TDBSMALLINT 2), `L_YEDEK9` (TDBINTEGER 4), `D_YEDEK10` (TDBDATETIME 8), `S_YEDEK3` (varchar 50)
 
 **İndeksler**
 
@@ -230,7 +234,6 @@ Yedek alanlar: `S_YEDEK1` (varchar 15), `S_YEDEK2` (TDBGRUPKOD 8), `F_YEDEK3` (T
 
 **Varsayılan değerler:** `ALIS_DOV_TIP` = 0, `ALIS_KDV_KODU` = 0, `ALIS_FIAT1` = 0, `ALIS_FIAT2` = 0, `ALIS_FIAT3` = 0, `ALIS_FIAT4` = 0, `ASGARI_STOK` = 0, `AZAMI_STOK` = 0, `BILESEN_OP_KODU` = 0, `BIRIM_AGIRLIK` = 0, `DEPO_KODU` = 0, `DOV_ALIS_FIAT` = 0, `DOV_MAL_FIAT` = 0, `DOV_SATIS_FIAT` = 0, `DOV_TUR` = 0, `ECZACI_KARI` = 0, `EKON_SIP_MIKTAR` = 0, `ELDE_BUL_MAL` = 0, `FIAT_BIRIMI` = 1, `FIKTIF_MAM` = 'H', `FORMUL_TOPLAMI` = 1, `GENISLIK` = 0, `KDV_ORANI` = 0, `KDV_TENZIL_ORAN` = 0, `KUL_MIK` = 0, `LOT_SIZE` = 0, `LOT_SIZECUSTOMER` = 0, `MAL_FAZLASI` = 0, `MAX_ISKONTO` = 0, `MIKTAR` = 0, `MIN_SIP_MIKTAR` = 0, `MIN_SIP_MIKTARCUSTOMER` = 0, `MUH_DETAYKODU` = 0, `MUSTERISIPKILIT` = 'H', `NAKLIYET_TUT` = 0, `ONAYNUM` = 0, `ONAYTIPI` = 'A', `OPSIYON_KODU1` = 0, `OPSIYON_KODU2` = 0, `OPSIYON_KODU3` = 0, `OPSIYON_KODU4` = 0, `OPSIYON_KODU5` = 0, `OZELLIK_KODU1` = 0, `OZELLIK_KODU2` = 0, `OZELLIK_KODU3` = 0, `OZELLIK_KODU4` = 0, `OZELLIK_KODU5` = 0, `PAY_1` = 1, `PAYDA_1` = 1, `PAYDA2` = 1, `PLANLANACAK` = 'E', `RISK_SURESI` = 0, `SABIT_SIP_ARALIK` = 0, `SAT_DOV_TIP` = 0, `SATICISIPKILIT` = 'H', `SATINALMAKILIT` = 'H', `SATIS_FIAT1` = 0, `SATIS_FIAT2` = 0, `SATIS_FIAT3` = 0, `SATIS_FIAT4` = 0, `SBOMVARMI` = 'H', `SIP_VER_MAL` = 0, `SIPLIMITVAR` = 'H', `TEMIN_SURESI` = 0, `URET_OLCU_BR` = 0, `YAPILANDIR` = 'H', `YIL_TAH_KUL_MIK` = 0, `BOY` = 0, `EN` = 0, `PAY2` = 1
 
-
 ## TBLSTOKBIL
 
 Stok kartına yazılan notlar
@@ -254,7 +257,6 @@ Stok kartına yazılan notlar
 | Ad | Alanlar |
 |---|---|
 | `TBLSTOKBIL_FKEY` | `STOK_KODU` ‡ |
-
 
 ## TBLSTOKDP
 
@@ -300,7 +302,6 @@ Yedek alanlar: `S_YEDEK1` (TDBREFKOD 15), `S_YEDEK2` (varchar 8), `I_YEDEK1` (TD
 
 **Varsayılan değerler:** `DEPO_KODU` = 0
 
-
 ## TBLSTOKKOD1
 
 Stok kod 1 tanımları
@@ -336,7 +337,6 @@ Stok kod 1 tanımları
 | `TBLSTOKKOD1_FKEY2` | `SUBE_KODU` |
 
 **Varsayılan değerler:** `SUBE_KODU` = -1
-
 
 ## TBLSTOKKOD2
 
@@ -374,7 +374,6 @@ Stok kod 2 tanımları
 
 **Varsayılan değerler:** `SUBE_KODU` = -1
 
-
 ## TBLSTOKKOD3
 
 Stok kod 3 tanımları
@@ -410,7 +409,6 @@ Stok kod 3 tanımları
 | `TBLSTOKKOD3_FKEY2` | `SUBE_KODU` |
 
 **Varsayılan değerler:** `SUBE_KODU` = -1
-
 
 ## TBLSTOKKOD4
 
@@ -448,7 +446,6 @@ Stok kod 4 tanımları
 
 **Varsayılan değerler:** `SUBE_KODU` = -1
 
-
 ## TBLSTOKKOD5
 
 Stok kod 5 tanımları
@@ -485,7 +482,6 @@ Stok kod 5 tanımları
 
 **Varsayılan değerler:** `SUBE_KODU` = -1
 
-
 ## TBLSTOKFIATKOD
 
 Özel fiyat kodları
@@ -519,7 +515,6 @@ Stok kod 5 tanımları
 
 **Varsayılan değerler:** `ALT_UST` = 'A', `KARMARJI` = 0, `SATISFIATKDVDAHIL` = 'H'
 
-
 ## TBLSTOKFIAT
 
 Stok fiyat listesi
@@ -545,6 +540,15 @@ Stok fiyat listesi
 | `FIYATGRUBU` | varchar | 15 | evet |  | Fiyat grubu |
 | `KAYITKULLID` | TDBSMALLINT | 2 | evet |  | Kaydeden kullanıcı |
 | `DEGISIKLIKKULLID` | TDBSMALLINT | 2 | evet |  | Değiştiren kullanıcı |
+| `ONAYTIPI` | char | 1 | evet |  | Onay durumu |
+| `ONAYNUM` | TDBINTEGER | 4 | evet |  | Onay numarası |
+| `FIYATLISTEKODU` | varchar | 15 | evet |  | Fiyat listesi kodu |
+| `FIYATLISTEACIK` | varchar | 255 | evet |  | Fiyat listesi açıklaması |
+| `YAPKOD` | varchar | 15 | evet |  | Esnek yapılandırma kodu |
+| `OLCUBR` | TDBSMALLINT | 2 | evet |  | Ölçü birimi |
+| `ISLETME_KODU` | TDBSMALLINT | 2 | hayır |  | İşletme kodu |
+| `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
+| `KAYIT_SUBE_KODU` | TDBSMALLINT | 2 | evet |  | Kaydın girildiği şube |
 
 **Otomatik artan:** `INCKEYNO`
 
@@ -565,7 +569,6 @@ Stok fiyat listesi
 | `TBLSTOKFIAT_FKEY1` | `FGRUP` ‡ |
 
 **Varsayılan değerler:** `DEGISIKLIKKULLID` = 0, `FIYAT1` = 0, `FIYAT2` = 0, `FIYAT3` = 0, `FIYAT4` = 0, `FIYATDOVIZTIPI` = 0, `KAYITKULLID` = 0, `A_S` = 'A'
-
 
 ## TBLSTOKKOLI
 
@@ -614,7 +617,6 @@ Karma koli içerikleri
 | `TBLSTOKKOLI_FKEYPROJE` | `PROJE_KODU` |
 
 **Varsayılan değerler:** `BILESENOZELFIYAT` = 'E', `BILESENISKONTO` = 'H', `BILGIAMACLI` = 'H', `FIYAT` = 0, `MIKTAR` = 0, `ORAN` = 0
-
 
 ## TBLSTOKPARAM
 
@@ -671,7 +673,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C
 
 **Varsayılan değerler:** `MIK_HANE` = 0
 
-
 ## TBLSTOKPH
 
 Depo bazında stok bakiyeleri (sistem günceller)
@@ -724,7 +725,6 @@ Yedek alanlar: `S_YEDEK1` (varchar 8), `S_YEDEK2` (varchar 8), `F_YEDEK1` (TDBFL
 
 **Varsayılan değerler:** `CEVRIM` = 0, `DEPO_KODU` = 0, `MALIYET_TUT` = 0, `MUS_TOP_SIPARIS` = 0, `MUS_TOP_TESLIM` = 0, `PROMOSYON_KODU` = 0, `SAT_TOP_TESLIM` = 0, `SAT_TOP_SIPARIS` = 0, `SON_GIR_BR_FIAT` = 0, `SON_GIR_NET_FIAT` = 0, `STOK_DAGITIM` = 0, `TOP_CIKIS_MIK` = 0, `TOP_CIKIS_TUT` = 0, `TOP_GIRIS_MIK` = 0, `TOP_GIRIS_TUT` = 0, `YOLMIK` = 0
 
-
 ## TBLSTGRUP
 
 Stok grup kodları
@@ -761,7 +761,6 @@ Stok grup kodları
 
 **Varsayılan değerler:** `SUBE_KODU` = -1
 
-
 ## TBLSTGRUP2
 
 Stok ile ek grup kodu eşleşmeleri
@@ -790,7 +789,6 @@ Stok ile ek grup kodu eşleşmeleri
 | Ad | Alanlar |
 |---|---|
 | `TBLSTGRUP2_FKEY` | `STOK_KODU` |
-
 
 ## TBLSTMUHDETAY
 
@@ -835,7 +833,6 @@ Yedek alanlar: `S_YEDEK1` (varchar 50), `S_YEDEK2` (TDBMUHKOD 35), `S_YEDEK3` (T
 
 **Varsayılan değerler:** `MUH_DETAYKOD` = 0
 
-
 ## TBLSTOKSORUMGRUP
 
 Stok sorumlu grupları
@@ -853,7 +850,6 @@ Stok sorumlu grupları
 | İndeks | Alanlar | Benzersiz | Tür |
 |---|---|---|---|
 | `TBLSTOKSORUMGRUP_IND_1` | `SORUMLUGRUP`, `KULLID` | evet | nonclustered |
-
 
 ## TBLSTBIRIM
 
@@ -903,7 +899,6 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 
 **Varsayılan değerler:** `BRUTAGIRLIK` = 0, `NETAGIRLIK` = 0, `PAYDA` = 1, `YUKSEKLIK` = 0, `BOY` = 0, `EN` = 0, `PAY` = 1
 
-
 ## TBLOZELKOD1
 
 Özel kod 1 tanımları
@@ -934,7 +929,6 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 | `TBLOZELKOD1_FKEY` | `HESAP_KODU` |
 | `TBLOZELKOD1_FKEY1` | `ISLETME_KODU` |
 
-
 ## TBLOZELKOD2
 
 Özel kod 2 tanımları
@@ -964,7 +958,6 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 |---|---|
 | `TBLOZELKOD2_FKEY` | `HESAP_KODU` |
 | `TBLOZELKOD2_FKEY1` | `ISLETME_KODU` |
-
 
 ## TBLSAYIM
 
@@ -1016,7 +1009,6 @@ Yedek alanlar: `S_YEDEK1` (TDBPROJEKOD 15), `S_YEDEK2` (varchar 8), `F_YEDEK1` (
 
 **Varsayılan değerler:** `CEVRIM` = 0, `DEPO_KODU` = 0, `MIKTAR` = 1, `PROMOSYON_KODU` = 0, `SAYIM_FIAT` = 0
 
-
 ## TBLSERIPARAM
 
 Seri takibi parametreleri
@@ -1036,6 +1028,20 @@ Seri takibi parametreleri
 | `SERIAY` | char | 1 | evet |  | Seride ay olsun |
 | `SERIGUN` | char | 1 | evet |  | Seride gün olsun |
 | `SERIUZ` | TDBBYTE | 1 | evet |  | Seri uzunluğu |
+| `OPSIYONEL_SAHALAR` | TDBSMALLINT | 2 | evet |  | İsteğe bağlı alanlar |
+| `TARIHSEL` | char | 1 | evet |  | Seri bakiyesi tarihe göre kontrol edilsin |
+| `SERIZORUNLU` | char | 1 | evet |  | Seri girişi zorunlu olsun |
+| `MALFAZSERI` | char | 1 | evet |  | Miktarsız kalemde seri girilsin |
+| `FIFOSIRA` | varchar | 25 | evet |  | FIFO seride sıralama ölçütü |
+| `OTOKAPAMA` | char | 1 | evet |  | Miktar girilince seri ekranı kapansın |
+| `FIFOPROJE` | char | 1 | evet |  | FIFO seride proje kodu kontrol edilsin |
+| `IADESERI` | char | 1 | evet |  | İade girişlerinde seri girilsin |
+| `ISEMRISERI` | char | 1 | evet |  | İş emri reçetesinde seri girilsin |
+| `MIKTARBIR` | char | 1 | evet |  | Seri rehberinden miktar 1 gelsin |
+| `GIRISLERI_OTOMATIK_BOL` | char | 1 | evet |  | Girişlerde seri kendiliğinden belirlensin |
+| `CIKISLARI_OTOMATIK_BOL` | char | 1 | evet |  | Çıkışlarda seri kendiliğinden belirlensin |
+| `SKT_RISKE_GORE_HESAPLANSIN` | char | 1 | evet |  | Son kullanma tarihi risk süresinden hesaplansın |
+| `SKT_DEGISTIRILEMESIN` | char | 1 | evet |  | Son kullanma tarihi değiştirilemesin |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C_YEDEK4` (char 1), `C_YEDEK5` (char 1), `C_YEDEK6` (varchar 20), `C_YEDEK7` (TDBSMALLINT 2)
 
@@ -1050,7 +1056,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C
 | Ad | Alanlar |
 |---|---|
 | `TBLSERIPARAM_FKEY` | `ISLETME_KODU` |
-
 
 ## TBLSERITRA
 
@@ -1083,6 +1088,14 @@ Stok hareketlerine bağlı seri hareketleri
 | `ONAYTIPI` | char | 1 | hayır |  | Onay durumu |
 | `ONAYNUM` | TDBINTEGER | 4 | hayır |  | Onay numarası |
 | `ACIK3` | varchar | 100 | evet |  | Açıklama 3 |
+| `SERI_NO_3` | varchar | 50 | evet |  | 3. seri numarası |
+| `SERI_NO_4` | varchar | 50 | evet |  | 4. seri numarası |
+| `ACIKLAMA_4` | varchar | 100 | evet |  | Açıklama 4 |
+| `ACIKLAMA_5` | varchar | 100 | evet |  | Açıklama 5 |
+| `SON_KULLANMA_TARIHI` | TDBDATETIME | 8 | evet |  | Son kullanma tarihi |
+| `PARENT_ID` | TDBINTEGER | 4 | evet |  | İrsaliyedeki seri kaydının numarası |
+| `INIT_MIKTAR` | TDBFLOAT | 13 | evet |  | Parçalı faturalamada ilk miktar |
+| `AKTARILAN_MIKTAR` | TDBFLOAT | 13 | evet |  | Faturaya aktarılan miktar |
 
 Yedek alanlar: `YEDEK1` (varchar 30), `YEDEK2` (TDBDATETIME 8), `YEDEK3` (TDBFLOAT 13), `YEDEK4` (TDBINTEGER 4), `YEDEK5` (TDBSMALLINT 2), `YEDEK6` (TDBBYTE 1), `YEDEK7` (char 1), `YEDEK8` (char 1)
 
@@ -1112,7 +1125,6 @@ Yedek alanlar: `YEDEK1` (varchar 30), `YEDEK2` (TDBDATETIME 8), `YEDEK3` (TDBFLO
 
 **Varsayılan değerler:** `DEPOKOD` = 0, `MIKTAR` = 0, `MIKTAR2` = 1, `ONAYNUM` = 0, `ONAYTIPI` = 'A'
 
-
 ## TBLSERINUM
 
 Seri numarası üretim kayıtları
@@ -1138,7 +1150,6 @@ Seri numarası üretim kayıtları
 | Ad | Alanlar |
 |---|---|
 | `TBLSERINUM_FKEY` | `SUBE_KODU` |
-
 
 ## TBLSAYIMPRM
 
@@ -1177,7 +1188,6 @@ Yedek alanlar: `YEDEK` (varchar 50)
 | Ad | Alanlar |
 |---|---|
 | `TBLSAYIMPRM_FKEY` | `ISLETME_KODU` |
-
 
 ## TBLSTSABITEK
 
@@ -1256,7 +1266,6 @@ Yedek alanlar: `S_YEDEK1` (varchar 15), `S_YEDEK2` (varchar 15), `F_YEDEK1` (TDB
 
 **Varsayılan değerler:** `BIRIM_MALIYET` = 0, `CURBIRIM_MALIYET` = 0, `KULL1N` = 0, `KULL2N` = 0, `KULL3N` = 0, `KULL4N` = 0, `KULL5N` = 0, `KULL6N` = 0, `KULL7N` = 0, `KULL8N` = 0, `SON_SATAL_FIAT` = 0
 
-
 ## TBLSTOKBAR
 
 Stok barkodları
@@ -1292,7 +1301,6 @@ Yedek alanlar: `S_YEDEK1` (varchar 15), `S_YEDEK2` (varchar 15), `S_YEDEK3` (var
 | `TBLSTOKBAR_FKEY` | `STOK_KODU` |
 | `TBLSTOKBARYAPKODFKEY` | `YAPKOD` |
 
-
 ## TBLSTOKABC
 
 ABC sınıfı tanımları
@@ -1322,7 +1330,6 @@ ABC sınıfı tanımları
 | `TBLSTOKABC_FKEY` | `ISLETME_KODU` |
 
 **Varsayılan değerler:** `KATSAYI` = 0, `TUTAR` = 0
-
 
 ## TBLREPPARAM
 
@@ -1354,7 +1361,6 @@ Sipariş önerisi parametreleri
 | `TBLREPPARAM_FKEY` | `ISLETME_KODU` |
 
 **Varsayılan değerler:** `BOLEN` = 0, `FIYAT` = 0, `HES_GERI_GUN` = 0, `YAR_GERI_GUN` = 0
-
 
 ## TBLSTOK_MADABC
 
@@ -1394,7 +1400,6 @@ Stok OKM/ABC izleme sonuçları
 | `TBLSTOK_MADABCYAPKODFKEY` | `YAPKOD` |
 
 **Varsayılan değerler:** `ASGARI_STOK` = 0, `AZAMI_STOK` = 0, `DEPO_KODU` = 0, `MAD` = 0
-
 
 ## TBLSAYIMSERI
 
@@ -1448,7 +1453,6 @@ Yedek alanlar: `YEDEK1` (varchar 30), `YEDEK2` (TDBDATETIME 8), `YEDEK3` (TDBFLO
 | `TBLSAYIMSERI_FKEY2` | `INCKEYNO` ‡ |
 
 **Varsayılan değerler:** `DEPOKOD` = 0, `MIKTAR` = 0, `MIKTAR2` = 0, `ONAYNUM` = 0, `ONAYTIPI` = 'A'
-
 
 ## TBLSTHAR
 
@@ -1572,7 +1576,6 @@ Yedek alanlar: `S_YEDEK1` (TDBREFKOD 15), `S_YEDEK2` (varchar 8), `F_YEDEK3` (TD
 
 **Varsayılan değerler:** `BAGLANTI_NO` = 0, `CEVRIM` = 0, `DEPO_KODU` = 0, `ECZA_FAT_TIP` = 0, `EXPORTTYPE` = 0, `EXPORTMIK` = 0, `F_YEDEK5` = 0, `FIRMA_DOVTIP` = 0, `FIRMA_DOVTUT` = 0, `FIRMA_DOVMAL` = 0, `KKMALF` = 0, `L_YEDEK9` = 0, `LISTE_FIAT` = 0, `OLCUBR` = 0, `ONAYNUM` = 0, `ONAYTIPI` = 'A', `PROMASYON_KODU` = 0, `REDMIK` = 0, `REDNEDEN` = 0, `SATISK1TIP` = 0, `SATISK2TIP` = 0, `SATISK3TIP` = 0, `SATISK4TIP` = 0, `SATISK5TIP` = 0, `SATISK6TIP` = 0, `SIRA` = 0, `STHAR_GCMIK` = 0, `STHAR_GCMIK2` = 0, `STHAR_NF` = 0, `STHAR_BF` = 0, `STHAR_IAF` = 0, `STHAR_KDV` = 0, `STHAR_SATISK` = 0, `STHAR_MALFISK` = 0, `STHAR_SATISK2` = 0, `STHAR_DOVTIP` = 0, `STHAR_DOVFIAT` = 0, `STRA_IRSKONT` = 0, `STRA_SATISK3` = 0, `STRA_SATISK4` = 0, `STRA_SATISK5` = 0, `STRA_SATISK6` = 0, `STRA_SIPKONT` = 0
 
-
 ## TBLREPLANISH
 
 Sipariş önerisi sonuçları
@@ -1677,7 +1680,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 
 **Varsayılan değerler:** `FIYATDOVIZTIPI` = 0, `FIYAT1` = 0, `FIYAT2` = 0, `FIYAT3` = 0, `FIYAT4` = 0, `A_S` = 'A'
 
-
 ## TBLESNOZMAS
 
 Esnek yapılandırma özellikleri
@@ -1716,7 +1718,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 
 **Varsayılan değerler:** `DEGERTIP` = 0
 
-
 ## TBLESNOZTRA
 
 Esnek yapılandırma özellik değerleri
@@ -1750,7 +1751,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 |---|---|
 | `TBLESNOZTRAFKEY1` | `OZKOD` |
 
-
 ## TBLESNSTMAS
 
 Stok kartının reçete bilgileri
@@ -1778,6 +1778,7 @@ Stok kartının reçete bilgileri
 | `YAPKODSATISKILIT` | char | 1 | evet |  | Satış kilidi |
 | `ONAYTIPI` | char | 1 | evet |  | Onay durumu |
 | `ONAYNUM` | TDBINTEGER | 4 | evet |  | Onay numarası |
+| `FIREORANI` | TDBFLOAT | 13 | evet |  | Fire oranı |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `F_YEDEK1` (TDBFLOAT 13), `I_YEDEK1` (TDBSMALLINT 2)
 
@@ -1790,7 +1791,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `F
 | `TBLESNSTMAS_IND3` | `STOKKODU`, `MAMULMU` | hayır | nonclustered |
 
 **Varsayılan değerler:** `BILESENMI` = 'H', `ESKIBILESENMI` = 'H', `MAMULMU` = 'H', `OTOREC` = 'H', `XFORMUL_TOPLAMI` = 1, `XURET_OLCU_BR` = 1
-
 
 ## TBLESNYAPMAS
 
@@ -1833,7 +1833,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 | `TBLESNYAPMASFKEY1` | `ISLETME_KODU` |
 | `TBLESNYAPMASFKEY2` | `REVIZYAPKOD` |
 
-
 ## TBLESNYAPNUM
 
 Yapılandırma başlangıç numaraları
@@ -1874,7 +1873,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 
 **Varsayılan değerler:** `AKTIF` = 'E', `BASLANGICNUMARASI` = 0, `F_YEDEK5` = 0, `F_YEDEK6` = 0, `SONNUMARA` = 0, `UZUNLUK` = 0, `SD` = 'S'
 
-
 ## TBLESNYAPPROF
 
 Ürün yapılandırma profilleri
@@ -1906,7 +1904,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 | Ad | Alanlar |
 |---|---|
 | `TBLESNYAPPROFFKEY1` | `OZKOD` |
-
 
 ## TBLESNYAPTRA
 
@@ -1940,7 +1937,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 |---|---|
 | `TBLESNYAPTRAFKEY1` | `YAPKOD` |
 | `TBLESNYAPTRAFKEY2` | `OZKOD`, `DEGERKOD` |
-
 
 ## TBLBARKODBIL
 
@@ -1987,7 +1983,6 @@ Barkod tasarımındaki alan bilgileri
 | `TBLBARKODBIL_FKEY` | `DIZAYN_KODU` |
 
 **Varsayılan değerler:** `BASILACAK_ALAN` = 0, `BUYUKLUK` = 0, `FIYATYUVTIPI` = 0, `GENISLIK` = 0, `SIRA_NO` = 0, `UZUNLUK` = 0, `X_KOORDINAT` = 0, `Y_KOORDINAT` = 0, `YENITL` = 0
-
 
 ## TBLBARKODMAS
 
@@ -2036,7 +2031,6 @@ Barkod tasarımı genel bilgileri
 
 **Varsayılan değerler:** `ETIKET_EN` = 0, `ETIKET_BOY` = 0, `ETIKET_SAYISI` = -1, `PARCA_ET_BOS` = 0, `PARCA_ET_BOY` = 0, `SATIR_BOSLUK` = 0, `SUTUN_BOSLUK` = 0
 
-
 ## TBLBARKODPRM
 
 Barkod parametreleri
@@ -2073,7 +2067,6 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4`
 |---|---|
 | `TBLBARKODPRM_FKEY` | `ISLETME_KODU` |
 
-
 ## TBLFIATGRUP
 
 Fiyat grupları
@@ -2106,7 +2099,6 @@ Fiyat grupları
 
 **Varsayılan değerler:** `SUBE_KODU` = -1
 
-
 ## TBLSTOKURE
 
 Stok üretim kayıtları *
@@ -2136,10 +2128,9 @@ Yedek alanlar: `S_YEDEK1` (varchar 15), `S_YEDEK2` (varchar 8), `F_YEDEK1` (TDBF
 |---|---|
 | `TBLSTOKURE_FKEY` | `STOK_KODU` |
 
-
 ## TBLSTOKASORTITRA
 
-Stok asorti satırları *
+Stok asorti satırları
 
 **Birincil anahtar:** `INCKEYNO`
 
@@ -2173,10 +2164,9 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 | `TBLSTOKASORTITRAFKEY1` | `ASORTIKOD` |
 | `TBLSTOKASORTITRAFKEY2` | `STOK_KODU` |
 
-
 ## TBLHIZMETMALIYETDAGITIMANAHTAR
 
-Hizmet maliyeti dağıtım anahtarları *
+Hizmet maliyeti dağıtım anahtarları
 
 **Birincil anahtar:** `KOD`
 
@@ -2205,10 +2195,9 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 | `TBLHIZMETMALIYETDAGITIMANAHTAR_IND_1` | `INCKEYNO` | evet | nonclustered |
 | `TBLHIZMETMALIYETDAGITIMANAHTAR_PKEY` | `KOD` | evet | clustered |
 
-
 ## TBLHIZMETMALIYETFISMAS
 
-Hizmet maliyet fişi başlıkları *
+Hizmet maliyet fişi başlıkları
 
 **Birincil anahtar:** `FISNO`
 
@@ -2242,10 +2231,9 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 |---|---|
 | `TBLHIZMETMALIYETFISMAS_FKEY1` | `DAGITIMID` |
 
-
 ## TBLHIZMETMALIYETFISTRA
 
-Hizmet maliyet fişi satırları *
+Hizmet maliyet fişi satırları
 
 **Birincil anahtar:** `INCKEYNO`
 
@@ -2280,10 +2268,9 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 | `TBLHIZMETMALIYETFISTRA_FKEY1` | `MASINCKEYNO` |
 | `TBLHIZMETMALIYETFISTRA_FKEY2` | `STHARINCKEYNO` |
 
-
 ## TBLHIZMETMALIYETMAS
 
-Hizmet maliyet tanımları *
+Hizmet maliyet tanımları
 
 **Birincil anahtar:** `INCKEYNO`
 
@@ -2321,10 +2308,9 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 | `TBLHIZMETMALIYETMAS_FKEY1` | `PRIMKODU` |
 | `TBLHIZMETMALIYETMAS_FKEY2` | `CARIKODU` |
 
-
 ## TBLHIZMETMALIYETSTHARFISTRA
 
-Hizmet maliyetinin stok hareketi bağlantıları *
+Hizmet maliyetinin stok hareketi bağlantıları
 
 **Birincil anahtar:** `INCKEYNO`
 
@@ -2359,10 +2345,9 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 | `TBLHIZMETMALIYETSTHARFISTRA_FKEY1` | `MASINCKEYNO` |
 | `TBLHIZMETMALIYETSTHARFISTRA_FKEY2` | `STHARINCKEYNO` |
 
-
 ## TBLHIZMETMALIYETTRA
 
-Hizmet maliyet detayları *
+Hizmet maliyet detayları
 
 **Alanlar**
 
@@ -2387,7 +2372,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 | Ad | Alanlar |
 |---|---|
 | `TBLHIZMETMALIYETTRA_FKEY1` | `MASINCKEYNO` |
-
 
 ## TBLHIZMETPRIMTANIM
 
@@ -2420,6 +2404,8 @@ Hizmet primi tanımları
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 | `KISITTOPLAM` | char | 1 | evet |  | Kısıtlar birlikte toplansın |
 | `GRUPSINIRDEGERALINSIN` | char | 1 | evet |  | Grup sınır değerleri kullanılsın |
+| `DOVIZLI` | char | 1 | evet |  | Kullanılmıyor |
+| `DOVIZTIPI` | TDBBYTE | 1 | evet |  | Döviz tipi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
@@ -2438,7 +2424,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 | Ad | Alanlar |
 |---|---|
 | `TBLHIZMETPRIMTANIM_FKEY3` | `FATURASTOKKODU` |
-
 
 ## TBLHIZMETTUTARKAPSAMMAS
 
@@ -2482,7 +2467,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 |---|---|
 | `TBLHIZMETTUTARKAPSAMMAS_FKEY1` | `MASINCKEYNO` |
 
-
 ## TBLHIZMETTUTARKAPSAMTRA
 
 Hizmet primi kotaları
@@ -2506,7 +2490,6 @@ Hizmet primi kotaları
 |---|---|
 | `TBLHIZMETTUTARKAPSAMTRA_FKEY1` | `MASINCKEYNO` |
 
-
 ## TBLASORTIMAS
 
 Asorti tanımları
@@ -2528,7 +2511,6 @@ Asorti tanımları
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `D_YEDEK7` (TDBDATETIME 8), `D_YEDEK8` (TDBDATETIME 8), `V_YEDEK10` (varchar 50), `V_YEDEK11` (varchar 50)
-
 
 ## TBLASORTITRA
 
@@ -2552,7 +2534,6 @@ Asorti detayları
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 4), `L_YEDEK2` (TDBINTEGER 4), `L_YEDEK3` (TDBINTEGER 4), `L_YEDEK4` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `V_YEDEK1` (varchar 50), `V_YEDEK2` (varchar 50)
-
 
 ## TBLFIYATLISTINFO
 
@@ -2579,3 +2560,34 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (int 4), `I_YEDEK2` (int 4), `F_YEDEK1` (decimal 13), `F_YEDEK2` (decimal 13), `D_YEDEK1` (datetime 8), `D_YEDEK2` (datetime 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
+## TBLREPALNISH
+
+Netsis sipariş önerisinden oluşan kayıtlar
+
+**Birincil anahtar:** `INCKEYNO`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
+| `TARIH` | TDBDATETIME | 8 | evet |  | İşlem tarihi |
+| `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
+| `DEPO_KODU` | TDBSMALLINT | 2 | evet |  | Depo kodu |
+| `SATICI_KODU` | TDBCARIKOD | 15 | evet |  | Satıcı cari kodu |
+| `STOK_KODU` | TDBSTOKKOD | 35 | hayır |  | Stok kodu |
+| `NETSIS_MIK` | TDBFLOAT | 13 | evet |  | Önerilen miktar |
+| `SIP_MIK` | TDBFLOAT | 13 | evet |  | Sipariş miktarı |
+| `MAD` | TDBFLOAT | 13 | evet |  | Ortalama kullanım miktarı |
+| `ABC_KODU` | varchar | 8 | evet |  | ABC kodu |
+| `SOQ` | TDBFLOAT | 13 | evet |  | Önerilen sipariş miktarı † |
+| `MUSBAK` | TDBFLOAT | 13 | evet |  | Müşteri sipariş bakiyesi |
+| `SATBAK` | TDBFLOAT | 13 | evet |  | Satıcı sipariş bakiyesi |
+| `STOKBAK` | TDBFLOAT | 13 | evet |  | Stok bakiyesi |
+| `SIPARIS_NO` | varchar | 8 | evet |  | Sipariş numarası |
+| `GRKOD` | TDBGRUPKOD | 8 | evet |  | Grup kodu |
+| `KOD1` | TDBGRUPKOD | 8 | evet |  | Kod 1 |
+| `KOD2` | TDBGRUPKOD | 8 | evet |  | Kod 2 |
+| `FIATKOD` | TDBGRUPKOD | 8 | evet |  | Fiyat kodu |
+| `PROJE_KODU` | TDBPROJEKOD | 15 | evet |  | Proje kodu |
+| `YAPKOD` | varchar | 15 | evet |  | Esnek yapılandırma kodu |

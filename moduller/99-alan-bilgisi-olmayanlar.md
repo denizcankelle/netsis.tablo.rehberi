@@ -23,32 +23,21 @@ Bu tabloların adı biliniyor ama alan listesi hiçbir açık kaynakta bulunamad
 | `TBLCRMIRTIBATEK` | İrtibat ek bilgileri |
 | `TBLCRMWIZARDDATA` | CRM sihirbaz verileri |
 | `TBLEFATTMPZARF` | e-Fatura zarfları için geçici veriler |
-| `TBLDBSFATURATRA` | Doğrudan borçlandırma (DBS) fatura satırları |
 | `TBLTMPDBSFATURATRA` | DBS fatura satırları için geçici veriler |
 | `DEKONTUPDATERESULT` | Dekont güncelleme sonuçları * |
 | `LOGQUERYINFO` | Log sorgu bilgileri * |
 | `NETQUERYINFO` | Netsis sorgu bilgileri * |
 | `TBLAPPRIGHTS` | Uygulama yetkileri * |
-| `TBLBCK_MGPMAS` | MGP başlıklarının yedeği * |
-| `TBLBCK_MPSMAS` | Ana üretim planı (MPS) başlıklarının yedeği * |
-| `TBLBCK_MPSTRA` | Ana üretim planı (MPS) satırlarının yedeği * |
-| `TBLBCK_MPSTRADETAIL` | Ana üretim planı (MPS) satır detaylarının yedeği * |
 | `TBLBCK_MRP_REZERVE_BAKIYE` | MRP rezerve bakiyelerinin yedeği * |
 | `TBLBCK_MRPKAPASITEDETAY` | MRP kapasite detaylarının yedeği * |
 | `TBLBCK_MRPSIP_DETAIL_BAGDATA` | MRP sipariş detay bağlantılarının yedeği * |
-| `TBLBFORMMASEK` | B formu başlıklarının ek bilgileri * |
 | `TBLBILESENDONEMDEGERTRA` | Bileşenlerin dönemsel değer satırları * |
 | `TBLBNKSCENTEGREMAS` | Banka senet/çek entegrasyonu başlıkları * |
 | `TBLBNKSCENTEGRETRA` | Banka senet/çek entegrasyonu satırları * |
 | `TBLCIZELGETASLAK` | Üretim çizelgesi taslakları * |
 | `TBLCONFIGBIRLIKKALEMMAS` | Yapılandırmada birlikte kullanılan kalemler, başlık * |
 | `TBLCONFIGBIRLIKKALEMTRA` | Yapılandırmada birlikte kullanılan kalemler, satır * |
-| `TBLDBSFATURAMAS` | Doğrudan borçlandırma (DBS) fatura başlıkları * |
-| `TBLDBSLIMITRISK` | DBS limit ve risk bilgileri * |
-| `TBLDEPSAYIMSERI` | Depo sayımındaki seri numaraları * |
 | `TBLDOCNUMBER` | Belge numaraları * |
-| `TBLEMUTABAKATPARAM` | e-Mutabakat parametreleri * |
-| `TBLEMUTABAKATTRADETAY` | e-Mutabakat satır detayları * |
 | `TBLENETKULKISIT` | e-Net kullanıcı kısıtları * |
 | `TBLENETSEPET` | e-Net alışveriş sepeti * |
 | `TBLESNSTMASEK` | Esnek yapılandırma stok başlığının ek bilgileri * |
@@ -59,13 +48,11 @@ Bu tabloların adı biliniyor ama alan listesi hiçbir açık kaynakta bulunamad
 | `TBLFORECASTHAZIRLIK_YEDEK` | Talep tahmini hazırlık verilerinin yedeği * |
 | `TBLFORECASTMAS` | Talep tahmini başlıkları * |
 | `TBLFORECASTTIP_YEDEK` | Talep tahmini tiplerinin yedeği * |
-| `TBLGECERSIZBELGE` | Geçersiz belgeler * |
 | `TBLGENPOSAKTARILANLAR` | Genel POS'tan aktarılan kayıtlar * |
 | `TBLGENPOSODEME` | Genel POS ödemeleri * |
 | `TBLGENPOSPARAM` | Genel POS parametreleri * |
 | `TBLGENRAPPRN` | Genel rapor yazdırma verileri * |
 | `TBLISEMRIBAGLANTI` | İş emirleri arasındaki bağlantılar * |
-| `TBLISEMRIRECEK` | İş emri reçetesinin ek bilgileri * |
 | `TBLISEMRIREF` | İş emri referansları * |
 | `TBLIUPCZG` | İleri üretim planlama çizelgesi * |
 | `TBLIUPCZGDTY` | İleri üretim planlama çizelgesi detayları * |
@@ -158,7 +145,6 @@ Bu tabloların adı biliniyor ama alan listesi hiçbir açık kaynakta bulunamad
 | `TBLURETCIZELGEMODEL` | Üretim çizelgesi modelleri * |
 | `TBLURETFASONLOJISTIK` | Fason üretim lojistik bilgileri * |
 | `TBLURETIM_TOLERANS_LOG` | Üretim tolerans logları * |
-| `TBLURETKAYMAMES` | Kaynak ile mamul eşleşmeleri * |
 | `TBLURETTABLOPRM` | Üretim tablo parametreleri * |
 | `TBLUSTISEMRI` | Üst iş emirleri * |
 | `TEMP_MUHAGEC` | Muhasebe entegrasyonunun geçici verileri * |

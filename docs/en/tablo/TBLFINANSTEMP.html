@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TBLFINANSTEMP table: Finance report data | Logo Netsis</title>
-<meta name="description" content="Logo Netsis table TBLFINANSTEMP: Finance report data. Descriptions and types of its 11 fields: TARIH, TIP, SUBTIP, ACIKLAMA, POZITIF_TUTAR, NEGATIF_TUTAR.">
+<meta name="description" content="Logo Netsis table TBLFINANSTEMP: Finance report data. Descriptions and types of its 17 fields: TARIH, TIP, SUBTIP, ACIKLAMA, POZITIF_TUTAR, NEGATIF_TUTAR.">
 <link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLFINANSTEMP.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLFINANSTEMP.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLFINANSTEMP.html">
@@ -31,6 +31,12 @@
 <tr><td><code>DEGIS_TUTAR</code></td><td>Variable amount</td><td>TDBFLOAT (13)</td></tr>
 <tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>TDBSMALLINT (2)</td></tr>
 <tr><td><code>INCKEYNO</code></td><td>Auto-increment record number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>NAKITAKIS_ID</code></td><td>Record number of the cash flow report</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>TAHMIN_TIP</code></td><td>Forecast type</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>TAHMIN_KOD</code></td><td>Forecast code †</td><td>varchar (35)</td></tr>
+<tr><td><code>TAHMIN_DONEM</code></td><td>Forecast period †</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>TAHMIN_YIL</code></td><td>Forecast year †</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>TAHMIN_AKTIF</code></td><td>Is the forecast active (E yes, H no)</td><td>char (1)</td></tr>
 </tbody></table>
 <h2>Indexes</h2>
 <table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>

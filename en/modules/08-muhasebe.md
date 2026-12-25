@@ -1,6 +1,6 @@
 # Accounting
 
-[← Home](../README.md) · [Türkçe](../../moduller/08-muhasebe.md) · 42 tables
+[← Home](../README.md) · [Türkçe](../../moduller/08-muhasebe.md) · 46 tables
 
 | Table | Description |
 |---|---|
@@ -33,11 +33,11 @@
 | [`TBLBFORMU`](#tblbformu) | B form lines |
 | [`TBLBFORMMAS`](#tblbformmas) | Taxpayer and preparer information of the B form |
 | [`TBLBEYANBASIM`](#tblbeyanbasim) | Tax return printing parameters |
-| [`TBLKDVBEYAN`](#tblkdvbeyan) | VAT return data * |
-| [`TBLKDVTEVKIFATTUR`](#tblkdvtevkifattur) | VAT withholding types * |
-| [`TBLKDVICMALPRM`](#tblkdvicmalprm) | VAT summary parameters * |
-| [`TBLINDKDVLOG`](#tblindkdvlog) | Deductible VAT logs * |
-| [`TBLINDKDVPRM`](#tblindkdvprm) | Deductible VAT parameters * |
+| [`TBLKDVBEYAN`](#tblkdvbeyan) | VAT return data |
+| [`TBLKDVTEVKIFATTUR`](#tblkdvtevkifattur) | VAT withholding types |
+| [`TBLKDVICMALPRM`](#tblkdvicmalprm) | VAT summary parameters |
+| [`TBLINDKDVLOG`](#tblindkdvlog) | Deductible VAT logs |
+| [`TBLINDKDVPRM`](#tblindkdvprm) | Deductible VAT parameters |
 | [`TBLVERGIDAIRESI`](#tblvergidairesi) | Tax offices |
 | [`TBLVUK431PRM`](#tblvuk431prm) | Tax Procedure Law (VUK) 431 parameters |
 | [`TBLEDEFTER`](#tbledefter) | E-ledger information |
@@ -46,6 +46,10 @@
 | [`TBLMUHFISEK`](#tblmuhfisek) | Source information of the slip (for the e-ledger) |
 | [`TBLMUHTASARBELGETUR`](#tblmuhtasarbelgetur) | Payment document types of the withholding tax return |
 | [`TBLMUSTAHSILTUR`](#tblmustahsiltur) | Payment type codes of the withholding tax return |
+| [`TBLBEYANREHBER`](#tblbeyanrehber) | City and district codes for tax returns |
+| [`TBLBYNVERGIDAIRE`](#tblbynvergidaire) | Tax offices used in tax returns |
+| [`TBLPROJEK`](#tblprojek) | Business unit and project codes |
+| [`TBLBFORMMASEK`](#tblbformmasek) | Certifying accountant data on the B form |
 
 ## TBLMUHAPRM
 
@@ -269,6 +273,15 @@ Accounting slip lines
 | `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+| `BFORMCARIKODU` | TDBCARIKOD | 15 | B form account code |
+| `BFORMBELGENO` | varchar | 16 | B form document number |
+| `GUID` | varchar | 50 | Unique record ID (GUID) |
+| `ISLEMSIRANO` | TDBINTEGER | 4 | Operation sequence number |
+| `KAYITSEKLI` | char | 1 | How it was recorded (D directly, T transferred) |
+| `MGECDK` | varchar | 2 | Kind of record |
+| `KULL_ID` | TDBSMALLINT | 2 | User who made the entry |
+| `ISLEMTIPI` | varchar | 8 | Transaction type |
+| `EDEFTER_SIRA` | TDBINTEGER | 4 | Position in the e-ledger † |
 | `YEDEK1` | varchar | 8 | Reserved field |
 | `YEDEK2` | varchar | 8 | Reserved field |
 | `YEDEK3` | TDBFLOAT | 13 | Reserved field |
@@ -1050,6 +1063,8 @@ Taxpayer and preparer information of the B form
 | `ALISFATDOVKUR` | varchar | 100 | Exchange rate source for purchase invoices |
 | `SATISFATDOVKUR` | varchar | 100 | Exchange rate source for sales invoices |
 | `DIGERDOVKUR` | varchar | 100 | Exchange rate source for other slips |
+| `EDEFTERDONEMAYBASI` | char | 1 | Start of the e-ledger period |
+| `EDEFTERBELGEKONTROL` | char | 1 | Lock documents of months with an e-ledger |
 
 ## TBLBEYANBASIM
 
@@ -1069,6 +1084,7 @@ Tax return printing parameters
 | `DUZELTMEYAPANKUL` | varchar | 12 | Last modified by |
 | `DUZELTMETARIHI` | smalldatetime | 4 | Last modification date |
 | `ISLETME_KODU` | TDBSMALLINT | 2 | Enterprise code |
+| `VDKOD` | varchar | 6 | Tax office code |
 | `C_YEDEK1` | char | 1 | Reserved field |
 | `C_YEDEK2` | char | 1 | Reserved field |
 | `L_YEDEK1` | TDBINTEGER | 4 | Reserved field |
@@ -1080,7 +1096,7 @@ Tax return printing parameters
 
 ## TBLKDVBEYAN
 
-VAT return data *
+VAT return data
 
 **Fields**
 
@@ -1207,7 +1223,7 @@ VAT return data *
 
 ## TBLKDVTEVKIFATTUR
 
-VAT withholding types *
+VAT withholding types
 
 **Fields**
 
@@ -1218,7 +1234,7 @@ VAT withholding types *
 
 ## TBLKDVICMALPRM
 
-VAT summary parameters *
+VAT summary parameters
 
 **Fields**
 
@@ -1250,7 +1266,7 @@ VAT summary parameters *
 
 ## TBLINDKDVLOG
 
-Deductible VAT logs *
+Deductible VAT logs
 
 **Fields**
 
@@ -1277,7 +1293,7 @@ Deductible VAT logs *
 
 ## TBLINDKDVPRM
 
-Deductible VAT parameters *
+Deductible VAT parameters
 
 **Fields**
 
@@ -1484,3 +1500,84 @@ Payment type codes of the withholding tax return
 | `TUR_KODU` | TDBSMALLINT | 2 | Type code |
 | `GRUP` | varchar | 200 | Group |
 | `ACIKLAMA` | varchar | 800 | Description |
+
+## TBLBEYANREHBER
+
+City and district codes for tax returns
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `TAG` | varchar | 100 | Label † |
+| `KOD` | varchar | 60 | Code |
+| `ACIKLAMA` | varchar | 150 | Description |
+| `DEGER` | varchar | 50 | Value |
+| `CYEDEK1` | varchar | 150 | Reserved field |
+| `CYEDEK2` | varchar | 150 | Reserved field |
+
+## TBLBYNVERGIDAIRE
+
+Tax offices used in tax returns
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `VDKOD` | varchar | 6 | Tax office code |
+| `VDIL` | varchar | 100 | City of the tax office |
+| `VDAD` | varchar | 100 | Tax office name |
+
+## TBLPROJEK
+
+Business unit and project codes
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `ISLETMEKODU` | TDBSMALLINT | 2 | Enterprise code |
+| `PROJEKODU` | TDBPROJEKOD | 15 | Project code |
+
+## TBLBFORMMASEK
+
+Certifying accountant data on the B form
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `ISLETME_KODU` | TDBSMALLINT | 2 | Enterprise code |
+| `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
+| `TTSTIPI` | char | 1 | Type of the certifying party |
+| `TTSTICSICILNO` | varchar | 15 | Trade registry number of the certifying accountant |
+| `TTSVERGINUMARASI` | varchar | 15 | Tax number of the certifying accountant |
+| `TTSEPOSTA` | varchar | 60 | E-mail of the certifying accountant |
+| `TTSSOYADI` | varchar | 150 | Surname of the certifying accountant |
+| `TTSALANKOD` | varchar | 8 | Phone area code of the certifying accountant |
+| `TTSADI` | varchar | 150 | First name of the certifying accountant |
+| `TTSTELNO` | varchar | 10 | Phone of the certifying accountant |
+| `TTSTCKIMLIKNO` | varchar | 35 | National ID number of the certifying accountant |
+| `TTSFAXNO` | TDBTELFAX | 20 | Fax number of the certifying accountant |
+| `TTSMAHALLE` | varchar | 50 | Neighborhood of the certifying accountant |
+| `TTSSOKAK` | varchar | 50 | Street of the certifying accountant |
+| `TTSBINA_NUM` | varchar | 15 | Building number of the certifying accountant |
+| `TTSSEHIR` | varchar | 15 | City of the certifying accountant |
+| `TTSPOSTAKODU` | varchar | 8 | Postal code of the certifying accountant |
+| `TTSULKE` | varchar | 15 | Country of the certifying accountant |
+| `TTSWEB` | varchar | 60 | Website of the certifying accountant |
+| `TTSACIKLAMA` | varchar | 100 | Description of the full certification contract |
+| `TTSCESIDI` | varchar | 50 | Kind of the full certification contract |
+| `TTSNUMARASI` | varchar | 15 | Number of the full certification contract |
+| `TTSIRTTEL` | TDBTELFAX | 20 | Contact phone for the full certification |
+| `TTSIRTEPOSTA` | varchar | 60 | Contact e-mail for the full certification |
+| `TTSTARIHI` | TDBDATETIME | 8 | Date of the full certification contract |
+| `S_YEDEK1` | varchar | 15 | Reserved field |
+| `S_YEDEK2` | varchar | 15 | Reserved field |
+| `F_YEDEK1` | TDBFLOAT | 13 | Reserved field |
+| `F_YEDEK2` | TDBFLOAT | 13 | Reserved field |
+| `C_YEDEK1` | char | 1 | Reserved field |
+| `C_YEDEK2` | char | 1 | Reserved field |
+| `B_YEDEK1` | TDBBYTE | 1 | Reserved field |
+| `I_YEDEK1` | TDBSMALLINT | 2 | Reserved field |
+| `L_YEDEK1` | TDBINTEGER | 4 | Reserved field |

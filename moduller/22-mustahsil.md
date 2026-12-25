@@ -1,14 +1,18 @@
 # Müstahsil Modülü
 
-[← Ana sayfa](../README.md) · 5 tablo
+[← Ana sayfa](../README.md) · 9 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`TBLMUSTAHSI`](#tblmustahsi) | Müstahsil makbuzları | 49 |
+| [`TBLMUSTAHSI`](#tblmustahsi) | Müstahsil makbuzları | 56 |
 | [`TBLMUSTNO`](#tblmustno) | Müstahsil makbuzu numaraları | 3 |
-| [`TBLMUSTPRM`](#tblmustprm) | Müstahsil parametreleri | 29 |
+| [`TBLMUSTPRM`](#tblmustprm) | Müstahsil parametreleri | 30 |
 | [`TBLTEMPBAG`](#tbltempbag) | Müstahsil makbuzu geçici cari verileri | 8 |
-| [`TBLMUSTAHSIEK`](#tblmustahsiek) | Müstahsil makbuzu ek bilgileri * | 19 |
+| [`TBLMUSTAHSIEK`](#tblmustahsiek) | Müstahsil makbuzu ek bilgileri | 19 |
+| [`TBLEMUSSERI`](#tblemusseri) | e-Müstahsil makbuzu serileri | 13 |
+| [`TBLEMUSTAHSIL`](#tblemustahsil) | e-Müstahsil makbuzları | 31 |
+| [`TBLEMUSTAHSILPRM`](#tblemustahsilprm) | e-Müstahsil parametreleri | 20 |
+| [`TBLTEMBAG`](#tbltembag) | Müstahsil girişinde kullanılan geçici veriler | 8 |
 
 ## TBLMUSTAHSI
 
@@ -59,6 +63,13 @@ Müstahsil makbuzları
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 | `PROJE_KODU` | TDBPROJEKOD | 15 | evet | FK | Proje kodu |
 | `TCNO` | varchar | 15 | evet |  | TC kimlik numarası |
+| `KESINTI_DAHIL` | TDBBYTE | 1 | evet |  | Kesinti dahil mi |
+| `CARI_SOYAD` | varchar | 50 | evet |  | Carinin soyadı |
+| `ODEME_TURU` | TDBSMALLINT | 2 | evet |  | Ödeme türü |
+| `OZELKESTOP` | TDBFLOAT | 13 | evet |  | Özel kesintiler toplamı |
+| `GIB_FATIRS_NO` | varchar | 16 | evet |  | e-Belge numarası (sipariş başlığında kullanılmaz) |
+| `EBELGE` | TDBINTEGER | 4 | evet |  | e-Belge numarası |
+| `ODEKOD` | TDBGRUPKOD | 8 | evet |  | Ödeme planı kodu |
 
 Yedek alanlar: `S_YEDEK1` (varchar 8), `S_YEDEK2` (varchar 8), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `F_YEDEK5` (TDBFLOAT 13), `C_YEDEK6` (char 1), `B_YEDEK7` (TDBBYTE 1), `I_YEDEK8` (TDBSMALLINT 2), `L_YEDEK9` (TDBINTEGER 4), `D_YEDEK10` (TDBDATETIME 8)
 
@@ -78,7 +89,6 @@ Yedek alanlar: `S_YEDEK1` (varchar 8), `S_YEDEK2` (varchar 8), `F_YEDEK3` (TDBFL
 | `TBLMUSTAHSI_FKEYPROJE` | `PROJE_KODU` |
 
 **Varsayılan değerler:** `AVANS` = 0, `B_YEDEK7` = 0, `BAGKURNO` = 0, `BORSA` = 0, `BRUTTUTAR` = 0, `F_YEDEK3` = 0, `F_YEDEK4` = 0, `F_YEDEK5` = 0, `L_YEDEK9` = 0, `MIKTAR` = 0, `ODEMEGUNU` = 0, `STOPAJ` = 0, `URUN_FIATI` = 0, `MERA` = 0, `CEK_TUTAR` = 0, `FON` = 0
-
 
 ## TBLMUSTNO
 
@@ -105,7 +115,6 @@ Müstahsil makbuzu numaraları
 | `TBLMUSTNO_FKEY` | `SUBE_KODU` |
 
 **Varsayılan değerler:** `NUMARA` = 0
-
 
 ## TBLMUSTPRM
 
@@ -138,6 +147,7 @@ Müstahsil parametreleri
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 | `EMANETSIRANO` | char | 1 | evet |  | Emanet takibi ayarı/sıra numarası |
+| `CARIDE_BOLUNSUN` | char | 1 | evet |  | Cariye vadelere bölünerek işlensin |
 
 Yedek alanlar: `YEDEK1` (TDBBYTE 1), `YEDEK2` (TDBSMALLINT 2), `YEDEK3` (TDBINTEGER 4), `YEDEK4` (TDBFLOAT 13), `YEDEK5` (TDBMUHKOD 35), `YEDEK6` (char 1), `YEDEK7` (char 1), `YEDEK8` (TDBDATETIME 8)
 
@@ -154,7 +164,6 @@ Yedek alanlar: `YEDEK1` (TDBBYTE 1), `YEDEK2` (TDBSMALLINT 2), `YEDEK3` (TDBINTE
 | `TBLMUSTPRM_FKEY` | `SUBE_KODU` |
 
 **Varsayılan değerler:** `BAGKUR_ORANI` = 0, `BAGKUR_OND` = 1, `BORSA` = 0, `STOPAJ` = 0, `YEDEK1` = 0, `YEDEK2` = 0, `YEDEK3` = 0, `YEDEK4` = 0, `FON` = 0, `MERA` = 0
-
 
 ## TBLTEMPBAG
 
@@ -190,7 +199,7 @@ Yedek alanlar: `YEDEK1` (varchar 50), `YEDEK2` (varchar 50)
 
 ## TBLMUSTAHSIEK
 
-Müstahsil makbuzu ek bilgileri *
+Müstahsil makbuzu ek bilgileri
 
 **Birincil anahtar:** `SUBE_KODU`, `KES_INCKEYNO`
 
@@ -218,3 +227,84 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 |---|---|
 | `TBLMUSTAHSIEK_PKEY` | `INCKEYNO` |
 
+## TBLEMUSSERI
+
+e-Müstahsil makbuzu serileri
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
+| `SERI` | varchar | 3 | hayır |  | Seri |
+| `ACIKLAMA` | varchar | 50 | evet |  | Açıklama |
+
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
+
+## TBLEMUSTAHSIL
+
+e-Müstahsil makbuzları
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER | 4 | hayır |  | Otomatik artan kayıt numarası |
+| `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
+| `GIB_FATIRS_NO` | varchar | 16 | hayır |  | e-Belge numarası (sipariş başlığında kullanılmaz) |
+| `FTIRSIP` | char | 1 | hayır |  | Belge tipi (1 satış fat., 2 alış fat., 3 satış irs., 4 alış irs., 6 müşteri sip., 7 satıcı sip.) |
+| `TIP` | TDBBYTE | 1 | hayır |  | Tip |
+| `FATIRS_NO` | TDBBELGENO | 15 | evet |  | Belge numarası |
+| `CARI_KODU` | TDBCARIKOD | 15 | evet |  | Cari kodu |
+| `TARIH` | TDBDATETIME | 8 | hayır |  | İşlem tarihi |
+| `GUNCELLEMETARIHI` | TDBDATETIME | 8 | evet |  | Güncelleme tarihi |
+| `XMLBYTES` | varbinary | -1 | hayır |  | Zarf içeriği |
+| `DURUM` | TDBBYTE | 1 | hayır |  | Durum |
+| `KAYITYAPANKUL` | varchar | 12 | evet |  | Kaydı oluşturan kullanıcı |
+| `KAYITTARIHI` | datetime | 8 | evet |  | Kaydın oluşturulma tarihi |
+| `DUZELTMEYAPANKUL` | varchar | 12 | evet |  | Son düzelten kullanıcı |
+| `DUZELTMETARIHI` | datetime | 8 | evet |  | Son düzeltme tarihi |
+| `UUID` | varchar | 200 | evet |  | e-Belge benzersiz numarası (ETTN) |
+| `RESPONSECODE` | TDBINTEGER | 4 | evet |  | Yanıt kodu |
+| `RESPONSEDESC` | varchar | 1000 | evet |  | Durum açıklaması |
+| `EARSIVID` | TDBINTEGER | 4 | evet |  | e-Arşiv numarası |
+
+Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (int 4), `YEDEK4` (int 4), `YEDEK5` (float 8), `YEDEK6` (float 8), `YEDEK7` (datetime 8), `YEDEK8` (datetime 8), `YEDEK9` (varchar 250), `YEDEK10` (varchar 250), `YEDEK11` (varchar 250), `YEDEK12` (varchar 250)
+
+## TBLEMUSTAHSILPRM
+
+e-Müstahsil parametreleri
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER | 4 | hayır |  | Otomatik artan kayıt numarası |
+| `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
+| `SERTIFIKASERINO` | varchar | 50 | evet |  | Sertifika seri numarası |
+| `EMUSTENTEG` | varchar | 1 | evet |  | e-Müstahsil kullanılsın (E/H) |
+| `PATH` | varchar | 200 | evet |  | Belge dizini |
+| `BIRIMKOD` | varchar | 3 | evet |  | Belge birim kodu |
+| `BIRIMETIKET` | varchar | 200 | evet |  | Gönderici birim etiketi |
+| `COKLUBIRIM` | char | 1 | evet |  | Çoklu ölçü birimi kullanılsın |
+
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C_YEDEK4` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
+
+## TBLTEMBAG
+
+Müstahsil girişinde kullanılan geçici veriler
+
+**Birincil anahtar:** `SUBE_KODU`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK | Şube kodu |
+| `ADSOY` | varchar | 50 | evet |  | Adı soyadı |
+| `VERGID` | varchar | 50 | evet |  | Vergi dairesi |
+| `VERGIS` | varchar | 50 | evet |  | Vergi numarası † |
+| `ADRES` | varchar | 50 | evet |  | Adres |
+| `DONEM` | varchar | 50 | evet |  | Dönem † |
+
+Yedek alanlar: `YEDEK1` (varchar 50), `YEDEK2` (varchar 50)

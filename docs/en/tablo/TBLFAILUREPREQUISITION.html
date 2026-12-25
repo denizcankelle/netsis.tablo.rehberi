@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>TBLFAILUREPREQUISITION table: Production error preconditions | Logo Netsis</title>
-<meta name="description" content="Logo Netsis table TBLFAILUREPREQUISITION: Production error preconditions. Descriptions and types of its 27 fields: INCKEYNO, ISLETME_KODU, SUBE_KODU, CODE, OWNER, DESCRIPTION.">
+<title>TBLFAILUREPREQUISITION table: Approvals of machine maintenance requests | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLFAILUREPREQUISITION: Approvals of machine maintenance requests. Descriptions and types of its 29 fields: INCKEYNO, ISLETME_KODU.">
 <link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLFAILUREPREQUISITION.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLFAILUREPREQUISITION.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLFAILUREPREQUISITION.html">
@@ -16,7 +16,7 @@
 <main>
 <nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m20">Quality Control</a></nav>
 <h1><code>TBLFAILUREPREQUISITION</code> table</h1>
-<p>Production error preconditions *. Part of the Quality Control module in the Logo Netsis database.</p>
+<p>Approvals of machine maintenance requests. Part of the Quality Control module in the Logo Netsis database.</p>
 <p>Primary key: <code>INCKEYNO</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -37,6 +37,8 @@
 <tr><td><code>KATEGORI</code></td><td>Category †</td><td>TDBBYTE (1)</td></tr>
 <tr><td><code>ONCELIK</code></td><td>Priority</td><td>TDBBYTE (1)</td></tr>
 <tr><td><code>ARIZAKODU</code></td><td>Failure code</td><td>varchar (8)</td></tr>
+<tr><td><code>PERINCKEYNO</code></td><td>Personnel record number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>MAKTIP</code></td><td>Machine type †</td><td>TDBINTEGER (4)</td></tr>
 <tr><td><code>CYEDEK1</code></td><td>Reserved field</td><td>char (1)</td></tr>
 <tr><td><code>CYEDEK2</code></td><td>Reserved field</td><td>char (1)</td></tr>
 <tr><td><code>IYEDEK1</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>

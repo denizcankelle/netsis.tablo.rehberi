@@ -1,6 +1,6 @@
 # Cari Modülü
 
-[← Ana sayfa](../README.md) · 45 tablo
+[← Ana sayfa](../README.md) · 56 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
@@ -15,24 +15,24 @@
 | [`TBLBAGLANTI`](#tblbaglanti) | Cari bağlantı (anlaşma) kayıtları | 39 |
 | [`TBLCARIALTKOD`](#tblcarialtkod) | Cari alt kodları | 17 |
 | [`TBLCARIBARKOD`](#tblcaribarkod) | Cariye özel barkodlar | 13 |
-| [`TBLCARIEMAIL`](#tblcariemail) | Cari e-posta adresleri | 17 |
+| [`TBLCARIEMAIL`](#tblcariemail) | Cari e-posta adresleri | 36 |
 | [`TBLCARIKOD1`](#tblcarikod1) | Cari rapor kodu 1 tanımları | 8 |
 | [`TBLCARIKOD2`](#tblcarikod2) | Cari rapor kodu 2 tanımları | 8 |
 | [`TBLCARIKOD3`](#tblcarikod3) | Cari rapor kodu 3 tanımları | 8 |
 | [`TBLCARIKOD4`](#tblcarikod4) | Cari rapor kodu 4 tanımları | 8 |
 | [`TBLCARIKOD5`](#tblcarikod5) | Cari rapor kodu 5 tanımları | 8 |
 | [`TBLCARIMEKTUP`](#tblcarimektup) | Cari karta yazılan serbest notlar | 2 |
-| [`TBLCARIPARAM`](#tblcariparam) | Cari modülü parametreleri | 36 |
+| [`TBLCARIPARAM`](#tblcariparam) | Cari modülü parametreleri | 44 |
 | [`TBLCARISK`](#tblcarisk) | Cari risk kayıtları | 38 |
 | [`TBLCARISKPRM`](#tblcariskprm) | Dinamik risk yönetimi parametreleri | 16 |
-| [`TBLCARISTOK`](#tblcaristok) | Cariye özel stok kodu ve planlama bilgileri | 79 |
-| [`TBLCASABIT`](#tblcasabit) | Cari kartlar | 69 |
-| [`TBLCASABITEK`](#tblcasabitek) | Cari kartın ek ve kullanıcı tanımlı alanları | 35 |
+| [`TBLCARISTOK`](#tblcaristok) | Cariye özel stok kodu ve planlama bilgileri | 85 |
+| [`TBLCASABIT`](#tblcasabit) | Cari kartlar | 75 |
+| [`TBLCASABITEK`](#tblcasabitek) | Cari kartın ek ve kullanıcı tanımlı alanları | 42 |
 | [`TBLCIROPRIMHAKEDIS`](#tblciroprimhakedis) | Ciro primi hakedişleri | 20 |
 | [`TBLKOSDETAY`](#tblkosdetay) | Koşul detayları | 61 |
 | [`TBLKOSGENEL`](#tblkosgenel) | Genel koşullar | 54 |
-| [`TBLOZELHESAP`](#tblozelhesap) | Özel hesap kapatma kayıtları | 8 |
-| [`TBLOZHESAP_TEMP`](#tblozhesap_temp) | Özel hesap kapatma geçici verileri | 4 |
+| [`TBLOZELHESAP`](#tblozelhesap) | Özel hesap kapatma kayıtları | 12 |
+| [`TBLOZHESAP_TEMP`](#tblozhesap_temp) | Özel hesap kapatma geçici verileri | 6 |
 | [`TBLODEEMIR`](#tblodeemir) | Cari ödeme emirleri | 40 |
 | [`TBLTMPFIFOM`](#tbltmpfifom) | Döviz FIFO maliyeti geçici verileri | 5 |
 | [`TBLTMPEMIR`](#tbltmpemir) | Online ödeme emri geçici verileri | 5 |
@@ -44,12 +44,23 @@
 | [`TBLKOSVADEGUN`](#tblkosvadegun) | Vade iskontosu değerleri | 16 |
 | [`TBLKOSVADEMAS`](#tblkosvademas) | Vade iskontosu kodları | 17 |
 | [`TBLDUYURU`](#tblduyuru) | Cari e-posta duyuruları | 3 |
-| [`TBLCARIGORUNURLUK`](#tblcarigorunurluk) | Carinin dış ticaret belgelerinde kullanılan bilgileri * | 19 |
+| [`TBLCARIGORUNURLUK`](#tblcarigorunurluk) | Carinin dış ticaret belgelerinde kullanılan bilgileri | 19 |
 | [`TBLCARIIHRINFO`](#tblcariihrinfo) | Carinin ihracat bilgileri | 32 |
 | [`TBLCARIIHRSOZLESME`](#tblcariihrsozlesme) | Carinin ihracat sözleşmeleri | 20 |
 | [`TBLEMUTABAKATMAS`](#tblemutabakatmas) | e-Mutabakat başlıkları | 27 |
 | [`TBLEMUTABAKATTRA`](#tblemutabakattra) | e-Mutabakat belgeleri | 59 |
 | [`TBLHIZMETTUTARKAPSAMTRA`](03-stok.md#tblhizmettutarkapsamtra) | Hizmet primi kotaları | 6 |
+| [`TBLCARIKUR`](#tblcarikur) | Cariye özel döviz kurları | 24 |
+| [`TBLEMUTABAKATLOG`](#tblemutabakatlog) | e-Mutabakat logları | 21 |
+| [`TBLEMUTABAKATSUBETANIM`](#tblemutabakatsubetanim) | e-Mutabakat şube tanımları | 18 |
+| [`TBLNAKITAKISMAS`](#tblnakitakismas) | Nakit akış raporu tanımları | 39 |
+| [`TBLNAKITAKIS_GELIRGIDERTIP`](#tblnakitakis_gelirgidertip) | Nakit akış gelir ve gider tipleri | 24 |
+| [`TBLPOLICEGIDER`](#tblpolicegider) | Poliçe gider hesapları | 4 |
+| [`TBLPOLICEMAS`](#tblpolicemas) | Sigorta poliçeleri | 38 |
+| [`TBLPOLICEODEME`](#tblpoliceodeme) | Poliçe ödemeleri | 5 |
+| [`TBLPOLICETIP`](#tblpolicetip) | Poliçe tipleri | 5 |
+| [`TBLEMUTABAKATPARAM`](#tblemutabakatparam) | e-Mutabakat parametreleri | 25 |
+| [`TBLEMUTABAKATTRADETAY`](#tblemutabakattradetay) | e-Mutabakat satır detayları | 30 |
 
 ## TBLADRESMAS
 
@@ -79,7 +90,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (int 4), `I_
 | İndeks | Alanlar | Benzersiz | Tür |
 |---|---|---|---|
 | `TBLADRESMAS_PKEY` | `KODTIPI`, `KOD` | evet | clustered |
-
 
 ## TBLCARIPLASIYER
 
@@ -146,7 +156,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 
 **Varsayılan değerler:** `IADEALABILSIN` = 'H', `KILOMETRETAKIBIYAPACAKMI` = 0, `PENETRASYONTAKIPYAPACAKMI` = 0, `ROUTEDISICARIYUKLESINMI` = 0, `SUBE_KODU` = -1, `TAHSILATYAPABILSIN` = 'H', `YENICARIGIRISYAPACAKMI` = 0
 
-
 ## TBLCABNKSABIT
 
 Carilerin banka bilgileri
@@ -189,7 +198,6 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 
 **Varsayılan değerler:** `DEFAULTMU` = 'H'
 
-
 ## TBLCAGRUP
 
 Cari grup kodları
@@ -226,7 +234,6 @@ Cari grup kodları
 
 **Varsayılan değerler:** `SUBE_KODU` = 0
 
-
 ## TBLCAGRUP2
 
 Cari ile grup kodu eşleşmeleri
@@ -258,7 +265,6 @@ Cari ile grup kodu eşleşmeleri
 |---|---|
 | `TBLCAGRUP2_FKEY` | `ISLETME_KODU` |
 | `TBLCAGRUP2_FKEY1` | `CARI_KOD` |
-
 
 ## TBLCAHAR
 
@@ -327,7 +333,6 @@ Yedek alanlar: `S_YEDEK1` (varchar 8), `S_YEDEK2` (varchar 8), `F_YEDEK1` (TDBFL
 
 **Varsayılan değerler:** `ALACAK` = 0, `BORC` = 0, `DOVIZ_TURU` = 0, `DOVIZ_TUTAR` = 0, `FIRMA_DOVIZ_TIPI` = 0, `FIRMA_DOVIZ_TUTARI` = 0, `KAPATILMIS_TUTAR` = 0, `MIKTAR` = 0, `ODEME_GUNU` = 0, `ONAYNUM` = 0, `ONAYTIPI` = 'A'
 
-
 ## TBLCAODEMAS
 
 Ödeme planı başlıkları
@@ -357,7 +362,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C
 | `TBLCAODEMAS_IND_1` | `ISLETME_KODU`, `SUBE_KODU`, `ODEKOD` | evet | nonclustered |
 | `TBLCAODEMAS_IND_2` | `KILIT` | hayır | nonclustered |
 | `TBLCAODEMASPKEY` | `ODEKOD` | evet | clustered |
-
 
 ## TBLCAODETRA
 
@@ -398,7 +402,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C
 | Ad | Alanlar |
 |---|---|
 | `TBLCAODETRAFKEY` | `ODEKOD` |
-
 
 ## TBLBAGLANTI
 
@@ -460,7 +463,6 @@ Yedek alanlar: `S_YEDEK1` (varchar 8), `S_YEDEK2` (varchar 8), `F_YEDEK3` (TDBFL
 
 **Varsayılan değerler:** `B_YEDEK8` = 0, `CHBAKKONTROL1` = 'E', `CHBAKKONTROL2` = 'E', `DEVIRKAP` = 0, `DOVIZTIP` = 0, `DOVIZTUT` = 0, `F_YEDEK3` = 0, `F_YEDEK4` = 0, `F_YEDEK5` = 0, `I_YEDEK9` = 0, `ISKORANI` = 0, `KDVDAHILMI` = 'E', `L_YEDEK10` = 0, `LISTEFIATI` = 0, `TUTAR` = 0, `VADETARIHI` = getdate()
 
-
 ## TBLCARIALTKOD
 
 Cari alt kodları
@@ -488,7 +490,6 @@ Yedek alanlar: `S_YEDEK1` (varchar 8), `S_YEDEK2` (varchar 8), `F_YEDEK3` (TDBFL
 | `TBLCARIALTKOD_PKEY` | `CARI_KOD`, `CALTKOD` | evet | clustered |
 
 **Varsayılan değerler:** `B_YEDEK8` = 0, `F_YEDEK3` = 0, `F_YEDEK4` = 0, `F_YEDEK5` = 0, `I_YEDEK9` = 0, `L_YEDEK10` = 0
-
 
 ## TBLCARIBARKOD
 
@@ -520,7 +521,6 @@ Yedek alanlar: `S_YEDEK1` (varchar 15), `S_YEDEK2` (varchar 15), `F_YEDEK1` (TDB
 |---|---|
 | `TBLCARIBARKOD_FKEY` | `CARI_KOD` |
 
-
 ## TBLCARIEMAIL
 
 Cari e-posta adresleri
@@ -546,6 +546,25 @@ Cari e-posta adresleri
 | `TEL` | TDBTELFAX | 20 | evet |  | Telefon |
 | `CRMDEN` | char | 1 | evet |  | CRM'den mi geldi |
 | `SMSISLEMTIPI` | varchar | 255 | evet |  | SMS gönderilecek işlem tipleri |
+| `DIZAYNBILGILERI` | text | 16 | evet |  | Dizayn bilgileri |
+| `ULKETELKODU` | varchar | 5 | evet |  | Telefonun ülke kodu † |
+| `RECID` | TDBINTEGER | 4 | hayır |  | Kayıt numarası |
+| `EKBILGI` | varchar | 200 | evet |  | Ek bilgi |
+| `AKTIF` | bit | 1 | evet |  | Aktiflik bilgisi |
+| `CEPTEL2` | varchar | 20 | evet |  | 2. cep telefonu |
+| `TEL2` | TDBTELFAX | 20 | evet |  | 2. telefon |
+| `ULKETEL2KODU` | varchar | 5 | evet |  | 2. telefonun ülke kodu † |
+| `DAHILITEL2` | varchar | 5 | evet |  | 2. dahili telefon |
+| `DIREKTTEL` | TDBTELFAX | 20 | evet |  | Direkt telefon |
+| `ULKEDIREKTTELKODU` | varchar | 5 | evet |  | Direkt telefonun ülke kodu † |
+| `OZELEMAIL` | varchar | 70 | evet |  | Özel e-posta adresi † |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
+| `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
+| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
+| `EMUTABAKATEMAIL` | varchar | 255 | evet |  | e-Mutabakat e-posta adresleri |
+| `BAMUTABAKATEMAIL` | varchar | 255 | evet |  | BA mutabakatının e-posta adresi |
+| `BSMUTABAKATEMAIL` | varchar | 255 | evet |  | BS mutabakatının e-posta adresi |
 
 **İndeksler**
 
@@ -562,7 +581,6 @@ Cari e-posta adresleri
 | `TBLCARIEMAIL_FKEY1` | `DUYURU_KOD` |
 
 **Varsayılan değerler:** `CRMDEN` = 'H'
-
 
 ## TBLCARIKOD1
 
@@ -600,7 +618,6 @@ Cari rapor kodu 1 tanımları
 
 **Varsayılan değerler:** `SUBE_KODU` = 0
 
-
 ## TBLCARIKOD2
 
 Cari rapor kodu 2 tanımları
@@ -636,7 +653,6 @@ Cari rapor kodu 2 tanımları
 | `TBLCARIKOD2_FKEY2` | `SUBE_KODU` |
 
 **Varsayılan değerler:** `SUBE_KODU` = 0
-
 
 ## TBLCARIKOD3
 
@@ -674,7 +690,6 @@ Cari rapor kodu 3 tanımları
 
 **Varsayılan değerler:** `SUBE_KODU` = 0
 
-
 ## TBLCARIKOD4
 
 Cari rapor kodu 4 tanımları
@@ -710,7 +725,6 @@ Cari rapor kodu 4 tanımları
 | `TBLCARIKOD4_FKEY2` | `SUBE_KODU` |
 
 **Varsayılan değerler:** `SUBE_KODU` = 0
-
 
 ## TBLCARIKOD5
 
@@ -748,7 +762,6 @@ Cari rapor kodu 5 tanımları
 
 **Varsayılan değerler:** `SUBE_KODU` = 0
 
-
 ## TBLCARIMEKTUP
 
 Cari karta yazılan serbest notlar
@@ -773,7 +786,6 @@ Cari karta yazılan serbest notlar
 | Ad | Alanlar |
 |---|---|
 | `TBLCARIMEKTUP_FKEY` | `CARI_KOD` |
-
 
 ## TBLCARIPARAM
 
@@ -811,6 +823,14 @@ Cari modülü parametreleri
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
+| `CARISORGU_KAYNAGI` | TDBBYTE | 1 | evet |  | Unvan sorgulama kaynağı |
+| `NPS_KULLANICI_AD` | varchar | 50 | evet |  | Noterler Birliği servisi kullanıcı adı |
+| `NPS_KULLANICI_SIFRE` | varchar | 20 | evet |  | Noterler Birliği servisi şifresi |
+| `CARIKUR_DEGIS` | char | 1 | evet |  | Cariye özel kur belgede değiştirilemesin |
+| `OZHES_SABITGUN` | TDBINTEGER | 4 | evet |  | Özel hesap kapatmada sabit opsiyon günü |
+| `OZHES_DOVTIP` | char | 1 | evet |  | Özel hesap kapatmada döviz tipi kontrol edilsin |
+| `OZHES_OPSIYON` | varchar | 15 | evet |  | Özel hesap kapatmada opsiyon günü seçimi |
+| `OZHES_CIKILMASIN` | char | 1 | evet |  | Özel hesap kapatma yapılmadan ekrandan çıkılamasın |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C_YEDEK4` (char 1), `C_YEDEK5` (char 1), `C_YEDEK6` (char 1), `C_YEDEK7` (char 1), `C_YEDEK8` (char 1), `C_YEDEK9` (char 1), `C_YEDEK10` (char 1)
 
@@ -827,7 +847,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C
 | `TBLCARIPARAM_FKEY` | `ISLETME_KODU` |
 
 **Varsayılan değerler:** `FAIZ` = 0
-
 
 ## TBLCARISK
 
@@ -893,7 +912,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `INT_YEDEK1` (TDBBYTE 1
 
 **Varsayılan değerler:** `BORCRISKO` = 0, `CARISK` = 0, `CARISKO` = 0, `CCRISK` = 0, `CCRISKO` = 0, `DOVIZLI` = 'H', `FATRISKDAVRAN` = 0, `INT_YEDEK1` = 0, `IRSRISK` = 0, `IRSRISKO` = 0, `IRSRISKDAVRAN` = 0, `RISKLIMITI` = 0, `RISKLIMITIO` = 0, `SARISK` = 0, `SARISKO` = 0, `SCRISK` = 0, `SCRISKO` = 0, `SIPRISK` = 0, `SIPRISKO` = 0, `SIPRISKDAVRAN` = 0, `TEMINATI` = 0, `TEMINATIO` = 0, `YED1POZIT` = 0, `YED1POZITO` = 0, `YED1RISK` = 0, `YED1RISKO` = 0, `YED2POZIT` = 0, `YED2POZITO` = 0, `YED2RISK` = 0, `YED2RISKO` = 0
 
-
 ## TBLCARISKPRM
 
 Dinamik risk yönetimi parametreleri
@@ -918,7 +936,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 | İndeks | Alanlar | Benzersiz | Tür |
 |---|---|---|---|
 | `TBLCARISKPRM_PKEY` | `RISKGRUP` | evet | clustered |
-
 
 ## TBLCARISTOK
 
@@ -1005,6 +1022,12 @@ Cariye özel stok kodu ve planlama bilgileri
 | `KESINLESEN_GUNCELLENMESIN` | char | 1 | hayır |  | Kesinleşen kayıt güncellenmesin |
 | `SIPARIS_ONAYLI` | char | 1 | hayır |  | Sipariş onaylı mı |
 | `REC_ISEM_OLUS` | char | 1 | hayır |  | Reçeteden iş emri oluşturmaya dahil mi |
+| `URET_GIRIS_DEPO` | TDBSMALLINT | 2 | hayır |  | Üretim giriş deposu |
+| `URET_CIKIS_DEPO` | TDBSMALLINT | 2 | hayır |  | Üretim çıkış deposu |
+| `URETIM_TRANSFER_SURESI` | TDBFLOAT | 13 | evet |  | Üretim transfer süresi |
+| `MRP_POLITIKA` | char | 1 | hayır |  | Talebe dayalı MRP politikası |
+| `DDMRP_GECMIS_HAFTA` | TDBINTEGER | 4 | hayır |  | Günlük tüketim hesabında alınan geçmiş hafta sayısı |
+| `DDMRP_GELECEK_HAFTA` | TDBINTEGER | 4 | hayır |  | Günlük tüketim hesabında alınan gelecek hafta sayısı |
 
 Yedek alanlar: `YEDEK1` (varchar 15), `YEDEK2` (char 1)
 
@@ -1022,7 +1045,6 @@ Yedek alanlar: `YEDEK1` (varchar 15), `YEDEK2` (char 1)
 | `TBLCARISTOK_PKEY` | `INCKEYNO` | evet | clustered |
 
 **Varsayılan değerler:** `ALISKDVORANI` = 0, `ASGARI_STOK` = 0, `AZAMI_STOK` = 0, `DAGITIM_ORANI` = 0, `FAZLAURORAN` = 0, `FAZTESORAN` = 0, `HABER_PERIYOD_TIPI` = 'G', `KAPASITEPERYOTTIPI` = 'A', `KAPASITE` = 0, `KESINLESME_PERIYOD_TIPI` = 'G', `KESINLESME_SURESI` = 0, `KILIT` = 'H', `KUL_MIK` = 0, `LOT_SIZE` = 0, `MALIYET` = 0, `MAXSIPARISMIKTARI` = 0, `MINSIPARISMIKTARI` = 0, `NAKLIYE_SURESI` = 0, `PLAN_HAFTA_SAYISI` = 0, `PLAN_AY_SAYISI` = 0, `PLANLAMATIPI` = 'P', `SATISKDVORANI` = 0, `SIPARIS_POLITIKA` = 'K', `SIPARISKARSILAMA` = 'M', `SIPARISTAKIP` = 'H', `TEDARIK_SURESI` = 0, `TEDARIKCITERCIH` = 'K', `YEDEK2` = 'H', `YUKLEME_PERIYOD_TIPI` = 'G', `YUKLEME_GUNU` = 0, `ZAMANSKALASI` = 0
-
 
 ## TBLCASABIT
 
@@ -1094,6 +1116,12 @@ Cari kartlar
 | `ONAYNUM` | TDBINTEGER | 4 | evet |  | Onay numarası |
 | `MUSTERIBAZIKDV` | char | 1 | evet |  | Müşteri/ürün bazında farklı KDV |
 | `AGIRLIK_ISK` | TDBFLOAT | 13 | evet |  | Bölge farkı iskontosu |
+| `CARI_TEL2` | TDBTELFAX | 20 | evet |  | 2. telefon |
+| `CARI_TEL3` | TDBTELFAX | 20 | evet |  | 3. telefon |
+| `FAX2` | TDBTELFAX | 20 | evet |  | 2. faks |
+| `GSM1` | TDBTELFAX | 20 | evet |  | 1. cep telefonu |
+| `GSM2` | TDBTELFAX | 20 | evet |  | 2. cep telefonu |
+| `GEKAPHESAPLANMASIN` | char | 1 | evet |  | Geri kazanım katılım payı (GEKAP) hesaplanmasın |
 
 Yedek alanlar: `S_YEDEK1` (varchar 8), `S_YEDEK2` (varchar 8), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `B_YEDEK1` (TDBBYTE 1), `I_YEDEK1` (TDBSMALLINT 2), `L_YEDEK1` (TDBINTEGER 4)
 
@@ -1128,7 +1156,6 @@ Yedek alanlar: `S_YEDEK1` (varchar 8), `S_YEDEK2` (varchar 8), `F_YEDEK1` (TDBFL
 | `TBLCASABIT_FKEY1` | `ISLETME_KODU` |
 
 **Varsayılan değerler:** `CARISK` = 0, `CCRISK` = 0, `CM_ALACT` = 0, `CM_BORCT` = 0, `DETAY_KODU` = 0, `DOVIZ_TIPI` = 0, `DOVIZ_TURU` = 0, `ISKONTO_ORANI` = 0, `LISTE_FIATI` = 0, `LOKALDEPO` = 0, `MUSTERIBAZIKDV` = 'H', `NAKLIYE_KATSAYISI` = 0, `ODEMETIPI` = 0, `ONAYNUM` = 0, `ONAYTIPI` = 'A', `RISK_SINIRI` = 0, `SARISK` = 0, `SCRISK` = 0, `TEMINATI` = 0, `VADE_GUNU` = 0
-
 
 ## TBLCASABITEK
 
@@ -1166,6 +1193,13 @@ Cari kartın ek ve kullanıcı tanımlı alanları
 | `CIRO_TARIHI` | varchar | 17 | evet |  | Projeye özel alan |
 | `ESKI_YENI` | char | 1 | evet |  | Projeye özel alan |
 | `ODEKOD` | TDBGRUPKOD | 8 | evet |  | Ödeme planı kodu |
+| `TCKIMLIKNO` | varchar | 15 | evet |  | TC kimlik numarası |
+| `CARIALIAS` | varchar | 200 | evet |  | Carinin e-Fatura etiketi |
+| `CARIKOMTIP` | varchar | 15 | evet |  | Dış ticaret komisyoncusu tipi |
+| `CARIEIRSALIAS` | varchar | 200 | evet |  | Carinin e-İrsaliye etiketi |
+| `DOVIZ_CEVRIM` | TDBBYTE | 1 | evet |  | Döviz çevrim ayarı |
+| `EIRSSABLONKOD` | varchar | 45 | evet |  | e-İrsaliye şablon kodu |
+| `MUHASEBAT` | char | 1 | evet |  | Kamu carisi mi |
 
 Yedek alanlar: `S_YEDEK1` (varchar 15), `S_YEDEK2` (varchar 15), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `B_YEDEK1` (TDBBYTE 1), `I_YEDEK1` (TDBSMALLINT 2), `L_YEDEK1` (TDBINTEGER 4)
 
@@ -1199,7 +1233,6 @@ Yedek alanlar: `S_YEDEK1` (varchar 15), `S_YEDEK2` (varchar 15), `F_YEDEK1` (TDB
 | `TBLCASABITEK_FKEY` | `CARI_KOD` |
 
 **Varsayılan değerler:** `KULL1N` = 0, `KULL2N` = 0, `KULL3N` = 0, `KULL4N` = 0, `KULL5N` = 0, `KULL6N` = 0, `KULL7N` = 0, `KULL8N` = 0, `SALES_VOLUME` = 0, `PRIM` = 0
-
 
 ## TBLCIROPRIMHAKEDIS
 
@@ -1241,7 +1274,6 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 | `TBLCIROPRIMHAKEDISFK` | `ISLETME_KODU` |
 
 **Varsayılan değerler:** `ISKONTO` = 0, `CIRO` = 0, `CM` = 'C'
-
 
 ## TBLKOSDETAY
 
@@ -1334,7 +1366,6 @@ Koşul detayları
 
 **Varsayılan değerler:** `CIROISKDAHIL` = 'H', `CMHESAPDAHIL` = 'H', `DEGERI` = 0, `DEGER1` = 0, `DEGER2` = 0, `DEGER3` = 0, `DEGER4` = 0, `DEGER5` = 0, `DEGER6` = 0, `FIREHANGIISK` = 0, `FIREISKONTOTIPI` = 0, `GECIKMEKATSAYI` = 0, `HANGIISK` = 0, `ISKORAN2` = 0, `ISKORAN3` = 0, `ISKORAN4` = 0, `ISKORAN5` = 0, `ISKORAN6` = 0, `KAPATILMIS` = 'H', `LISTEFIATI` = 0, `MALFAZLASI1` = 0, `MALFAZLASI2` = 0, `MALFISKGRUPMU` = 'H', `MALFMIKTAR1` = 0, `MALFMIKTAR2` = 0, `MIKTAR1` = 0, `MIKTAR2` = 0, `MIKTAR3` = 0, `MIKTAR4` = 0, `MIKTUT` = 'T', `OLCUBR` = 0, `ORANTUTAR` = 'O', `PESISKORAN` = 0, `RANGEISK` = 'H', `VADEGUNU` = 0, `VADEHANGIISK` = 0, `VADEISKONTOTIPI` = 0, `ISK1` = 0, `ISK2` = 0, `ISK3` = 0, `ISK4` = 0, `ISK5` = 0, `ISK6` = 0
 
-
 ## TBLKOSGENEL
 
 Genel koşullar
@@ -1414,7 +1445,6 @@ Genel koşullar
 
 **Varsayılan değerler:** `DEGER1` = 0, `DEGER2` = 0, `DEGER3` = 0, `DEGER4` = 0, `DEGER5` = 0, `DEGER6` = 0, `FAIZORANI` = 0, `GECIKMEKATSAYI` = 0, `GENELISKTIP1` = 0, `GENELISKTIP2` = 0, `GENELISKTIP3` = 0, `HANGIISK` = 0, `ISKORANI` = 0, `ISKORANI2` = 0, `ISKORANI3` = 0, `KAPATILMIS` = 'H', `LISTEFIATI` = -1, `MIKTUT` = 'T', `PESISKORAN` = 0, `RANGEISK` = 'H', `RISKSIZICINVADE` = 0, `SATIRISKTIP1` = 0, `SATIRISKTIP2` = 0, `SATIRISKTIP3` = 0, `SATIRISKTIP4` = 0, `SATIRISKTIP5` = 0, `SATIRISKTIP6` = 0, `VADEGUNU` = 0, `VADEGUNLERI1` = 0, `VADEGUNLERI2` = 0, `VADEGUNLERI3` = 0, `VADEGUNLERI4` = 0, `VADELISTEFIATI1` = 0, `VADELISTEFIATI2` = 0, `VADELISTEFIATI3` = 0, `VADELISTEFIATI4` = 0, `ISK1` = 0, `ISK2` = 0, `ISK3` = 0, `ISK4` = 0, `ISK5` = 0, `ISK6` = 0
 
-
 ## TBLOZELHESAP
 
 Özel hesap kapatma kayıtları
@@ -1428,6 +1458,10 @@ Genel koşullar
 | `BORCNO` | TDBINTEGER | 4 | hayır | PK | Kapatılan borç kaydının numarası |
 | `ALACAKNO` | TDBINTEGER | 4 | hayır | PK | Kapatılan alacak kaydının numarası |
 | `TUTAR` | TDBFLOAT | 13 | evet |  | Tutar |
+| `TUTAR_ALACAK` | TDBFLOAT | 13 | evet |  | Kapatılan alacak tutarı † |
+| `KURBORC` | TDBFLOAT | 13 | evet |  | Kapatmada kullanılan borç kuru |
+| `KURALACAK` | TDBFLOAT | 13 | evet |  | Kapatmada kullanılan alacak kuru |
+| `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 
 Yedek alanlar: `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `S_YEDEK1` (varchar 8), `L_YEDEK1` (TDBINTEGER 4), `L_YEDEK2` (TDBINTEGER 4)
 
@@ -1439,7 +1473,6 @@ Yedek alanlar: `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `S_YEDEK1` (v
 | `TBLOZELHESAPPKEY` | `BORCNO`, `ALACAKNO` | evet | clustered |
 
 **Varsayılan değerler:** `BORCNO` = 0, `ALACAKNO` = 0, `TUTAR` = 0
-
 
 ## TBLOZHESAP_TEMP
 
@@ -1455,6 +1488,8 @@ Yedek alanlar: `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `S_YEDEK1` (v
 | `BA` | char | 1 | evet |  | Borç/alacak |
 | `KARSILIK_HAREKET` | TDBINTEGER | 4 | hayır | PK | Karşılık hareket numarası |
 | `TUTAR` | TDBFLOAT | 13 | evet |  | Tutar |
+| `SSOUSERID` | int | 4 | evet |  | Kullanıcının SSO numarası |
+| `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 
 **İndeksler**
 
@@ -1464,7 +1499,6 @@ Yedek alanlar: `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `S_YEDEK1` (v
 | `TBLOZHESAP_TEMPPKEY` | `KARSILIK_HAREKET` | evet | clustered |
 
 **Varsayılan değerler:** `KARSILIK_HAREKET` = 0, `TUTAR` = 0
-
 
 ## TBLODEEMIR
 
@@ -1507,7 +1541,6 @@ Cari ödeme emirleri
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
-
 ## TBLTMPFIFOM
 
 Döviz FIFO maliyeti geçici verileri
@@ -1531,7 +1564,6 @@ Döviz FIFO maliyeti geçici verileri
 | `TBLTMPFIFOM_PKEY` | `CARI_KOD`, `INCKEY`, `TARIH` | evet | clustered |
 
 **Varsayılan değerler:** `DOVTUT` = 0, `KUR` = 0
-
 
 ## TBLTMPEMIR
 
@@ -1566,7 +1598,6 @@ Online ödeme emri geçici verileri
 
 **Varsayılan değerler:** `TUTAR` = 0
 
-
 ## TBLISKONTIP
 
 İskonto tipleri
@@ -1598,7 +1629,6 @@ Online ödeme emri geçici verileri
 
 **Varsayılan değerler:** `KAYITTAR` = getdate()
 
-
 ## TBLKOSSCRIPT
 
 Koşul politika tanımları
@@ -1627,7 +1657,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 | Ad | Alanlar |
 |---|---|
 | `TBLKOSSCRIPT_FKEY1` | `ISLETME_KODU` |
-
 
 ## TBLKOSTIPMAS
 
@@ -1668,7 +1697,6 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 
 **Varsayılan değerler:** `ONCELIK` = 0, `SORULSUN` = 'H'
 
-
 ## TBLKOSULEK
 
 Ek koşullar
@@ -1707,7 +1735,6 @@ Ek koşullar
 | `TBLKOSULEK_FKEY` | `KOSUL_KOD` |
 
 **Varsayılan değerler:** `HANGIBILGILER` = 1, `ILAVESEKLI` = 1, `ISKTOPLAMSEKLI` = 1, `KODTURU` = 1
-
 
 ## TBLKOSULMAS
 
@@ -1766,7 +1793,6 @@ Koşul başlıkları
 
 **Varsayılan değerler:** `CAHESVADEBOLAT` = 'H', `CARIYEKDVAYRIAT` = 'H', `CIRODAKULLAN` = 'H', `CIROMAXISKORAN` = 0, `EKKOSULUSTEYAZ` = 'H', `EKKOSULTOPLA` = 'H', `FIYATTANDUSULSUN` = 'H', `IRSFYENGECTARGUN` = 'H', `KOSRAPORKODU` = -1, `KOSTABFIATNETLES` = 'H', `KOSTABGIRDEGFIAT` = 'H', `PESISKHANGIISK` = 0, `PESISKHANGISATISK` = 0, `SIPDFIATFATTLCEV` = 'H', `SIPFYENGECTARGUN` = 'H', `SUBE_KODU` = 0, `URUNKISITLA` = 'H', `VADEBAZLISTEFIATI` = 'H', `VADEISKVEYAFAIZ` = 'H'
 
-
 ## TBLKOSVADEGUN
 
 Vade iskontosu değerleri
@@ -1792,7 +1818,6 @@ Yedek alanlar: `S_YEDEK1` (varchar 15), `S_YEDEK2` (varchar 15), `F_YEDEK1` (TDB
 | `TBLKOSVADEGUN_PKEY` | `VADEKODU`, `VADEGUNU` | evet | clustered |
 
 **Varsayılan değerler:** `ISKONTO` = 0, `VADEGUNU` = 0
-
 
 ## TBLKOSVADEMAS
 
@@ -1829,7 +1854,6 @@ Yedek alanlar: `S_YEDEK1` (varchar 15), `S_YEDEK2` (varchar 15), `F_YEDEK1` (TDB
 | `TBLKOSVADEMAS_FKEY` | `ISLETME_KODU` |
 | `TBLKOSVADEMAS_FKEY2` | `SUBE_KODU` |
 
-
 ## TBLDUYURU
 
 Cari e-posta duyuruları
@@ -1857,10 +1881,9 @@ Cari e-posta duyuruları
 |---|---|
 | `TBLDUYURU_FKEY` | `ISLETME_KODU` |
 
-
 ## TBLCARIGORUNURLUK
 
-Carinin dış ticaret belgelerinde kullanılan bilgileri *
+Carinin dış ticaret belgelerinde kullanılan bilgileri
 
 **Birincil anahtar:** `CARI_KODU`
 
@@ -1899,7 +1922,6 @@ Carinin dış ticaret belgelerinde kullanılan bilgileri *
 | Ad | Alanlar |
 |---|---|
 | `TBLCARIGORUNURLUK_FKEY1` | `CARI_KODU` |
-
 
 ## TBLCARIIHRINFO
 
@@ -1954,7 +1976,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (TDBDATETIME
 | `TBLCARIIHRINFO_FKEY6` | `SIGORTACI_KODU` |
 | `TBLCARIIHRINFO_FKEY7` | `GUMRUK_KODU` |
 
-
 ## TBLCARIIHRSOZLESME
 
 Carinin ihracat sözleşmeleri
@@ -1990,7 +2011,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (TDBDATETIME
 |---|---|
 | `TBLCARIIHRSOZLESME_FKEY1` | `CARI_KODU` |
 
-
 ## TBLEMUTABAKATMAS
 
 e-Mutabakat başlıkları
@@ -2018,7 +2038,6 @@ e-Mutabakat başlıkları
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
-
 
 ## TBLEMUTABAKATTRA
 
@@ -2069,6 +2088,261 @@ e-Mutabakat belgeleri
 | `MUTABAKATGUID` | varchar | 50 | evet |  | Mutabakat benzersiz kimliği |
 | `ATTACHMENT` | varbinary | -1 | evet |  | Ek dosya |
 | `ATTACHMENT_NAME` | varchar | 100 | evet |  | Ek dosya adı |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
+| `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
+| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
+
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `D_YEDEK3` (TDBDATETIME 8), `D_YEDEK4` (TDBDATETIME 8)
+
+## TBLCARIKUR
+
+Cariye özel döviz kurları
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER | 4 | hayır |  | Otomatik artan kayıt numarası |
+| `ISLETME_KODU` | TDBSMALLINT | 2 | hayır |  | İşletme kodu |
+| `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
+| `CARI_KOD` | TDBCARIKOD | 15 | evet |  | Cari kodu |
+| `DOVIZ_TIPI` | TDBBYTE | 1 | evet |  | Döviz tipi |
+| `BASTARIH` | datetime | 8 | evet |  | Başlangıç tarihi |
+| `BITTARIH` | datetime | 8 | evet |  | Bitiş tarihi |
+| `DOV_ALIS` | float | 8 | evet |  | Döviz alış kuru |
+| `DOV_SATIS` | float | 8 | evet |  | Döviz satış kuru |
+| `EFF_ALIS` | float | 8 | evet |  | Efektif alış kuru |
+| `EFF_SATIS` | float | 8 | evet |  | Efektif satış kuru |
+| `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
+| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
+
+Yedek alanlar: `S_YEDEK1` (varchar 15), `S_YEDEK2` (varchar 15), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `B_YEDEK1` (TDBBYTE 1), `I_YEDEK1` (TDBSMALLINT 2), `L_YEDEK1` (TDBINTEGER 4)
+
+## TBLEMUTABAKATLOG
+
+e-Mutabakat logları
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER | 4 | hayır |  | Otomatik artan kayıt numarası |
+| `ISLETME_KODU` | TDBSMALLINT | 2 | hayır |  | İşletme kodu |
+| `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
+| `MASINCKEYNO` | TDBINTEGER | 4 | evet |  | Bağlı başlık kaydının numarası |
+| `CARI_KOD` | TDBCARIKOD | 15 | evet |  | Cari kodu |
+| `TARIH` | TDBDATETIME | 8 | evet |  | İşlem tarihi |
+| `LOGCONTENT` | varchar | 4000 | hayır |  | Log içeriği |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
+| `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
+| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
+
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
+
+## TBLEMUTABAKATSUBETANIM
+
+e-Mutabakat şube tanımları
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
+| `INCKEYNO` | TDBINTEGER | 4 | hayır |  | Otomatik artan kayıt numarası |
+| `WS_KULLANICI_AD` | varchar | 50 | evet |  | Web servis kullanıcı adı † |
+| `WS_KULLANICI_SIFRE` | varchar | 50 | evet |  | Web servis şifresi † |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
+| `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
+| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
+
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
+
+## TBLNAKITAKISMAS
+
+Nakit akış raporu tanımları
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `INCKEYNO` | int | 4 | hayır |  | Otomatik artan kayıt numarası |
+| `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
+| `RAPORNO` | TDBBELGENO | 15 | hayır |  | Rapor numarası |
+| `ACIKLAMA` | varchar | 150 | evet |  | Açıklama |
+| `DONEMTIPI` | TDBINTEGER | 4 | hayır |  | Dönem tipi (0 aylık, 1 tarih aralığı) |
+| `BASTAR` | TDBDATETIME | 8 | hayır |  | Başlangıç tarihi |
+| `DONEM_UZUNLUK` | TDBINTEGER | 4 | hayır |  | Dönem uzunluğu |
+| `DOVIZ_CEVRIM_TIPI` | TDBINTEGER | 4 | hayır |  | Döviz çevrim tipi |
+| `SUBELER_DAHIL` | char | 1 | hayır |  | Bütün şubeler alınsın |
+| `BELGE_TIP1` | char | 1 | hayır |  | Kasa hareketleri alınsın |
+| `BELGE_TIP2` | char | 1 | hayır |  | Müşteri çekleri alınsın |
+| `BELGE_TIP3` | char | 1 | hayır |  | Borç çekleri alınsın |
+| `BELGE_TIP4` | char | 1 | hayır |  | Müşteri senetleri alınsın |
+| `BELGE_TIP5` | char | 1 | hayır |  | Borç senetleri alınsın |
+| `BELGE_TIP6` | char | 1 | hayır |  | Müşteri siparişleri alınsın |
+| `BELGE_TIP7` | char | 1 | hayır |  | Satıcı siparişleri alınsın |
+| `BELGE_TIP8` | char | 1 | hayır |  | Cari borçlar alınsın |
+| `BELGE_TIP9` | char | 1 | hayır |  | Cari alacaklar alınsın |
+| `BELGE_TIP10` | char | 1 | hayır |  | Banka borçları alınsın |
+| `BELGE_TIP11` | char | 1 | hayır |  | Banka alacakları alınsın |
+| `BELGE_TIP12` | char | 1 | hayır |  | Tahmini gelir ve giderler alınsın |
+| `KAYITYAPANKUL` | varchar | 12 | evet |  | Kaydı oluşturan kullanıcı |
+| `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
+| `DUZELTMEYAPANKUL` | varchar | 12 | evet |  | Son düzelten kullanıcı |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
+
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `I_YEDEK5` (TDBINTEGER 4), `I_YEDEK6` (TDBINTEGER 4), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK7` (TDBFLOAT 13), `F_YEDEK8` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `D_YEDEK7` (TDBDATETIME 8), `D_YEDEK8` (TDBDATETIME 8), `D_YEDEK9` (TDBDATETIME 8), `D_YEDEK10` (TDBDATETIME 8)
+
+## TBLNAKITAKIS_GELIRGIDERTIP
+
+Nakit akış gelir ve gider tipleri
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `INCKEYNO` | int | 4 | hayır |  | Otomatik artan kayıt numarası |
+| `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
+| `TIP_KODU` | varchar | 15 | evet |  | Tip kodu |
+| `TIP_ACIKLAMA` | varchar | 150 | evet |  | Tip açıklaması |
+| `GELIRGIDER` | smallint | 2 | hayır |  | Gelir veya gider (1 gelir, 2 gider) |
+| `AKTIF` | char | 1 | hayır |  | Aktiflik bilgisi |
+| `KAYITYAPANKUL` | varchar | 12 | evet |  | Kaydı oluşturan kullanıcı |
+| `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
+| `DUZELTMEYAPANKUL` | varchar | 12 | evet |  | Son düzelten kullanıcı |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
+
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `I_YEDEK5` (TDBINTEGER 4), `I_YEDEK6` (TDBINTEGER 4), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK7` (TDBFLOAT 13), `F_YEDEK8` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `D_YEDEK7` (TDBDATETIME 8), `D_YEDEK8` (TDBDATETIME 8), `D_YEDEK9` (TDBDATETIME 8), `D_YEDEK10` (TDBDATETIME 8)
+
+## TBLPOLICEGIDER
+
+Poliçe gider hesapları
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER | 4 | hayır |  | Otomatik artan kayıt numarası |
+| `POLICEMAS_ID` | TDBINTEGER | 4 | hayır |  | Bağlı poliçenin kayıt numarası |
+| `HESAPKODU` | TDBMUHKOD | 35 | hayır |  | Hesap kodu |
+| `ORAN` | TDBFLOAT | 13 | hayır |  | Oran |
+
+## TBLPOLICEMAS
+
+Sigorta poliçeleri
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER | 4 | hayır |  | Otomatik artan kayıt numarası |
+| `POLICENO` | varchar | 20 | hayır |  | Poliçe numarası |
+| `YENILEMENO` | TDBBYTE | 1 | hayır |  | Poliçe yenileme numarası |
+| `CARIKODU` | TDBCARIKOD | 15 | hayır |  | Cari kodu |
+| `FIRMAKODU` | TDBCARIKOD | 15 | evet |  | Firma kodu |
+| `POLICETIP_ID` | TDBINTEGER | 4 | hayır |  | Poliçe tipinin kayıt numarası |
+| `TANZIMTARIHI` | TDBDATETIME | 8 | hayır |  | Düzenlenme tarihi |
+| `TANZIMYERI` | varchar | 50 | evet |  | Düzenlenme yeri |
+| `BASTAR` | TDBDATETIME | 8 | hayır |  | Başlangıç tarihi |
+| `BITTAR` | TDBDATETIME | 8 | hayır |  | Bitiş tarihi |
+| `DOVTIP` | TDBSMALLINT | 2 | evet |  | Döviz tipi |
+| `DOVTUT` | TDBFLOAT | 13 | evet |  | Döviz tutarı |
+| `DOVKURU` | TDBFLOAT | 13 | evet |  | Döviz kuru |
+| `TUTAR` | TDBFLOAT | 13 | evet |  | Tutar |
+| `AYGIDERHES` | TDBMUHKOD | 35 | evet |  | Gelecek aylara ait giderler hesabı |
+| `YILGIDERHES` | TDBMUHKOD | 35 | evet |  | Gelecek yıllara ait giderler hesabı |
+| `PLASIYER_KODU` | TDBPLASIYER | 8 | evet |  | Plasiyer kodu |
+| `PROJE_KODU` | TDBPROJEKOD | 15 | evet |  | Proje kodu |
+| `REFERANS_NO` | varchar | 50 | evet |  | Referans numarası |
+| `ACK1` | varchar | 250 | evet |  | Açıklama 1 |
+| `ACK2` | varchar | 250 | evet |  | Açıklama 2 |
+| `ACK3` | varchar | 250 | evet |  | Açıklama 3 |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
+| `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
+| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
+| `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
+| `ISLETME_KODU` | TDBSMALLINT | 2 | hayır |  | İşletme kodu |
+
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (int 4), `I_YEDEK4` (int 4), `F_YEDEK5` (float 8), `F_YEDEK6` (float 8), `D_YEDEK7` (datetime 8), `D_YEDEK8` (datetime 8), `V_YEDEK9` (varchar 50), `V_YEDEK10` (varchar 50)
+
+## TBLPOLICEODEME
+
+Poliçe ödemeleri
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER | 4 | hayır |  | Otomatik artan kayıt numarası |
+| `POLICEMAS_ID` | TDBINTEGER | 4 | hayır |  | Bağlı poliçenin kayıt numarası |
+| `SIRA` | TDBBYTE | 1 | hayır |  | Sıra numarası |
+| `TARIH` | datetime | 8 | hayır |  | İşlem tarihi |
+| `TUTAR` | TDBFLOAT | 13 | hayır |  | Tutar |
+
+## TBLPOLICETIP
+
+Poliçe tipleri
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER | 4 | hayır |  | Otomatik artan kayıt numarası |
+| `TIPKODU` | varchar | 8 | evet |  | Tip kodu |
+| `ACK` | varchar | 255 | evet |  | Açıklama |
+| `BAGLANTITIPI` | TDBBYTE | 1 | evet |  | Bağlantı tipi (0 demirbaş, 1 personel) |
+| `BAGGIRISIZORUNLU` | char | 1 | hayır |  | Bağlantı girişi zorunlu mu (E/H) |
+
+## TBLEMUTABAKATPARAM
+
+e-Mutabakat parametreleri
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `ISLETME_KODU` | TDBSMALLINT | 2 | hayır |  | İşletme kodu |
+| `CBAK_DETAY_TIPI` | TDBBYTE | 1 | evet |  | Cari bakiye mutabakatının detay tipi |
+| `KONTROLSURETIPI` | TDBBYTE | 1 | evet |  | Kontrol süresinin birimi † |
+| `KONTROLSURE` | TDBFLOAT | 13 | evet |  | Kontrol süresi † |
+| `DOSYADIZINI` | varchar | 255 | evet |  | Dosya dizini |
+| `BA_DZNKOD` | TDBINTEGER | 4 | evet |  | BA mutabakatının dizayn kodu |
+| `BS_DZNKOD` | TDBINTEGER | 4 | evet |  | BS mutabakatının dizayn kodu |
+| `CBAK_DZNKOD` | TDBINTEGER | 4 | evet |  | Cari bakiye mutabakatının dizayn kodu |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
+| `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
+| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
+| `EMAIL_TIPI` | TDBBYTE | 1 | hayır |  | E-posta adresi cari irtibat bilgisinden gelsin |
+
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C_YEDEK4` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
+
+## TBLEMUTABAKATTRADETAY
+
+e-Mutabakat satır detayları
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER | 4 | hayır |  | Otomatik artan kayıt numarası |
+| `ISLETME_KODU` | TDBSMALLINT | 2 | hayır |  | İşletme kodu |
+| `TRAINCKEYNO` | TDBINTEGER | 4 | hayır |  | Bağlı satırın kayıt numarası |
+| `BELGENO` | TDBBELGENO | 15 | evet |  | Belge numarası |
+| `FTIRSIP` | char | 1 | evet |  | Belge tipi (1 satış fat., 2 alış fat., 3 satış irs., 4 alış irs., 6 müşteri sip., 7 satıcı sip.) |
+| `TUTAR` | TDBFLOAT | 13 | hayır |  | Tutar |
+| `BORCALACAK` | char | 1 | evet |  | Borç/alacak (B/A) |
+| `DOVIZTUTAR` | TDBFLOAT | 13 | evet |  | Döviz tutarı |
+| `TARIH` | TDBDATETIME | 8 | evet |  | İşlem tarihi |
+| `GIB_FATIRS_NO` | varchar | 16 | evet |  | e-Belge numarası (sipariş başlığında kullanılmaz) |
+| `MODULNO` | varchar | 50 | evet |  | Modül numarası |
+| `ULKE_KODU` | varchar | 4 | evet |  | Ülke kodu |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |

@@ -1,6 +1,6 @@
 # Maliyet Muhasebesi Modülü
 
-[← Ana sayfa](../README.md) · 9 tablo
+[← Ana sayfa](../README.md) · 10 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
@@ -13,6 +13,7 @@
 | [`TBLMALITEMP`](#tblmalitemp) | Maliyet hesabı geçici verileri * | 8 |
 | [`TBLSTMGRUP`](#tblstmgrup) | Stokların maliyet mamul grupları | 6 |
 | [`TBLMALIYETDETAIL`](#tblmaliyetdetail) | Maliyet detayları | 75 |
+| [`TBLDETMAL_RENK`](#tbldetmal_renk) | Detaylı maliyet analizinin renk kodları | 5 |
 
 ## TBLMALIANAG
 
@@ -85,7 +86,6 @@ Yedek alanlar: `YEDEK1` (TDBMUHKOD 35), `YEDEK2` (TDBMUHKOD 35), `YEDEK3` (TDBMU
 
 **Varsayılan değerler:** `STANDART_MALIYET` = 0, `YEDEK5` = 0, `YEDEK6` = 0
 
-
 ## TBLMALISIRA
 
 Maliyet işlem sırası
@@ -127,7 +127,6 @@ Yedek alanlar: `YEDEK1` (varchar 15), `YEDEK2` (varchar 15), `YEDEK3` (TDBBYTE 1
 
 **Varsayılan değerler:** `SAFHAADEDI` = 0, `SIRANO` = 0, `SUBENO` = 0, `YEDEK3` = 0, `YEDEK4` = 0, `YEDEK5` = 0, `YEDEK6` = 0, `DEPO` = 0
 
-
 ## TBLMALISARF
 
 Hammadde sarfları
@@ -167,7 +166,6 @@ Yedek alanlar: `YEDEK1` (varchar 25), `YEDEK2` (varchar 25), `YEDEK3` (TDBFLOAT 
 | `TBLMALISARF_FKEY` | `ISLETME_KODU` |
 
 **Varsayılan değerler:** `CURSARFTUT` = 0, `SARFMIK` = 0, `SARFTUT` = 0, `YEDEK3` = 0, `YEDEK4` = 0, `YEDEK5` = 0, `YEDEK6` = 0, `YEDEK7` = 0, `YEDEK8` = 0, `YEDEK11` = 0, `YEDEK12` = 0
-
 
 ## TBLMALIGRUP
 
@@ -242,7 +240,6 @@ Yedek alanlar: `BRYEDEK` (TDBFLOAT 13), `YEDEK1` (TDBMUHKOD 35), `YEDEK2` (TDBMU
 
 **Varsayılan değerler:** `AYBASISTOK` = 0, `AYSONUSTOK` = 0, `BRAMBALAJ` = 0, `BRAMORT` = 0, `BRENERJI` = 0, `BRHAMMADDE` = 0, `BRISCSUR` = 0, `BRMALGIDER_1` = 0, `BRMALGIDER_2` = 0, `BRMALGIDER_3` = 0, `BRMALGIDER_4` = 0, `BRMALGIDER_5` = 0, `BRYARD` = 0, `BRYEDEK` = 0, `HANGIOLCUBIRIMI` = 0, `YEDEK5` = 0, `YEDEK6` = 0, `YEDEK7` = 0, `YEDEK8` = 0
 
-
 ## TBLMALIPRM
 
 Maliyet muhasebesi parametreleri
@@ -296,7 +293,6 @@ Yedek alanlar: `YEDEK1` (TDBMUHKOD 35), `YEDEK2` (TDBMUHKOD 35), `YEDEK3` (TDBMU
 | `TBLMALIPRM_FKEY` | `ISLETME_KODU` |
 
 **Varsayılan değerler:** `SDEPOKODU` = 0, `YEDEK4` = 0, `YEDEK5` = 0, `YEDEK6` = 0, `YEDEK7` = 0, `SNO` = 0
-
 
 ## TBLMALIYET
 
@@ -395,7 +391,6 @@ Yedek alanlar: `YEDEK1` (varchar 25), `YEDEK2` (varchar 25), `YEDEK3` (TDBFLOAT 
 
 **Varsayılan değerler:** `AMBALAJ` = 0, `AMBYUZ` = 0, `AMORTISMAN` = 0, `AMORYUZ` = 0, `CURAMORTISMAN` = 0, `CURAMBALAJ` = 0, `CURENERJI` = 0, `CUREXPSATISTUT` = 0, `CURHAMSTUT` = 0, `CURHAMORAN` = 0, `CURIADETUT` = 0, `CURISCILIK` = 0, `CURISCILIK2` = 0, `CURMALGIDER1` = 0, `CURMALGIDER2` = 0, `CURMALGIDER3` = 0, `CURMALFIAT` = 0, `CURMALGIDER4` = 0, `CURMALGIDER5` = 0, `CURORTSFIAT` = 0, `CURORTMAL` = 0, `CURSATIS_TUT` = 0, `CURYARDSER` = 0, `CURYARIMSARF` = 0, `CURYEDEKP` = 0, `ENERJIYUZ` = 0, `ENERJI` = 0, `EXPSATISTUT` = 0, `EXPSATISMIK` = 0, `HAMMIK` = 0, `HAMORAN` = 0, `HAMSTUT` = 0, `HAMYUZ` = 0, `IADEMIK` = 0, `IADETUT` = 0, `ISCILIK` = 0, `ISCILIK2` = 0, `ISCYUZ` = 0, `MALFIAT` = 0, `MALGIDER1_YUZ` = 0, `MALGIDER2_YUZ` = 0, `MALGIDER3_YUZ` = 0, `MALGIDER4_YUZ` = 0, `MALGIDER5_YUZ` = 0, `MALGIDER1` = 0, `MALGIDER2` = 0, `MALGIDER3` = 0, `MALGIDER4` = 0, `MALGIDER5` = 0, `MASRAFYUZ` = 0, `ORTMAL` = 0, `ORTSFIAT` = 0, `SATIS_TUT` = 0, `SATIS_MIK` = 0, `STOK_MIK` = 0, `URETMIK` = 0, `YARDSERYUZ` = 0, `YARDSER` = 0, `YARIMSARF` = 0, `YEDEKPYUZ` = 0, `YEDEKP` = 0, `YEDEK3` = 0, `YEDEK4` = 0, `YEDEK5` = 0, `YEDEK6` = 0, `YEDEK7` = 0, `YEDEK8` = 0, `YEDEK11` = 0, `YEDEK12` = 0
 
-
 ## TBLMALITEMP
 
 Maliyet hesabı geçici verileri *
@@ -422,7 +417,6 @@ Maliyet hesabı geçici verileri *
 
 **Varsayılan değerler:** `CURTUTAR` = 0, `MIKTAR` = 0, `TUTAR` = 0
 
-
 ## TBLSTMGRUP
 
 Stokların maliyet mamul grupları
@@ -437,7 +431,6 @@ Stokların maliyet mamul grupları
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
-
 
 ## TBLMALIYETDETAIL
 
@@ -517,3 +510,17 @@ Maliyet detayları
 | `DEVIR` | char |  |  |  | Kayıt devir girişiyse işaretli * |
 
 Yedek alanlar: `YEDEK1` (varchar), `YEDEK2` (varchar), `YEDEK3` (TDBFLOAT), `YEDEK4` (TDBFLOAT), `YEDEK5` (TDBFLOAT), `YEDEK6` (TDBFLOAT), `YEDEK7` (TDBFLOAT)
+
+## TBLDETMAL_RENK
+
+Detaylı maliyet analizinin renk kodları
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER | 4 | hayır |  | Otomatik artan kayıt numarası |
+| `ISLETME_KODU` | TDBSMALLINT | 2 | hayır |  | İşletme kodu |
+| `TIP` | char | 1 | hayır |  | Tip |
+| `KOD` | varchar | 20 | hayır |  | Kod |
+| `RENK` | varchar | 20 | evet |  | Renk kodu |

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TBLSTOKFIAT table: Stock price list | Logo Netsis</title>
-<meta name="description" content="Logo Netsis table TBLSTOKFIAT: Stock price list. Descriptions and types of its 15 fields: INCKEYNO, STOKKODU, A_S, FIYAT1, FIYAT2, FIYAT3.">
+<meta name="description" content="Logo Netsis table TBLSTOKFIAT: Stock price list. Descriptions and types of its 24 fields: INCKEYNO, STOKKODU, A_S, FIYAT1, FIYAT2, FIYAT3.">
 <link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLSTOKFIAT.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLSTOKFIAT.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLSTOKFIAT.html">
@@ -35,6 +35,15 @@
 <tr><td><code>FIYATGRUBU</code></td><td>Price group</td><td>varchar (15)</td></tr>
 <tr><td><code>KAYITKULLID</code></td><td>User who saved it</td><td>TDBSMALLINT (2)</td></tr>
 <tr><td><code>DEGISIKLIKKULLID</code></td><td>User who changed it</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>ONAYTIPI</code></td><td>Approval status</td><td>char (1)</td></tr>
+<tr><td><code>ONAYNUM</code></td><td>Approval number</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>FIYATLISTEKODU</code></td><td>Price list code</td><td>varchar (15)</td></tr>
+<tr><td><code>FIYATLISTEACIK</code></td><td>Price list description</td><td>varchar (255)</td></tr>
+<tr><td><code>YAPKOD</code></td><td>Flexible configuration code</td><td>varchar (15)</td></tr>
+<tr><td><code>OLCUBR</code></td><td>Unit of measure</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>ISLETME_KODU</code></td><td>Enterprise code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>KAYIT_SUBE_KODU</code></td><td>Branch where the record was entered</td><td>TDBSMALLINT (2)</td></tr>
 </tbody></table>
 <h2>Indexes</h2>
 <table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>

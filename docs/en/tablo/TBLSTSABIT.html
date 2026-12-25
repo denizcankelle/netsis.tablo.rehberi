@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TBLSTSABIT table: Stock cards | Logo Netsis</title>
-<meta name="description" content="Logo Netsis table TBLSTSABIT: Stock cards. Descriptions and types of its 127 fields: SUBE_KODU, ISLETME_KODU, STOK_KODU, URETICI_KODU, STOK_ADI, GRUP_KODU.">
+<meta name="description" content="Logo Netsis table TBLSTSABIT: Stock cards. Descriptions and types of its 131 fields: SUBE_KODU, ISLETME_KODU, STOK_KODU, URETICI_KODU, STOK_ADI, GRUP_KODU.">
 <link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLSTSABIT.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLSTSABIT.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLSTSABIT.html">
@@ -137,6 +137,9 @@
 <tr><td><code>SBOMVARMI</code></td><td>Whether there is a super BOM</td><td>char (1)</td></tr>
 <tr><td><code>BAGLISTOKKOD</code></td><td>Linked stock code</td><td>TDBSTOKKOD (35)</td></tr>
 <tr><td><code>YAPKOD</code></td><td>Flexible configuration code</td><td>varchar (15)</td></tr>
+<tr><td><code>ALISTALTEKKILIT</code></td><td>Locked for purchase requests and quotations</td><td>char (1)</td></tr>
+<tr><td><code>SATISTALTEKKILIT</code></td><td>Locked for sales requests and quotations</td><td>char (1)</td></tr>
+<tr><td><code>STOKMEVZUAT</code></td><td>Regulation type of the item</td><td>TDBSMALLINT (2)</td></tr>
 <tr><td><code>S_YEDEK1</code></td><td>Reserved field</td><td>varchar (15)</td></tr>
 <tr><td><code>S_YEDEK2</code></td><td>Reserved field</td><td>TDBGRUPKOD (8)</td></tr>
 <tr><td><code>F_YEDEK3</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>
@@ -147,6 +150,7 @@
 <tr><td><code>I_YEDEK8</code></td><td>Reserved field</td><td>TDBSMALLINT (2)</td></tr>
 <tr><td><code>L_YEDEK9</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
 <tr><td><code>D_YEDEK10</code></td><td>Reserved field</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>S_YEDEK3</code></td><td>Reserved field</td><td>varchar (50)</td></tr>
 </tbody></table>
 <h2>Indexes</h2>
 <table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>

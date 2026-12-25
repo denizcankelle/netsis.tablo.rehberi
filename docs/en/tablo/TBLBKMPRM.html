@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TBLBKMPRM table: Maintenance module parameters | Logo Netsis</title>
-<meta name="description" content="Logo Netsis table TBLBKMPRM: Maintenance module parameters. Descriptions and types of its 37 fields: SUBE_KODU, TALEPSERINO, AMBARFISISERINO, TALEPTARIHISORULSUN, AMBARFISITARIHISORULSUN, PLASIYERKODU.">
+<meta name="description" content="Logo Netsis table TBLBKMPRM: Maintenance module parameters. Descriptions and types of its 43 fields: SUBE_KODU, TALEPSERINO, AMBARFISISERINO.">
 <link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLBKMPRM.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLBKMPRM.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLBKMPRM.html">
@@ -45,6 +45,12 @@
 <tr><td><code>TATILGUNLERI</code></td><td>Holidays</td><td>int (4)</td></tr>
 <tr><td><code>EKSIBAKIYEKONTROL</code></td><td>Check for negative balances</td><td>char (1)</td></tr>
 <tr><td><code>EKSIBAKIYEDEVAM</code></td><td>Continue processing on a negative balance</td><td>char (1)</td></tr>
+<tr><td><code>GEREKSINIMKONTROL</code></td><td>Check maintenance requirements</td><td>char (1)</td></tr>
+<tr><td><code>ASGARIAZAMI</code></td><td>Minimum/maximum stock check</td><td>char (1)</td></tr>
+<tr><td><code>UAKDURUSKONTROL</code></td><td>Check maintenance orders with downtime in the production flow record</td><td>char (1)</td></tr>
+<tr><td><code>MTBFLIMIT</code></td><td>Date limit for the time between failures analysis</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>MTBFLIMITUNIT</code></td><td>Unit of that limit (day, week, month)</td><td>char (1)</td></tr>
+<tr><td><code>OTONOMTUMONAYZORUNLU</code></td><td>All steps must be approved in autonomous maintenance</td><td>char (1)</td></tr>
 <tr><td><code>CYEDEK1</code></td><td>Reserved field</td><td>char (1)</td></tr>
 <tr><td><code>CYEDEK2</code></td><td>Reserved field</td><td>char (1)</td></tr>
 <tr><td><code>CYEDEK3</code></td><td>Reserved field</td><td>char (1)</td></tr>

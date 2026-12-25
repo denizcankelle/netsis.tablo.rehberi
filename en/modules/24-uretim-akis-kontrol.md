@@ -85,6 +85,11 @@ Production flow control parameters
 | `ARIZABAKIM` | char | 1 | Failure maintenance; default value is H |
 | `ZAMAN_KONTROL` | char | 1 | Whether time overlaps are checked per machine (E: yes) |
 | `UAKTA_KKONT_YAPILSIN` | char | 1 | Run quality control in the production flow |
+| `FAB_SONDURUM_TAR_LIMIT` | TDBINTEGER | 4 | Date limit for the OEE calculation |
+| `FAB_SONDURUM_TAR_LIMIT_TIPI` | char | 1 | Unit of the OEE date limit |
+| `FAB_SONDURUM_GUNCEL_SIK` | TDBINTEGER | 4 | Refresh interval of the factory status chart |
+| `FAB_SONDURUM_GUNCEL_SIK_TIPI` | char | 1 | Unit of the refresh interval |
+| `FAB_SONDURUM_KUL_MAK` | char | 1 | Leave unused machines out of the report |
 | `I_YEDEK1` | TDBINTEGER | 4 | Reserved field |
 | `I_YEDEK2` | TDBINTEGER | 4 | Reserved field |
 | `F_YEDEK3` | TDBFLOAT | 13 | Reserved field |

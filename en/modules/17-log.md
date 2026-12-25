@@ -1,12 +1,13 @@
 # Log
 
-[← Home](../README.md) · [Türkçe](../../moduller/17-log.md) · 3 tables
+[← Home](../README.md) · [Türkçe](../../moduller/17-log.md) · 4 tables
 
 | Table | Description |
 |---|---|
 | [`TBLNETSISLOG`](#tblnetsislog) | Netsis transaction logs |
 | [`TBLLOGPARAM`](#tbllogparam) | Log module parameters |
 | [`TBLLOGKULTABLOLAR`](#tbllogkultablolar) | Tables that are logged |
+| [`TBLNETSISLOG_MAPPING`](#tblnetsislog_mapping) | Table and column mapping for log reports |
 
 ## TBLNETSISLOG
 
@@ -31,6 +32,12 @@ Netsis transaction logs
 | `LOGBUFFEROLD` | text | 16 | Old record content † |
 | `CLIENTNAME` | varchar | 64 | Computer name |
 | `EXTERNALPROGRAM` | varchar | 64 | Connecting application |
+| `KEY1` | varchar | 255 | Document key 1 |
+| `KEY2` | varchar | 255 | Document key 2 |
+| `KEY3` | varchar | 255 | Document key 3 |
+| `KEY4` | varchar | 255 | Document key 4 |
+| `KEY5` | varchar | 255 | Document key 5 |
+| `KEY6` | varchar | 255 | Document key 6 |
 
 ## TBLLOGPARAM
 
@@ -50,6 +57,9 @@ Log module parameters
 | `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+| `LCN_PARAM` | char | 1 | Parameter of the Logo change notification service (LCN) |
+| `LCN_ADDRESS` | varchar | 255 | Address of the Logo change notification service (LCN) |
+| `LCN_PORT` | int | 4 | Port of the Logo change notification service (LCN) |
 | `C_YEDEK1` | char | 1 | Reserved field |
 | `C_YEDEK2` | char | 1 | Reserved field |
 | `C_YEDEK3` | char | 1 | Reserved field |
@@ -98,5 +108,64 @@ Tables that are logged
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK3` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK4` | TDBDATETIME | 8 | Reserved field |
+| `S_YEDEK1` | varchar | 50 | Reserved field |
+| `S_YEDEK2` | varchar | 50 | Reserved field |
+
+## TBLNETSISLOG_MAPPING
+
+Table and column mapping for log reports
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `MODUL_NO` | TDBSMALLINT | 2 | Module number |
+| `PROGRAM_NO` | TDBSMALLINT | 2 | Program number |
+| `TABLENAME` | varchar | 30 | Table name |
+| `ISMASTERTABLE` | TDBSMALLINT | 2 | Is it the main table (0/1) |
+| `PARENTTABLENAME` | varchar | 3000 | Name of the parent table |
+| `JOIN_TEXT` | varchar | 3000 | Table join expression |
+| `COLUMN1` | varchar | 128 | Column 1: name |
+| `COLUMN1_DILKODU` | TDBINTEGER | 4 | Column 1: language code |
+| `COLUMN1_LOOKUP` | varchar | 3000 | Column 1: code lookup |
+| `COLUMN2` | varchar | 128 | Column 2: name |
+| `COLUMN2_DILKODU` | TDBINTEGER | 4 | Column 2: language code |
+| `COLUMN2_LOOKUP` | varchar | 3000 | Column 2: code lookup |
+| `COLUMN3` | varchar | 128 | Column 3: name |
+| `COLUMN3_DILKODU` | TDBINTEGER | 4 | Column 3: language code |
+| `COLUMN3_LOOKUP` | varchar | 3000 | Column 3: code lookup |
+| `COLUMN4` | varchar | 128 | Column 4: name |
+| `COLUMN4_DILKODU` | TDBINTEGER | 4 | Column 4: language code |
+| `COLUMN4_LOOKUP` | varchar | 3000 | Column 4: code lookup |
+| `COLUMN5` | varchar | 128 | Column 5: name |
+| `COLUMN5_DILKODU` | TDBINTEGER | 4 | Column 5: language code |
+| `COLUMN5_LOOKUP` | varchar | 3000 | Column 5: code lookup |
+| `COLUMN6` | varchar | 128 | Column 6: name |
+| `COLUMN6_DILKODU` | TDBINTEGER | 4 | Column 6: language code |
+| `COLUMN6_LOOKUP` | varchar | 3000 | Column 6: code lookup |
+| `COLUMN1_DATATYPE` | TDBINTEGER | 4 | Column 1: data type |
+| `COLUMN2_DATATYPE` | TDBINTEGER | 4 | Column 2: data type |
+| `COLUMN3_DATATYPE` | TDBINTEGER | 4 | Column 3: data type |
+| `COLUMN4_DATATYPE` | TDBINTEGER | 4 | Column 4: data type |
+| `COLUMN5_DATATYPE` | TDBINTEGER | 4 | Column 5: data type |
+| `COLUMN6_DATATYPE` | TDBINTEGER | 4 | Column 6: data type |
+| `LCN_RECORDTYPE` | varchar | 100 | Record type in the notification service |
+| `LCN_EXTRA_FIELDS` | varchar | 500 | Extra fields sent to the notification service |
+| `STOK_KODU_FIELD` | varchar | 128 | Field that holds the item code |
+| `STOK_KODU_FIELD_COND` | varchar | 50 | Condition of the item code field |
+| `CARI_KODU_FIELD` | varchar | 128 | Field that holds the account code |
+| `CARI_KODU_FIELD_COND` | varchar | 50 | Condition of the account code field |
+| `MUH_KODU_FIELD` | varchar | 128 | Field that holds the G/L account |
+| `MUH_KODU_FIELD_COND` | varchar | 50 | Condition of the G/L account field |
+| `PROJE_KODU_FIELD` | varchar | 128 | Field that holds the project code |
+| `PROJE_KODU_FIELD_COND` | varchar | 50 | Condition of the project code field |
+| `C_YEDEK1` | char | 1 | Reserved field |
+| `C_YEDEK2` | char | 1 | Reserved field |
+| `I_YEDEK1` | TDBINTEGER | 4 | Reserved field |
+| `I_YEDEK2` | TDBINTEGER | 4 | Reserved field |
+| `F_YEDEK1` | TDBFLOAT | 13 | Reserved field |
+| `F_YEDEK2` | TDBFLOAT | 13 | Reserved field |
+| `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
+| `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TBLMRP2PARAM tablosu: MRP parametreleri | Logo Netsis</title>
-<meta name="description" content="Logo Netsis TBLMRP2PARAM tablosu: MRP parametreleri. 55 alanın Türkçe açıklaması ve tipi: ISLETME_KODU, VARDIYA1BAS, VARDIYA2BAS, VARDIYA3BAS, VARDIYA4BAS, VARDIYA1SURE.">
+<meta name="description" content="Logo Netsis TBLMRP2PARAM tablosu: MRP parametreleri. 88 alanın Türkçe açıklaması ve tipi: ISLETME_KODU, VARDIYA1BAS, VARDIYA2BAS, VARDIYA3BAS, VARDIYA4BAS.">
 <link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLMRP2PARAM.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLMRP2PARAM.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLMRP2PARAM.html">
@@ -65,6 +65,39 @@
 <tr><td><code>SATICISECMEYONTEMI</code></td><td>MGP oluştururken satıcı seçme yöntemi</td><td>char (1)</td></tr>
 <tr><td><code>ISEMRITAKVIMKONTROL</code></td><td>MGP’de iş emirleri için fabrika takvimi denetlensin mi (E: evet)</td><td>char (1)</td></tr>
 <tr><td><code>SIPARISTAKVIMKONTROL</code></td><td>MGP’de satıcı siparişleri için firma takvimi denetlensin mi (E: evet)</td><td>char (1)</td></tr>
+<tr><td><code>SATICIMUSSIPBAZPLAN</code></td><td>Satıcı siparişi, müşteri siparişi bazında planlansın</td><td>char (1)</td></tr>
+<tr><td><code>SATICIMUSSIPSATIRBAZPLAN</code></td><td>Satıcı siparişi, müşteri sipariş satırı bazında planlansın</td><td>char (1)</td></tr>
+<tr><td><code>SATICIMUSSIPBILGISAHA</code></td><td>Satıcı siparişinde müşteri siparişinin tutulduğu alan</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>SAT_SIP_DENGELE</code></td><td>Satıcı siparişi dengelemesi kullanılsın</td><td>char (1)</td></tr>
+<tr><td><code>ISEMRI_DENGELE</code></td><td>İş emri dengeleme ekranı kullanılsın</td><td>char (1)</td></tr>
+<tr><td><code>MAMUL_ISEMRIBAZ_TAKIP</code></td><td>Mamul bazında iş emri ve planlama</td><td>char (1)</td></tr>
+<tr><td><code>PLAN_SIRALAMA_KRITERI</code></td><td>Plan sıralama ölçütü †</td><td>char (1)</td></tr>
+<tr><td><code>FORECAST_MISSING</code></td><td>Tahmin çarpan sayısı</td><td>char (1)</td></tr>
+<tr><td><code>FORECAST_HAR_UZUNLUK</code></td><td>Hareketli ortalamanın dönem sayısı</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>FORECAST_SEZON_DONEM</code></td><td>Sezonun dönem sayısı</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>FORECAST_OUTLIER</code></td><td>Aykırı değerler ayıklansın</td><td>char (1)</td></tr>
+<tr><td><code>MPS_IHTIYAC_BELIRLEME</code></td><td>İhtiyaç belirleme yöntemi</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>MPS_DONDURULACAK_PERIYOT</code></td><td>Dondurulacak dönem sayısı</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>MPS_SIPARIS_PARCALAMA</code></td><td>Sipariş parçalama yöntemi</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>MPS_BACKWARD_SIPARIS_DUZLEME</code></td><td>Sipariş düzleme yöntemi</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>MPS_DUZLEME_PERIYOT</code></td><td>Düzlenecek dönem sayısı</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>KAPASITE_PLAN_VERISI</code></td><td>Kapasite planının verisi</td><td>char (1)</td></tr>
+<tr><td><code>KAPASITE_IHTIYAC_BOL</code></td><td>İhtiyaçlar bölünebilsin</td><td>char (1)</td></tr>
+<tr><td><code>KAPASITE_DENGE_POL</code></td><td>Kapasite dengeleme politikası</td><td>char (1)</td></tr>
+<tr><td><code>CIZELGE_REZERVASYON_KONTROL</code></td><td>Çizelgelemede rezervasyonlar kontrol edilsin</td><td>char (1)</td></tr>
+<tr><td><code>VARSAYILAN_SATSIP_YONTEM</code></td><td>Varsayılan satıcı siparişi planlama yöntemi</td><td>char (1)</td></tr>
+<tr><td><code>VARSAYILAN_ISEMRI_YONTEM</code></td><td>Varsayılan iş emri planlama yöntemi</td><td>char (1)</td></tr>
+<tr><td><code>IRSALIYELER_DAHIL</code></td><td>Faturalanmamış irsaliyeler katılsın</td><td>char (1)</td></tr>
+<tr><td><code>IADELER_DAHIL</code></td><td>İadeler katılsın</td><td>char (1)</td></tr>
+<tr><td><code>IADE_YONTEMI</code></td><td>İadelerin paylaştırılma yöntemi</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>DENGE_URETDEPO</code></td><td>Dengelemede giriş deposu kontrol edilsin</td><td>char (1)</td></tr>
+<tr><td><code>RECETESI_OLMAYANLAR_DAHIL</code></td><td>Reçetesi olmayan ürünler katılsın</td><td>char (1)</td></tr>
+<tr><td><code>IUP_GANTT_MAKGORUNUM_TIPI</code></td><td>Gantt şemasında makinelerin gösterimi</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>MGP_YANURUN</code></td><td>Planlamada yan ürünler dikkate alınsın</td><td>char (1)</td></tr>
+<tr><td><code>MGP_TAMAMLANMAMIS_SA_BEL_DAHIL</code></td><td>Tamamlanmamış satınalma belgeleri plana katılsın</td><td>char (1)</td></tr>
+<tr><td><code>DDMRP_AYUK</code></td><td>Ani yükseliş ufku katsayısı</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>DDMRP_AYUS</code></td><td>Ani yükseliş ufkunun sabit değeri</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>DDMRP_AYEK</code></td><td>Ani yükseliş eşiği katsayısı</td><td>TDBFLOAT (13)</td></tr>
 <tr><td><code>IUPC_YEDEK1</code></td><td>Yedek alan</td><td>char (1)</td></tr>
 <tr><td><code>IUPC_YEDEK2</code></td><td>Yedek alan</td><td>char (1)</td></tr>
 <tr><td><code>IUPC_YEDEK3</code></td><td>Yedek alan</td><td>char (1)</td></tr>

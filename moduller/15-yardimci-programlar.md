@@ -1,6 +1,6 @@
 # Yardımcı Programlar Modülü
 
-[← Ana sayfa](../README.md) · 20 tablo
+[← Ana sayfa](../README.md) · 24 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
@@ -19,11 +19,15 @@
 | [`TBLENETKULRAP`](#tblenetkulrap) | e-Netsis raporlarının kullanıcı yetkileri | 8 |
 | [`TBLENETOZELDURUM`](#tblenetozeldurum) | e-Netsis özel durum tanımları | 20 |
 | [`TBLENETPORTLETMAS`](#tblenetportletmas) | e-Netsis portal tanımları | 18 |
-| [`TBLSMSPHONELIST`](#tblsmsphonelist) | SMS telefon listeleri * | 9 |
+| [`TBLSMSPHONELIST`](#tblsmsphonelist) | SMS telefon listeleri | 9 |
 | [`TBLPAKETMAS`](#tblpaketmas) | Paket (ambalaj) tanımları | 22 |
-| [`TBLENETPORTLETTRA`](#tblenetportlettra) | e-Netsis portal detayları * | 29 |
-| [`TBLENETSIPSABLON`](#tblenetsipsablon) | e-Netsis sipariş şablonları * | 18 |
+| [`TBLENETPORTLETTRA`](#tblenetportlettra) | e-Netsis portal detayları | 29 |
+| [`TBLENETSIPSABLON`](#tblenetsipsablon) | e-Netsis sipariş şablonları | 18 |
 | [`TBLSAHAACIKLAMA`](#tblsahaaciklama) | Cari/muhasebe alan açıklamaları | 18 |
+| [`TBLILETISIMIZINKAYITLARI`](#tbliletisimizinkayitlari) | İletişim izni kayıtları | 19 |
+| [`TBLILETISIMIZINKOD`](#tbliletisimizinkod) | İletişim izin kodları | 6 |
+| [`TBLKVKK`](#tblkvkk) | Kişisel veri (KVKK) onay kayıtları | 33 |
+| [`TBLKVKKPARAM`](#tblkvkkparam) | KVKK parametreleri | 29 |
 
 ## TBLNDS
 
@@ -67,7 +71,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 |---|---|
 | `NSD_FKEY` | `SUBE_KODU` |
 
-
 ## TBLSUBELER
 
 Şube tanımları
@@ -109,7 +112,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `I
 
 **Varsayılan değerler:** `AKTIF` = 'E'
 
-
 ## TBLPAKETDBPARAM
 
 Diğer paketlerle veritabanı bağlantıları
@@ -149,7 +151,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `S
 |---|---|
 | `TBLPAKETDBPARAM_FKEY` | `ISLETME_KODU` |
 
-
 ## TBLPRGPRM
 
 SMS servisi parametreleri
@@ -183,7 +184,6 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (int 4), `YEDEK4` 
 |---|---|
 | `TBLPRGPRM_FK` | `SUBE_KODU` |
 
-
 ## TBLPRGENETPRM
 
 e-Netsis parametreleri
@@ -209,7 +209,6 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (int 4), `YEDEK4` 
 | İndeks | Alanlar | Benzersiz | Tür |
 |---|---|---|---|
 | `PRGOZELPRM_PKEY` | `SUBE_KODU`, `ANAHTAR` | evet | clustered |
-
 
 ## TBLNDIBAGLANTI
 
@@ -246,7 +245,6 @@ Yedek alanlar: `F_YEDEK1` (TDBFLOAT 13), `C_YEDEK1` (char 1), `S_YEDEK1` (varcha
 |---|---|
 | `FK_ISLETME_KODU` | `ISLETME_KODU` |
 | `FK_SUBE_KODU` | `SUBE_KODU` |
-
 
 ## TBLSABLONMAS
 
@@ -296,7 +294,6 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 
 **Varsayılan değerler:** `CIKISSIPKONT` = 'H', `DOSWIN` = 'N', `FULLTRAN` = 'H', `HAREKET_TURU` = 'A', `IMEXPORTTYPE` = 0, `IMPORT` = 'H', `ISLEMKES` = 'H', `LOGGOSTER` = 'H', `SIPIRSCREATE` = 'H', `STARTROW` = -1, `YEDEK3` = 0, `YEDEK4` = 0, `YEDEK7` = 0, `YEDEK8` = 0
 
-
 ## TBLSABLONTRA
 
 Veri transfer şablonu satırları
@@ -335,7 +332,6 @@ Veri transfer şablonu satırları
 | `TBLSABLONTRA_FKEY` | `INCKYENO` ‡ |
 
 **Varsayılan değerler:** `DECCOUNT` = 0, `FIELDTYPE` = 0, `THOUSANDSEP` = '.', `LROW` = -1, `TRIM` = 'H', `COL` = 0, `LEN` = 0, `DECIMALSEP` = '.'
-
 
 ## TBLSMSMAS
 
@@ -379,7 +375,6 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (int 4), `YEDEK4` 
 
 **Varsayılan değerler:** `DURUM` = 1, `GONDERILDIGITARIH` = getdate()
 
-
 ## TBLSMSTRA
 
 SMS gönderim satırları
@@ -419,7 +414,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 | `TBLSMSTRA_FKEY1` | `INCKEYNO` |
 | `TBLSMSTRA_FKEY2` | `SUBE_KODU` |
 
-
 ## TBLISLETMELER
 
 İşletme tanımları
@@ -444,7 +438,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `F_YEDEK1` (TDBFLOAT 13
 | `TBLISLETMELER_IND_1` | `AKTIF` | hayır | nonclustered |
 
 **Varsayılan değerler:** `AKTIF` = 'E'
-
 
 ## TBLEPOSTAKUYRUK
 
@@ -484,7 +477,6 @@ Gönderilmeyi bekleyen e-postalar
 |---|---|
 | `TBLEPOSTAKUYRUK_FKEY` | `ISLETME_KODU` |
 
-
 ## TBLENETKULRAP
 
 e-Netsis raporlarının kullanıcı yetkileri
@@ -511,7 +503,6 @@ e-Netsis raporlarının kullanıcı yetkileri
 | `ENETKULRAP_PKEY` | `SUBE_KODU`, `KULLANICI_NO`, `DOSYAADI` | evet | clustered |
 
 **Varsayılan değerler:** `ERISIM` = 'E'
-
 
 ## TBLENETOZELDURUM
 
@@ -548,7 +539,6 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK3` (int 4), `IYEDE
 |---|---|
 | `TBLENETOZELDURUM_FKEY` | `SUBE_KODU` |
 
-
 ## TBLENETPORTLETMAS
 
 e-Netsis portal tanımları
@@ -582,10 +572,9 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (int 4), `YEDEK4` 
 |---|---|
 | `TBLENETPORTLET_FKEY` | `SUBE_KODU` |
 
-
 ## TBLSMSPHONELIST
 
-SMS telefon listeleri *
+SMS telefon listeleri
 
 **Birincil anahtar:** `INCKEYNO`
 
@@ -618,7 +607,6 @@ SMS telefon listeleri *
 |---|---|
 | `FK_TBLSMSPHONELIST_TBLSUBELER` | `SUBE_KODU` |
 
-
 ## TBLPAKETMAS
 
 Paket (ambalaj) tanımları
@@ -629,12 +617,12 @@ Paket (ambalaj) tanımları
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `PAKET_KODU` | varchar | 10 | hayır | PK | Paket kodu † |
+| `PAKET_KODU` | varchar | 10 | hayır | PK | Paket kodu |
 | `ACIKLAMA` | varchar | 50 | evet |  | Açıklama |
-| `BOS_AGIRLIK` | TDBFLOAT | 13 | evet |  | Boş ağırlık † |
+| `BOS_AGIRLIK` | TDBFLOAT | 13 | evet |  | Boş ağırlık |
 | `GRUP` | varchar | 10 | evet |  | Grup |
-| `MAX_AD` | TDBFLOAT | 13 | evet |  | En çok adet † |
-| `MAX_KG` | TDBFLOAT | 13 | evet |  | En çok kg † |
+| `MAX_AD` | TDBFLOAT | 13 | evet |  | En çok adet |
+| `MAX_KG` | TDBFLOAT | 13 | evet |  | En çok kg |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
@@ -650,10 +638,9 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (TDBDATETIME
 |---|---|---|---|
 | `TBLPAKETMAS_PKEY` | `PAKET_KODU` | evet | clustered |
 
-
 ## TBLENETPORTLETTRA
 
-e-Netsis portal detayları *
+e-Netsis portal detayları
 
 **Birincil anahtar:** `INCKEYNO`
 
@@ -698,10 +685,9 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (int 4), `YEDEK4` 
 |---|---|
 | `TBLENETPORTLETTRA_FKEY1` | `PORTLETKODU` |
 
-
 ## TBLENETSIPSABLON
 
-e-Netsis sipariş şablonları *
+e-Netsis sipariş şablonları
 
 **Birincil anahtar:** `SIRA`
 
@@ -734,7 +720,6 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK3` (int 4), `IYEDE
 |---|---|
 | `TBLENETSIPSABLON_FKEY` | `SUBE_KODU` |
 
-
 ## TBLSAHAACIKLAMA
 
 Cari/muhasebe alan açıklamaları
@@ -754,3 +739,97 @@ Cari/muhasebe alan açıklamaları
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
+## TBLILETISIMIZINKAYITLARI
+
+İletişim izni kayıtları
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER | 4 | hayır |  | Otomatik artan kayıt numarası |
+| `KAYIT_TIPI` | char | 1 | hayır |  | Kayıt tipi (D devir) |
+| `KOD` | varchar | 150 | hayır |  | Kod |
+| `SERI_KODU` | char | 1 | hayır |  | Seri kodu |
+| `IZIN_KODU` | TDBINTEGER | 4 | hayır |  | İzin kodu |
+| `IZIN_DURUMU` | char | 1 | hayır |  | İzin durumu (V var, Y yok) |
+| `IZIN_ALMA_SEKLI` | char | 1 | hayır |  | İznin alınma yolu (E e-posta, T telefon, S SMS, F faks, Y yazılı) |
+| `IZIN_ALMA_TARIHI` | TDBDATETIME | 8 | hayır |  | İznin alınma tarihi |
+| `BASLANGIC_TARIHI` | TDBDATETIME | 8 | hayır |  | Başlangıç tarihi |
+| `BITIS_TARIHI` | TDBDATETIME | 8 | hayır |  | Bitiş tarihi |
+| `ACIKLAMA` | varchar | 100 | evet |  | Açıklama |
+| `IZIN_ALAN_KUL` | TDBSMALLINT | 2 | hayır |  | İzni alan kullanıcı |
+| `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
+| `ISLETME_KODU` | TDBSMALLINT | 2 | hayır |  | İşletme kodu |
+| `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
+| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
+| `ONLINE_ONAY_ID` | int | 4 | evet |  | E-posta ile alınan onayın numarası |
+
+## TBLILETISIMIZINKOD
+
+İletişim izin kodları
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER | 4 | hayır |  | Otomatik artan kayıt numarası |
+| `SERI_KODU` | char | 1 | hayır |  | Seri kodu |
+| `IZIN_KODU` | TDBINTEGER | 4 | hayır |  | İzin kodu |
+| `ACIKLAMA` | varchar | 50 | evet |  | Açıklama |
+| `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
+| `ISLETME_KODU` | TDBSMALLINT | 2 | hayır |  | İşletme kodu |
+
+## TBLKVKK
+
+Kişisel veri (KVKK) onay kayıtları
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER | 4 | hayır |  | Otomatik artan kayıt numarası |
+| `ISLETME_KODU` | TDBSMALLINT | 2 | hayır |  | İşletme kodu |
+| `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
+| `KAYITTIPI` | TDBBYTE | 1 | evet |  | Kayıt tipi |
+| `HESAP_KODU` | TDBCARIKOD | 15 | evet |  | Muhasebe hesap kodu |
+| `PROG_ADI` | TDBSMALLINT | 2 | evet |  | Program modül numarası |
+| `ALAN_ADI` | TDBSMALLINT | 2 | evet |  | Alanların kodları |
+| `BAS_TARIH` | TDBDATETIME | 8 | evet |  | Açılış tarihi |
+| `BIT_TARIH` | TDBDATETIME | 8 | evet |  | Bitiş tarihi |
+| `IPTAL_TARIH` | TDBDATETIME | 8 | evet |  | İptal tarihi |
+| `ANONIM_TARIH` | TDBDATETIME | 8 | evet |  | Anonimleştirme tarihi |
+| `ISLEM_AMACI` | varchar | 50 | evet |  | Veri işleme amacı |
+| `KAYITYAPANKUL` | varchar | 12 | evet |  | Kaydı oluşturan kullanıcı |
+| `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
+| `DUZELTMEYAPANKUL` | varchar | 12 | evet |  | Son düzelten kullanıcı |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
+| `ONLINE_ONAY_ID` | int | 4 | evet |  | E-posta ile alınan onayın numarası |
+
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 4), `L_YEDEK2` (TDBINTEGER 4), `L_YEDEK3` (TDBINTEGER 4), `L_YEDEK4` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `D_YEDEK3` (TDBDATETIME 8), `D_YEDEK4` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
+
+## TBLKVKKPARAM
+
+KVKK parametreleri
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `ISLETME_KODU` | TDBSMALLINT | 2 | hayır |  | İşletme kodu |
+| `EPOSTAIZIN` | char | 1 | evet |  | E-posta gönderiminde iletişim izni kontrol edilsin |
+| `EPOSTAUYARI` | char | 1 | evet |  | Gönderilemeyen e-posta için uyarı verilsin |
+| `SMSIZIN` | char | 1 | evet |  | SMS gönderiminde iletişim izni kontrol edilsin |
+| `SMSUYARI` | char | 1 | evet |  | Gönderilemeyen SMS için uyarı verilsin |
+| `ANONIMKILITTIPI` | TDBBYTE | 1 | evet |  | Anonimleşen kaydın kilit tipi |
+| `KAYITYAPANKUL` | varchar | 12 | evet |  | Kaydı oluşturan kullanıcı |
+| `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
+| `DUZELTMEYAPANKUL` | varchar | 12 | evet |  | Son düzelten kullanıcı |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
+| `ONLINE_ONAY_SISTEMI` | char | 1 | evet |  | Çevrim içi onay açık mı |
+| `ONAY_KAYNAK_MAIL_KULLAN` | char | 1 | evet |  | Onay için ayrı gönderici adresi kullanılsın |
+| `ONAY_KAYNAK_MAIL` | varchar | 60 | evet |  | Onay e-postalarının gönderici adresi |
+
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C_YEDEK4` (char 1), `C_YEDEK5` (char 1), `C_YEDEK6` (char 1), `C_YEDEK7` (char 1), `C_YEDEK8` (char 1), `L_YEDEK1` (TDBINTEGER 4), `L_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)

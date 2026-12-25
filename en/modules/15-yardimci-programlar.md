@@ -1,6 +1,6 @@
 # Utilities
 
-[← Home](../README.md) · [Türkçe](../../moduller/15-yardimci-programlar.md) · 20 tables
+[← Home](../README.md) · [Türkçe](../../moduller/15-yardimci-programlar.md) · 24 tables
 
 | Table | Description |
 |---|---|
@@ -19,11 +19,15 @@
 | [`TBLENETKULRAP`](#tblenetkulrap) | User permissions for e-Netsis reports |
 | [`TBLENETOZELDURUM`](#tblenetozeldurum) | e-Netsis exception definitions |
 | [`TBLENETPORTLETMAS`](#tblenetportletmas) | e-Netsis portal definitions |
-| [`TBLSMSPHONELIST`](#tblsmsphonelist) | SMS phone lists * |
+| [`TBLSMSPHONELIST`](#tblsmsphonelist) | SMS phone lists |
 | [`TBLPAKETMAS`](#tblpaketmas) | Package definitions |
-| [`TBLENETPORTLETTRA`](#tblenetportlettra) | e-Netsis portal details * |
-| [`TBLENETSIPSABLON`](#tblenetsipsablon) | e-Netsis order templates * |
+| [`TBLENETPORTLETTRA`](#tblenetportlettra) | e-Netsis portal details |
+| [`TBLENETSIPSABLON`](#tblenetsipsablon) | e-Netsis order templates |
 | [`TBLSAHAACIKLAMA`](#tblsahaaciklama) | Customer-vendor/accounting field descriptions |
+| [`TBLILETISIMIZINKAYITLARI`](#tbliletisimizinkayitlari) | Contact consent records |
+| [`TBLILETISIMIZINKOD`](#tbliletisimizinkod) | Contact consent codes |
+| [`TBLKVKK`](#tblkvkk) | Personal data (KVKK) consent records |
+| [`TBLKVKKPARAM`](#tblkvkkparam) | KVKK parameters |
 
 ## TBLNDS
 
@@ -444,7 +448,7 @@ e-Netsis portal definitions
 
 ## TBLSMSPHONELIST
 
-SMS phone lists *
+SMS phone lists
 
 **Fields**
 
@@ -468,12 +472,12 @@ Package definitions
 
 | Field | Type | Length | Description |
 |---|---|---|---|
-| `PAKET_KODU` | varchar | 10 | Package code † |
+| `PAKET_KODU` | varchar | 10 | Package code |
 | `ACIKLAMA` | varchar | 50 | Description |
-| `BOS_AGIRLIK` | TDBFLOAT | 13 | Empty weight † |
+| `BOS_AGIRLIK` | TDBFLOAT | 13 | Empty weight |
 | `GRUP` | varchar | 10 | Group |
-| `MAX_AD` | TDBFLOAT | 13 | Maximum number of units † |
-| `MAX_KG` | TDBFLOAT | 13 | Maximum kg † |
+| `MAX_AD` | TDBFLOAT | 13 | Maximum number of units |
+| `MAX_KG` | TDBFLOAT | 13 | Maximum kg |
 | `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | User who created the record |
 | `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
@@ -493,7 +497,7 @@ Package definitions
 
 ## TBLENETPORTLETTRA
 
-e-Netsis portal details *
+e-Netsis portal details
 
 **Fields**
 
@@ -531,7 +535,7 @@ e-Netsis portal details *
 
 ## TBLENETSIPSABLON
 
-e-Netsis order templates *
+e-Netsis order templates
 
 **Fields**
 
@@ -576,6 +580,129 @@ Customer-vendor/accounting field descriptions
 | `C_YEDEK2` | char | 1 | Reserved field |
 | `I_YEDEK1` | TDBINTEGER | 4 | Reserved field |
 | `I_YEDEK2` | TDBINTEGER | 4 | Reserved field |
+| `F_YEDEK1` | TDBFLOAT | 13 | Reserved field |
+| `F_YEDEK2` | TDBFLOAT | 13 | Reserved field |
+| `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
+| `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
+| `S_YEDEK1` | varchar | 50 | Reserved field |
+| `S_YEDEK2` | varchar | 50 | Reserved field |
+
+## TBLILETISIMIZINKAYITLARI
+
+Contact consent records
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER | 4 | Auto-increment record number |
+| `KAYIT_TIPI` | char | 1 | Record type (D carried forward) |
+| `KOD` | varchar | 150 | Code |
+| `SERI_KODU` | char | 1 | Series code |
+| `IZIN_KODU` | TDBINTEGER | 4 | Consent code |
+| `IZIN_DURUMU` | char | 1 | Consent status (V given, Y not given) |
+| `IZIN_ALMA_SEKLI` | char | 1 | How the consent was given (E e-mail, T phone, S SMS, F fax, Y written) |
+| `IZIN_ALMA_TARIHI` | TDBDATETIME | 8 | Date of consent |
+| `BASLANGIC_TARIHI` | TDBDATETIME | 8 | Start date |
+| `BITIS_TARIHI` | TDBDATETIME | 8 | End date |
+| `ACIKLAMA` | varchar | 100 | Description |
+| `IZIN_ALAN_KUL` | TDBSMALLINT | 2 | User who obtained the consent |
+| `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
+| `ISLETME_KODU` | TDBSMALLINT | 2 | Enterprise code |
+| `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | User who created the record |
+| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+| `ONLINE_ONAY_ID` | int | 4 | ID of the approval received by e-mail |
+
+## TBLILETISIMIZINKOD
+
+Contact consent codes
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER | 4 | Auto-increment record number |
+| `SERI_KODU` | char | 1 | Series code |
+| `IZIN_KODU` | TDBINTEGER | 4 | Consent code |
+| `ACIKLAMA` | varchar | 50 | Description |
+| `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
+| `ISLETME_KODU` | TDBSMALLINT | 2 | Enterprise code |
+
+## TBLKVKK
+
+Personal data (KVKK) consent records
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER | 4 | Auto-increment record number |
+| `ISLETME_KODU` | TDBSMALLINT | 2 | Enterprise code |
+| `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
+| `KAYITTIPI` | TDBBYTE | 1 | Record type |
+| `HESAP_KODU` | TDBCARIKOD | 15 | G/L account code |
+| `PROG_ADI` | TDBSMALLINT | 2 | Program module number |
+| `ALAN_ADI` | TDBSMALLINT | 2 | Codes of the fields |
+| `BAS_TARIH` | TDBDATETIME | 8 | Opening date |
+| `BIT_TARIH` | TDBDATETIME | 8 | End date |
+| `IPTAL_TARIH` | TDBDATETIME | 8 | Cancellation date |
+| `ANONIM_TARIH` | TDBDATETIME | 8 | Anonymization date |
+| `ISLEM_AMACI` | varchar | 50 | Purpose of data processing |
+| `KAYITYAPANKUL` | varchar | 12 | User who created the record |
+| `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
+| `DUZELTMEYAPANKUL` | varchar | 12 | Last modified by |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+| `ONLINE_ONAY_ID` | int | 4 | ID of the approval received by e-mail |
+| `C_YEDEK1` | char | 1 | Reserved field |
+| `C_YEDEK2` | char | 1 | Reserved field |
+| `L_YEDEK1` | TDBINTEGER | 4 | Reserved field |
+| `L_YEDEK2` | TDBINTEGER | 4 | Reserved field |
+| `L_YEDEK3` | TDBINTEGER | 4 | Reserved field |
+| `L_YEDEK4` | TDBINTEGER | 4 | Reserved field |
+| `F_YEDEK1` | TDBFLOAT | 13 | Reserved field |
+| `F_YEDEK2` | TDBFLOAT | 13 | Reserved field |
+| `F_YEDEK3` | TDBFLOAT | 13 | Reserved field |
+| `F_YEDEK4` | TDBFLOAT | 13 | Reserved field |
+| `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
+| `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
+| `D_YEDEK3` | TDBDATETIME | 8 | Reserved field |
+| `D_YEDEK4` | TDBDATETIME | 8 | Reserved field |
+| `S_YEDEK1` | varchar | 50 | Reserved field |
+| `S_YEDEK2` | varchar | 50 | Reserved field |
+
+## TBLKVKKPARAM
+
+KVKK parameters
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `ISLETME_KODU` | TDBSMALLINT | 2 | Enterprise code |
+| `EPOSTAIZIN` | char | 1 | Check contact consent before sending e-mail |
+| `EPOSTAUYARI` | char | 1 | Warn about e-mails that could not be sent |
+| `SMSIZIN` | char | 1 | Check contact consent before sending SMS |
+| `SMSUYARI` | char | 1 | Warn about SMS that could not be sent |
+| `ANONIMKILITTIPI` | TDBBYTE | 1 | Lock type of anonymized records |
+| `KAYITYAPANKUL` | varchar | 12 | User who created the record |
+| `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
+| `DUZELTMEYAPANKUL` | varchar | 12 | Last modified by |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+| `ONLINE_ONAY_SISTEMI` | char | 1 | Is online approval on |
+| `ONAY_KAYNAK_MAIL_KULLAN` | char | 1 | Use a separate sender address for approvals |
+| `ONAY_KAYNAK_MAIL` | varchar | 60 | Sender address of approval e-mails |
+| `C_YEDEK1` | char | 1 | Reserved field |
+| `C_YEDEK2` | char | 1 | Reserved field |
+| `C_YEDEK3` | char | 1 | Reserved field |
+| `C_YEDEK4` | char | 1 | Reserved field |
+| `C_YEDEK5` | char | 1 | Reserved field |
+| `C_YEDEK6` | char | 1 | Reserved field |
+| `C_YEDEK7` | char | 1 | Reserved field |
+| `C_YEDEK8` | char | 1 | Reserved field |
+| `L_YEDEK1` | TDBINTEGER | 4 | Reserved field |
+| `L_YEDEK2` | TDBINTEGER | 4 | Reserved field |
 | `F_YEDEK1` | TDBFLOAT | 13 | Reserved field |
 | `F_YEDEK2` | TDBFLOAT | 13 | Reserved field |
 | `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |

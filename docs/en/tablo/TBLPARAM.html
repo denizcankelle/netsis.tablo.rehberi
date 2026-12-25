@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TBLPARAM table: General Netsis parameters | Logo Netsis</title>
-<meta name="description" content="Logo Netsis table TBLPARAM: General Netsis parameters. Descriptions and types of its 207 fields: SUBE_KODU, LOCAL_DEPO, PROMOSYON, FIAT_SISTEMI, HES_SEV_SAB, HS_SEV.">
+<meta name="description" content="Logo Netsis table TBLPARAM: General Netsis parameters. Descriptions and types of its 235 fields: SUBE_KODU, LOCAL_DEPO, PROMOSYON, FIAT_SISTEMI, HES_SEV_SAB.">
 <link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLPARAM.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLPARAM.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLPARAM.html">
@@ -180,6 +180,34 @@
 <tr><td><code>MALDAGSATISKONTOKOD</code></td><td>Goods distribution sales discount account</td><td>char (1)</td></tr>
 <tr><td><code>MALDAGSATGELIRKOD</code></td><td>Goods distribution sales revenue account</td><td>char (1)</td></tr>
 <tr><td><code>FISBAS</code></td><td>Print the slip (E yes, H no)</td><td>char (1)</td></tr>
+<tr><td><code>DOKUMAN</code></td><td>Document management link</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>DETAYLI_FIAT_LISTESI</code></td><td>Use the detailed price list (E yes, H no)</td><td>char (1)</td></tr>
+<tr><td><code>YUVARLAMA_KODU_ALACAK</code></td><td>Credit account for rounding differences</td><td>varchar (35)</td></tr>
+<tr><td><code>KKEGGIDER</code></td><td>Account for non-deductible expenses</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>KKEGKDV</code></td><td>VAT account for non-deductible expenses</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ALISM_HES_KOD_3</code></td><td>G/L account of additional cost 3 on purchases</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>SATISM_HES_KOD_3</code></td><td>G/L account of additional cost 3 on sales</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>GEKAPALISHES</code></td><td>GEKAP account for purchases</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>GEKAPALISIADEHES</code></td><td>GEKAP account for purchase returns</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>GEKAPALISAMBALAJHES</code></td><td>GEKAP packaging account for purchases</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>GEKAPALISIADEAMBALAJHES</code></td><td>GEKAP packaging account for purchase returns</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>GEKAPSATISHES</code></td><td>GEKAP account for sales</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>GEKAPSATISIADEHES</code></td><td>GEKAP account for sales returns</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>GEKAPSATISAMBALAJHES</code></td><td>GEKAP packaging account for sales</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>GEKAPSATISIADEAMBALAJHES</code></td><td>GEKAP packaging account for sales returns</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ONLINE_ONAY_SISTEMI</code></td><td>Is online approval on</td><td>char (1)</td></tr>
+<tr><td><code>ALIS_OTV_TEVKIFAT</code></td><td>Account for excise tax withheld on purchases</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ALIS_IADEOTV_TEVKIFAT</code></td><td>Account for excise tax withheld on purchase returns</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>SATIS_OTV_TEVKIFAT</code></td><td>Account for excise tax withheld on sales</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>SATIS_IADEOTV_TEVKIFAT</code></td><td>Account for excise tax withheld on sales returns</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>ISAKIS_ONLINE_ONAY_SISTEMI</code></td><td>Is online approval on for workflows</td><td>char (1)</td></tr>
+<tr><td><code>TWO_FACTOR</code></td><td>Two-step verification value</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>KKEGDETAYKDV</code></td><td>VAT detail account for non-deductible expenses</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>RAPORSONUCLARI</code></td><td>Keep report results</td><td>char (1)</td></tr>
+<tr><td><code>RAPORSAYISI</code></td><td>Number of reports to keep</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>RAPORKAYITYOLU</code></td><td>Folder for saved reports</td><td>varchar (255)</td></tr>
+<tr><td><code>TWO_FACTOR_TYPE</code></td><td>Two-step verification method</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>KULHAKDEVIR</code></td><td>Allow handing over user rights</td><td>char (1)</td></tr>
 <tr><td><code>YEDEK1</code></td><td>Reserved field</td><td>varchar (35)</td></tr>
 <tr><td><code>YEDEK2</code></td><td>Reserved field</td><td>varchar (35)</td></tr>
 <tr><td><code>YEDEK3</code></td><td>Reserved field</td><td>varchar (35)</td></tr>

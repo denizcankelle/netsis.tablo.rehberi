@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TBLMGPMAS tablosu: MGP (malzeme gereksinim planı) tanımları | Logo Netsis</title>
-<meta name="description" content="Logo Netsis TBLMGPMAS tablosu: MGP (malzeme gereksinim planı) tanımları. 17 alanın Türkçe açıklaması ve tipi: ISLETME_KODU, BASTARIH, BITTARIH, CALISMAZAMANI, BACKUPFLAG, KAYITYAPANKUL.">
+<meta name="description" content="Logo Netsis TBLMGPMAS tablosu: MGP (malzeme gereksinim planı) tanımları. 38 alanın Türkçe açıklaması ve tipi: ISLETME_KODU, BASTARIH, BITTARIH, CALISMAZAMANI.">
 <link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLMGPMAS.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLMGPMAS.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLMGPMAS.html">
@@ -27,6 +27,27 @@
 <tr><td><code>BACKUPFLAG</code></td><td>Yedekleme işareti (0)</td><td>TDBBYTE (1)</td></tr>
 <tr><td><code>KAYITYAPANKUL</code></td><td>Kaydı oluşturan kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
 <tr><td><code>KAYITTARIHI</code></td><td>Kaydın oluşturulma tarihi</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>FABRIKA_KODU</code></td><td>Fabrika kodu</td><td>varchar (35)</td></tr>
+<tr><td><code>MINSTOKBAK</code></td><td>Asgari stoka bakılsın †</td><td>char (1)</td></tr>
+<tr><td><code>MAXSTOKTAMAMLA</code></td><td>Azami stoka tamamlansın †</td><td>char (1)</td></tr>
+<tr><td><code>ISEMRIRECKONTROL</code></td><td>İş emri reçetesi kontrol edilsin †</td><td>char (1)</td></tr>
+<tr><td><code>BASTARIHONCESI</code></td><td>Başlangıç tarihinden önceki ihtiyaçlar alınsın †</td><td>char (1)</td></tr>
+<tr><td><code>KAPASITEKONTROL</code></td><td>Kapasite kontrol edilsin †</td><td>char (1)</td></tr>
+<tr><td><code>ISEMNO1</code></td><td>İş emri numarası, başlangıç †</td><td>nvarchar (30)</td></tr>
+<tr><td><code>ISEMNO2</code></td><td>İş emri numarası, bitiş †</td><td>nvarchar (30)</td></tr>
+<tr><td><code>KAPASITEDENGE</code></td><td>Kapasite dengelensin †</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>KAPASITEIHTIYACBOL</code></td><td>Kapasiteye göre ihtiyaç bölünsün †</td><td>char (1)</td></tr>
+<tr><td><code>PERIOD</code></td><td>Dönem †</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>FAZLAMESAIKULLAN</code></td><td>Fazla mesai kullanılsın †</td><td>char (1)</td></tr>
+<tr><td><code>VARDIYAPLANITASLAK_ID</code></td><td>Vardiya planı taslağı (TBLURETVARDIYAPLANITASLAK.INCKEYNO)</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>IHTIYACTIPI</code></td><td>İhtiyaç tipi †</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Açıklama</td><td>varchar (150)</td></tr>
+<tr><td><code>MRPCALISTI</code></td><td>MRP çalıştırıldı mı †</td><td>char (1)</td></tr>
+<tr><td><code>ISEMRIOLUSTURULDU</code></td><td>İş emri oluşturuldu mu †</td><td>char (1)</td></tr>
+<tr><td><code>SATSIPOLUSTURULDU</code></td><td>Satıcı siparişi oluşturuldu mu †</td><td>char (1)</td></tr>
+<tr><td><code>TALEPOLUSTURULDU</code></td><td>Talep oluşturuldu mu †</td><td>char (1)</td></tr>
+<tr><td><code>CALISMABITISZAMANI</code></td><td>Çalışmanın bitiş zamanı †</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>BCKNO</code></td><td>Yedek plan numarası</td><td>varchar (50)</td></tr>
 <tr><td><code>S_YEDEK1</code></td><td>Yedek alan</td><td>varchar (50)</td></tr>
 <tr><td><code>S_YEDEK2</code></td><td>Yedek alan</td><td>varchar (50)</td></tr>
 <tr><td><code>F_YEDEK1</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>

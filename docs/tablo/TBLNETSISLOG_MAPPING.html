@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLNETSISLOG_MAPPING tablosu: Log raporunda tablo ve kolon eşleşmeleri | Logo Netsis</title>
+<meta name="description" content="Logo Netsis TBLNETSISLOG_MAPPING tablosu: Log raporunda tablo ve kolon eşleşmeleri. 50 alanın Türkçe açıklaması ve tipi: MODUL_NO, PROGRAM_NO, TABLENAME.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLNETSISLOG_MAPPING.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLNETSISLOG_MAPPING.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLNETSISLOG_MAPPING.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Tablo Rehberi", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLNETSISLOG_MAPPING", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLNETSISLOG_MAPPING.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Tablo Rehberi</a> / <a href="../tablolar.html#m16">Log</a></nav>
+<h1><code>TBLNETSISLOG_MAPPING</code> tablosu</h1>
+<p>Log raporunda tablo ve kolon eşleşmeleri. Logo Netsis veritabanında, Log modülünde yer alır.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MODUL_NO</code></td><td>Modül numarası</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>PROGRAM_NO</code></td><td>Program numarası</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>TABLENAME</code></td><td>Tablo adı</td><td>varchar (30)</td></tr>
+<tr><td><code>ISMASTERTABLE</code></td><td>Ana tablo mu (0/1)</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>PARENTTABLENAME</code></td><td>Üst tablonun adı</td><td>varchar (3000)</td></tr>
+<tr><td><code>JOIN_TEXT</code></td><td>Tablo bağlantı ifadesi</td><td>varchar (3000)</td></tr>
+<tr><td><code>COLUMN1</code></td><td>1. kolonun adı</td><td>varchar (128)</td></tr>
+<tr><td><code>COLUMN1_DILKODU</code></td><td>1. kolonun dil kodu</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>COLUMN1_LOOKUP</code></td><td>1. kolonun kod karşılıkları</td><td>varchar (3000)</td></tr>
+<tr><td><code>COLUMN2</code></td><td>2. kolonun adı</td><td>varchar (128)</td></tr>
+<tr><td><code>COLUMN2_DILKODU</code></td><td>2. kolonun dil kodu</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>COLUMN2_LOOKUP</code></td><td>2. kolonun kod karşılıkları</td><td>varchar (3000)</td></tr>
+<tr><td><code>COLUMN3</code></td><td>3. kolonun adı</td><td>varchar (128)</td></tr>
+<tr><td><code>COLUMN3_DILKODU</code></td><td>3. kolonun dil kodu</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>COLUMN3_LOOKUP</code></td><td>3. kolonun kod karşılıkları</td><td>varchar (3000)</td></tr>
+<tr><td><code>COLUMN4</code></td><td>4. kolonun adı</td><td>varchar (128)</td></tr>
+<tr><td><code>COLUMN4_DILKODU</code></td><td>4. kolonun dil kodu</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>COLUMN4_LOOKUP</code></td><td>4. kolonun kod karşılıkları</td><td>varchar (3000)</td></tr>
+<tr><td><code>COLUMN5</code></td><td>5. kolonun adı</td><td>varchar (128)</td></tr>
+<tr><td><code>COLUMN5_DILKODU</code></td><td>5. kolonun dil kodu</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>COLUMN5_LOOKUP</code></td><td>5. kolonun kod karşılıkları</td><td>varchar (3000)</td></tr>
+<tr><td><code>COLUMN6</code></td><td>6. kolonun adı</td><td>varchar (128)</td></tr>
+<tr><td><code>COLUMN6_DILKODU</code></td><td>6. kolonun dil kodu</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>COLUMN6_LOOKUP</code></td><td>6. kolonun kod karşılıkları</td><td>varchar (3000)</td></tr>
+<tr><td><code>COLUMN1_DATATYPE</code></td><td>1. kolonun veri tipi</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>COLUMN2_DATATYPE</code></td><td>2. kolonun veri tipi</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>COLUMN3_DATATYPE</code></td><td>3. kolonun veri tipi</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>COLUMN4_DATATYPE</code></td><td>4. kolonun veri tipi</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>COLUMN5_DATATYPE</code></td><td>5. kolonun veri tipi</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>COLUMN6_DATATYPE</code></td><td>6. kolonun veri tipi</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>LCN_RECORDTYPE</code></td><td>Bildirim servisindeki kayıt türü</td><td>varchar (100)</td></tr>
+<tr><td><code>LCN_EXTRA_FIELDS</code></td><td>Bildirim servisine gönderilen ek alanlar</td><td>varchar (500)</td></tr>
+<tr><td><code>STOK_KODU_FIELD</code></td><td>Stok kodunun tutulduğu alan</td><td>varchar (128)</td></tr>
+<tr><td><code>STOK_KODU_FIELD_COND</code></td><td>Stok kodu alanının koşulu</td><td>varchar (50)</td></tr>
+<tr><td><code>CARI_KODU_FIELD</code></td><td>Cari kodunun tutulduğu alan</td><td>varchar (128)</td></tr>
+<tr><td><code>CARI_KODU_FIELD_COND</code></td><td>Cari kodu alanının koşulu</td><td>varchar (50)</td></tr>
+<tr><td><code>MUH_KODU_FIELD</code></td><td>Muhasebe kodunun tutulduğu alan</td><td>varchar (128)</td></tr>
+<tr><td><code>MUH_KODU_FIELD_COND</code></td><td>Muhasebe kodu alanının koşulu</td><td>varchar (50)</td></tr>
+<tr><td><code>PROJE_KODU_FIELD</code></td><td>Proje kodunun tutulduğu alan</td><td>varchar (128)</td></tr>
+<tr><td><code>PROJE_KODU_FIELD_COND</code></td><td>Proje kodu alanının koşulu</td><td>varchar (50)</td></tr>
+<tr><td><code>C_YEDEK1</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>C_YEDEK2</code></td><td>Yedek alan</td><td>char (1)</td></tr>
+<tr><td><code>I_YEDEK1</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>I_YEDEK2</code></td><td>Yedek alan</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>F_YEDEK1</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>F_YEDEK2</code></td><td>Yedek alan</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>D_YEDEK1</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>D_YEDEK2</code></td><td>Yedek alan</td><td>TDBDATETIME (8)</td></tr>
+<tr><td><code>S_YEDEK1</code></td><td>Yedek alan</td><td>varchar (50)</td></tr>
+<tr><td><code>S_YEDEK2</code></td><td>Yedek alan</td><td>varchar (50)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/moduller/17-log.md#tblnetsislog_mapping">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* tablo açıklaması, † alan açıklaması yalnızca adından çıkarıldı. ‡ indeksteki alan adı tablonun alan listesinde yok. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/TBLNETSISLOG_MAPPING.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

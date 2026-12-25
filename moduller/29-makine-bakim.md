@@ -4,30 +4,30 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`TBLBKMSB`](#tblbkmsb) | Bakım şablonları | 25 |
+| [`TBLBKMSB`](#tblbkmsb) | Bakım şablonları | 26 |
 | [`TBLBKMDURUM`](#tblbkmdurum) | Bakım durum kodları | 21 |
 | [`TBLBKMTIP`](#tblbkmtip) | Bakım tipleri | 20 |
 | [`TBLBKMSOZTIP`](#tblbkmsoztip) | Bakım sözleşmesi tipleri | 20 |
 | [`TBLBKMSBSTOK`](#tblbkmsbstok) | Bakımda kullanılan malzemeler | 26 |
 | [`TBLBKMSBPER`](#tblbkmsbper) | Bakımı yapan personel | 27 |
-| [`TBLBKMPRM`](#tblbkmprm) | Bakım modülü parametreleri | 37 |
+| [`TBLBKMPRM`](#tblbkmprm) | Bakım modülü parametreleri | 43 |
 | [`TBLBKMSBIS`](#tblbkmsbis) | Bakım iş (prosedür) tanımları | 24 |
 | [`TBLBKMSOZMAS`](#tblbkmsozmas) | Bakım sözleşmeleri | 23 |
-| [`TBLBKMTALEP`](#tblbkmtalep) | Bakım talep ve emirleri | 33 |
+| [`TBLBKMTALEP`](#tblbkmtalep) | Bakım talep ve emirleri | 38 |
 | [`TBLBKMTRA`](#tblbkmtra) | Gerçekleşen bakım kayıtları | 23 |
 | [`TBLBKMPLAN`](#tblbkmplan) | Oluşturulan bakım planları | 19 |
-| [`TBLMAKBKM`](#tblmakbkm) | Makine ile bakım prosedürü eşleşmeleri | 25 |
+| [`TBLMAKBKM`](#tblmakbkm) | Makine ile bakım prosedürü eşleşmeleri | 34 |
 | [`TBLMAKMSRMAS`](#tblmakmsrmas) | Makine masraf kodları | 19 |
 | [`TBLMAKSARF`](#tblmaksarf) | Makine sarfları | 20 |
 | [`TBLMAKKATSAYI`](#tblmakkatsayi) | Makine masraf katsayıları | 21 |
 | [`TBLMAKINE_TAKVIM`](#tblmakine_takvim) | Makine bakım takvimi | 4 |
 | [`TBLMAKBLGNO`](#tblmakblgno) | Bakım belgelerinin numaraları | 16 |
 | [`TBLMAKMALIYET`](#tblmakmaliyet) | Makine maliyetleri | 19 |
-| [`TBLBKMSBISDETAY`](#tblbkmsbisdetay) | Bakım işlerinin detayları * | 23 |
-| [`TBLBKMSBISPERTRA`](#tblbkmsbispertra) | Bakım işlerinin personel satırları * | 26 |
-| [`TBLBKMSBISSTOKTRA`](#tblbkmsbisstoktra) | Bakım işlerinin stok satırları * | 28 |
-| [`TBLBKMTALEPKONTROL`](#tblbkmtalepkontrol) | Bakım taleplerinin kontrol kayıtları * | 26 |
-| [`TBLBKMSOZDET`](#tblbkmsozdet) | Bakım sözleşmesi detayları * | 17 |
+| [`TBLBKMSBISDETAY`](#tblbkmsbisdetay) | Bakım işlerinin detayları | 23 |
+| [`TBLBKMSBISPERTRA`](#tblbkmsbispertra) | Bakım işlerinin personel satırları | 26 |
+| [`TBLBKMSBISSTOKTRA`](#tblbkmsbisstoktra) | Bakım işlerinin stok satırları | 28 |
+| [`TBLBKMTALEPKONTROL`](#tblbkmtalepkontrol) | Bakım taleplerinin kontrol kayıtları | 26 |
+| [`TBLBKMSOZDET`](#tblbkmsozdet) | Bakım sözleşmesi detayları | 17 |
 
 ## TBLBKMSB
 
@@ -54,6 +54,7 @@ Bakım şablonları
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
+| `ACIKLAMA` | varchar | 150 | evet |  | Açıklama |
 
 Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (TDBINTEGER 4), `IYEDEK2` (TDBINTEGER 4), `FYEDEK1` (TDBFLOAT 13), `FYEDEK2` (TDBFLOAT 13), `DYEDEK1` (TDBDATETIME 8), `DYEDEK2` (TDBDATETIME 8), `STRYEDEK1` (varchar 50), `STRYEDEK2` (varchar 50)
 
@@ -78,7 +79,6 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (TDBINTEGER 4),
 | `TBLBKMSB_FKEY3` | `ARIZAKODU` |
 
 **Varsayılan değerler:** `BKMTIPI` = 0
-
 
 ## TBLBKMDURUM
 
@@ -124,7 +124,6 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (TDBINTEGER 4),
 
 **Varsayılan değerler:** `AKTIF` = 'E', `ISDEFAULT` = 'H'
 
-
 ## TBLBKMTIP
 
 Bakım tipleri
@@ -167,7 +166,6 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (TDBINTEGER 4),
 | `TBLBKMTIP_FKEY2` | `SUBE_KODU` |
 
 **Varsayılan değerler:** `AKTIF` = 'E'
-
 
 ## TBLBKMSOZTIP
 
@@ -212,7 +210,6 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (TDBINTEGER 4),
 
 **Varsayılan değerler:** `GARANTIMI` = 'E'
 
-
 ## TBLBKMSBSTOK
 
 Bakımda kullanılan malzemeler
@@ -255,7 +252,6 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (TDBINTEGER 4),
 
 **Varsayılan değerler:** `BIRIMFIYAT` = 0, `MIKTAR` = 0
 
-
 ## TBLBKMSBPER
 
 Bakımı yapan personel
@@ -292,7 +288,6 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (TDBINTEGER 4),
 | `TBLBKMSBPER_IND_2` | `PERINCKEYNO` | hayır | nonclustered |
 | `TBLBKMSBPER_PK` | `INCKEYNO` | evet | clustered |
 
-
 ## TBLBKMPRM
 
 Bakım modülü parametreleri
@@ -328,6 +323,12 @@ Bakım modülü parametreleri
 | `TATILGUNLERI` | int | 4 | evet |  | Tatil günleri |
 | `EKSIBAKIYEKONTROL` | char | 1 | evet |  | Eksi bakiye kontrolü yapılsın |
 | `EKSIBAKIYEDEVAM` | char | 1 | evet |  | Eksi bakiyede işleme devam edilsin |
+| `GEREKSINIMKONTROL` | char | 1 | evet |  | Bakım gereksinimleri kontrol edilsin |
+| `ASGARIAZAMI` | char | 1 | evet |  | Asgari/azami stok kontrolü |
+| `UAKDURUSKONTROL` | char | 1 | evet |  | Üretim akış kaydında duruşlu bakım emirleri kontrol edilsin |
+| `MTBFLIMIT` | TDBINTEGER | 4 | hayır |  | Arızalar arası süre analizinin tarih sınırı |
+| `MTBFLIMITUNIT` | char | 1 | hayır |  | Bu sınırın birimi (gün, hafta, ay) |
+| `OTONOMTUMONAYZORUNLU` | char | 1 | evet |  | Otonom bakımda bütün işlemler onaylanmalı |
 
 Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `CYEDEK3` (char 1), `CYEDEK4` (char 1), `IYEDEK1` (TDBINTEGER 4), `IYEDEK2` (TDBINTEGER 4), `FYEDEK1` (TDBFLOAT 13), `FYEDEK2` (TDBFLOAT 13), `DYEDEK1` (TDBDATETIME 8), `DYEDEK2` (TDBDATETIME 8), `STRYEDEK1` (varchar 50), `STRYEDEK2` (varchar 50)
 
@@ -344,7 +345,6 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `CYEDEK3` (char 1), `CYED
 | `TBLBKMPRM_FKEY1` | `SUBE_KODU` |
 
 **Varsayılan değerler:** `AMBARFISITARIHISORULSUN` = 'H', `DEPO_KODU` = 0, `TALEPTARIHISORULSUN` = 'H', `TATILGUNLERI` = 0
-
 
 ## TBLBKMSBIS
 
@@ -384,7 +384,6 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (TDBINTEGER 4),
 | Ad | Alanlar |
 |---|---|
 | `TBLBKMSBIS_FKEY1` | `BKMTIPINCKEYNO` |
-
 
 ## TBLBKMSOZMAS
 
@@ -435,7 +434,6 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (TDBINTEGER 4),
 
 **Varsayılan değerler:** `AKTIF` = 'E', `BASTAR` = getdate(), `BITTAR` = getdate()
 
-
 ## TBLBKMTALEP
 
 Bakım talep ve emirleri
@@ -465,6 +463,11 @@ Bakım talep ve emirleri
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
+| `KATEGORI` | TDBBYTE | 1 | hayır |  | Kategori † |
+| `DURUSLU` | char | 1 | hayır |  | Duruşlu bakım mı † |
+| `MAKTIP` | TDBINTEGER | 4 | hayır |  | Makine tipi † |
+| `ONAYTIPI` | char | 1 | evet |  | Onay durumu |
+| `ONAYNUM` | TDBINTEGER | 4 | evet |  | Onay numarası |
 
 Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (TDBINTEGER 4), `IYEDEK2` (TDBINTEGER 4), `IYEDEK3` (TDBINTEGER 4), `IYEDEK4` (TDBINTEGER 4), `FYEDEK1` (TDBFLOAT 13), `FYEDEK2` (TDBFLOAT 13), `FYEDEK3` (TDBFLOAT 13), `FYEDEK4` (TDBFLOAT 13), `DYEDEK1` (TDBDATETIME 8), `DYEDEK2` (TDBDATETIME 8), `DYEDEK3` (TDBDATETIME 8), `DYEDEK4` (TDBDATETIME 8)
 
@@ -493,7 +496,6 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (TDBINTEGER 4),
 | `TBLBKMTALEP_FKEY5` | `ARIZAKODU` |
 
 **Varsayılan değerler:** `DURUMU` = -1, `TLPBASTAR` = getdate()
-
 
 ## TBLBKMTRA
 
@@ -543,7 +545,6 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (TDBINTEGER 4),
 
 **Varsayılan değerler:** `BASTAR` = getdate(), `BITTAR` = getdate(), `UPDATE_KODU` = 'H'
 
-
 ## TBLBKMPLAN
 
 Oluşturulan bakım planları
@@ -586,7 +587,6 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (TDBINTEGER 4),
 
 **Varsayılan değerler:** `BASTAR` = getdate(), `BITTAR` = getdate()
 
-
 ## TBLMAKBKM
 
 Makine ile bakım prosedürü eşleşmeleri
@@ -612,6 +612,15 @@ Makine ile bakım prosedürü eşleşmeleri
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
+| `SIKLIKTIPI` | char | 1 | hayır |  | Bakım sıklığının tipi † |
+| `DURUMTIPI1` | char | 1 | hayır |  | 1. durum tipi † |
+| `DURUMTIPI2` | char | 1 | hayır |  | 2. durum tipi † |
+| `DURUMDEGER1` | TDBFLOAT | 13 | evet |  | 1. durum değeri † |
+| `DURUMDEGER2` | TDBFLOAT | 13 | evet |  | 2. durum değeri † |
+| `DURUMSURETIPI1` | char | 1 | evet |  | 1. durum süresinin birimi † |
+| `DURUMSURETIPI2` | char | 1 | evet |  | 2. durum süresinin birimi † |
+| `DURUMOPERATOR` | char | 1 | evet |  | Durum koşulunun işleci † |
+| `MAKTIP` | TDBINTEGER | 4 | hayır |  | Makine tipi † |
 
 Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (TDBINTEGER 4), `IYEDEK2` (TDBINTEGER 4), `FYEDEK1` (TDBFLOAT 13), `FYEDEK2` (TDBFLOAT 13), `DYEDEK1` (TDBDATETIME 8), `DYEDEK2` (TDBDATETIME 8), `STRYEDEK1` (varchar 50), `STRYEDEK2` (varchar 50)
 
@@ -640,7 +649,6 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (TDBINTEGER 4),
 | `TBLMAKBKM_FKEY4` | `SOZINCKEYNO` |
 
 **Varsayılan değerler:** `AKTIF` = 'E', `BKMBASTAR` = getdate(), `BKMSURETIPI` = 'S', `BKMSURESI` = 0, `SIKLIKSURETIPI` = 'G', `SIKLIKSURESI` = 0
-
 
 ## TBLMAKMSRMAS
 
@@ -680,7 +688,6 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (TDBINTEGER 4),
 |---|---|
 | `TBLMAKMSRMAS_FKEY1` | `ISLETME_KODU` |
 | `TBLMAKMSRMAS_FKEY2` | `SUBE_KODU` |
-
 
 ## TBLMAKSARF
 
@@ -723,7 +730,6 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (TDBINTEGER 4),
 | `TBLMAKSARF_FKEY3` | `STOKKODU` |
 
 **Varsayılan değerler:** `MIKTAR` = 0, `TUTAR` = 0
-
 
 ## TBLMAKKATSAYI
 
@@ -770,7 +776,6 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (TDBINTEGER 4),
 
 **Varsayılan değerler:** `YUZDE` = 0
 
-
 ## TBLMAKINE_TAKVIM
 
 Makine bakım takvimi
@@ -791,7 +796,6 @@ Makine bakım takvimi
 | İndeks | Alanlar | Benzersiz | Tür |
 |---|---|---|---|
 | `TBLMAKINE_TAKVIM_PKEY` | `DEMIR_KODU`, `BAKIMBASTAR` | evet | clustered |
-
 
 ## TBLMAKBLGNO
 
@@ -822,7 +826,6 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `CYEDEK3` (char 1), `CYED
 | `TBLMAKBLGNO_FKEY` | `SUBE_KODU` |
 
 **Varsayılan değerler:** `NUMARA` = 0
-
 
 ## TBLMAKMALIYET
 
@@ -864,10 +867,9 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (TDBINTEGER 4),
 
 **Varsayılan değerler:** `TUTAR` = 0
 
-
 ## TBLBKMSBISDETAY
 
-Bakım işlerinin detayları *
+Bakım işlerinin detayları
 
 **Birincil anahtar:** `INCKEYNO`
 
@@ -904,10 +906,9 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 
 **Varsayılan değerler:** `DURUMU` = 0
 
-
 ## TBLBKMSBISPERTRA
 
-Bakım işlerinin personel satırları *
+Bakım işlerinin personel satırları
 
 **Birincil anahtar:** `INCKEYNO`
 
@@ -947,10 +948,9 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 
 **Varsayılan değerler:** `BIRIMUCRET` = 0, `SURESI` = 0, `SURETIPI` = 'S'
 
-
 ## TBLBKMSBISSTOKTRA
 
-Bakım işlerinin stok satırları *
+Bakım işlerinin stok satırları
 
 **Birincil anahtar:** `INCKEYNO`
 
@@ -962,12 +962,12 @@ Bakım işlerinin stok satırları *
 | `SIRANO` | varchar | 8 | hayır |  | Sıra numarası |
 | `STOKKODU` | TDBSTOKKOD | 35 | hayır | FK | Stok kodu |
 | `MIKTAR` | TDBFLOAT | 13 | hayır |  | Miktar |
-| `BIRIMFIYAT` | TDBFLOAT | 13 | hayır |  | Birim fiyat † |
-| `HAREKETTIPI` | TDBSMALLINT | 2 | hayır |  | Hareket tipi † |
+| `BIRIMFIYAT` | TDBFLOAT | 13 | hayır |  | Birim fiyat |
+| `HAREKETTIPI` | TDBSMALLINT | 2 | hayır |  | Hareket tipi |
 | `DURUMU` | TDBBYTE | 1 | hayır |  | Durum |
 | `BELGENO` | TDBBELGENO | 15 | evet |  | Belge numarası |
-| `HAREKET_ID` | TDBINTEGER | 4 | evet |  | Hareket numarası † |
-| `REF_ISLEM_ID` | TDBINTEGER | 4 | evet | FK | Referans işlem numarası † |
+| `HAREKET_ID` | TDBINTEGER | 4 | evet |  | Hareket numarası |
+| `REF_ISLEM_ID` | TDBINTEGER | 4 | evet | FK | Referans işlem numarası |
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
@@ -994,10 +994,9 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 
 **Varsayılan değerler:** `BIRIMFIYAT` = 0, `DURUMU` = 0, `MIKTAR` = 0
 
-
 ## TBLBKMTALEPKONTROL
 
-Bakım taleplerinin kontrol kayıtları *
+Bakım taleplerinin kontrol kayıtları
 
 **Birincil anahtar:** `INCKEYNO`
 
@@ -1041,10 +1040,9 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBSMALLINT
 
 **Varsayılan değerler:** `ONAY_DURUM` = 0
 
-
 ## TBLBKMSOZDET
 
-Bakım sözleşmesi detayları *
+Bakım sözleşmesi detayları
 
 **Birincil anahtar:** `INCKEYNO`
 
@@ -1077,4 +1075,3 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (TDBINTEGER 4),
 |---|---|
 | `TBLBKMSOZDET_FKEY1` | `SOZMASINCKEYNO` |
 | `TBLBKMSOZDET_FKEY2` | `MAKBKMINCKEYNO` |
-

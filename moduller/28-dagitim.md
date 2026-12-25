@@ -1,6 +1,6 @@
 # Dağıtım Modülü
 
-[← Ana sayfa](../README.md) · 28 tablo
+[← Ana sayfa](../README.md) · 29 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
@@ -23,15 +23,16 @@
 | [`TBLDAGPLASZIYARET`](#tbldagplasziyaret) | Plasiyer ziyaretleri | 25 |
 | [`TBLDAGZIYRAPORDETAY`](#tbldagziyrapordetay) | Detaylı ziyaret raporu verileri | 21 |
 | [`TBLDAGKMTAKIP`](#tbldagkmtakip) | Araç kilometre takibi | 19 |
-| [`TBLDAGFUNCHIST`](#tbldagfunchist) | Dağıtım fonksiyonlarının çalışma geçmişi * | 23 |
-| [`TBLDAGFUNCHISTXML`](#tbldagfunchistxml) | Fonksiyon geçmişinin XML içerikleri * | 21 |
-| [`TBLDAGPENETRASYON`](#tbldagpenetrasyon) | Dağıtım penetrasyon kayıtları * | 21 |
+| [`TBLDAGFUNCHIST`](#tbldagfunchist) | Dağıtım fonksiyonlarının çalışma geçmişi | 23 |
+| [`TBLDAGFUNCHISTXML`](#tbldagfunchistxml) | Fonksiyon geçmişinin XML içerikleri | 21 |
+| [`TBLDAGPENETRASYON`](#tbldagpenetrasyon) | Dağıtım penetrasyon kayıtları | 21 |
 | [`TBLDAGFUNCSCRIPT`](#tbldagfuncscript) | Fonksiyon alanlarının ön değerleri | 15 |
 | [`TBLDAGAKTARIMLOG`](#tbldagaktarimlog) | Dağıtım aktarım logları | 20 |
-| [`TBLDAGITIM`](#tbldagitim) | Dağıtım kayıtları * | 20 |
-| [`TBLDAGROTAGRUPLARI`](#tbldagrotagruplari) | Rota grupları * | 18 |
-| [`TBLDAGROTASABIT`](#tbldagrotasabit) | Rota tanımları * | 22 |
-| [`TBLDAGROTAZIYARETFREKANS`](#tbldagrotaziyaretfrekans) | Rotaların ziyaret sıklıkları * | 43 |
+| [`TBLDAGITIM`](#tbldagitim) | Dağıtım kayıtları | 20 |
+| [`TBLDAGROTAGRUPLARI`](#tbldagrotagruplari) | Rota grupları | 18 |
+| [`TBLDAGROTASABIT`](#tbldagrotasabit) | Rota tanımları | 22 |
+| [`TBLDAGROTAZIYARETFREKANS`](#tbldagrotaziyaretfrekans) | Rotaların ziyaret sıklıkları | 43 |
+| [`TBLDAGDISPATCHING`](#tbldagdispatching) | Dağıtım sevk (dispatching) kayıtları | 31 |
 
 ## TBLTMPDISSIPATRA
 
@@ -123,7 +124,6 @@ Dispatching geçici sipariş verileri
 
 **Varsayılan değerler:** `BAGLANTI_NO` = 0, `BELGE_NO` = 0, `CEVRIM` = 0, `DEPO_KODU` = 0, `FIRMA_DOVTIP` = 0, `FIRMA_DOVTUT` = 0, `FIRMA_DOVMAL` = 0, `OLCUBR` = 0, `PROMASYON_KODU` = 0, `REDMIK` = 0, `REDNEDEN` = 0, `STHAR_GCMIK` = 0, `STHAR_GCMIK2` = 0, `STHAR_NF` = 0, `STHAR_BF` = 0, `STHAR_IAF` = 0, `STHAR_KDV` = 0, `STHAR_SATISK` = 0, `STHAR_MALFISK` = 0, `STHAR_SATISK2` = 0, `STHAR_DOVTIP` = 0, `STHAR_DOVFIAT` = 0, `STHAR_ODEGUN` = 0, `STRA_SATISK3` = 0, `STRA_SATISK4` = 0, `STRA_SATISK5` = 0, `STRA_SATISK6` = 0, `STRA_SIPKONT` = 0, `STRA_IRSKONT` = 0, `SIRA` = 0
 
-
 ## TBLDAGBOLGESABIT
 
 Dağıtım bölgeleri
@@ -156,7 +156,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 | Ad | Alanlar |
 |---|---|
 | `TBLDGBOLSBT_ISKODU_FKEY1` | `ISLETME_KODU` |
-
 
 ## TBLDAGCARIDAGITIM
 
@@ -196,7 +195,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 | `IDX_TBLDAGCARIDAGITIM_MCKOD` | `MERKEZCARIKOD` | hayır | nonclustered |
 | `IDX_TBLDAGCARIDAGITIM_ODEMETIP` | `ODEMETIP` | hayır | nonclustered |
 | `PK_TBLDAGCARIDAGITIM` | `CARIKOD` | evet | clustered |
-
 
 ## TBLDAGVASITABILGI
 
@@ -240,7 +238,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 | `TBLDGVASBILGI_ISKODU_FKEY1` | `ISLETME_KODU` |
 | `TBLDGVASBILGI_SUBEKODU_FKEY2` | `SUBE_KODU` |
 
-
 ## TBLDAGNEDENKOD
 
 Dağıtım neden kodları
@@ -273,7 +270,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 | Ad | Alanlar |
 |---|---|
 | `TBLDGNEDENKOD_ISKODU_FKEY1` | `ISLETME_KODU` |
-
 
 ## TBLDAGYUKLEMEGRUP
 
@@ -308,7 +304,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 |---|---|
 | `TBLDGYUKGRUP_ISKODU_FKEY1` | `ISLETME_KODU` |
 
-
 ## TBLDAGSTOKGRUP
 
 Dağıtım grupları
@@ -340,7 +335,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 | Ad | Alanlar |
 |---|---|
 | `TBLDGSTOKGRUP_ISKODU_FKEY1` | `ISLETME_KODU` |
-
 
 ## TBLDAGSTDAGITIM
 
@@ -376,7 +370,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 
 **Varsayılan değerler:** `EKRANSIRA` = 0
 
-
 ## TBLDAGSTGRUP
 
 Plasiyer ile stok grubu eşleşmeleri
@@ -399,7 +392,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 | İndeks | Alanlar | Benzersiz | Tür |
 |---|---|---|---|
 | `PK_TBLDAGSTOKGRUP` | `PLASIYERKOD`, `STOKBAGLANTIKOD` | evet | clustered |
-
 
 ## TBLDAGKAMYONYUKLEMEBAGLANTI
 
@@ -425,7 +417,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 | İndeks | Alanlar | Benzersiz | Tür |
 |---|---|---|---|
 | `PK_TBLDAGKAMYONYUKLEMEBAGLANTI` | `VASITAKOD`, `STKYUKKOD` | evet | clustered |
-
 
 ## TBLDAGZIYARETFREKANS
 
@@ -488,7 +479,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 
 **Varsayılan değerler:** `DAGITIMSIRA1` = 0, `DAGITIMSIRA2` = 0, `DAGITIMSIRA3` = 0, `DAGITIMSIRA4` = 0, `DAGITIMSIRA5` = 0, `DAGITIMSIRA6` = 0, `DAGITIMSIRA7` = 0, `ZIYARETSIRA1` = 0, `ZIYARETSIRA2` = 0, `ZIYARETSIRA3` = 0, `ZIYARETSIRA4` = 0, `ZIYARETSIRA5` = 0, `ZIYARETSIRA6` = 0, `ZIYARETSIRA7` = 0
 
-
 ## TBLDAGCARISTOKFILTRE
 
 Cari bazında stok filtreleri
@@ -530,7 +520,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 
 **Varsayılan değerler:** `CARIKODTIPI` = 0, `STOKKODTIPI` = 0
 
-
 ## TBLDAGFUNCLIST
 
 Dağıtım fonksiyon tanımları
@@ -564,7 +553,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 | `TBLDAGFUNCLIST_PK1` | `PROVIDER`, `FUNCID` | evet | clustered |
 
 **Varsayılan değerler:** `PROCESSTYPE` = 0
-
 
 ## TBLDAGPARAM
 
@@ -665,7 +653,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C
 
 **Varsayılan değerler:** `COKLUOLCUBIRIM` = 'H', `DISPYUKSERITAKIP` = 'H', `KOSULFIYATGUNCELLE` = 'H', `OZHESAPBILAKTAR` = 'E', `PPCYAZILIM` = 0, `SIFIRGUNSIPAKTAR` = 'H'
 
-
 ## TBLDAGDISPATCH
 
 Dağıtım (dispatching) kayıtları
@@ -738,7 +725,6 @@ Yükleme ve belge numaraları
 
 **Varsayılan değerler:** `NUMARA` = 0
 
-
 ## TBLDAGPLASZIYARET
 
 Plasiyer ziyaretleri
@@ -782,7 +768,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 
 **Varsayılan değerler:** `DAGITIMSIRA` = 0, `ZIYARETSIRA` = 0
 
-
 ## TBLDAGZIYRAPORDETAY
 
 Detaylı ziyaret raporu verileri
@@ -820,7 +805,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 |---|---|
 | `TBLDGZIYRAPOR_ISKODU_FKEY1` | `ISLETME_KODU` |
 
-
 ## TBLDAGKMTAKIP
 
 Araç kilometre takibi
@@ -849,10 +833,9 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 |---|---|---|---|
 | `PK_TBLDAGKMTAKIP` | `PLSKOD`, `ACILISZAMAN` | evet | clustered |
 
-
 ## TBLDAGFUNCHIST
 
-Dağıtım fonksiyonlarının çalışma geçmişi *
+Dağıtım fonksiyonlarının çalışma geçmişi
 
 **Birincil anahtar:** `INCKEYNO`
 
@@ -896,10 +879,9 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 
 **Varsayılan değerler:** `STATUS` = 0
 
-
 ## TBLDAGFUNCHISTXML
 
-Fonksiyon geçmişinin XML içerikleri *
+Fonksiyon geçmişinin XML içerikleri
 
 **Birincil anahtar:** `HISTINCKEYNO`, `SIRA`
 
@@ -929,10 +911,9 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 |---|---|
 | `TBLDAGFUNCHISTXML_FK1` | `HISTINCKEYNO` |
 
-
 ## TBLDAGPENETRASYON
 
-Dağıtım penetrasyon kayıtları *
+Dağıtım penetrasyon kayıtları
 
 **Birincil anahtar:** `TARIH`, `STOKKOD`, `CARIKOD`, `PLASIYERKOD`, `VARMI`, `MIKTAR`
 
@@ -959,7 +940,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 | İndeks | Alanlar | Benzersiz | Tür |
 |---|---|---|---|
 | `PK_TBLDAGPENETRASYON` | `TARIH`, `STOKKOD`, `CARIKOD`, `PLASIYERKOD`, `VARMI`, `MIKTAR` | evet | clustered |
-
 
 ## TBLDAGFUNCSCRIPT
 
@@ -992,7 +972,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 | Ad | Alanlar |
 |---|---|
 | `TBLDAGFUNCSCRIPT_FK1` | `PROVIDER`, `FUNCID` |
-
 
 ## TBLDAGAKTARIMLOG
 
@@ -1034,10 +1013,9 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 
 **Varsayılan değerler:** `AKTARILDI` = 'H'
 
-
 ## TBLDAGITIM
 
-Dağıtım kayıtları *
+Dağıtım kayıtları
 
 **Birincil anahtar:** `ISLEMSIRANO`
 
@@ -1086,10 +1064,9 @@ Dağıtım kayıtları *
 
 **Varsayılan değerler:** `MIKTAR` = 0, `ORAN` = 0
 
-
 ## TBLDAGROTAGRUPLARI
 
-Rota grupları *
+Rota grupları
 
 **Birincil anahtar:** `ROTAGRUPKODU`
 
@@ -1121,10 +1098,9 @@ Yedek alanlar: `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `F_YEDEK1` (TDB
 | `TBLDAGROTAGRUPLARI_FKEY1` | `SUBE_KODU` |
 | `TBLDAGROTAGRUPLARI_FKEY2` | `ISLETME_KODU` |
 
-
 ## TBLDAGROTASABIT
 
-Rota tanımları *
+Rota tanımları
 
 **Birincil anahtar:** `ROTAKODU`
 
@@ -1169,10 +1145,9 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 | `TBLDAGROTASABIT_FKEY5` | `PLASIYERKODU` |
 | `TBLDAGROTASABIT_FKEY6` | `DAGITIMGRUPKODU` |
 
-
 ## TBLDAGROTAZIYARETFREKANS
 
-Rotaların ziyaret sıklıkları *
+Rotaların ziyaret sıklıkları
 
 **Birincil anahtar:** `ROTAKODU`, `CARIKOD`
 
@@ -1232,3 +1207,30 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 
 **Varsayılan değerler:** `DAGITIMSIRA1` = 0, `DAGITIMSIRA2` = 0, `DAGITIMSIRA3` = 0, `DAGITIMSIRA4` = 0, `DAGITIMSIRA5` = 0, `DAGITIMSIRA6` = 0, `DAGITIMSIRA7` = 0, `ZIYARETSIRA1` = 0, `ZIYARETSIRA2` = 0, `ZIYARETSIRA3` = 0, `ZIYARETSIRA4` = 0, `ZIYARETSIRA5` = 0, `ZIYARETSIRA6` = 0, `ZIYARETSIRA7` = 0
 
+## TBLDAGDISPATCHING
+
+Dağıtım sevk (dispatching) kayıtları
+
+**Birincil anahtar:** `TARIH`, `VASITAKOD`, `IRSNO`, `CARIKOD`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
+| `TARIH` | TDBDATETIME | 8 | hayır | PK | İşlem tarihi |
+| `VASITAKOD` | varchar | 15 | hayır | PK | Araç kodu |
+| `IRSNO` | TDBBELGENO | 15 | hayır | PK | İrsaliye numarası † |
+| `CARIKOD` | varchar | 15 | hayır | PK | Cari kodu |
+| `TOPLAMHACIM` | TDBFLOAT | 13 | evet |  | Toplam hacim † |
+| `TOPLAMAGIRLIK` | TDBFLOAT | 13 | evet |  | Toplam ağırlık |
+| `TUTAR` | TDBFLOAT | 13 | evet |  | Tutar |
+| `BOLGEKOD` | varchar | 15 | evet |  | Bölge kodu |
+| `PLSKOD` | TDBPLASIYER | 8 | evet |  | Plasiyer kodu |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
+| `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
+| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
+| `YUKLEMEKODU` | varchar | 15 | hayır |  | Yükleme kodu † |
+
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 4), `L_YEDEK2` (TDBINTEGER 4), `L_YEDEK3` (TDBINTEGER 4), `L_YEDEK4` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `D_YEDEK3` (TDBDATETIME 8), `D_YEDEK4` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)

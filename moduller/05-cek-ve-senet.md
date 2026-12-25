@@ -5,31 +5,31 @@
 | Tablo | Açıklama | Alan |
 |---|---|---|
 | [`TBLKAMBBSEN`](#tblkambbsen) | Kambiyo defteri: borç senetleri | 4 |
-| [`TBLBCEK`](#tblbcek) | Borç çekleri | 52 |
+| [`TBLBCEK`](#tblbcek) | Borç çekleri | 63 |
 | [`TBLBCEKNO`](#tblbcekno) | Borç çeki numara değişiklikleri | 5 |
 | [`TBLBCEKPAR`](#tblbcekpar) | Borç çeki parametreleri | 32 |
-| [`TBLCEKSENLOG`](#tblceksenlog) | Çek ve senetlerin hareket geçmişi | 10 |
-| [`TBLBSEN`](#tblbsen) | Borç senetleri | 52 |
+| [`TBLCEKSENLOG`](#tblceksenlog) | Çek ve senetlerin hareket geçmişi | 16 |
+| [`TBLBSEN`](#tblbsen) | Borç senetleri | 63 |
 | [`TBLBSENNO`](#tblbsenno) | Borç senedi numara değişiklikleri | 5 |
 | [`TBLBSENPAR`](#tblbsenpar) | Borç senedi parametreleri | 32 |
 | [`TBLBORDROMAS`](#tblbordromas) | Çek/senet bordro başlıkları | 21 |
 | [`TBLCEKSENDEK`](#tblceksendek) | Dekonttan işlenen çek/senet kayıtları | 42 |
-| [`TBLMSEN`](#tblmsen) | Müşteri senetleri | 52 |
+| [`TBLMSEN`](#tblmsen) | Müşteri senetleri | 63 |
 | [`TBLMSENPAR`](#tblmsenpar) | Müşteri senedi parametreleri | 32 |
 | [`TBLMSENTAKPRM`](#tblmsentakprm) | Taksitli satış parametreleri | 36 |
-| [`TBLMCEK`](#tblmcek) | Müşteri çekleri | 52 |
+| [`TBLMCEK`](#tblmcek) | Müşteri çekleri | 63 |
 | [`TBLMCEKNO`](#tblmcekno) | Müşteri çeki numara değişiklikleri | 5 |
 | [`TBLMCEKPAR`](#tblmcekpar) | Müşteri çeki parametreleri | 32 |
 | [`TBLKAMBBCEK`](#tblkambbcek) | Kambiyo defteri: borç çekleri | 4 |
-| [`TBLKARALISTE`](#tblkaraliste) | Müşteri çekleri kara listesi | 4 |
+| [`TBLKARALISTE`](#tblkaraliste) | Müşteri çekleri kara listesi | 6 |
 | [`TBLKAMBMCEK`](#tblkambmcek) | Kambiyo defteri: müşteri çekleri | 4 |
 | [`TBLMSENNO`](#tblmsenno) | Müşteri senedi numara değişiklikleri | 5 |
 | [`TBLKAMBMSEN`](#tblkambmsen) | Kambiyo defteri: müşteri senetleri | 4 |
 | [`TBLFAIZORAN`](#tblfaizoran) | Senet faiz oranları | 7 |
-| [`TBLMSENPARCA`](#tblmsenparca) | Müşteri senedi parça bilgileri * | 37 |
-| [`TBLMCEKPARCA`](#tblmcekparca) | Müşteri çeki parça bilgileri * | 37 |
-| [`TBLBCEKPARCA`](#tblbcekparca) | Borç çeki parça bilgileri * | 37 |
-| [`TBLBSENPARCA`](#tblbsenparca) | Borç senedi parça bilgileri * | 37 |
+| [`TBLMSENPARCA`](#tblmsenparca) | Müşteri senedi parça bilgileri | 37 |
+| [`TBLMCEKPARCA`](#tblmcekparca) | Müşteri çeki parça bilgileri | 37 |
+| [`TBLBCEKPARCA`](#tblbcekparca) | Borç çeki parça bilgileri | 37 |
+| [`TBLBSENPARCA`](#tblbsenparca) | Borç senedi parça bilgileri | 37 |
 | [`TBLCSISLEMTIP`](#tblcsislemtip) | Çek/senet işlem tipleri | 2 |
 
 ## TBLKAMBBSEN
@@ -59,7 +59,6 @@ Yedek alanlar: `YEDEK` (varchar 25)
 | Ad | Alanlar |
 |---|---|
 | `TBLKAMBBSEN_FKEY1` | `SUBE_KODU` |
-
 
 ## TBLBCEK
 
@@ -113,8 +112,18 @@ Borç çekleri
 | `ONAYNUM` | TDBINTEGER | 4 | evet |  | Onay numarası |
 | `VONAYNUM` | TDBINTEGER | 4 | evet |  | Çıkış onay numarası |
 | `VONAYTIPI` | char | 1 | evet |  | Çıkış onay durumu |
+| `CEK_SUBE` | varchar | 50 | evet |  | Çekin banka şubesi |
+| `CEK_IL` | varchar | 50 | evet |  | Çekin düzenlendiği il |
+| `CEK_ILCE` | varchar | 50 | evet |  | Çekin düzenlendiği ilçe |
+| `IBANNO` | varchar | 30 | evet |  | IBAN numarası |
+| `ACIKLAMA1` | varchar | 50 | evet |  | Açıklama 1 |
+| `ACIKLAMA2` | varchar | 50 | evet |  | Açıklama 2 |
+| `ACIKLAMA3` | varchar | 50 | evet |  | Açıklama 3 |
+| `TAHSILODENENTUT` | TDBFLOAT | 13 | evet |  | Ödenen tutar |
+| `ASILBORCLUTCKIMLIKNO` | varchar | 15 | evet |  | Asıl borçlunun T.C. kimlik numarası |
+| `ASILBORCLUVERGI_NUMARASI` | varchar | 15 | evet |  | Asıl borçlunun vergi numarası |
 
-Yedek alanlar: `YEDEK1` (varchar 8), `YEDEK2` (varchar 8), `YEDEK3` (TDBFLOAT 13), `YEDEK4` (TDBFLOAT 13), `YEDEK5` (char 1), `YEDEK6` (char 1), `YEDEK7` (TDBBYTE 1), `YEDEK8` (TDBSMALLINT 2), `YEDEK9` (TDBINTEGER 4), `YEDEK10` (TDBDATETIME 8)
+Yedek alanlar: `YEDEK1` (varchar 8), `YEDEK2` (varchar 8), `YEDEK3` (TDBFLOAT 13), `YEDEK4` (TDBFLOAT 13), `YEDEK5` (char 1), `YEDEK6` (char 1), `YEDEK7` (TDBBYTE 1), `YEDEK8` (TDBSMALLINT 2), `YEDEK9` (TDBINTEGER 4), `YEDEK10` (TDBDATETIME 8), `YEDEK11` (TDBDATETIME 8)
 
 **İndeksler**
 
@@ -139,7 +148,6 @@ Yedek alanlar: `YEDEK1` (varchar 8), `YEDEK2` (varchar 8), `YEDEK3` (TDBFLOAT 13
 | `TBLBCEK_FKEYPROJE` | `PROJE_KODU` |
 
 **Varsayılan değerler:** `DOVTIP` = 0, `DOVTUT` = 0, `FIRMADOVTIP` = 0, `FIRMADOVTUT` = 0, `KURFARKI` = 0, `ONAYNUM` = 0, `ONAYTIPI` = 'A', `TUTAR` = 0, `VONAYNUM` = 0, `VONAYTIPI` = 'A'
-
 
 ## TBLBCEKNO
 
@@ -169,7 +177,6 @@ Borç çeki numara değişiklikleri
 | Ad | Alanlar |
 |---|---|
 | `TBLBCEKNO_FKEY` | `SUBE_KODU` |
-
 
 ## TBLBCEKPAR
 
@@ -220,7 +227,6 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4`
 
 **Varsayılan değerler:** `BORD_SAYUZ` = 0, `S_PORAN` = 0
 
-
 ## TBLCEKSENLOG
 
 Çek ve senetlerin hareket geçmişi
@@ -239,6 +245,12 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4`
 | `ISLEM` | TDBBYTE | 1 | evet |  | İşlem |
 | `SC_ALB_NO` | varchar | 15 | evet |  | Alındı bordro numarası |
 | `SC_VERB_NO` | varchar | 15 | evet |  | Verildi bordro numarası |
+| `DEVIR` | char | 1 | evet |  | Kayıt devir girişiyse işaretli * |
+| `SC_NEREDEN` | char | 1 | evet |  | Çek/senedin geldiği yer |
+| `SC_NEREYE` | char | 1 | evet |  | Çek/senedin gittiği yer |
+| `TUTAR` | TDBFLOAT | 13 | evet |  | Tutar |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
+| `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 
 **Otomatik artan:** `INCKEYNO`
 
@@ -248,7 +260,6 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4`
 |---|---|---|---|
 | `TBLCEKSENLOG_IND1` | `TURU`, `SC_NO`, `TARIH`, `INCKEYNO` | evet | nonclustered |
 | `TBLCEKSENLOG_PKEY` | `INCKEYNO` | evet | clustered |
-
 
 ## TBLBSEN
 
@@ -302,8 +313,18 @@ Borç senetleri
 | `ONAYNUM` | TDBINTEGER | 4 | evet |  | Onay numarası |
 | `VONAYNUM` | TDBINTEGER | 4 | evet |  | Çıkış onay numarası |
 | `VONAYTIPI` | char | 1 | evet |  | Çıkış onay durumu |
+| `CEK_SUBE` | varchar | 50 | evet |  | Çekin banka şubesi |
+| `CEK_IL` | varchar | 50 | evet |  | Çekin düzenlendiği il |
+| `CEK_ILCE` | varchar | 50 | evet |  | Çekin düzenlendiği ilçe |
+| `IBANNO` | varchar | 30 | evet |  | IBAN numarası |
+| `ACIKLAMA1` | varchar | 50 | evet |  | Açıklama 1 |
+| `ACIKLAMA2` | varchar | 50 | evet |  | Açıklama 2 |
+| `ACIKLAMA3` | varchar | 50 | evet |  | Açıklama 3 |
+| `TAHSILODENENTUT` | TDBFLOAT | 13 | evet |  | Ödenen tutar |
+| `ASILBORCLUTCKIMLIKNO` | varchar | 15 | evet |  | Asıl borçlunun T.C. kimlik numarası |
+| `ASILBORCLUVERGI_NUMARASI` | varchar | 15 | evet |  | Asıl borçlunun vergi numarası |
 
-Yedek alanlar: `YEDEK1` (varchar 8), `YEDEK2` (varchar 8), `YEDEK3` (TDBFLOAT 13), `YEDEK4` (TDBFLOAT 13), `YEDEK5` (char 1), `YEDEK6` (char 1), `YEDEK7` (TDBBYTE 1), `YEDEK8` (TDBSMALLINT 2), `YEDEK9` (TDBINTEGER 4), `YEDEK10` (TDBDATETIME 8)
+Yedek alanlar: `YEDEK1` (varchar 8), `YEDEK2` (varchar 8), `YEDEK3` (TDBFLOAT 13), `YEDEK4` (TDBFLOAT 13), `YEDEK5` (char 1), `YEDEK6` (char 1), `YEDEK7` (TDBBYTE 1), `YEDEK8` (TDBSMALLINT 2), `YEDEK9` (TDBINTEGER 4), `YEDEK10` (TDBDATETIME 8), `YEDEK11` (TDBDATETIME 8)
 
 **İndeksler**
 
@@ -327,7 +348,6 @@ Yedek alanlar: `YEDEK1` (varchar 8), `YEDEK2` (varchar 8), `YEDEK3` (TDBFLOAT 13
 | `TBLBSEN_FKEYPROJE` | `PROJE_KODU` |
 
 **Varsayılan değerler:** `DOVTIP` = 0, `DOVTUT` = 0, `FIRMADOVTIP` = 0, `FIRMADOVTUT` = 0, `KURFARKI` = 0, `ONAYNUM` = 0, `ONAYTIPI` = 'A', `TUTAR` = 0, `VONAYNUM` = 0, `VONAYTIPI` = 'A'
-
 
 ## TBLBSENNO
 
@@ -357,7 +377,6 @@ Borç senedi numara değişiklikleri
 | Ad | Alanlar |
 |---|---|
 | `TBLBSENNO_FKEY` | `SUBE_KODU` |
-
 
 ## TBLBSENPAR
 
@@ -408,7 +427,6 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4`
 
 **Varsayılan değerler:** `BORD_SAYUZ` = 0, `S_PORAN` = 0
 
-
 ## TBLBORDROMAS
 
 Çek/senet bordro başlıkları
@@ -444,7 +462,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C
 | `TBLBORDROMAS_FKEYPROJE` | `PROJE_KODU` |
 
 **Varsayılan değerler:** `MODULNO` = -1
-
 
 ## TBLCEKSENDEK
 
@@ -516,7 +533,6 @@ Dekonttan işlenen çek/senet kayıtları
 
 **Varsayılan değerler:** `BANKABORCBEDELI` = 0, `DEKDOVTIPI` = 0, `DEKDOVTUT` = 0, `DEKDOVKUR` = 0, `DEKKURFARKI` = 0, `DEKTUTAR` = 0, `GENGIDMASRAFTUT` = 0, `KURFARKI` = 0, `PROTMASRAFTUT` = 0, `TAHSILMASRAFTUT` = 0, `TERSISLEM` = 'H', `TUTAR` = 0
 
-
 ## TBLMSEN
 
 Müşteri senetleri
@@ -569,8 +585,18 @@ Müşteri senetleri
 | `ONAYNUM` | TDBINTEGER | 4 | evet |  | Onay numarası |
 | `VONAYNUM` | TDBINTEGER | 4 | evet |  | Çıkış onay numarası |
 | `VONAYTIPI` | char | 1 | evet |  | Çıkış onay durumu |
+| `CEK_SUBE` | varchar | 50 | evet |  | Çekin banka şubesi |
+| `CEK_IL` | varchar | 50 | evet |  | Çekin düzenlendiği il |
+| `CEK_ILCE` | varchar | 50 | evet |  | Çekin düzenlendiği ilçe |
+| `IBANNO` | varchar | 30 | evet |  | IBAN numarası |
+| `ACIKLAMA1` | varchar | 50 | evet |  | Açıklama 1 |
+| `ACIKLAMA2` | varchar | 50 | evet |  | Açıklama 2 |
+| `ACIKLAMA3` | varchar | 50 | evet |  | Açıklama 3 |
+| `TAHSILODENENTUT` | TDBFLOAT | 13 | evet |  | Ödenen tutar |
+| `ASILBORCLUTCKIMLIKNO` | varchar | 15 | evet |  | Asıl borçlunun T.C. kimlik numarası |
+| `ASILBORCLUVERGI_NUMARASI` | varchar | 15 | evet |  | Asıl borçlunun vergi numarası |
 
-Yedek alanlar: `YEDEK1` (varchar 8), `YEDEK2` (varchar 8), `YEDEK3` (TDBFLOAT 13), `YEDEK4` (TDBFLOAT 13), `YEDEK5` (char 1), `YEDEK6` (char 1), `YEDEK7` (TDBBYTE 1), `YEDEK8` (TDBSMALLINT 2), `YEDEK9` (TDBINTEGER 4), `YEDEK10` (TDBDATETIME 8)
+Yedek alanlar: `YEDEK1` (varchar 8), `YEDEK2` (varchar 8), `YEDEK3` (TDBFLOAT 13), `YEDEK4` (TDBFLOAT 13), `YEDEK5` (char 1), `YEDEK6` (char 1), `YEDEK7` (TDBBYTE 1), `YEDEK8` (TDBSMALLINT 2), `YEDEK9` (TDBINTEGER 4), `YEDEK10` (TDBDATETIME 8), `YEDEK11` (TDBDATETIME 8)
 
 **İndeksler**
 
@@ -597,7 +623,6 @@ Yedek alanlar: `YEDEK1` (varchar 8), `YEDEK2` (varchar 8), `YEDEK3` (TDBFLOAT 13
 | `TBLMSEN_FKEYPROJE` | `PROJE_KODU` |
 
 **Varsayılan değerler:** `DOVTIP` = 0, `DOVTUT` = 0, `FIRMADOVTIP` = 0, `FIRMADOVTUT` = 0, `KURFARKI` = 0, `ONAYNUM` = 0, `ONAYTIPI` = 'A', `TUTAR` = 0, `VONAYNUM` = 0, `VONAYTIPI` = 'A'
-
 
 ## TBLMSENPAR
 
@@ -647,7 +672,6 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4`
 | `TBLMSENPAR_FKEY` | `ISLETME_KODU` |
 
 **Varsayılan değerler:** `BORD_SAYUZ` = 0, `S_PORAN` = 0
-
 
 ## TBLMSENTAKPRM
 
@@ -702,7 +726,6 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4`
 
 **Varsayılan değerler:** `AYFAIZORAN` = 0, `BSMVORAN` = -5, `FAIZORAN` = 0, `FARKLI_PORTFOY` = 'H', `GECIKMEFAIZ` = 'H', `KKDFORAN` = -10, `KOCFINANS` = 'H', `ODEMEPLAN` = 'S', `TAHCARIKAYIT` = 'H', `TAHSILBAS` = 'H', `TAKCARIKAYIT` = 'H', `TAKSITSAY` = 0, `TAKSITTIP` = 'A', `TOLERANSGUN` = -30, `YEDEK8` = 0, `YEDEK9` = 0
 
-
 ## TBLMCEK
 
 Müşteri çekleri
@@ -755,8 +778,18 @@ Müşteri çekleri
 | `ONAYNUM` | TDBINTEGER | 4 | evet |  | Onay numarası |
 | `VONAYNUM` | TDBINTEGER | 4 | evet |  | Çıkış onay numarası |
 | `VONAYTIPI` | char | 1 | evet |  | Çıkış onay durumu |
+| `CEK_SUBE` | varchar | 50 | evet |  | Çekin banka şubesi |
+| `CEK_IL` | varchar | 50 | evet |  | Çekin düzenlendiği il |
+| `CEK_ILCE` | varchar | 50 | evet |  | Çekin düzenlendiği ilçe |
+| `IBANNO` | varchar | 30 | evet |  | IBAN numarası |
+| `ACIKLAMA1` | varchar | 50 | evet |  | Açıklama 1 |
+| `ACIKLAMA2` | varchar | 50 | evet |  | Açıklama 2 |
+| `ACIKLAMA3` | varchar | 50 | evet |  | Açıklama 3 |
+| `TAHSILODENENTUT` | TDBFLOAT | 13 | evet |  | Ödenen tutar |
+| `ASILBORCLUTCKIMLIKNO` | varchar | 15 | evet |  | Asıl borçlunun T.C. kimlik numarası |
+| `ASILBORCLUVERGI_NUMARASI` | varchar | 15 | evet |  | Asıl borçlunun vergi numarası |
 
-Yedek alanlar: `YEDEK1` (varchar 8), `YEDEK2` (varchar 8), `YEDEK3` (TDBFLOAT 13), `YEDEK4` (TDBFLOAT 13), `YEDEK5` (char 1), `YEDEK6` (char 1), `YEDEK7` (TDBBYTE 1), `YEDEK8` (TDBSMALLINT 2), `YEDEK9` (TDBINTEGER 4), `YEDEK10` (TDBDATETIME 8)
+Yedek alanlar: `YEDEK1` (varchar 8), `YEDEK2` (varchar 8), `YEDEK3` (TDBFLOAT 13), `YEDEK4` (TDBFLOAT 13), `YEDEK5` (char 1), `YEDEK6` (char 1), `YEDEK7` (TDBBYTE 1), `YEDEK8` (TDBSMALLINT 2), `YEDEK9` (TDBINTEGER 4), `YEDEK10` (TDBDATETIME 8), `YEDEK11` (TDBDATETIME 8)
 
 **İndeksler**
 
@@ -783,7 +816,6 @@ Yedek alanlar: `YEDEK1` (varchar 8), `YEDEK2` (varchar 8), `YEDEK3` (TDBFLOAT 13
 | `TBLMCEK_FKEYPROJE` | `PROJE_KODU` |
 
 **Varsayılan değerler:** `DOVTIP` = 0, `DOVTUT` = 0, `FIRMADOVTIP` = 0, `FIRMADOVTUT` = 0, `KURFARKI` = 0, `ONAYNUM` = 0, `ONAYTIPI` = 'A', `TUTAR` = 0, `VONAYNUM` = 0, `VONAYTIPI` = 'A'
-
 
 ## TBLMCEKNO
 
@@ -813,7 +845,6 @@ Müşteri çeki numara değişiklikleri
 | Ad | Alanlar |
 |---|---|
 | `TBLMCEKNO_FKEY` | `SUBE_KODU` |
-
 
 ## TBLMCEKPAR
 
@@ -864,7 +895,6 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4`
 
 **Varsayılan değerler:** `BORD_SAYUZ` = 0, `S_PORAN` = 0
 
-
 ## TBLKAMBBCEK
 
 Kambiyo defteri: borç çekleri
@@ -893,7 +923,6 @@ Yedek alanlar: `YEDEK` (varchar 25)
 |---|---|
 | `TBLKAMBBCEK_FKEY` | `SUBE_KODU` |
 
-
 ## TBLKARALISTE
 
 Müşteri çekleri kara listesi
@@ -908,6 +937,8 @@ Müşteri çekleri kara listesi
 | `SEHIR` | varchar | 15 | evet |  | Şehir |
 | `ACIKLAMA` | varchar | 50 | evet |  | Açıklama |
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
+| `TCKIMLIKNO` | varchar | 15 | evet |  | TC kimlik numarası |
+| `VERGI_NUMARASI` | varchar | 15 | evet |  | Vergi numarası |
 
 **Otomatik artan:** `INCKEYNO`
 
@@ -916,7 +947,6 @@ Müşteri çekleri kara listesi
 | İndeks | Alanlar | Benzersiz | Tür |
 |---|---|---|---|
 | `TBLKARALISTE_PKEY` | `INCKEYNO` | evet | clustered |
-
 
 ## TBLKAMBMCEK
 
@@ -945,7 +975,6 @@ Yedek alanlar: `YEDEK` (varchar 25)
 | Ad | Alanlar |
 |---|---|
 | `TBLKAMBMCEK_FKEY1` | `SUBE_KODU` |
-
 
 ## TBLMSENNO
 
@@ -976,7 +1005,6 @@ Müşteri senedi numara değişiklikleri
 |---|---|
 | `TBLMSENNO_FKEY` | `SUBE_KODU` |
 
-
 ## TBLKAMBMSEN
 
 Kambiyo defteri: müşteri senetleri
@@ -1004,7 +1032,6 @@ Yedek alanlar: `YEDEK` (varchar 25)
 | Ad | Alanlar |
 |---|---|
 | `TBLKAMBMSEN_FKEY1` | `SUBE_KODU` |
-
 
 ## TBLFAIZORAN
 
@@ -1036,10 +1063,9 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (varchar 10), `YEDEK3` (TDBSMALLINT 2
 
 **Varsayılan değerler:** `YEDEK3` = 0, `YEDEK4` = 0, `FAIZ` = 0
 
-
 ## TBLMSENPARCA
 
-Müşteri senedi parça bilgileri *
+Müşteri senedi parça bilgileri
 
 **Birincil anahtar:** `OTOSIRANO`
 
@@ -1091,10 +1117,9 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 
 **Varsayılan değerler:** `DOVIZTIP` = 0, `DOVTUTAR` = 0, `ONAYNUM` = 0, `ONAYTIPI` = 'A', `VONAYNUM` = 0, `VONAYTIPI` = 'A'
 
-
 ## TBLMCEKPARCA
 
-Müşteri çeki parça bilgileri *
+Müşteri çeki parça bilgileri
 
 **Birincil anahtar:** `OTOSIRANO`
 
@@ -1146,10 +1171,9 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 
 **Varsayılan değerler:** `DOVIZTIP` = 0, `DOVTUTAR` = 0, `ONAYNUM` = 0, `ONAYTIPI` = 'A', `VONAYNUM` = 0, `VONAYTIPI` = 'A'
 
-
 ## TBLBCEKPARCA
 
-Borç çeki parça bilgileri *
+Borç çeki parça bilgileri
 
 **Birincil anahtar:** `OTOSIRANO`
 
@@ -1201,10 +1225,9 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 
 **Varsayılan değerler:** `DOVIZTIP` = 0, `DOVTUTAR` = 0, `ONAYNUM` = 0, `ONAYTIPI` = 'A', `VONAYNUM` = 0, `VONAYTIPI` = 'A'
 
-
 ## TBLBSENPARCA
 
-Borç senedi parça bilgileri *
+Borç senedi parça bilgileri
 
 **Birincil anahtar:** `OTOSIRANO`
 
@@ -1256,7 +1279,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 
 **Varsayılan değerler:** `ONAYNUM` = 0, `ONAYTIPI` = 'A', `VONAYNUM` = 0, `VONAYTIPI` = 'A'
 
-
 ## TBLCSISLEMTIP
 
 Çek/senet işlem tipleri
@@ -1267,4 +1289,3 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 |---|---|---|---|---|---|
 | `ISLEMTURU` | TDBBYTE | 1 | hayır |  | İşlem türü |
 | `ISLEMACIK` | smallint | 2 | hayır |  | İşlem açıklaması |
-

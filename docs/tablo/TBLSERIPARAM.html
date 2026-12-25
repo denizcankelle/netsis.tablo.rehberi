@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TBLSERIPARAM tablosu: Seri takibi parametreleri | Logo Netsis</title>
-<meta name="description" content="Logo Netsis TBLSERIPARAM tablosu: Seri takibi parametreleri. 16 alanın Türkçe açıklaması ve tipi: ISLETME_KODU, URUN_BAZINDA, GIRIS_OTOMATIK, CIKIS_OTOMATIK, STOKKOD_BASLANGIC, SERIYIL.">
+<meta name="description" content="Logo Netsis TBLSERIPARAM tablosu: Seri takibi parametreleri. 30 alanın Türkçe açıklaması ve tipi: ISLETME_KODU, URUN_BAZINDA, GIRIS_OTOMATIK, CIKIS_OTOMATIK.">
 <link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLSERIPARAM.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLSERIPARAM.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLSERIPARAM.html">
@@ -29,6 +29,20 @@
 <tr><td><code>SERIAY</code></td><td>Seride ay olsun</td><td>char (1)</td></tr>
 <tr><td><code>SERIGUN</code></td><td>Seride gün olsun</td><td>char (1)</td></tr>
 <tr><td><code>SERIUZ</code></td><td>Seri uzunluğu</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>OPSIYONEL_SAHALAR</code></td><td>İsteğe bağlı alanlar</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>TARIHSEL</code></td><td>Seri bakiyesi tarihe göre kontrol edilsin</td><td>char (1)</td></tr>
+<tr><td><code>SERIZORUNLU</code></td><td>Seri girişi zorunlu olsun</td><td>char (1)</td></tr>
+<tr><td><code>MALFAZSERI</code></td><td>Miktarsız kalemde seri girilsin</td><td>char (1)</td></tr>
+<tr><td><code>FIFOSIRA</code></td><td>FIFO seride sıralama ölçütü</td><td>varchar (25)</td></tr>
+<tr><td><code>OTOKAPAMA</code></td><td>Miktar girilince seri ekranı kapansın</td><td>char (1)</td></tr>
+<tr><td><code>FIFOPROJE</code></td><td>FIFO seride proje kodu kontrol edilsin</td><td>char (1)</td></tr>
+<tr><td><code>IADESERI</code></td><td>İade girişlerinde seri girilsin</td><td>char (1)</td></tr>
+<tr><td><code>ISEMRISERI</code></td><td>İş emri reçetesinde seri girilsin</td><td>char (1)</td></tr>
+<tr><td><code>MIKTARBIR</code></td><td>Seri rehberinden miktar 1 gelsin</td><td>char (1)</td></tr>
+<tr><td><code>GIRISLERI_OTOMATIK_BOL</code></td><td>Girişlerde seri kendiliğinden belirlensin</td><td>char (1)</td></tr>
+<tr><td><code>CIKISLARI_OTOMATIK_BOL</code></td><td>Çıkışlarda seri kendiliğinden belirlensin</td><td>char (1)</td></tr>
+<tr><td><code>SKT_RISKE_GORE_HESAPLANSIN</code></td><td>Son kullanma tarihi risk süresinden hesaplansın</td><td>char (1)</td></tr>
+<tr><td><code>SKT_DEGISTIRILEMESIN</code></td><td>Son kullanma tarihi değiştirilemesin</td><td>char (1)</td></tr>
 <tr><td><code>C_YEDEK1</code></td><td>Yedek alan</td><td>char (1)</td></tr>
 <tr><td><code>C_YEDEK2</code></td><td>Yedek alan</td><td>char (1)</td></tr>
 <tr><td><code>C_YEDEK3</code></td><td>Yedek alan</td><td>char (1)</td></tr>

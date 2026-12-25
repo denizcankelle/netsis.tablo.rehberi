@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TBLUAKPARAM table: Production flow control parameters | Logo Netsis</title>
-<meta name="description" content="Logo Netsis table TBLUAKPARAM: Production flow control parameters. Descriptions and types of its 20 fields: ISLETME_KODU, KAYITYAPANKUL, KAYITTARIHI, DUZELTMEYAPANKUL, DUZELTMETARIHI, EKACIKLAMA.">
+<meta name="description" content="Logo Netsis table TBLUAKPARAM: Production flow control parameters. Descriptions and types of its 25 fields: ISLETME_KODU, KAYITYAPANKUL, KAYITTARIHI.">
 <link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLUAKPARAM.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLUAKPARAM.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLUAKPARAM.html">
@@ -31,6 +31,11 @@
 <tr><td><code>ARIZABAKIM</code></td><td>Failure maintenance; default value is H</td><td>char (1)</td></tr>
 <tr><td><code>ZAMAN_KONTROL</code></td><td>Whether time overlaps are checked per machine (E: yes)</td><td>char (1)</td></tr>
 <tr><td><code>UAKTA_KKONT_YAPILSIN</code></td><td>Run quality control in the production flow</td><td>char (1)</td></tr>
+<tr><td><code>FAB_SONDURUM_TAR_LIMIT</code></td><td>Date limit for the OEE calculation</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>FAB_SONDURUM_TAR_LIMIT_TIPI</code></td><td>Unit of the OEE date limit</td><td>char (1)</td></tr>
+<tr><td><code>FAB_SONDURUM_GUNCEL_SIK</code></td><td>Refresh interval of the factory status chart</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>FAB_SONDURUM_GUNCEL_SIK_TIPI</code></td><td>Unit of the refresh interval</td><td>char (1)</td></tr>
+<tr><td><code>FAB_SONDURUM_KUL_MAK</code></td><td>Leave unused machines out of the report</td><td>char (1)</td></tr>
 <tr><td><code>I_YEDEK1</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
 <tr><td><code>I_YEDEK2</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>
 <tr><td><code>F_YEDEK3</code></td><td>Reserved field</td><td>TDBFLOAT (13)</td></tr>

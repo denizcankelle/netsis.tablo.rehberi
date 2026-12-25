@@ -7,7 +7,7 @@
 | [`TBLWORKPATH`](#tblworkpath) | Workflows |
 | [`TBLWORKPATHTRA`](#tblworkpathtra) | Workflow steps |
 | [`TBLWORKFLOWTRA`](#tblworkflowtra) | Open jobs closed in the workflow |
-| [`TBLWORKPATHOPERATOR`](#tblworkpathoperator) | Workflow operators * |
+| [`TBLWORKPATHOPERATOR`](#tblworkpathoperator) | Workflow operators |
 
 ## TBLWORKPATH
 
@@ -104,6 +104,7 @@ Open jobs closed in the workflow
 | `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
 | `DUZELTMEYAPANKUL` | varchar | 12 | Last modified by |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+| `ONLINE_ONAY_ID` | int | 4 | ID of the approval received by e-mail |
 | `C_YEDEK1` | char | 1 | Reserved field |
 | `C_YEDEK2` | char | 1 | Reserved field |
 | `L_YEDEK1` | TDBINTEGER | 4 | Reserved field |
@@ -123,7 +124,7 @@ Open jobs closed in the workflow
 
 ## TBLWORKPATHOPERATOR
 
-Workflow operators *
+Workflow operators
 
 **Fields**
 

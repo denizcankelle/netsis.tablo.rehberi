@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TBLBNKLOGTRA table: Transaction records of the bank module (log) | Logo Netsis</title>
-<meta name="description" content="Logo Netsis table TBLBNKLOGTRA: Transaction records of the bank module (log). Descriptions and types of its 92 fields: BA, ISLEMTIPI, REFERANSNO, YERTIPI, TERSKAYIT, TERSREFERANSNO.">
+<meta name="description" content="Logo Netsis table TBLBNKLOGTRA: Transaction records of the bank module (log). Descriptions and types of its 128 fields: BA, ISLEMTIPI, REFERANSNO, YERTIPI.">
 <link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLBNKLOGTRA.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLBNKLOGTRA.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLBNKLOGTRA.html">
@@ -96,6 +96,42 @@
 <tr><td><code>ONAYNUM</code></td><td>Approval number</td><td>TDBINTEGER (4)</td></tr>
 <tr><td><code>MASRAFTEKCOK</code></td><td>Single/multiple expense setting</td><td>TDBBYTE (1)</td></tr>
 <tr><td><code>KAYNAK</code></td><td>Record source</td><td>char+C1188 (1)</td></tr>
+<tr><td><code>LIBORORAN</code></td><td>Libor rate †</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>SPREADORAN</code></td><td>Spread rate †</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>IHRACAT</code></td><td>Whether export e-invoice is used</td><td>char (1)</td></tr>
+<tr><td><code>TAKSIT</code></td><td>Installment information</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>DONEM</code></td><td>Period †</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>TAKSITTUTAR</code></td><td>Installment amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>TAKSITDOVTUTAR</code></td><td>Installment amount in foreign currency</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KALANTUTAR</code></td><td>Remaining principal</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KALANDOVTUTAR</code></td><td>Remaining principal in foreign currency</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>HANGITAKSIT</code></td><td>Installment number †</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>KARSIIBANNO</code></td><td>IBAN of the other account †</td><td>varchar (30)</td></tr>
+<tr><td><code>BASITFAIZKULLAN</code></td><td>Use simple interest</td><td>char (1)</td></tr>
+<tr><td><code>ODEPLAN</code></td><td>Use a payment plan for the installment loan</td><td>char (1)</td></tr>
+<tr><td><code>FAIZVERGIDAHIL</code></td><td>Does the installment loan interest include tax</td><td>char (1)</td></tr>
+<tr><td><code>CEZABA</code></td><td>Debit or credit side of the penalty</td><td>char (1)</td></tr>
+<tr><td><code>CEZAMUHKODU</code></td><td>G/L account of the penalty</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>CEZATUTAR</code></td><td>Penalty amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>CEZADOVIZTIPI</code></td><td>Currency of the penalty</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>CEZADOVIZTUTAR</code></td><td>Penalty amount in foreign currency</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>CEZANETHESKODU</code></td><td>Bank account code of the penalty †</td><td>varchar (15)</td></tr>
+<tr><td><code>CEZAPROJEKODU</code></td><td>Project code of the penalty</td><td>varchar (15)</td></tr>
+<tr><td><code>CEZAMUHREFKOD</code></td><td>Accounting reference code of the penalty</td><td>varchar (15)</td></tr>
+<tr><td><code>CEZAORANI</code></td><td>Penalty rate</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>ERKENKAPATILMIS</code></td><td>Is the loan closed early</td><td>char (1)</td></tr>
+<tr><td><code>ARAODEME</code></td><td>Interim payment on a revolving loan</td><td>char (1)</td></tr>
+<tr><td><code>KREDI_NO</code></td><td>Loan number</td><td>varchar (50)</td></tr>
+<tr><td><code>BELGE_TURU</code></td><td>Document type</td><td>char (1)</td></tr>
+<tr><td><code>STOPAJBA</code></td><td>Debit or credit side of the withholding tax</td><td>char (1)</td></tr>
+<tr><td><code>STOPAJMUHKODU</code></td><td>G/L account of the withholding tax</td><td>TDBMUHKOD (35)</td></tr>
+<tr><td><code>STOPAJTUTAR</code></td><td>Withholding tax amount</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>STOPAJDOVIZTIPI</code></td><td>Currency of the withholding tax</td><td>TDBBYTE (1)</td></tr>
+<tr><td><code>STOPAJDOVIZTUTAR</code></td><td>Withholding tax in foreign currency</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>STOPAJNETHESKODU</code></td><td>Bank account code of the withholding tax</td><td>varchar (15)</td></tr>
+<tr><td><code>STOPAJPROJEKODU</code></td><td>Project code of the withholding tax</td><td>varchar (15)</td></tr>
+<tr><td><code>STOPAJMUHREFKOD</code></td><td>Accounting reference code of the withholding tax</td><td>varchar (15)</td></tr>
+<tr><td><code>VADEDENONCE</code></td><td>Withdrawal from a time deposit before maturity</td><td>char (1)</td></tr>
 <tr><td><code>YEDEK1</code></td><td>Reserved field</td><td>varchar (15)</td></tr>
 <tr><td><code>YEDEK2</code></td><td>Reserved field</td><td>char (1)</td></tr>
 <tr><td><code>YEDEK3</code></td><td>Reserved field</td><td>TDBINTEGER (4)</td></tr>

@@ -10,7 +10,7 @@
 | [`TBLPOSODEME`](#tblposodeme) | POS payment types |
 | [`TBLPOSAKTARILANLAR`](#tblposaktarilanlar) | Records transferred from POS devices |
 | [`TBLMAGAZALAR`](#tblmagazalar) | Store definitions |
-| [`TBLMICROSSTHAR`](#tblmicrossthar) | Micros stock movements * |
+| [`TBLMICROSSTHAR`](#tblmicrossthar) | Micros stock movements |
 
 ## TBLPOSPARAM
 
@@ -251,7 +251,7 @@ Store definitions
 
 ## TBLMICROSSTHAR
 
-Micros stock movements *
+Micros stock movements
 
 **Fields**
 

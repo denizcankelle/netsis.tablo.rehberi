@@ -10,7 +10,7 @@
 | [`TBLPOSODEME`](#tblposodeme) | POS ödeme tipleri | 11 |
 | [`TBLPOSAKTARILANLAR`](#tblposaktarilanlar) | POS cihazından aktarılan kayıtlar | 12 |
 | [`TBLMAGAZALAR`](#tblmagazalar) | Mağaza tanımları | 7 |
-| [`TBLMICROSSTHAR`](#tblmicrossthar) | Micros stok hareketleri * | 10 |
+| [`TBLMICROSSTHAR`](#tblmicrossthar) | Micros stok hareketleri | 10 |
 
 ## TBLPOSPARAM
 
@@ -146,7 +146,6 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4`
 
 **Varsayılan değerler:** `CARI_AKTARIM` = 'H', `DEPARTMAN` = 1, `DOV_FIY_GON` = 'H', `ENTEGRASYON` = 'H', `ILKTARIH` = 'H', `IPTALLER` = 'H', `KDV10` = 0, `KUMULASYON` = 'H', `ODEME_CRKS1` = 'K', `ODEME_CRKS2` = 'K', `ODEME_CRKS3` = 'K', `ODEME_CRKS4` = 'K', `ODEME_CRKS5` = 'K', `ODEME_CRKS6` = 'K', `ODEME_CRKS7` = 'K', `ODEME_CRKS8` = 'K', `ODEME_CRKS9` = 'K', `ODEME_CRKS10` = 'K', `ODEME_CRKS11` = 'K', `ODEME_CRKS12` = 'K', `ODEME_CRKS13` = 'K', `ODEME_CRKS14` = 'K', `ODEME_CRKS15` = 'K', `ODEME_CRKS16` = 'K', `ODEME_CRKS17` = 'K', `ODEME_CRKS18` = 'K', `ODEME_CRKS19` = 'K', `ODEME_CRKS20` = 'K', `ONLINEAKTARIM` = 'H', `PUANUYGULAMASI` = 'H', `SAT_FIY_TUR` = 1, `STATU` = 1, `STKODUZ` = -13, `STKOD_BARKOD` = 'H', `YUVARLAMA` = 1, `ZRAPORU` = 'H', `KDV1` = 0, `KDV2` = 0, `KDV3` = 0, `KDV4` = 0, `KDV5` = 0, `KDV6` = 0, `KDV7` = 0, `KDV8` = 0, `KDV9` = 0
 
-
 ## TBLMUHASEBEKODLAR
 
 POS muhasebe kodları
@@ -170,7 +169,6 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (varchar 100), `YEDEK3` (TDBBYTE 1), 
 | `TBLMUHASEBEKODLARPKEY` | `ORAN`, `KDV` | evet | clustered |
 
 **Varsayılan değerler:** `YEDEK3` = 0
-
 
 ## TBLTERAZIPARAM
 
@@ -208,7 +206,6 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4`
 
 **Varsayılan değerler:** `DEPARTMAN` = 1, `SATFIYTUR` = 1, `STKODBARKOD` = 1, `TERAZITIPI` = 0, `YEDEK11` = 0, `YEDEK12` = 0, `YEDEK13` = 0, `YEDEK14` = 0, `YEDEK15` = 0
 
-
 ## TBLPOSODEME
 
 POS ödeme tipleri
@@ -244,7 +241,6 @@ Yedek alanlar: `SYEDEK` (varchar 20), `CYEDEK` (char 1)
 | `TBLPOSODEME_FKEY` | `SUBE_KODU`, `POS_TIPI` |
 
 **Varsayılan değerler:** `ODEME_CRKS` = 'K'
-
 
 ## TBLPOSAKTARILANLAR
 
@@ -285,7 +281,6 @@ POS cihazından aktarılan kayıtlar
 
 **Varsayılan değerler:** `AKTARILDI` = 0, `DEPO_KODU` = 0
 
-
 ## TBLMAGAZALAR
 
 Mağaza tanımları
@@ -320,10 +315,9 @@ Mağaza tanımları
 | `TBLMAGAZALAR_FKEY4` | `CARIKOD` |
 | `TBLMAGAZALAR_FKEY5` | `CARIKOD2` |
 
-
 ## TBLMICROSSTHAR
 
-Micros stok hareketleri *
+Micros stok hareketleri
 
 **Birincil anahtar:** `INCKEYNO`
 
@@ -355,4 +349,3 @@ Micros stok hareketleri *
 | `TBLMICROSSTHAR_PKEY` | `INCKEYNO` | evet | clustered |
 
 **Varsayılan değerler:** `FIYAT` = 0, `MIKTAR` = 0, `FLAG` = 'H', `KDV` = 0
-

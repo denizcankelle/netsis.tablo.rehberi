@@ -45,7 +45,6 @@ Modül dizaynları
 
 **Varsayılan değerler:** `KAYITTARIHI` = getdate(), `LOGTUTULSUN` = 'H', `MODULID` = 0
 
-
 ## TBLDIZAYNSABIT
 
 Belge dizaynı alanları
@@ -79,7 +78,6 @@ Belge dizaynı alanları
 |---|---|
 | `TBLDIZAYNSABIT_FKEY` | `SUBE_KODU` |
 | `TBLDIZAYNSABIT_FKEY2` | `ISLETME_KODU` ‡ |
-
 
 ## TBLDZNBASIMLOG
 
@@ -123,7 +121,6 @@ Dizayn basım logları
 | `TBLDZNBASIMLOG_FKEYSUBE` | `SUBE_KODU` |
 
 **Varsayılan değerler:** `KAYITTARIHI` = getdate(), `TARIH` = getdate()
-
 
 ## TBLDIZAYNGENEL
 
@@ -176,7 +173,6 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (varchar 2), `YEDEK3` (TDBBYTE 1), `Y
 | `TBLDIZAYNGENEL_FKEY_1` | `SABITID` |
 
 **Varsayılan değerler:** `BASKIONIZLEME` = 'H', `BASMAMODU` = 'N', `NUMARAARTSIN` = 'E', `YAZICIKODU` = 'S1'
-
 
 ## TBLDIZAYNKALEM
 
@@ -281,4 +277,3 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4`
 | `TBLDIZAYNKALEM_FKEY` | `GENELID` |
 
 **Varsayılan değerler:** `SATIR` = 0, `SAYISAL` = 1, `SUTUN` = 0
-

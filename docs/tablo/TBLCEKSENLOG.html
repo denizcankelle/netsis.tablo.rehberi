@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TBLCEKSENLOG tablosu: Çek ve senetlerin hareket geçmişi | Logo Netsis</title>
-<meta name="description" content="Logo Netsis TBLCEKSENLOG tablosu: Çek ve senetlerin hareket geçmişi. 10 alanın Türkçe açıklaması ve tipi: TURU, SC_NO, SC_YERI, SC_SONDUR, TARIH, KOD.">
+<meta name="description" content="Logo Netsis TBLCEKSENLOG tablosu: Çek ve senetlerin hareket geçmişi. 16 alanın Türkçe açıklaması ve tipi: TURU, SC_NO, SC_YERI, SC_SONDUR, TARIH, KOD.">
 <link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLCEKSENLOG.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLCEKSENLOG.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLCEKSENLOG.html">
@@ -29,6 +29,12 @@
 <tr><td><code>ISLEM</code></td><td>İşlem</td><td>TDBBYTE (1)</td></tr>
 <tr><td><code>SC_ALB_NO</code></td><td>Alındı bordro numarası</td><td>varchar (15)</td></tr>
 <tr><td><code>SC_VERB_NO</code></td><td>Verildi bordro numarası</td><td>varchar (15)</td></tr>
+<tr><td><code>DEVIR</code></td><td>Kayıt devir girişiyse işaretli *</td><td>char (1)</td></tr>
+<tr><td><code>SC_NEREDEN</code></td><td>Çek/senedin geldiği yer</td><td>char (1)</td></tr>
+<tr><td><code>SC_NEREYE</code></td><td>Çek/senedin gittiği yer</td><td>char (1)</td></tr>
+<tr><td><code>TUTAR</code></td><td>Tutar</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>KAYITYAPANKUL</code></td><td>Kaydı oluşturan kullanıcı</td><td>TDBNETSISKUL (12)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Kaydın oluşturulma tarihi</td><td>TDBDATETIME (8)</td></tr>
 </tbody></table>
 <h2>İndeksler</h2>
 <table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>

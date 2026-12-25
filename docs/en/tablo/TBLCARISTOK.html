@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TBLCARISTOK table: Account-specific stock codes and planning information | Logo Netsis</title>
-<meta name="description" content="Logo Netsis table TBLCARISTOK: Account-specific stock codes and planning information. Descriptions and types of its 79 fields: STOK_KODU, CARI_KOD, CARISTOK_KODU, CARISTOKISMI, OLCU_BR, LOT_SIZE.">
+<meta name="description" content="Logo Netsis table TBLCARISTOK: Account-specific stock codes and planning information. Descriptions and types of its 85 fields: STOK_KODU, CARI_KOD.">
 <link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLCARISTOK.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLCARISTOK.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLCARISTOK.html">
@@ -96,6 +96,12 @@
 <tr><td><code>KESINLESEN_GUNCELLENMESIN</code></td><td>Do not update firmed records</td><td>char (1)</td></tr>
 <tr><td><code>SIPARIS_ONAYLI</code></td><td>Whether the order is approved</td><td>char (1)</td></tr>
 <tr><td><code>REC_ISEM_OLUS</code></td><td>Whether it is included when creating work orders from the BOM</td><td>char (1)</td></tr>
+<tr><td><code>URET_GIRIS_DEPO</code></td><td>Warehouse for production receipts</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>URET_CIKIS_DEPO</code></td><td>Warehouse for production issues</td><td>TDBSMALLINT (2)</td></tr>
+<tr><td><code>URETIM_TRANSFER_SURESI</code></td><td>Production transfer time</td><td>TDBFLOAT (13)</td></tr>
+<tr><td><code>MRP_POLITIKA</code></td><td>Demand-driven MRP policy</td><td>char (1)</td></tr>
+<tr><td><code>DDMRP_GECMIS_HAFTA</code></td><td>Past weeks used for average daily usage</td><td>TDBINTEGER (4)</td></tr>
+<tr><td><code>DDMRP_GELECEK_HAFTA</code></td><td>Future weeks used for average daily usage</td><td>TDBINTEGER (4)</td></tr>
 <tr><td><code>YEDEK1</code></td><td>Reserved field</td><td>varchar (15)</td></tr>
 <tr><td><code>YEDEK2</code></td><td>Reserved field</td><td>char (1)</td></tr>
 </tbody></table>

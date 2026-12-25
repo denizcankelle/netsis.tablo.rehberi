@@ -1,14 +1,14 @@
 # Fatura ve Sipariş Modülü
 
-[← Ana sayfa](../README.md) · 47 tablo
+[← Ana sayfa](../README.md) · 56 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
 | [`TBLSSATIRAC`](#tblssatirac) | Belge satır açıklamaları | 29 |
-| [`TBLSIPAMAS`](#tblsipamas) | Sipariş başlıkları | 85 |
+| [`TBLSIPAMAS`](#tblsipamas) | Sipariş başlıkları | 93 |
 | [`TBLSEVKMAS`](#tblsevkmas) | Sevk ve yükleme emri başlıkları | 28 |
 | [`TBLSEVKTRA`](#tblsevktra) | Sevk ve yükleme emri satırları | 32 |
-| [`TBLSFATUPRM`](#tblsfatuprm) | Satış faturası parametreleri | 239 |
+| [`TBLSFATUPRM`](#tblsfatuprm) | Satış faturası parametreleri | 252 |
 | [`TBLSIPATRA`](#tblsipatra) | Sipariş kalemleri | 85 |
 | [`TBLTAHSILAT`](#tbltahsilat) | Hızlı tahsilat kayıtları | 16 |
 | [`TBLNAKLIYE`](#tblnakliye) | Nakliye kayıtları | 35 |
@@ -18,23 +18,23 @@
 | [`TBLFATUEK`](#tblfatuek) | Fatura/irsaliye ek açıklamaları | 37 |
 | [`TBLFATUSERI`](#tblfatuseri) | Fatura serileri | 3 |
 | [`TBLFATUVADE`](#tblfatuvade) | Faturanın bölünmüş vadeleri | 15 |
-| [`TBLAFATUPRM`](#tblafatuprm) | Alış faturası parametreleri | 239 |
+| [`TBLAFATUPRM`](#tblafatuprm) | Alış faturası parametreleri | 252 |
 | [`TBLARACTIP`](#tblaractip) | Nakliyede kullanılan araç tipleri | 14 |
 | [`TBLKUMGENEL`](#tblkumgenel) | Sevk emri oluşturulan siparişler | 8 |
 | [`TBLMASRAF`](#tblmasraf) | Masraf merkezleri | 11 |
 | [`TBLFATKALEMILISKI`](#tblfatkalemiliski) | Grup koşuluna bağlı belge kalemleri | 8 |
-| [`TBLFATUIRS`](#tblfatuirs) | Fatura ve irsaliye başlıkları | 84 |
+| [`TBLFATUIRS`](#tblfatuirs) | Fatura ve irsaliye başlıkları | 93 |
 | [`TBLFARKLITESLIM`](#tblfarkliteslim) | Farklı teslim yerine kesilen belgeler | 16 |
-| [`TBLKALEMDETAY`](#tblkalemdetay) | İhracat faturası kalem detayları | 43 |
-| [`TBLFASTREPORTDATA`](#tblfastreportdata) | FastReport verileri * | 18 |
-| [`TBLKAMYONSOFOR`](#tblkamyonsofor) | Araç şoförleri * | 15 |
-| [`TBLFASTREPORTDIZAYN`](#tblfastreportdizayn) | FastReport tasarımları * | 20 |
+| [`TBLKALEMDETAY`](#tblkalemdetay) | İhracat faturası kalem detayları | 52 |
+| [`TBLFASTREPORTDATA`](#tblfastreportdata) | FastReport verileri | 18 |
+| [`TBLKAMYONSOFOR`](#tblkamyonsofor) | Araç şoförleri | 15 |
+| [`TBLFASTREPORTDIZAYN`](#tblfastreportdizayn) | FastReport tasarımları | 21 |
 | [`TBLEFATURA`](#tblefatura) | e-Fatura kayıtları | 32 |
 | [`TBLEFATZARF`](#tblefatzarf) | e-Fatura ve yanıt zarfları | 28 |
 | [`TBLEFATYANIT`](#tblefatyanit) | e-Fatura uygulama ve sistem yanıtları | 21 |
-| [`TBLEFATMAS`](#tblefatmas) | e-Fatura üst bilgileri | 64 |
+| [`TBLEFATMAS`](#tblefatmas) | e-Fatura üst bilgileri | 65 |
 | [`TBLFATUIRSEK`](#tblfatuirsek) | Belgenin indirilecek KDV ek bilgileri | 30 |
-| [`TBLEFATPRM`](#tblefatprm) | e-Fatura parametreleri | 12 |
+| [`TBLEFATPRM`](#tblefatprm) | e-Fatura parametreleri | 20 |
 | [`TBLEARSIV`](#tblearsiv) | e-Arşiv faturaları | 31 |
 | [`TBLEARSIVPRM`](#tblearsivprm) | e-Arşiv parametreleri | 9 |
 | [`TBLEARSIVLOG`](#tblearsivlog) | e-Arşiv gönderim logları | 17 |
@@ -48,9 +48,18 @@
 | [`TBLEFATOZELKOD`](#tblefatozelkod) | e-Belge özel kodları | 5 |
 | [`TBLEFATSERI`](#tblefatseri) | e-Belge serileri ve birim kodları | 13 |
 | [`TBLEFATUNO`](#tblefatuno) | e-Belgelerde son kullanılan numaralar | 4 |
-| [`TBLTEVKIFATKOD`](#tbltevkifatkod) | Tevkifat kod ve oranları | 20 |
+| [`TBLTEVKIFATKOD`](#tbltevkifatkod) | Tevkifat kod ve oranları | 22 |
 | [`TBLEFATURALOG`](#tblefaturalog) | e-Fatura logları | 3 |
 | [`TBLEFATOLCUBIRIM`](#tblefatolcubirim) | e-Fatura ölçü birimi eşleşmeleri | 17 |
+| [`TBLEATIK`](#tbleatik) | Elektronik atık (e-atık) kayıtları | 30 |
+| [`TBLEIRSABLON`](#tbleirsablon) | e-İrsaliye ek bilgi şablonları | 40 |
+| [`TBLEIRSEK`](#tbleirsek) | e-İrsaliye ek bilgileri (taşıyıcı, şoför, plaka) | 27 |
+| [`TBLEIRSKALEM`](#tbleirskalem) | e-İrsaliye kalemleri | 9 |
+| [`TBLEIRSMAS`](#tbleirsmas) | e-İrsaliye başlıkları; gönderici ve alıcı bilgileri | 55 |
+| [`TBLEIRSNOTES`](#tbleirsnotes) | e-İrsaliye notları | 6 |
+| [`TBLEIRSSERI`](#tbleirsseri) | e-İrsaliye serileri | 13 |
+| [`TBLEIRSYANITNO`](#tbleirsyanitno) | e-İrsaliyeye gelen yanıtlar | 4 |
+| [`TBLHALMASRAFEK`](#tblhalmasrafek) | Hal faturasının masrafları | 44 |
 
 ## TBLSSATIRAC
 
@@ -100,7 +109,6 @@ Yedek alanlar: `S_YEDEK1` (varchar 8), `S_YEDEK2` (varchar 8), `S_YEDEK3` (varch
 | `BLSSATIRAC_FKEY` | `SUBE_KODU` |
 
 **Varsayılan değerler:** `F_YEDEK5` = 0, `F_YEDEK6` = 0, `F_YEDEK7` = 0, `F_YEDEK8` = 0, `G_YEDEK11` = 0, `I_YEDEK9` = 0, `I_YEDEK10` = 0, `ONAYNUM` = 0, `ONAYTIPI` = 'A', `SIRANO` = 0
-
 
 ## TBLSIPAMAS
 
@@ -182,6 +190,14 @@ Sipariş başlıkları
 | `KOSVADEGUNU` | TDBSMALLINT | 2 | evet |  | Koşul vade günü |
 | `YAPKOD` | varchar | 15 | evet |  | Esnek yapılandırma kodu |
 | `GIB_FATIRS_NO` | varchar | 16 | evet |  | e-Belge numarası (sipariş başlığında kullanılmaz) |
+| `EBELGE` | TDBINTEGER | 4 | evet |  | e-Belge numarası |
+| `EXTERNALAPPID` | VarChar | 50 | evet |  | Dış uygulama numarası (siparişte kullanılmaz) |
+| `EXTERNALREFID` | VarChar | 50 | evet |  | Dış referans numarası (siparişte kullanılmaz) |
+| `HALFAT` | TDBINTEGER | 4 | evet |  | Hal faturası mı † |
+| `FAT_ALTM3` | TDBFLOAT | 13 | evet |  | Ek maliyet 3 |
+| `DOVBAZTAR` | TDBDATETIME | 8 | evet |  | Döviz baz tarihi |
+| `OTVTEVTUTAR` | TDBFLOAT | 13 | evet |  | ÖTV tevkifat tutarı |
+| `TOPGIRDEPO` | TDBSMALLINT | 2 | evet |  | Toplu giriş deposu |
 
 Yedek alanlar: `YEDEK22` (varchar 2), `YEDEK` (char 1), `YEDEK2` (varchar 7), `S_YEDEK1` (TDBBELGENO 15), `S_YEDEK2` (varchar 8), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `F_YEDEK5` (TDBFLOAT 13), `C_YEDEK6` (char 1), `B_YEDEK7` (TDBBYTE 1), `I_YEDEK8` (TDBSMALLINT 2), `L_YEDEK9` (TDBINTEGER 4), `D_YEDEK10` (TDBDATETIME 8)
 
@@ -190,7 +206,6 @@ Yedek alanlar: `YEDEK22` (varchar 2), `YEDEK` (char 1), `YEDEK2` (varchar 7), `S
 | Ad | Alanlar |
 |---|---|
 | `TBLSMSMAS_FKEY` | `SUBE_KODU` |
-
 
 ## TBLSEVKMAS
 
@@ -235,7 +250,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `I
 | `TBLSEVKMAS_FKEY` | `SUBE_KODU` |
 
 **Varsayılan değerler:** `F_YEDEK1` = 0, `F_YEDEK2` = 0, `F_YEDEK3` = 0, `F_YEDEK4` = 0, `I_YEDEK1` = 0, `I_YEDEK2` = 0, `I_YEDEK3` = 0, `KAYITTARIHI` = getdate(), `UPDATEKODU` = 'Y'
-
 
 ## TBLSEVKTRA
 
@@ -293,7 +307,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBSMALLINT
 | `TBLSEVKTRAYAPKODFKEY` | `YAPKOD` |
 
 **Varsayılan değerler:** `F_YEDEK1` = 0, `F_YEDEK2` = 0, `F_YEDEK3` = 0, `I_YEDEK1` = 0, `I_YEDEK2` = 0, `IRSFLAG` = 0, `KAYITTARIHI` = getdate(), `MALFISK` = 0, `MIKTAR` = 0, `MIKTAR2` = 0, `NAKLIYESEKLI` = 0, `TESLIMATYERI` = 0, `YUKMIK` = 0, `DEPO` = 0, `SIRA` = 0
-
 
 ## TBLSFATUPRM
 
@@ -522,6 +535,19 @@ Satış faturası parametreleri
 | `IHREXPORTREF` | char | 1 | evet |  | İrsaliyede ihracat referansı |
 | `IHR_OTV_HESAPLA` | char | 1 | evet |  | İhracatta ÖTV hesaplansın |
 | `IHR_OTV_HESAP_KOD2` | char | 1 | evet |  | İhracat ÖTV'sinde kullanılan özel kod |
+| `FIYATOLCUBR` | char | 1 | evet |  | Fiyat, girilen ölçü birimi üzerinden değiştirilsin |
+| `ALISTANSATISBELGE` | char | 1 | evet |  | Alış belgesinden satış belgesi oluşturulsun |
+| `SIPKAPA` | char | 1 | evet |  | Siparişe bağlı belgede sipariş kapama açılsın |
+| `KDVHARICBRUTNET` | char | 1 | evet |  | KDV hariç faturada KDV iskontodan önce hesaplansın |
+| `KKEGMASRAFORAN` | TDBFLOAT | 13 | evet |  | KKEG masraf oranı † |
+| `KKEGKIRASINIR` | TDBFLOAT | 13 | evet |  | KKEG için kira sınırı † |
+| `KKEGKDVOTVSINIR` | TDBFLOAT | 13 | evet |  | KKEG için KDV ve ÖTV sınırı † |
+| `HALFATURASI` | char | 1 | evet |  | Hal faturası kullanılsın |
+| `FAT_ALTM3_VARMI` | char | 1 | evet |  | 3. ek maliyet kullanılsın |
+| `FAT_ALTM3_TANIM` | varchar | 20 | evet |  | 3. ek maliyetin adı |
+| `GEKAP` | char | 1 | evet |  | GEKAP uygulaması kullanılsın |
+| `HIZLIODEME` | char | 1 | evet |  | Firma kredi kartıyla hızlı ödeme |
+| `STOPAJUYGULAMASI` | TDBSMALLINT | 2 | evet |  | Stopaj uygulaması |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C_YEDEK4` (char 1), `C_YEDEK5` (char 1), `C_YEDEK6` (char 1), `C_YEDEK7` (char 1), `C_YEDEK8` (char 1), `C_YEDEK9` (char 1), `C_YEDEK10` (char 1), `C_YEDEK11` (char 1), `C_YEDEK12` (char 1), `C_YEDEK13` (char 1), `C_YEDEK14` (char 1), `C_YEDEK15` (char 1), `C_YEDEK16` (char 1), `C_YEDEK17` (char 1), `C_YEDEK18` (char 1), `C_YEDEK19` (char 1), `C_YEDEK20` (char 1)
 
@@ -532,7 +558,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C
 | `TBLSFATUPRM_PKEY` | `SUBE_KODU` |  | clustered |
 
 **Varsayılan değerler:** `ASGARIAZAMI` = 'H', `BAKIYEKADARGETIR` = 'H', `BARKODLUISLEM` = 'H', `DAT_TESAYRI` = 'H', `DOVIZ_TAKIP_HANGISI` = 0, `FAZTESORAN` = 0, `FIAT_ORANI_YUKSEK` = 0, `FIAT_ORANI_DUSUK` = 0, `FIYATBIRIMISOR` = 'H', `HIZMETDEPO` = 0, `IHREXPORTMIK` = 'H', `IRSALIYEPARCALAMA` = 'H', `IRSFATENGELLE` = 'H', `IRSKN` = 'H', `IRSSAKLANSIN` = 'H', `ISK_MAL_KODU_OKUMAUZ` = 0, `ISKFARKLIHESAP` = 'H', `KONSINYE` = 'H', `KOSULKODUFATSERI` = 'H', `KOSULDEGISMESIN` = 'H', `KULLANICI_ADEDI` = 0, `MIKTARNETLESTIRILSIN` = 'H', `OLCUBIRIMITABLODAN` = 'H', `OLCUBIRIMKODU` = 'H', `OTV_AYRILSIN` = 'H', `OTV_SIFIRLAMA` = 'H', `OTV_SIFIR_KOD2` = 'H', `OZELHESAPKONTROL` = 'H', `SATIRBAZIKOSUL` = 'H', `SATIRBAZITESLIMCARI` = 'H', `SIGORTA_FON_ORANI` = 0, `SIGORTA_FON_KDV_ORAN` = 0, `SIRALAMASORULSUN` = 'H', `TEVKIFATORANIPAY` = 0, `TEVKIFATORANIPAYDA` = 0, `TUTARONDALIK` = 0
-
 
 ## TBLSIPATRA
 
@@ -653,7 +678,6 @@ Yedek alanlar: `S_YEDEK1` (TDBREFKOD 15), `S_YEDEK2` (varchar 8), `F_YEDEK3` (TD
 
 **Varsayılan değerler:** `B_YEDEK7` = 0, `BAGLANTI_NO` = 0, `CEVRIM` = 0, `DEPO_KODU` = 0, `ECZA_FAT_TIP` = 0, `EXPORTTYPE` = 0, `EXPORTMIK` = 0, `F_YEDEK3` = 0, `F_YEDEK4` = 0, `F_YEDEK5` = 0, `FIRMA_DOVTIP` = 0, `FIRMA_DOVTUT` = 0, `FIRMA_DOVMAL` = 0, `I_YEDEK8` = 0, `KKMALF` = 0, `L_YEDEK9` = 0, `LISTE_FIAT` = 0, `OLCUBR` = 0, `ONAYNUM` = 0, `ONAYTIPI` = 'A', `PROMASYON_KODU` = 0, `REDMIK` = 0, `REDNEDEN` = 0, `SATISK1TIP` = 0, `SATISK2TIP` = 0, `SATISK3TIP` = 0, `SATISK4TIP` = 0, `SATISK5TIP` = 0, `SATISK6TIP` = 0, `STHAR_GCMIK` = 0, `STHAR_GCMIK2` = 0, `STHAR_NF` = 0, `STHAR_BF` = 0, `STHAR_IAF` = 0, `STHAR_KDV` = 0, `STHAR_SATISK` = 0, `STHAR_MALFISK` = 0, `STHAR_SATISK2` = 0, `STHAR_DOVTIP` = 0, `STHAR_DOVFIAT` = 0, `STHAR_ODEGUN` = 0, `STRA_SATISK3` = 0, `STRA_SATISK4` = 0, `STRA_SATISK5` = 0, `STRA_SATISK6` = 0, `STRA_SIPKONT` = 0, `STRA_IRSKONT` = 0, `YAPKOD` = 0, `SIRA` = 0
 
-
 ## TBLTAHSILAT
 
 Hızlı tahsilat kayıtları
@@ -689,7 +713,6 @@ Hızlı tahsilat kayıtları
 |---|---|---|---|
 | `TAHSILAT_PKEY` | `INCKEYNO` | evet | clustered |
 | `TBLTAHSILAT_IND_1` | `ENTEGREFKEY` | hayır | nonclustered |
-
 
 ## TBLNAKLIYE
 
@@ -745,7 +768,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 
 **Varsayılan değerler:** `BIRIMMALIYET` = 0, `EKMALIYET1` = 0, `EKMALIYET2` = 0, `EKMALIYET3` = 0, `EKMALIYET4` = 0, `F_YEDEK5` = 0, `F_YEDEK6` = 0, `TASIMABRUTMALIYET` = 0, `TASIMANETMALIYET` = 0, `TOPLAMMESAFE` = 0, `TOPLAMAGIRLIK` = 0, `TOPLAMMALIYET` = 0
 
-
 ## TBLNAKLIYEBELGELINK
 
 Nakliyeye bağlı belgeler
@@ -778,7 +800,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 | `TBLNAKLIYEBELGELINK_FKEY2` | `BELGETIPI`, `BELGENO`, `CARI_KOD` |
 
 **Varsayılan değerler:** `F_YEDEK5` = 0, `F_YEDEK6` = 0
-
 
 ## TBLKAMYONSB
 
@@ -831,7 +852,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `S_YEDEK1` (varchar 8), `F_YEDEK1` (TDBFLOAT
 
 **Varsayılan değerler:** `BIRIMMALIYET` = 0, `DARASI` = 0, `F_YEDEK1` = 0, `ISTIHABADEDI` = 0
 
-
 ## TBLFATUNO
 
 Fatura, irsaliye ve sipariş numaraları
@@ -855,7 +875,6 @@ Fatura, irsaliye ve sipariş numaraları
 | `TBLFATUNO_IND_2` | `TIP` | hayır | nonclustered |
 
 **Varsayılan değerler:** `NUMARA` = 0
-
 
 ## TBLFATUEK
 
@@ -911,7 +930,6 @@ Yedek alanlar: `S_YEDEK1` (varchar 8), `S_YEDEK2` (varchar 8), `S_YEDEK3` (varch
 
 **Varsayılan değerler:** `F_YEDEK5` = 0, `F_YEDEK6` = 0, `F_YEDEK7` = 0, `F_YEDEK8` = 0, `G_YEDEK11` = 0, `I_YEDEK9` = 0, `I_YEDEK10` = 0
 
-
 ## TBLFATUSERI
 
 Fatura serileri
@@ -937,7 +955,6 @@ Fatura serileri
 | Ad | Alanlar |
 |---|---|
 | `TBLFATUSERI_FKEY` | `SUBE_KODU` |
-
 
 ## TBLFATUVADE
 
@@ -975,7 +992,6 @@ Yedek alanlar: `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (T
 | `TBLFATUVADEFKEY1` | `SUBE_KODU` |
 
 **Varsayılan değerler:** `F_YEDEK1` = 0, `F_YEDEK2` = 0, `F_YEDEK3` = 0, `I_YEDEK4` = 0, `I_YEDEK5` = 0, `ODEMEGUNU` = 0, `TUTAR` = 0, `ORAN` = 0
-
 
 ## TBLAFATUPRM
 
@@ -1204,6 +1220,19 @@ Alış faturası parametreleri
 | `IHREXPORTREF` | char | 1 | evet |  | İrsaliyede ihracat referansı |
 | `IHR_OTV_HESAPLA` | char | 1 | evet |  | İhracatta ÖTV hesaplansın |
 | `IHR_OTV_HESAP_KOD2` | char | 1 | evet |  | İhracat ÖTV'sinde kullanılan özel kod |
+| `FIYATOLCUBR` | char | 1 | evet |  | Fiyat, girilen ölçü birimi üzerinden değiştirilsin |
+| `ALISTANSATISBELGE` | char | 1 | evet |  | Alış belgesinden satış belgesi oluşturulsun |
+| `SIPKAPA` | char | 1 | evet |  | Siparişe bağlı belgede sipariş kapama açılsın |
+| `KDVHARICBRUTNET` | char | 1 | evet |  | KDV hariç faturada KDV iskontodan önce hesaplansın |
+| `KKEGMASRAFORAN` | TDBFLOAT | 13 | evet |  | KKEG masraf oranı † |
+| `KKEGKIRASINIR` | TDBFLOAT | 13 | evet |  | KKEG için kira sınırı † |
+| `KKEGKDVOTVSINIR` | TDBFLOAT | 13 | evet |  | KKEG için KDV ve ÖTV sınırı † |
+| `HALFATURASI` | char | 1 | evet |  | Hal faturası kullanılsın |
+| `FAT_ALTM3_VARMI` | char | 1 | evet |  | 3. ek maliyet kullanılsın |
+| `FAT_ALTM3_TANIM` | varchar | 20 | evet |  | 3. ek maliyetin adı |
+| `GEKAP` | char | 1 | evet |  | GEKAP uygulaması kullanılsın |
+| `HIZLIODEME` | char | 1 | evet |  | Firma kredi kartıyla hızlı ödeme |
+| `STOPAJUYGULAMASI` | TDBSMALLINT | 2 | evet |  | Stopaj uygulaması |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C_YEDEK4` (char 1), `C_YEDEK5` (char 1), `C_YEDEK6` (char 1), `C_YEDEK7` (char 1), `C_YEDEK8` (char 1), `C_YEDEK9` (char 1), `C_YEDEK10` (char 1), `C_YEDEK11` (char 1), `C_YEDEK12` (char 1), `C_YEDEK13` (char 1), `C_YEDEK14` (char 1), `C_YEDEK15` (char 1), `C_YEDEK16` (char 1), `C_YEDEK17` (char 1), `C_YEDEK18` (char 1), `C_YEDEK19` (char 1), `C_YEDEK20` (char 1)
 
@@ -1212,7 +1241,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C
 | İndeks | Alanlar | Benzersiz | Tür |
 |---|---|---|---|
 | `TBLAFATUPRM_PKEY` | `SUBE_KODU` | evet | clustered |
-
 
 ## TBLARACTIP
 
@@ -1238,7 +1266,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 | `TBLARACTIP_PKEY1` | `ARACTIPKOD` | evet | clustered |
 
 **Varsayılan değerler:** `BIRIMMALIYET` = 0, `F_YEDEK5` = 0, `F_YEDEK6` = 0, `ISTIHABHADDI` = 0
-
 
 ## TBLKUMGENEL
 
@@ -1266,7 +1293,6 @@ Sevk emri oluşturulan siparişler
 | `TBLKUMGENEL_PKEY` | `FUNCTIONID`, `ANAHTAR` | evet | clustered |
 
 **Varsayılan değerler:** `TOPLAM1` = 0, `TOPLAM2` = 0, `TOPLAM3` = 0, `TOPLAM4` = 0, `TOPLAM5` = 0, `TOPLAM6` = 0
-
 
 ## TBLMASRAF
 
@@ -1301,7 +1327,6 @@ Yedek alanlar: `S_YEDEK1` (varchar 35), `S_YEDEK2` (varchar 35), `S_YEDEK3` (var
 | `TBLMASRAF_FKEY` | `SUBE_KODU` |
 | `TBLMASRAF_FKEY2` | `ISLETME_KODU` |
 
-
 ## TBLFATKALEMILISKI
 
 Grup koşuluna bağlı belge kalemleri
@@ -1328,7 +1353,6 @@ Grup koşuluna bağlı belge kalemleri
 | İndeks | Alanlar | Benzersiz | Tür |
 |---|---|---|---|
 | `TBLFATKALEMILISKI_PKEY` | `INCKEYNO` | evet |  |
-
 
 ## TBLFATUIRS
 
@@ -1411,6 +1435,15 @@ Fatura ve irsaliye başlıkları
 | `BRMALIYET` | TDBFLOAT | 13 | evet |  | Birim maliyet |
 | `KOSVADEGUNU` | TDBSMALLINT | 2 | evet |  | Koşul vade günü |
 | `YAPKOD` | varchar | 15 | evet | FK | Esnek yapılandırma kodu |
+| `GIB_FATIRS_NO` | varchar | 16 | evet |  | e-Belge numarası (sipariş başlığında kullanılmaz) |
+| `EXTERNALAPPID` | varchar | 50 | evet |  | Dış uygulama numarası (siparişte kullanılmaz) |
+| `EXTERNALREFID` | varchar | 50 | evet |  | Dış referans numarası (siparişte kullanılmaz) |
+| `EBELGE` | TDBINTEGER | 4 | evet |  | e-Belge numarası |
+| `HALFAT` | TDBINTEGER | 4 | evet |  | Hal faturası mı † |
+| `FAT_ALTM3` | TDBFLOAT | 13 | evet |  | Ek maliyet 3 |
+| `DOVBAZTAR` | TDBDATETIME | 8 | evet |  | Döviz baz tarihi |
+| `OTVTEVTUTAR` | TDBFLOAT | 13 | evet |  | ÖTV tevkifat tutarı |
+| `TOPGIRDEPO` | TDBSMALLINT | 2 | evet |  | Toplu giriş deposu |
 
 Yedek alanlar: `YEDEK22` (varchar 2), `YEDEK` (char 1), `YEDEK2` (varchar 7), `S_YEDEK1` (TDBBELGENO 15), `S_YEDEK2` (varchar 8), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `F_YEDEK5` (TDBFLOAT 13), `C_YEDEK6` (char 1), `B_YEDEK7` (TDBBYTE 1), `I_YEDEK8` (TDBSMALLINT 2), `L_YEDEK9` (TDBINTEGER 4), `D_YEDEK10` (TDBDATETIME 8)
 
@@ -1440,7 +1473,6 @@ Yedek alanlar: `YEDEK22` (varchar 2), `YEDEK` (char 1), `YEDEK2` (varchar 7), `S
 | `TBLFATUIRSYAPKODFKEY` | `YAPKOD` |
 
 **Varsayılan değerler:** `B_YEDEK7` = 0, `BAG_TUTAR` = 0, `BRMALIYET` = 0, `BRUTTUTAR` = 0, `DOVIZTIP` = 0, `DOVIZTUT` = 0, `EXPORTTYPE` = 0, `F_YEDEK3` = 0, `F_YEDEK4` = 0, `F_YEDEK5` = 0, `FAT_ALTM1` = 0, `FAT_ALTM2` = 0, `FATKALEM_ADEDI` = 0, `GEN_ISK1T` = 0, `GEN_ISK2T` = 0, `GEN_ISK3T` = 0, `GEN_ISK1O` = 0, `GEN_ISK2O` = 0, `GEN_ISK3O` = 0, `GENELTOPLAM` = 0, `GENISK1TIP` = 0, `GENISK2TIP` = 0, `GENISK3TIP` = 0, `I_YEDEK8` = 0, `KDV_DAHIL_BRUT_TOP` = 0, `KDV_TENZIL` = 0, `L_YEDEK9` = 0, `MALFAZLASIKDVSI` = 0, `MFAZ_ISKT` = 0, `ODEMEGUNU` = 0, `ONAYNUM` = 0, `ONAYTIPI` = 'A', `SAT_ISKT` = 0, `SIRANO` = 0, `TOPLAM_MIK` = 0, `YUVARLAMA` = 0, `KDV` = 0, `TIPI` = 0, `TOPDEPO` = 0
-
 
 ## TBLFARKLITESLIM
 
@@ -1479,7 +1511,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `S
 
 **Varsayılan değerler:** `F_YEDEK1` = 0, `F_YEDEK2` = 0, `F_YEDEK3` = 0, `MIKTAR` = 0
 
-
 ## TBLKALEMDETAY
 
 İhracat faturası kalem detayları
@@ -1511,6 +1542,15 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `S
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
+| `KUNYENO` | varchar | 50 | evet |  | Künye numarası |
+| `MALSAHIBI` | varchar | 100 | evet |  | Mal sahibi |
+| `MALSAHIBITCKNO` | varchar | 11 | evet |  | Mal sahibinin kimlik/vergi numarası |
+| `GEKAPTUTAR` | TDBFLOAT | 13 | evet |  | GEKAP tutarı |
+| `GEKAPAMBALAJTUTAR` | TDBFLOAT | 13 | evet |  | GEKAP ambalaj tutarı |
+| `OTVTEVTUTAR` | TDBFLOAT | 13 | evet |  | ÖTV tevkifat tutarı |
+| `STOPAJORAN` | TDBFLOAT | 13 | evet |  | Stopaj oranı |
+| `STOPAJTUTAR` | TDBFLOAT | 13 | evet |  | Stopaj tutarı |
+| `STOKURS_INCKEYNO` | TDBINTEGER | 4 | evet |  | Üretim sonu kaydı (TBLSTOKURS.INCKEYNO) |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK3` (char 1), `C_YEDEK2` (char 1), `C_YEDEK4` (char 1), `B_YEDEK1` (TDBBYTE 1), `B_YEDEK2` (TDBBYTE 1), `S_YEDEK1` (varchar 255), `S_YEDEK2` (varchar 255), `S_YEDEK3` (varchar 255), `S_YEDEK4` (varchar 255), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `D_YEDEK3` (TDBDATETIME 8), `D_YEDEK4` (TDBDATETIME 8)
 
@@ -1524,10 +1564,9 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK3` (char 1), `C_YEDEK2` (char 1), `C
 | `TBLKALEMDETAY_IND2` | `SUBE_KODU` | hayır | nonclustered |
 | `TBLKALEMDETAY_PKEY` | `INCKEYNO` | evet | clustered |
 
-
 ## TBLFASTREPORTDATA
 
-FastReport verileri *
+FastReport verileri
 
 **Birincil anahtar:** `DIZAYNID`, `DATAVIEW`
 
@@ -1558,10 +1597,9 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (TDBDATETIME
 |---|---|
 | `TBLFASTREPORTDATA_FKEY1` | `DIZAYNID` |
 
-
 ## TBLKAMYONSOFOR
 
-Araç şoförleri *
+Araç şoförleri
 
 **Birincil anahtar:** `PLAKA`, `SOFORISIM`
 
@@ -1589,10 +1627,9 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 |---|---|
 | `TBLKAMYONSOFOR_FKEY` | `PLAKA` |
 
-
 ## TBLFASTREPORTDIZAYN
 
-FastReport tasarımları *
+FastReport tasarımları
 
 **Birincil anahtar:** `DIZAYNID`
 
@@ -1610,6 +1647,7 @@ FastReport tasarımları *
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
+| `SABLON` | varbinary | -1 | evet |  | Şablon |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
@@ -1624,7 +1662,6 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (TDBDATETIME
 | Ad | Alanlar |
 |---|---|
 | `TBLFASTREPORTDIZAYN_FKEY1` | `DIZAYNID` |
-
 
 ## TBLEFATURA
 
@@ -1657,7 +1694,6 @@ e-Fatura kayıtları
 
 Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (int 4), `YEDEK4` (int 4), `YEDEK5` (float 8), `YEDEK6` (float 8), `YEDEK7` (datetime 8), `YEDEK8` (datetime 8), `YEDEK9` (varchar 250), `YEDEK10` (varchar 250), `YEDEK11` (varchar 250), `YEDEK12` (varchar 250)
 
-
 ## TBLEFATZARF
 
 e-Fatura ve yanıt zarfları
@@ -1687,7 +1723,6 @@ e-Fatura ve yanıt zarfları
 
 Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (int 4), `YEDEK4` (int 4), `YEDEK5` (float 8), `YEDEK6` (float 8), `YEDEK7` (datetime 8), `YEDEK8` (datetime 8), `YEDEK9` (varchar 50), `YEDEK10` (varchar 50)
 
-
 ## TBLEFATYANIT
 
 e-Fatura uygulama ve sistem yanıtları
@@ -1709,7 +1744,6 @@ e-Fatura uygulama ve sistem yanıtları
 | `DUZELTMETARIHI` | datetime | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (int 4), `YEDEK4` (int 4), `YEDEK5` (float 8), `YEDEK6` (float 8), `YEDEK7` (datetime 8), `YEDEK8` (datetime 8), `YEDEK9` (varchar 50), `YEDEK10` (varchar 50)
-
 
 ## TBLEFATMAS
 
@@ -1771,9 +1805,9 @@ e-Fatura üst bilgileri
 | `TAXEXEMPTIONREASONCODE` | int | 4 | evet |  | KDV istisna kodu |
 | `PAYMENTMEANSCODE` | varchar | 5 | evet |  | Ödeme şekli kodu |
 | `DLVTERMSID` | varchar | 5 | evet |  | Teslim şekli kodu |
+| `KULSUBEKODU` | TDBSMALLINT | 2 | evet |  | Bilgilendirilecek kullanıcının şubesi |
 
 Yedek alanlar: `YEDEK11` (varchar 250), `YEDEK12` (varchar 250), `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
-
 
 ## TBLFATUIRSEK
 
@@ -1806,7 +1840,6 @@ Belgenin indirilecek KDV ek bilgileri
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
-
 ## TBLEFATPRM
 
 e-Fatura parametreleri
@@ -1827,7 +1860,14 @@ e-Fatura parametreleri
 | `UBLVERSION` | TDBBYTE | 1 | evet |  | UBL sürümü |
 | `IHRACAT` | char | 1 | evet |  | İhracat e-faturası kullanılıyor mu |
 | `CHGPROFILEID` | char | 1 | evet |  | Senaryo belge bazında seçilsin |
-
+| `IRSALIYE` | char | 1 | evet |  | İrsaliye bağlantısı kullanılsın |
+| `ESLFATGOSTERME` | char | 1 | evet |  | Eşleştirme ekranı fatura girişinde gösterilmesin |
+| `ESLDEKGOSTERME` | char | 1 | evet |  | Eşleştirme ekranı dekont kaydında gösterilmesin |
+| `ALIASSEC` | char | 1 | evet |  | Cari etiketi seçilebilsin |
+| `HARICIFATSIL` | char | 1 | evet |  | Harici yolla iptal edilen fatura 8 gün içinde silinebilsin |
+| `IRSBIRIMETIKET` | varchar | 200 | evet |  | İrsaliye gönderici birim etiketi |
+| `CARISABLON` | char | 1 | evet |  | Carinin e-İrsaliye şablonu kullanılsın |
+| `IRSKABUL` | char | 1 | evet |  | Kabul yanıtı gelmeyen irsaliye faturalanmasın |
 
 ## TBLEARSIV
 
@@ -1859,7 +1899,6 @@ e-Arşiv faturaları
 
 Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (int 4), `YEDEK4` (int 4), `YEDEK5` (float 8), `YEDEK6` (float 8), `YEDEK7` (datetime 8), `YEDEK8` (datetime 8), `YEDEK9` (varchar 250), `YEDEK10` (varchar 250), `YEDEK11` (varchar 250), `YEDEK12` (varchar 250)
 
-
 ## TBLEARSIVPRM
 
 e-Arşiv parametreleri
@@ -1878,7 +1917,6 @@ e-Arşiv parametreleri
 | `COKLUBIRIM` | char | 1 | evet |  | Çoklu ölçü birimi kullanılsın |
 | `EFATTEVKOD` | TDBINTEGER | 4 | evet |  | e-Fatura tevkifat kodu |
 
-
 ## TBLEARSIVLOG
 
 e-Arşiv gönderim logları
@@ -1896,7 +1934,6 @@ e-Arşiv gönderim logları
 | `KAYIT_TARIHI` | datetime | 8 | hayır |  | Kayıt tarihi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (datetime 8), `D_YEDEK2` (datetime 8), `F_YEDEK1` (decimal 13), `F_YEDEK2` (decimal 13), `I_YEDEK1` (int 4), `I_YEDEK2` (int 4), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
-
 
 ## TBLEFATKALEM
 
@@ -1941,7 +1978,6 @@ e-Fatura kalemleri
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
-
 ## TBLEFATKALEMDELIVERY
 
 e-Fatura ihracat teslimat detayları
@@ -1955,7 +1991,6 @@ e-Fatura ihracat teslimat detayları
 | `DLVSHPTRAHNDACTID` | varchar | 20 | hayır |  | Paket (kap) numarası |
 | `DLVSHPTRAHNDACTQUANTITY` | TDBFLOAT | 13 | hayır |  | Paket (kap) adedi |
 | `DLVSHPTRAHNDACTPCKTYPCODE` | varchar | 10 | hayır |  | Paket (kap) tipi kodu |
-
 
 ## TBLEFATKALEMNOTES
 
@@ -1972,7 +2007,6 @@ e-Fatura kalem notları
 | `CAPTION` | varchar | 50 | evet |  | Başlık |
 | `DESCRIPTION` | varchar | 50 | evet |  | Açıklama |
 | `NOTE` | varchar | -1 | evet |  | Not |
-
 
 ## TBLEFATKALEMTAX
 
@@ -1996,7 +2030,6 @@ e-Fatura kalem vergileri
 | `TAXTYPECODE` | varchar | 50 | evet |  | Vergi türü kodu |
 | `TAXEXEMPTIONREASONCODE` | int | 4 | evet |  | KDV istisna kodu |
 
-
 ## TBLEFATKISIT
 
 Gelen e-fatura kısıtları
@@ -2016,7 +2049,6 @@ Gelen e-fatura kısıtları
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `D_YEDEK7` (TDBDATETIME 8), `D_YEDEK8` (TDBDATETIME 8), `V_YEDEK10` (varchar 50), `V_YEDEK11` (varchar 50)
-
 
 ## TBLEFATMASTAX
 
@@ -2039,7 +2071,6 @@ e-Fatura genel vergi toplamları
 | `TAXTYPECODE` | varchar | 50 | evet |  | Vergi türü kodu |
 | `TAXEXEMPTIONREASONCODE` | int | 4 | evet |  | KDV istisna kodu |
 
-
 ## TBLEFATNOTES
 
 e-Fatura notları
@@ -2055,7 +2086,6 @@ e-Fatura notları
 | `NOTE` | varchar | -1 | evet |  | Not |
 | `INCKEYNO` | TDBINTEGER | 4 | hayır |  | Otomatik artan kayıt numarası |
 
-
 ## TBLEFATOZELKOD
 
 e-Belge özel kodları
@@ -2069,7 +2099,6 @@ e-Belge özel kodları
 | `ACIKLAMA` | varchar | 150 | evet |  | Açıklama |
 
 Yedek alanlar: `IYEDEK1` (int 4), `SYEDEK1` (varchar 50)
-
 
 ## TBLEFATSERI
 
@@ -2085,7 +2114,6 @@ e-Belge serileri ve birim kodları
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
-
 ## TBLEFATUNO
 
 e-Belgelerde son kullanılan numaralar
@@ -2098,7 +2126,6 @@ e-Belgelerde son kullanılan numaralar
 | `SERI` | char | 3 | evet |  | Seri |
 | `TIP` | char | 1 | hayır |  | Tip |
 | `NUMARA` | TDBBELGENO | 15 | evet |  | Belge numarası |
-
 
 ## TBLTEVKIFATKOD
 
@@ -2118,9 +2145,10 @@ Tevkifat kod ve oranları
 | `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
+| `ISLETME_KODU` | TDBSMALLINT | 2 | hayır |  | İşletme kodu |
+| `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `D_YEDEK7` (TDBDATETIME 8), `D_YEDEK8` (TDBDATETIME 8), `S_YEDEK9` (varchar 50), `S_YEDEK10` (varchar 50)
-
 
 ## TBLEFATURALOG
 
@@ -2152,3 +2180,282 @@ e-Fatura ölçü birimi eşleşmeleri
 | `DUZELTMETARIHI` | datetime |  |  |  | Son düzeltme tarihi |
 
 Yedek alanlar: `YEDEK1` (char), `YEDEK2` (char), `YEDEK3` (int), `YEDEK4` (int), `YEDEK5` (float), `YEDEK6` (float), `YEDEK7` (datetime), `YEDEK8` (datetime), `YEDEK9` (varchar), `YEDEK10` (varchar)
+
+## TBLEATIK
+
+Elektronik atık (e-atık) kayıtları
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER | 4 | hayır |  | Otomatik artan kayıt numarası |
+| `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
+| `KAYITTIPI` | char | 1 | evet |  | Kayıt tipi |
+| `ATIK_KODU` | varchar | 35 | evet |  | Atığın stok kodu |
+| `ATIIK_ADI` | varchar | 100 | evet |  | Atık adı |
+| `ATIK_TARIH` | TDBDATETIME | 8 | evet |  | Atık tarihi |
+| `ATIK_MIKTAR` | TDBFLOAT | 13 | evet |  | Atık miktarı (adet) |
+| `ATIK_AGIRLIK` | TDBFLOAT | 13 | evet |  | Atık ağırlığı (gram) |
+| `GERI_DONUSTURULDU` | char | 1 | evet |  | Geri dönüştürüldü mü (E/H) |
+| `ATIK_ACIKLAMA` | varchar | 50 | evet |  | Atık açıklaması |
+| `KAYITYAPANKUL` | varchar | 12 | evet |  | Kaydı oluşturan kullanıcı |
+| `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
+| `DUZELTMEYAPANKUL` | varchar | 12 | evet |  | Son düzelten kullanıcı |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
+
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 4), `L_YEDEK2` (TDBINTEGER 4), `L_YEDEK3` (TDBINTEGER 4), `L_YEDEK4` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `D_YEDEK3` (TDBDATETIME 8), `D_YEDEK4` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
+
+## TBLEIRSABLON
+
+e-İrsaliye ek bilgi şablonları
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `TEMPLATEID` | varchar | 45 | hayır |  | Şablon adı |
+| `LICENSEPLATEID` | varchar | 20 | evet |  | Araç plakası |
+| `CARRIERVKN` | varchar | 15 | evet |  | Taşıyıcının vergi numarası |
+| `CARRIERNAME` | varchar | 50 | evet |  | Taşıyıcının unvanı |
+| `CARRIERSUBCITY` | varchar | 50 | evet |  | Taşıyıcının ilçesi |
+| `CARRIERCITY` | varchar | 50 | evet |  | Taşıyıcının ili |
+| `CARRIERCOUNTRY` | varchar | 50 | evet |  | Taşıyıcının ülkesi |
+| `CARRIERPOSTAL` | varchar | 8 | evet |  | Taşıyıcının posta kodu |
+| `DPERSON1FIRSTNAME` | varchar | 50 | evet |  | 1. şoförün adı |
+| `DPERSON1FAMILYNAME` | varchar | 50 | evet |  | 1. şoförün soyadı |
+| `DPERSON1TITLE` | varchar | 50 | evet |  | 1. şoförün açıklaması |
+| `DPERSON1NID` | varchar | 20 | evet |  | 1. şoförün T.C. kimlik numarası |
+| `DPERSON2FIRSTNAME` | varchar | 50 | evet |  | 2. şoförün adı |
+| `DPERSON2FAMILYNAME` | varchar | 50 | evet |  | 2. şoförün soyadı |
+| `DPERSON2TITLE` | varchar | 50 | evet |  | 2. şoförün açıklaması |
+| `DPERSON2NID` | varchar | 20 | evet |  | 2. şoförün T.C. kimlik numarası |
+| `DPERSON3FIRSTNAME` | varchar | 50 | evet |  | 3. şoförün adı |
+| `DPERSON3FAMILYNAME` | varchar | 50 | evet |  | 3. şoförün soyadı |
+| `DPERSON3TITLE` | varchar | 50 | evet |  | 3. şoförün açıklaması |
+| `DPERSON3NID` | varchar | 20 | evet |  | 3. şoförün T.C. kimlik numarası |
+| `DORSEPLAKA1` | varchar | 20 | evet |  | 1. dorse plakası |
+| `DORSEPLAKA2` | varchar | 20 | evet |  | 2. dorse plakası |
+| `DORSEPLAKA3` | varchar | 20 | evet |  | 3. dorse plakası |
+| `ACIKLAMA` | varchar | 150 | evet |  | Açıklama |
+| `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
+| `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
+| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
+| `ISLETME_KODU` | TDBSMALLINT | 2 | hayır |  | İşletme kodu |
+
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
+
+## TBLEIRSEK
+
+e-İrsaliye ek bilgileri (taşıyıcı, şoför, plaka)
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `GIB_FATIRS_NO` | varchar | 16 | hayır |  | e-Belge numarası (sipariş başlığında kullanılmaz) |
+| `LICENSEPLATEID` | varchar | 20 | evet |  | Araç plakası |
+| `CARRIERVKN` | varchar | 15 | evet |  | Taşıyıcının vergi numarası |
+| `CARRIERNAME` | varchar | 100 | evet |  | Taşıyıcının unvanı |
+| `CARRIERSUBCITY` | varchar | 50 | evet |  | Taşıyıcının ilçesi |
+| `CARRIERCITY` | varchar | 50 | evet |  | Taşıyıcının ili |
+| `CARRIERCOUNTRY` | varchar | 50 | evet |  | Taşıyıcının ülkesi |
+| `CARRIERPOSTAL` | varchar | 8 | evet |  | Taşıyıcının posta kodu |
+| `DPERSON1FIRSTNAME` | varchar | 50 | evet |  | 1. şoförün adı |
+| `DPERSON1FAMILYNAME` | varchar | 50 | evet |  | 1. şoförün soyadı |
+| `DPERSON1TITLE` | varchar | 50 | evet |  | 1. şoförün açıklaması |
+| `DPERSON1NID` | varchar | 20 | evet |  | 1. şoförün T.C. kimlik numarası |
+| `DPERSON2FIRSTNAME` | varchar | 50 | evet |  | 2. şoförün adı |
+| `DPERSON2FAMILYNAME` | varchar | 50 | evet |  | 2. şoförün soyadı |
+| `DPERSON2TITLE` | varchar | 50 | evet |  | 2. şoförün açıklaması |
+| `DPERSON2NID` | varchar | 20 | evet |  | 2. şoförün T.C. kimlik numarası |
+| `DPERSON3FIRSTNAME` | varchar | 50 | evet |  | 3. şoförün adı |
+| `DPERSON3FAMILYNAME` | varchar | 50 | evet |  | 3. şoförün soyadı |
+| `DPERSON3TITLE` | varchar | 50 | evet |  | 3. şoförün açıklaması |
+| `DPERSON3NID` | varchar | 20 | evet |  | 3. şoförün T.C. kimlik numarası |
+| `SEVKTAR` | TDBDATETIME | 8 | evet |  | Sevk tarihi ve saati |
+| `DORSEPLAKA1` | varchar | 20 | evet |  | 1. dorse plakası |
+| `DORSEPLAKA2` | varchar | 20 | evet |  | 2. dorse plakası |
+| `DORSEPLAKA3` | varchar | 20 | evet |  | 3. dorse plakası |
+| `MATBUKULLANILSIN` | TDBSMALLINT | 2 | evet |  | Matbu belge kullanılsın |
+| `MATBUNO` | varchar | 50 | evet |  | Matbu belge numarası |
+| `MATBUTARIH` | TDBDATETIME | 8 | evet |  | Matbu belge tarihi |
+
+## TBLEIRSKALEM
+
+e-İrsaliye kalemleri
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `EIRSMASINC` | TDBINTEGER | 4 | evet |  | e-İrsaliye başlığının kayıt numarası |
+| `STOK_KODU` | TDBSTOKKOD | 35 | evet |  | Stok kodu |
+| `STOK_ADI` | varchar | 100 | evet |  | Stok adı |
+| `STRA_GCMIK` | TDBFLOAT | 13 | evet |  | Miktar |
+| `OLCUBR` | varchar | 3 | evet |  | Ölçü birimi |
+| `SIPARISNO` | varchar | 50 | evet |  | Sipariş numarası |
+| `SIPKONT` | TDBINTEGER | 4 | evet |  | Siparişteki satır numarası |
+| `SIPARIS_TARIH` | TDBDATETIME | 8 | evet |  | Sipariş tarihi |
+| `SIRA` | TDBINTEGER | 4 | evet |  | Sıra numarası |
+
+## TBLEIRSMAS
+
+e-İrsaliye başlıkları; gönderici ve alıcı bilgileri
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER | 4 | hayır |  | Otomatik artan kayıt numarası |
+| `EFATINCKEYNO` | TDBINTEGER | 4 | evet |  | Bağlı e-fatura kaydı |
+| `FATIRS_NO` | varchar | 17 | evet |  | Belge numarası |
+| `CARIKOD` | varchar | 15 | evet |  | Cari kodu |
+| `FTIRSIP` | char | 1 | evet |  | Belge tipi (1 satış fat., 2 alış fat., 3 satış irs., 4 alış irs., 6 müşteri sip., 7 satıcı sip.) |
+| `SUPP_CARI_ISIM` | varchar | 100 | evet |  | Göndericinin unvanı |
+| `TARIH` | TDBDATETIME | 8 | evet |  | İşlem tarihi |
+| `SUPP_CARI_VERGINUMARASI` | varchar | 15 | evet |  | Göndericinin vergi numarası |
+| `SUPP_CARI_TCKIMLIKNO` | varchar | 15 | evet |  | Göndericinin T.C. kimlik numarası |
+| `SUPP_CARI_VERGIDAIRESI` | varchar | 50 | evet |  | Göndericinin vergi dairesi |
+| `SUPP_CARI_ADRES` | varchar | 100 | evet |  | Göndericinin adresi |
+| `SUPP_CARI_ULKEKODU` | varchar | 50 | evet |  | Göndericinin ülke kodu |
+| `SUPP_CARI_IL` | varchar | 50 | evet |  | Göndericinin ili |
+| `SUPP_CARI_ILCE` | varchar | 50 | evet |  | Göndericinin ilçesi |
+| `SUPP_CARI_EMAIL` | varchar | 50 | evet |  | Göndericinin e-posta adresi |
+| `SUPP_CARI_WEBSITEURI` | varchar | 50 | evet |  | Göndericinin web adresi |
+| `DURUM` | TDBBYTE | 1 | evet |  | Durum |
+| `UUID` | varchar | 200 | evet |  | e-Belge benzersiz numarası (ETTN) |
+| `RESPONSECODE` | TDBINTEGER | 4 | evet |  | Yanıt kodu |
+| `SENDERNAME` | varchar | 200 | evet |  | Gönderen unvanı |
+| `SENDERVNO` | varchar | 50 | evet |  | Gönderen vergi numarası |
+| `CUST_CARI_VERGINUMARASI` | varchar | 15 | evet |  | Alıcının vergi numarası |
+| `CUST_CARI_VERGIDAIRESI` | varchar | 50 | evet |  | Alıcının vergi dairesi |
+| `CUST_CARI_ISIM` | varchar | 100 | evet |  | Alıcının unvanı |
+| `CUST_CARI_ADRES` | varchar | 100 | evet |  | Alıcının adresi |
+| `CUST_CARI_ULKEKODU` | varchar | 50 | evet |  | Alıcının ülke kodu |
+| `CUST_CARI_IL` | varchar | 50 | evet |  | Alıcının ili |
+| `CUST_CARI_ILCE` | varchar | 50 | evet |  | Alıcının ilçesi |
+| `CUST_CARI_WEBSITEURI` | varchar | 50 | evet |  | Alıcının web adresi |
+| `CUST_CARI_TCKIMLIKNO` | varchar | 15 | evet |  | Alıcının T.C. kimlik numarası |
+| `SHIP_LICENSEPLATEID` | varchar | 20 | evet |  | Araç plakası |
+| `SHIP_CARRIERVKN` | varchar | 25 | evet |  | Taşıyıcının vergi numarası |
+| `SHIP_CARRIERNAME` | varchar | 50 | evet |  | Taşıyıcının unvanı |
+| `SHIP_CARRIERSUBCITY` | varchar | 50 | evet |  | Taşıyıcının ilçesi |
+| `SHIP_CARRIERCITY` | varchar | 50 | evet |  | Taşıyıcının ili |
+| `SHIP_CARRIERCOUNTRY` | varchar | 50 | evet |  | Taşıyıcının ülkesi |
+| `SHIP_CARRIERPOSTAL` | varchar | 8 | evet |  | Taşıyıcının posta kodu |
+| `SHIP_DPERSON1FIRSTNAME` | varchar | 50 | evet |  | 1. şoförün adı |
+| `SHIP_DPERSON1FAMILYNAME` | varchar | 50 | evet |  | 1. şoförün soyadı |
+| `SHIP_DPERSON1TITLE` | varchar | 50 | evet |  | 1. şoförün açıklaması |
+| `SHIP_DPERSON1NID` | varchar | 20 | evet |  | 1. şoförün T.C. kimlik numarası |
+| `SHIP_DPERSON2FIRSTNAME` | varchar | 50 | evet |  | 2. şoförün adı |
+| `SHIP_DPERSON2FAMILYNAME` | varchar | 50 | evet |  | 2. şoförün soyadı |
+| `SHIP_DPERSON2TITLE` | varchar | 50 | evet |  | 2. şoförün açıklaması |
+| `SHIP_DPERSON2NID` | varchar | 20 | evet |  | 2. şoförün T.C. kimlik numarası |
+| `SHIP_DPERSON3FIRSTNAME` | varchar | 50 | evet |  | 3. şoförün adı |
+| `SHIP_DPERSON3FAMILYNAME` | varchar | 50 | evet |  | 3. şoförün soyadı |
+| `SHIP_DPERSON3TITLE` | varchar | 50 | evet |  | 3. şoförün açıklaması |
+| `SHIP_DPERSON3NID` | varchar | 20 | evet |  | 3. şoförün T.C. kimlik numarası |
+| `SHIP_SEVKTAR` | TDBDATETIME | 8 | evet |  | Sevk tarihi ve saati |
+| `SHIPDORSEPLAKA1` | varchar | 20 | evet |  | 1. dorse plakası |
+| `SHIPDORSEPLAKA2` | varchar | 20 | evet |  | 2. dorse plakası |
+| `SHIPDORSEPLAKA3` | varchar | 20 | evet |  | 3. dorse plakası |
+| `PROFILEID` | tinyint | 1 | evet |  | e-Fatura senaryosu (0 temel, 1 ticari) |
+| `SUBE_KODU` | TDBSMALLINT | 2 | evet |  | Şube kodu |
+
+## TBLEIRSNOTES
+
+e-İrsaliye notları
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `EIRSMASINC` | TDBINTEGER | 4 | evet |  | e-İrsaliye başlığının kayıt numarası |
+| `TAG` | TDBINTEGER | 4 | evet |  | Etiket † |
+| `CAPTION` | varchar | 50 | evet |  | Başlık |
+| `DESCRIPTION` | varchar | 50 | evet |  | Açıklama |
+| `NOTE` | varchar | -1 | evet |  | Not |
+| `INCKEYNO` | TDBINTEGER | 4 | hayır |  | Otomatik artan kayıt numarası |
+
+## TBLEIRSSERI
+
+e-İrsaliye serileri
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
+| `SERI` | varchar | 3 | hayır |  | Seri |
+| `ACIKLAMA` | varchar | 50 | evet |  | Açıklama |
+
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
+
+## TBLEIRSYANITNO
+
+e-İrsaliyeye gelen yanıtlar
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
+| `SERI` | char | 3 | evet |  | Seri |
+| `TIP` | char | 1 | hayır |  | Tip |
+| `NUMARA` | varchar | 16 | evet |  | Belge numarası |
+
+## TBLHALMASRAFEK
+
+Hal faturasının masrafları
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
+| `FKOD` | char | 1 | hayır |  | Belge tipi (FTIRSIP ile aynı) |
+| `FATIRSNO` | TDBBELGENO | 15 | hayır |  | Belge numarası |
+| `CKOD` | TDBCARIKOD | 15 | hayır |  | Cari kodu |
+| `HKSKOMISYONORAN` | TDBFLOAT | 13 | evet |  | Komisyon oranı |
+| `HKSKOMISYONKDVORAN` | TDBFLOAT | 13 | evet |  | Komisyon KDV oranı |
+| `HKSKOMISYONTUTAR` | TDBFLOAT | 13 | evet |  | Komisyon tutarı |
+| `HKSKOMISYONKDVTUTAR` | TDBFLOAT | 13 | evet |  | Komisyon KDV tutarı |
+| `HKSNAVLUNORAN` | TDBFLOAT | 13 | evet |  | Navlun oranı |
+| `HKSNAVLUNKDVORAN` | TDBFLOAT | 13 | evet |  | Navlun KDV oranı |
+| `HKSNAVLUNTUTAR` | TDBFLOAT | 13 | evet |  | Navlun tutarı |
+| `HKSNAVLUNKDVTUTAR` | TDBFLOAT | 13 | evet |  | Navlun KDV tutarı |
+| `HKSHAMMALIYEORAN` | TDBFLOAT | 13 | evet |  | Hammaliye oranı |
+| `HKSHAMMALIYEKDVORAN` | TDBFLOAT | 13 | evet |  | Hammaliye KDV oranı |
+| `HKSHAMMALIYETUTAR` | TDBFLOAT | 13 | evet |  | Hammaliye tutarı |
+| `HKSHAMMALIYEKDVTUTAR` | TDBFLOAT | 13 | evet |  | Hammaliye KDV tutarı |
+| `HKSGELIRVERGORAN` | TDBFLOAT | 13 | evet |  | Gelir vergisi kesintisi oranı |
+| `HKSGELIRVERKDVORAN` | TDBFLOAT | 13 | evet |  | Gelir vergisi kesintisi KDV oranı |
+| `HKSGELIRVERTUTAR` | TDBFLOAT | 13 | evet |  | Gelir vergisi kesintisi tutarı |
+| `HKSGELIRVERKDVTUTAR` | TDBFLOAT | 13 | evet |  | Gelir vergisi kesintisi KDV tutarı |
+| `HKSBAGTEVGORAN` | TDBFLOAT | 13 | evet |  | Bağ-Kur kesintisi oranı |
+| `HKSBAGTEVKDVORAN` | TDBFLOAT | 13 | evet |  | Bağ-Kur kesintisi KDV oranı |
+| `HKSBAGTEVTUTAR` | TDBFLOAT | 13 | evet |  | Bağ-Kur kesintisi tutarı |
+| `HKSBAGTEVKDVTUTAR` | TDBFLOAT | 13 | evet |  | Bağ-Kur kesintisi KDV tutarı |
+| `HKSRUSUMORAN` | TDBFLOAT | 13 | evet |  | Hal rüsumu oranı |
+| `HKSRUSUMKDVORAN` | TDBFLOAT | 13 | evet |  | Hal rüsumu KDV oranı |
+| `HKSRUSUMTUTAR` | TDBFLOAT | 13 | evet |  | Hal rüsumu tutarı |
+| `HKSRUSUMKDVTUTAR` | TDBFLOAT | 13 | evet |  | Hal rüsumu KDV tutarı |
+| `HKSTICBORSASI` | TDBFLOAT | 13 | evet |  | Ticaret borsası oranı |
+| `HKSTICBORSASIKDVORAN` | TDBFLOAT | 13 | evet |  | Ticaret borsası KDV oranı |
+| `HKSTICBORSASITUTAR` | TDBFLOAT | 13 | evet |  | Ticaret borsası tutarı |
+| `HKSTICBORSASIKDVTUTAR` | TDBFLOAT | 13 | evet |  | Ticaret borsası KDV tutarı |
+| `HKSMILLISAVUNMAFON` | TDBFLOAT | 13 | evet |  | Milli savunma fonu oranı |
+| `HKSMILLISAVUNMAFONKDVORAN` | TDBFLOAT | 13 | evet |  | Milli savunma fonu KDV oranı |
+| `HKSMILLISAVUNMAFONTUTAR` | TDBFLOAT | 13 | evet |  | Milli savunma fonu tutarı |
+| `HKSMILLISAVUNMAFONKDVTUTAR` | TDBFLOAT | 13 | evet |  | Milli savunma fonu KDV tutarı |
+| `HKSNAKLIYE` | TDBFLOAT | 13 | evet |  | Nakliye oranı |
+| `HKSNAKLIYEKDVORAN` | TDBFLOAT | 13 | evet |  | Nakliye KDV oranı |
+| `HKSNAKLIYETUTAR` | TDBFLOAT | 13 | evet |  | Nakliye tutarı |
+| `HKSNAKLIYEKDVTUTAR` | TDBFLOAT | 13 | evet |  | Nakliye KDV tutarı |
+| `HKSDIGERFON` | TDBFLOAT | 13 | evet |  | Diğer masraf oranı |
+| `HKSDIGERKDVORAN` | TDBFLOAT | 13 | evet |  | Diğer masraf KDV oranı |
+| `HKSDIGERTUTAR` | TDBFLOAT | 13 | evet |  | Diğer masraf tutarı |
+| `HKSDIGERKDVTUTAR` | TDBFLOAT | 13 | evet |  | Diğer masraf KDV tutarı |

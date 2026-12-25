@@ -7,7 +7,7 @@
 | [`TBLKASANUM`](#tblkasanum) | Cash slip numbers |
 | [`TBLKASA`](#tblkasa) | Cash transactions |
 | [`TBLKASAMAS`](#tblkasamas) | Cash account cards |
-| [`TBLKASAEK`](#tblkasaek) | Additional information of cash transactions * |
+| [`TBLKASAEK`](#tblkasaek) | Additional information of cash transactions |
 
 ## TBLKASANUM
 
@@ -106,7 +106,7 @@ Cash account cards
 
 ## TBLKASAEK
 
-Additional information of cash transactions *
+Additional information of cash transactions
 
 **Fields**
 

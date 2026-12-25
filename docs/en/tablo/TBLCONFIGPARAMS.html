@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TBLCONFIGPARAMS table: Configuration parameters | Logo Netsis</title>
-<meta name="description" content="Logo Netsis table TBLCONFIGPARAMS: Configuration parameters. Descriptions and types of its 24 fields: INCKEYNO, ISLETME_KODU, SUBE_KODU, YONETICI_MAIL, ON_ONAY_SISTEMI, KAYITYAPANKUL.">
+<meta name="description" content="Logo Netsis table TBLCONFIGPARAMS: Configuration parameters. Descriptions and types of its 34 fields: INCKEYNO, ISLETME_KODU, SUBE_KODU, YONETICI_MAIL.">
 <link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLCONFIGPARAMS.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLCONFIGPARAMS.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLCONFIGPARAMS.html">
@@ -16,7 +16,7 @@
 <main>
 <nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m9">Production</a></nav>
 <h1><code>TBLCONFIGPARAMS</code> table</h1>
-<p>Configuration parameters *. Part of the Production module in the Logo Netsis database.</p>
+<p>Configuration parameters. Part of the Production module in the Logo Netsis database.</p>
 <p>Primary key: <code>INCKEYNO</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -32,6 +32,16 @@
 <tr><td><code>TEKLIF_GUNCELLE</code></td><td>Update the quotation</td><td>char (1)</td></tr>
 <tr><td><code>TEKLIF_KONFIG</code></td><td>Whether quotations are configured</td><td>char (1)</td></tr>
 <tr><td><code>SIPARIS_KONFIG</code></td><td>Whether orders are configured</td><td>char (1)</td></tr>
+<tr><td><code>TALEP_KONFIG</code></td><td>Can requests be configured</td><td>char (1)</td></tr>
+<tr><td><code>SIPARIS_GUNCELLE</code></td><td>Update the order on approval</td><td>char (1)</td></tr>
+<tr><td><code>TALEP_GUNCELLE</code></td><td>Update the request on approval</td><td>char (1)</td></tr>
+<tr><td><code>BELGE_SATIR_KAPAT</code></td><td>Close the linked document line when a draft is rejected</td><td>char (1)</td></tr>
+<tr><td><code>BIRLIKTELIK</code></td><td>Compatibility check in configurations</td><td>char (1)</td></tr>
+<tr><td><code>HATA_ONAYLAMA</code></td><td>Configurations with errors cannot be approved</td><td>char (1)</td></tr>
+<tr><td><code>HATA_BELG_KULLANMA</code></td><td>Configurations with errors cannot be used in documents</td><td>char (1)</td></tr>
+<tr><td><code>BIRLIKTELIK_OTO_SECIM</code></td><td>Pick the only remaining option automatically</td><td>char (1)</td></tr>
+<tr><td><code>OZELLIK_KOPYALAMA</code></td><td>Change shared properties automatically</td><td>char (1)</td></tr>
+<tr><td><code>GUNCELLEME_MODU_ACIK</code></td><td>Open the configurator in edit mode</td><td>char (1)</td></tr>
 <tr><td><code>C_YEDEK1</code></td><td>Reserved field</td><td>char (1)</td></tr>
 <tr><td><code>C_YEDEK2</code></td><td>Reserved field</td><td>char (1)</td></tr>
 <tr><td><code>C_YEDEK3</code></td><td>Reserved field</td><td>char (1)</td></tr>

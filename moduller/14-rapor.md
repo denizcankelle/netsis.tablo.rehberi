@@ -1,6 +1,6 @@
 # Rapor Modülü
 
-[← Ana sayfa](../README.md) · 27 tablo
+[← Ana sayfa](../README.md) · 30 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
@@ -23,7 +23,7 @@
 | [`TBLAL12DUMY`](#tblal12dumy) | 12 aylık alım analizinin genel toplamları | 4 |
 | [`TBLDETANAL`](#tbldetanal) | Mal/müşteri iskonto analizi | 31 |
 | [`TBLDETMAL`](#tbldetmal) | Detaylı maliyet analizi | 107 |
-| [`TBLFINANSTEMP`](#tblfinanstemp) | Finansman raporu verileri | 11 |
+| [`TBLFINANSTEMP`](#tblfinanstemp) | Finansman raporu verileri | 17 |
 | [`TBLMAL12`](#tblmal12) | 12 aylık mal analizi | 65 |
 | [`TBLMAL12DUMY`](#tblmal12dumy) | 12 aylık mal analizinin genel toplamları | 14 |
 | [`TBLMALCIRO`](#tblmalciro) | Mal bazında ciro ve satış analizi | 15 |
@@ -31,6 +31,9 @@
 | [`TBLIMALAT`](#tblimalat) | Hammadde imalat defteri verileri | 23 |
 | [`TBLSIP12TOP`](#tblsip12top) | Bütçe planlama toplamları * | 15 |
 | [`TBLSIPTTOP`](#tblsipttop) | Anlık üretim planlama toplamları * | 12 |
+| [`TBLRAPORTASLAK`](#tblraportaslak) | Saklanan rapor taslakları | 28 |
+| [`TBLRAPORTASLAKVARSAYILAN`](#tblraportaslakvarsayilan) | Varsayılan rapor taslakları | 20 |
+| [`TBLRAPORTASLAKYETKILILER`](#tblraportaslakyetkililer) | Rapor taslağını kullanabilenler | 19 |
 
 ## TBLMUSMAL
 
@@ -202,7 +205,6 @@ Satıcı 12 aylık analizinin genel toplamları
 
 **Varsayılan değerler:** `GENELTOPMIK` = 0, `GENELTOPNET` = 0
 
-
 ## TBLMUSCIRO
 
 Müşteri ciro analizi
@@ -285,7 +287,6 @@ Yedek alanlar: `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (T
 
 **Varsayılan değerler:** `TOPLAM_BRUT` = 0, `TOPLAM_NET` = 0, `TOPLAM_IADE` = 0
 
-
 ## TBLSATCIRO
 
 Satıcı ciro analizi
@@ -367,7 +368,6 @@ Yedek alanlar: `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (T
 | `TBLSATDUMY_FKEY` | `ISLETME_KODU` |
 
 **Varsayılan değerler:** `TOPLAM_BRUT` = 0, `TOPLAM_NET` = 0, `TOPLAM_IADE` = 0
-
 
 ## TBLTIPDETAY
 
@@ -566,7 +566,6 @@ Serili üretim analizi verileri
 | `TBLURETSERI_FKEY` | `ISLETME_KODU` |
 | `TBLURETSERI_FKEY1` | `SUBE_KODU` |
 
-
 ## TBLPLANLAMA_RAPORU_DETAY
 
 Sevkiyat planlama analizi (detay)
@@ -614,7 +613,6 @@ Sevkiyat planlama analizi (detay)
 | `TBLPLANLAMA_RAPORU_DETAY_FKEY3` | `ISLETME_KODU` |
 
 **Varsayılan değerler:** `INCKEYNO` = 0, `KALAN_MUSSIP_BAK` = 0, `KALAN_STOK_BAK` = 0, `MUS_SIP_MIK` = 0, `MUS_TES_MIK` = 0, `MUSTERI_SIP_BAK` = 0, `SEVK_MIK` = 0, `SONRA_BAK` = 0, `SONRA_TESLIM_ET` = 0, `TESLIM_ET` = 0, `URET_SATIN_AL` = 0, `YUKLE_MIK` = 0
-
 
 ## TBLPLANLAMA_RAPORU_ICMAL
 
@@ -664,7 +662,6 @@ Sevkiyat planlama analizi (icmal)
 
 **Varsayılan değerler:** `ISEMRI_BAK` = 0, `KALAN_MUSSIP_BAK` = 0, `KALAN_STOK_BAK` = 0, `MUS_SIP_MIK` = 0, `MUS_TES_MIK` = 0, `MUSTERI_SIP_BAK` = 0, `SATICI_SIP_BAK` = 0, `SEVK_MIK` = 0, `SEVKSON_MUSTERI_SIP_BAK` = 0, `SEVKSON_STOK_BAK` = 0, `SIPARIS_AL` = 0, `SONRA_GIRIS` = 0, `SONRA_BAK` = 0, `SONRA_TESLIM_ET` = 0, `STOK_BAK` = 0, `TESLIM_ET` = 0, `URET_SATIN_AL` = 0, `YUKLE_MIK` = 0
 
-
 ## TBLSIPMALMUS
 
 Müşteri ve mal bazında sipariş analizi
@@ -712,7 +709,6 @@ Yedek alanlar: `S_YEDEK1` (varchar 15), `S_YEDEK2` (varchar 25), `F_YEDEK1` (TDB
 
 **Varsayılan değerler:** `BAGFARKMIK` = 0, `BAGSIPMIK` = 0, `BAGTESMIK` = 0, `FARKMIK` = 0, `FARKTUT` = 0, `STAYFARKMIK` = 0, `STAYSIPMIK` = 0, `STAYTESMIK` = 0, `STOK_MIK` = 0, `TOPSIPMIK` = 0, `TOPSIPTUT` = 0, `TOPTESMIK` = 0, `TOPTESTUT` = 0
 
-
 ## TBLACIKREC
 
 Açık reçete analizinin sonuçları
@@ -750,7 +746,6 @@ Açık reçete analizinin sonuçları
 | `TBLACIKREC_FKEY1` | `ISLETME_KODU` ‡ |
 
 **Varsayılan değerler:** `GEC_FLAG` = 0, `RECETEMIKTAR` = 0, `SETNO` = 0
-
 
 ## TBLAL12
 
@@ -811,7 +806,6 @@ Yedek alanlar: `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (T
 
 **Varsayılan değerler:** `NETSATT_1` = 0, `NETSATT_2` = 0, `NETSATT_3` = 0, `NETSATT_4` = 0, `NETSATT_5` = 0, `NETSATT_6` = 0, `NETSATT_7` = 0, `NETSATT_8` = 0, `NETSATT_9` = 0, `NETSATT_10` = 0, `NETSATT_11` = 0, `NETSATT_12` = 0, `SATMIK_1` = 0, `SATMIK_2` = 0, `SATMIK_3` = 0, `SATMIK_4` = 0, `SATMIK_5` = 0, `SATMIK_6` = 0, `SATMIK_7` = 0, `SATMIK_8` = 0, `SATMIK_9` = 0, `SATMIK_10` = 0, `SATMIK_11` = 0, `SATMIK_12` = 0, `T_MIKTAR` = 0, `T_NET` = 0
 
-
 ## TBLAL12DUMY
 
 12 aylık alım analizinin genel toplamları
@@ -840,7 +834,6 @@ Yedek alanlar: `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (T
 | `TBLAL12DUMY_FKEY` | `ISLETME_KODU`, `DUMY` |
 
 **Varsayılan değerler:** `GENELTOPMIK` = 0, `GENELTOPNET` = 0
-
 
 ## TBLDETANAL
 
@@ -895,7 +888,6 @@ Yedek alanlar: `S_YEDEK1` (varchar 15), `S_YEDEK2` (varchar 25), `F_YEDEK1` (TDB
 | `TBLDETANAL_FKEY` | `SUBE_KODU` |
 
 **Varsayılan değerler:** `AFATALT1` = 0, `AFATALT2` = 0, `AFATALT3` = 0, `ALMIK` = 0, `AMALFTUT` = 0, `ASATTUT` = 0, `BALTUT` = 0, `BSATTUT` = 0, `NALTUT` = 0, `NSATTUT` = 0, `SATMIK` = 0, `SFATALT1` = 0, `SFATALT2` = 0, `SFATALT3` = 0, `SMALFTUT` = 0, `SSATTUT` = 0
-
 
 ## TBLDETMAL
 
@@ -1033,7 +1025,6 @@ Detaylı maliyet analizi
 
 **Varsayılan değerler:** `AMBORT` = 0, `AMORTORT` = 0, `CURAMORTORT` = 0, `CURAMBORT` = 0, `CURDEVDUZORT` = 0, `CURDEVIRDUZ` = 0, `CURDIGER1ORT` = 0, `CURDIGER2ORT` = 0, `CURDIGER3ORT` = 0, `CURDIGER4ORT` = 0, `CURDIGER5ORT` = 0, `CURENERJIORT` = 0, `CURHAMORT` = 0, `CURISCORT` = 0, `CURNAKISCORT` = 0, `CURNAKHAMORT` = 0, `CURNAKENERJIORT` = 0, `CURNAKAMORTORT` = 0, `CURNAKYARDSERORT` = 0, `CURNAKYEDEKPORT` = 0, `CURNAKAMBALAJORT` = 0, `CURNAKDIG1ORT` = 0, `CURNAKDIG2ORT` = 0, `CURNAKDIG3ORT` = 0, `CURNAKDIG4ORT` = 0, `CURNAKDIG5ORT` = 0, `CURNAKISCTUT` = 0, `CURNAKHAMTUT` = 0, `CURNAKENERTUT` = 0, `CURNAKAMORTUT` = 0, `CURNAKYARDSTUT` = 0, `CURNAKYEDEKPTUT` = 0, `CURNAKAMBTUT` = 0, `CURNAKDIG1TUT` = 0, `CURNAKDIG2TUT` = 0, `CURNAKDIG3TUT` = 0, `CURNAKDIG4TUT` = 0, `CURNAKDIG5TUT` = 0, `CUROAYNAKISCORT` = 0, `CUROAYNAKHAMORT` = 0, `CUROAYNAKENERJIORT` = 0, `CUROAYNAKAMORTORT` = 0, `CUROAYNAKYARDSERORT` = 0, `CUROAYNAKYEDEKPORT` = 0, `CUROAYNAKAMBALAJORT` = 0, `CUROAYNAKDIG1ORT` = 0, `CUROAYNAKDIG2ORT` = 0, `CUROAYNAKDIG3ORT` = 0, `CUROAYNAKDIG4ORT` = 0, `CUROAYNAKDIG5ORT` = 0, `CURYARDSERORT` = 0, `CURYARORT` = 0, `CURYEDEKPORT` = 0, `DEVDUZORT` = 0, `DEVIRBAK` = 0, `DEVIRDUZ` = 0, `DIGER1ORT` = 0, `DIGER2ORT` = 0, `DIGER3ORT` = 0, `DIGER4ORT` = 0, `DIGER5ORT` = 0, `ENERJIORT` = 0, `HAMORT` = 0, `ISCORT` = 0, `NAKAMORTUT` = 0, `NAKAMBTUT` = 0, `NAKAMORTORT` = 0, `NAKAMBALAJORT` = 0, `NAKDIG1ORT` = 0, `NAKDIG2ORT` = 0, `NAKDIG3ORT` = 0, `NAKDIG4ORT` = 0, `NAKDIG5ORT` = 0, `NAKDIG1TUT` = 0, `NAKDIG2TUT` = 0, `NAKDIG3TUT` = 0, `NAKDIG4TUT` = 0, `NAKDIG5TUT` = 0, `NAKENERTUT` = 0, `NAKENERJIORT` = 0, `NAKHAMTUT` = 0, `NAKHAMORT` = 0, `NAKISCTUT` = 0, `NAKISCORT` = 0, `NAKYARDSTUT` = 0, `NAKYARDSERORT` = 0, `NAKYEDEKPTUT` = 0, `NAKYEDEKPORT` = 0, `OAYNAKISCORT` = 0, `OAYNAKHAMORT` = 0, `OAYNAKENERJIORT` = 0, `OAYNAKAMORTORT` = 0, `OAYNAKYARDSERORT` = 0, `OAYNAKYEDEKPORT` = 0, `OAYNAKAMBALAJORT` = 0, `OAYNAKDIG1ORT` = 0, `OAYNAKDIG2ORT` = 0, `OAYNAKDIG3ORT` = 0, `OAYNAKDIG4ORT` = 0, `OAYNAKDIG5ORT` = 0, `URETMIK` = 0, `YARDSERORT` = 0, `YARORT` = 0, `YEDEKPORT` = 0
 
-
 ## TBLFINANSTEMP
 
 Finansman raporu verileri
@@ -1055,6 +1046,12 @@ Finansman raporu verileri
 | `DEGIS_TUTAR` | TDBFLOAT | 13 | evet |  | Değişken tutar |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | Şube kodu |
 | `INCKEYNO` | TDBINTEGER | 4 | hayır | PK | Otomatik artan kayıt numarası |
+| `NAKITAKIS_ID` | TDBINTEGER | 4 | hayır |  | Bağlı nakit akış kaydının numarası |
+| `TAHMIN_TIP` | TDBINTEGER | 4 | evet |  | Tahmin tipi |
+| `TAHMIN_KOD` | varchar | 35 | evet |  | Tahmin kodu † |
+| `TAHMIN_DONEM` | TDBSMALLINT | 2 | evet |  | Tahmin dönemi † |
+| `TAHMIN_YIL` | TDBSMALLINT | 2 | evet |  | Tahmin yılı † |
+| `TAHMIN_AKTIF` | char | 1 | hayır |  | Tahmin etkin mi (E/H) |
 
 **Otomatik artan:** `INCKEYNO`
 
@@ -1071,7 +1068,6 @@ Finansman raporu verileri
 | `TBLFINANSTEMP_FKEY` | `SUBE_KODU` |
 
 **Varsayılan değerler:** `DEGIS_TUTAR` = 0, `DOVIZ_TIPI` = 0, `DOVIZ_TUTAR` = 0, `NEGATIF_TUTAR` = 0, `POZITIF_TUTAR` = 0, `SUBTIP` = 0, `TIP` = 0
-
 
 ## TBLMAL12
 
@@ -1157,7 +1153,6 @@ Yedek alanlar: `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (T
 
 **Varsayılan değerler:** `CIKMIK_1` = 0, `CIKMIK_2` = 0, `CIKMIK_3` = 0, `CIKMIK_4` = 0, `CIKMIK_5` = 0, `CIKMIK_6` = 0, `CIKMIK_7` = 0, `CIKMIK_8` = 0, `CIKMIK_9` = 0, `CIKMIK_10` = 0, `CIKMIK_11` = 0, `CIKMIK_12` = 0, `CIKNET_1` = 0, `CIKNET_2` = 0, `CIKNET_3` = 0, `CIKNET_4` = 0, `CIKNET_5` = 0, `CIKNET_6` = 0, `CIKNET_7` = 0, `CIKNET_8` = 0, `CIKNET_9` = 0, `CIKNET_10` = 0, `CIKNET_11` = 0, `CIKNET_12` = 0, `GIRMIK_3` = 0, `GIRMIK_4` = 0, `GIRMIK_5` = 0, `GIRMIK_6` = 0, `GIRMIK_7` = 0, `GIRMIK_8` = 0, `GIRMIK_9` = 0, `GIRMIK_10` = 0, `GIRMIK_11` = 0, `GIRMIK_12` = 0, `GIRMIK_1` = 0, `GIRMIK_2` = 0, `GIRNET_1` = 0, `GIRNET_2` = 0, `GIRNET_3` = 0, `GIRNET_4` = 0, `GIRNET_5` = 0, `GIRNET_6` = 0, `GIRNET_7` = 0, `GIRNET_8` = 0, `GIRNET_9` = 0, `GIRNET_10` = 0, `GIRNET_11` = 0, `GIRNET_12` = 0, `T_CIKIS_MIKTAR` = 0, `T_CIKIS_NET` = 0, `T_GIRIS_MIKTAR` = 0, `T_GIRIS_NET` = 0
 
-
 ## TBLMAL12DUMY
 
 12 aylık mal analizinin genel toplamları
@@ -1190,7 +1185,6 @@ Yedek alanlar: `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (T
 | `TBLMAL12DUMY_FKEY` | `ISLETME_KODU` |
 
 **Varsayılan değerler:** `TOPCIKMIK` = 0, `TOPCIKNET` = 0, `TOPGIRMIK` = 0, `TOPGIRNET` = 0
-
 
 ## TBLMALCIRO
 
@@ -1233,7 +1227,6 @@ Mal bazında ciro ve satış analizi
 
 **Varsayılan değerler:** `ALMIK` = 0, `BRUTALT` = 0, `BRUTSATT` = 0, `IADEALMIK` = 0, `IADEALT` = 0, `IADESATMIK` = 0, `IADESATT` = 0, `NETALT` = 0, `NETSATT` = 0, `SATMIK` = 0, `DUMY` = 1
 
-
 ## TBLMALDUMY
 
 Mal ciro analizinin genel toplamları
@@ -1267,7 +1260,6 @@ Mal ciro analizinin genel toplamları
 | `TBLMALDUMY_FKEY` | `ISLETME_KODU` |
 
 **Varsayılan değerler:** `BRUTAL_TOP` = 0, `BRUTSAT_TOP` = 0, `IADEAL_TOP` = 0, `IADESAT_TOP` = 0, `NETAL_TOP` = 0, `NETSAT_TOP` = 0, `DUMY` = 1
-
 
 ## TBLIMALAT
 
@@ -1305,7 +1297,6 @@ Yedek alanlar: `YEDEK1` (varchar 25), `YEDEK2` (varchar 25), `YEDEK3` (TDBFLOAT 
 | `TBLIMALAT_FKEY` | `SUBE_KODU` |
 
 **Varsayılan değerler:** `MIKTAR` = 0, `YEDEK3` = 0, `YEDEK4` = 0, `YEDEK5` = 0, `YEDEK6` = 0, `YEDEK7` = 0, `YEDEK8` = 0, `YEDEK11` = 0, `YEDEK12` = 0
-
 
 ## TBLSIP12TOP
 
@@ -1347,7 +1338,6 @@ Bütçe planlama toplamları *
 
 **Varsayılan değerler:** `MIKTAR_1` = 0, `MIKTAR_2` = 0, `MIKTAR_3` = 0, `MIKTAR_4` = 0, `MIKTAR_5` = 0, `MIKTAR_6` = 0, `MIKTAR_7` = 0, `MIKTAR_8` = 0, `MIKTAR_9` = 0, `MIKTAR_10` = 0, `MIKTAR_11` = 0, `MIKTAR_12` = 0
 
-
 ## TBLSIPTTOP
 
 Anlık üretim planlama toplamları *
@@ -1387,3 +1377,66 @@ Anlık üretim planlama toplamları *
 
 **Varsayılan değerler:** `BAKIYE` = 0, `MIKTAR` = 0, `URM` = 0
 
+## TBLRAPORTASLAK
+
+Saklanan rapor taslakları
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER | 4 | hayır |  | Otomatik artan kayıt numarası |
+| `ISLETME_KODU` | TDBSMALLINT | 2 | hayır |  | İşletme kodu |
+| `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
+| `KULNO` | TDBINTEGER | 4 | hayır |  | Kullanıcı numarası |
+| `RAPFORDATA_SIRANO` | TDBINTEGER | 4 | hayır |  | Rapor verisindeki sıra numarası |
+| `YETKI_TIPI` | TDBSMALLINT | 2 | evet |  | Yetki tipi |
+| `MODUL_NO` | TDBSMALLINT | 2 | evet |  | Modül numarası |
+| `PROGRAM_NO` | TDBSMALLINT | 2 | evet |  | Program numarası |
+| `TASLAK_TIPI` | TDBSMALLINT | 2 | evet |  | Taslak tipi |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
+| `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
+| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
+| `MODUL_RAPORUNA_EKLE` | char | 1 | evet |  | Modül raporlarında gösterilsin |
+| `RAPORUNA_EKLENEN_MODULNO` | TDBSMALLINT | 2 | evet |  | Eklendiği modülün numarası |
+| `RAPORUNA_EKLENEN_PROGNO` | TDBSMALLINT | 2 | evet |  | Eklendiği programın numarası |
+
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C_YEDEK4` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
+
+## TBLRAPORTASLAKVARSAYILAN
+
+Varsayılan rapor taslakları
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER | 4 | hayır |  | Otomatik artan kayıt numarası |
+| `RAPORTASLAKBILGI_ID` | TDBINTEGER | 4 | hayır |  | Bağlı rapor taslağının kayıt numarası |
+| `KULNO` | TDBINTEGER | 4 | hayır |  | Kullanıcı numarası |
+| `VARSAYILAN` | char | 1 | evet |  | Varsayılan mı |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
+| `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
+| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
+
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C_YEDEK4` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
+
+## TBLRAPORTASLAKYETKILILER
+
+Rapor taslağını kullanabilenler
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
+|---|---|---|---|---|---|
+| `INCKEYNO` | TDBINTEGER | 4 | hayır |  | Otomatik artan kayıt numarası |
+| `RAPORTASLAKBILGI_ID` | TDBINTEGER | 4 | hayır |  | Bağlı rapor taslağının kayıt numarası |
+| `YETKILI` | varchar | 50 | evet |  | Yetkili kullanıcı veya grup |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
+| `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
+| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
+
+Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C_YEDEK4` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
