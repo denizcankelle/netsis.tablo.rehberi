@@ -325,26 +325,26 @@ Quality groups
 
 | Field | Type | Length | Description |
 |---|---|---|---|
-| `KOD` | TDBINTEGER | 4 | Code |
-| `ACIKLAMA` | varchar | 8 | Description |
-| `KKORAN` | varchar | 8 | Quality control rate (%) |
-| `YENIORNEKLEMMIK` | TDBFLOAT | 13 | New sample quantity |
-| `METOTACIKLAMA` | TDBFLOAT | 13 | Method description |
-| `KAYITYAPANKUL` | TDBFLOAT | 13 | User who created the record |
-| `KAYITTARIHI` | TDBFLOAT | 13 | Record creation date |
+| `KOD` |  |  | Code |
+| `ACIKLAMA` |  |  | Description |
+| `KKORAN` |  |  | Quality control rate (%) |
+| `YENIORNEKLEMMIK` |  |  | New sample quantity |
+| `METOTACIKLAMA` |  |  | Method description |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | User who created the record |
+| `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
-| `ISLETME_KODU` | TDBNETSISKUL | 12 | Enterprise code |
-| `C_YEDEK1` | TDBDATETIME | 8 | Reserved field |
-| `C_YEDEK2` | char | 1 | Reserved field |
-| `I_YEDEK3` | char | 1 | Reserved field |
-| `I_YEDEK4` | TDBINTEGER | 4 | Reserved field |
-| `F_YEDEK5` | TDBINTEGER | 4 | Reserved field |
-| `F_YEDEK6` | TDBFLOAT | 13 | Reserved field |
-| `D_YEDEK7` | TDBFLOAT | 13 | Reserved field |
-| `D_YEDEK8` | TDBDATETIME | 8 | Reserved field |
-| `V_YEDEK10` | TDBDATETIME | 8 | Reserved field |
-| `V_YEDEK11` | varchar | 50 | Reserved field |
+| `ISLETME_KODU` |  |  | Enterprise code |
+| `C_YEDEK1` |  |  | Reserved field |
+| `C_YEDEK2` |  |  | Reserved field |
+| `I_YEDEK3` |  |  | Reserved field |
+| `I_YEDEK4` |  |  | Reserved field |
+| `F_YEDEK5` |  |  | Reserved field |
+| `F_YEDEK6` |  |  | Reserved field |
+| `D_YEDEK7` |  |  | Reserved field |
+| `D_YEDEK8` |  |  | Reserved field |
+| `V_YEDEK10` |  |  | Reserved field |
+| `V_YEDEK11` |  |  | Reserved field |
 
 ## TBLKKGRPARALIK
 

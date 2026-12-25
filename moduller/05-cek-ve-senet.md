@@ -988,9 +988,9 @@ Müşteri senedi numara değişiklikleri
 |---|---|---|---|---|---|
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır | PK/FK | Şube kodu |
 | `SERI` | TDBBELGENO | 15 | hayır |  | Seri |
-| `SIRA_NO` | TDBDATETIME | 8 | evet |  | Sıra numarası |
-| `ALB_NO` | TDBDATETIME | 8 | evet |  | Alındı bordro numarası |
-| `VERB_NO` | TDBDATETIME | 8 | evet |  | Verildi bordro numarası |
+| `SIRA_NO` |  |  | evet |  | Sıra numarası |
+| `ALB_NO` |  |  | evet |  | Alındı bordro numarası |
+| `VERB_NO` |  |  | evet |  | Verildi bordro numarası |
 
 **İndeksler**
 

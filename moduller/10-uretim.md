@@ -1066,18 +1066,18 @@ Planlanan bileşen değişiklikleri
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `INCKEYNO` | TDBSMALLINT | 2 | hayır | PK | Otomatik artan kayıt numarası |
-| `ISLETME_KODU` | TDBINTEGER | 4 | hayır | FK | İşletme kodu |
-| `SUBE_KODU` | TDBINTEGER | 4 | hayır | FK | Şube kodu |
-| `CONFIGMAS_ID` | varchar | 5 | hayır | FK | TBLCONFIGMAS kaydının numarası |
-| `ACIKLAMA` | varchar | 30 | evet |  | Açıklama |
-| `SYSTEM_MESSAGE` | TDBSTOKKOD | 35 | evet |  | Sistem mesajı mı |
-| `KAYITYAPANKUL` | varchar | 30 | evet |  | Kaydı oluşturan kullanıcı |
-| `KAYITTARIHI` | TDBCARIKOD | 15 | evet |  | Kaydın oluşturulma tarihi |
-| `DUZELTMEYAPANKUL` | TDBBELGENO | 15 | evet |  | Son düzelten kullanıcı |
-| `DUZELTMETARIHI` | char | 1 | hayır |  | Son düzeltme tarihi |
+| `INCKEYNO` |  |  | hayır | PK | Otomatik artan kayıt numarası |
+| `ISLETME_KODU` |  |  | hayır | FK | İşletme kodu |
+| `SUBE_KODU` |  |  | hayır | FK | Şube kodu |
+| `CONFIGMAS_ID` |  |  | hayır | FK | TBLCONFIGMAS kaydının numarası |
+| `ACIKLAMA` |  |  | evet |  | Açıklama |
+| `SYSTEM_MESSAGE` |  |  | evet |  | Sistem mesajı mı |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Kaydı oluşturan kullanıcı |
+| `KAYITTARIHI` | TDBDATETIME | 8 | evet |  | Kaydın oluşturulma tarihi |
+| `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
+| `DUZELTMETARIHI` | TDBDATETIME | 8 | hayır |  | Son düzeltme tarihi |
 
-Yedek alanlar: `C_YEDEK1` (varchar 15), `C_YEDEK2` (varchar 35), `I_YEDEK1` (TDBFLOAT 13), `I_YEDEK2` (TDBDATETIME 8), `I_YEDEK3` (TDBDATETIME 8), `I_YEDEK4` (TDBDATETIME 8), `F_YEDEK1` (TDBDATETIME 8), `F_YEDEK2` (TDBBELGENO 15), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBDATETIME 8), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `D_YEDEK3` (TDBDATETIME 8), `D_YEDEK4` (varchar 5)
+Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `I_YEDEK1`, `I_YEDEK2`, `I_YEDEK3`, `I_YEDEK4`, `F_YEDEK1`, `F_YEDEK2`, `F_YEDEK3`, `F_YEDEK4`, `D_YEDEK1`, `D_YEDEK2`, `D_YEDEK3`, `D_YEDEK4`
 
 **Otomatik artan:** `INCKEYNO`
 

@@ -741,9 +741,9 @@ Customer promissory note number changes
 |---|---|---|---|
 | `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
 | `SERI` | TDBBELGENO | 15 | Series |
-| `SIRA_NO` | TDBDATETIME | 8 | Sequence number |
-| `ALB_NO` | TDBDATETIME | 8 | Receipt payroll slip number |
-| `VERB_NO` | TDBDATETIME | 8 | Issue payroll slip number |
+| `SIRA_NO` |  |  | Sequence number |
+| `ALB_NO` |  |  | Receipt payroll slip number |
+| `VERB_NO` |  |  | Issue payroll slip number |
 
 ## TBLKAMBMSEN
 

@@ -54,7 +54,7 @@ A reference to the SQL Server database of Logo Netsis, a Turkish ERP system, org
 - [Ready-made reports](reports/README.md): 21 reports; aging, account statement, open orders, trial balance, cash, bank, checks and notes, stock turnover, profitability, purchasing performance, VAT check and others
 - How to: [Netsis: customer and vendor balance query](https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/netsis-cari-bakiye.html), [Netsis: account statement query with running balance](https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/netsis-cari-ekstre.html), [Netsis: which table holds invoice lines?](https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/netsis-fatura-kalemleri.html), [Netsis FTIRSIP codes: document types](https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/netsis-ftirsip-kodlari.html), [Netsis: which table holds the stock balance?](https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/netsis-stok-bakiyesi.html)
 - [Code lists](guide/code-lists.md): document type, movement type, cash and bank codes
-- [Table relationships](guide/relations.md)
+- [Table relationships](guide/relations.md) ([view on the site](https://denizcankelle.github.io/erp.tablo.rehberi/en/sema/netsis.html))
 - [Common mistakes](guide/common-mistakes.md)
 - [Example queries](guide/example-queries.sql)
 - [Sample database](../ornek-veritabani/kurulum.sql) (SQL Server, made-up data, in Turkish)

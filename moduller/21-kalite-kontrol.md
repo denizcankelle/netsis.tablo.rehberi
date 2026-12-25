@@ -375,18 +375,18 @@ Kalite grupları
 
 | Alan | Tip | Uzunluk | Boş | Anahtar | Açıklama |
 |---|---|---|---|---|---|
-| `KOD` | TDBINTEGER | 4 | hayır | PK | Kod |
-| `ACIKLAMA` | varchar | 8 | hayır |  | Açıklama |
-| `KKORAN` | varchar | 8 | hayır |  | Kalite kontrol oranı (%) |
-| `YENIORNEKLEMMIK` | TDBFLOAT | 13 | hayır |  | Yeni örneklem miktarı |
-| `METOTACIKLAMA` | TDBFLOAT | 13 | hayır |  | Metot açıklaması |
-| `KAYITYAPANKUL` | TDBFLOAT | 13 | hayır |  | Kaydı oluşturan kullanıcı |
-| `KAYITTARIHI` | TDBFLOAT | 13 | hayır |  | Kaydın oluşturulma tarihi |
+| `KOD` |  |  | hayır | PK | Kod |
+| `ACIKLAMA` |  |  | hayır |  | Açıklama |
+| `KKORAN` |  |  | hayır |  | Kalite kontrol oranı (%) |
+| `YENIORNEKLEMMIK` |  |  | hayır |  | Yeni örneklem miktarı |
+| `METOTACIKLAMA` |  |  | hayır |  | Metot açıklaması |
+| `KAYITYAPANKUL` | TDBNETSISKUL | 12 | hayır |  | Kaydı oluşturan kullanıcı |
+| `KAYITTARIHI` | TDBDATETIME | 8 | hayır |  | Kaydın oluşturulma tarihi |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | evet |  | Son düzelten kullanıcı |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
-| `ISLETME_KODU` | TDBNETSISKUL | 12 | evet |  | İşletme kodu |
+| `ISLETME_KODU` |  |  | evet |  | İşletme kodu |
 
-Yedek alanlar: `C_YEDEK1` (TDBDATETIME 8), `C_YEDEK2` (char 1), `I_YEDEK3` (char 1), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK5` (TDBINTEGER 4), `F_YEDEK6` (TDBFLOAT 13), `D_YEDEK7` (TDBFLOAT 13), `D_YEDEK8` (TDBDATETIME 8), `V_YEDEK10` (TDBDATETIME 8), `V_YEDEK11` (varchar 50)
+Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `I_YEDEK3`, `I_YEDEK4`, `F_YEDEK5`, `F_YEDEK6`, `D_YEDEK7`, `D_YEDEK8`, `V_YEDEK10`, `V_YEDEK11`
 
 **İndeksler**
 
