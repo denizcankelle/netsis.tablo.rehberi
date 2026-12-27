@@ -68,6 +68,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 
 **Varsayılan değerler:** `KKISCI` = 0
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+
 ## TBLKKREDKABUL
 
 Kabul ve ret kodları
@@ -97,6 +103,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBSMALLINT
 | `TBLKKREDKABUL_IND2` | `ISLETME_KODU`, `KABULRED` | hayır | nonclustered |
 | `TBLKKREDKABUL_IND3` | `ISLETME_KODU`, `KOD` | evet | nonclustered |
 | `TBLKKREDKABULPKEY` | `KOD` | evet | clustered |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
 
 ## TBLKKPARAM
 
@@ -144,6 +156,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C
 
 **Varsayılan değerler:** `IADEDEKK` = 'H', `KKSERINEREDE` = 'A', `SATINALMADAKK` = 'H', `URETIMDEKK` = 'H'
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLKKOLCUM
 
 Kalite ölçüm tanımları
@@ -178,6 +196,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 | `TBLKKOLCUMPKEY` | `KOD` | evet | clustered |
 
 **Varsayılan değerler:** `ONDALIK` = 0, `SAYISAL` = 'H'
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
 
 ## TBLKKOLCUMGRP
 
@@ -218,6 +242,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 | `KKOLCUMGRPKKOLCUMGRPFKEY1` | `KOD` |
 | `KKOLCUMGRPKKOLCUMGRPFKEY2` | `KOD` |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+
 ## TBLKKMYNTIP
 
 Muayene tipleri
@@ -247,6 +277,12 @@ Muayene tipleri
 | Ad | Alanlar |
 |---|---|
 | `TBLKKMYNTIP_FKEY` | `ISLETME_KODU` |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
 
 ## TBLKKDEP
 
@@ -330,6 +366,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 |---|---|
 | `TBLKKARIZAFKEY1` | `KOD` ‡ |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+
 ## TBLKKCARISTOK
 
 Cari/stok ile kalite grubu eşleşmeleri
@@ -360,6 +402,7 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 |---|---|---|
 | `CARIKODU` | [`TBLCASABIT`](02-cari.md#tblcasabit) | CARI_KOD ile eşleşir |
 | `STOKKODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | STOK_KODU ile eşleşir |
+| `OPKODU` | [`TBLOPERATIONS_KATALOG`](20-mrp.md#tbloperations_katalog) | OPKODU ile eşleşir |
 
 **İndeksler**
 
@@ -409,6 +452,12 @@ Yedek alanlar: `C_YEDEK1`, `C_YEDEK2`, `I_YEDEK3`, `I_YEDEK4`, `F_YEDEK5`, `F_YE
 | `TBLKKGRPPKEY` | `KOD` | evet | clustered |
 
 **Varsayılan değerler:** `KKORAN` = 0, `YENIORNEKLEMMIK` = 0
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
 
 ## TBLKKGRPARALIK
 
@@ -511,6 +560,7 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 | `ISEMRINO` | [`TBLISEMRI`](10-uretim.md#tblisemri) | ISEMRINO ile eşleşir |
 | `STOKKODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | STOK_KODU ile eşleşir |
 | `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | PROJE_KODU ile eşleşir |
+| `STOKURS_INCKEYNO` | [`TBLSTOKURS`](10-uretim.md#tblstokurs) | INCKEYNO ile eşleşir |
 
 **İndeksler**
 
@@ -589,6 +639,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 
 **Varsayılan değerler:** `KKISCI` = 0, `OLCUMSIRA` = 1
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+
 ## TBLFAILUREPREQUISITION
 
 Makine bakım taleplerinin onayları
@@ -639,6 +695,13 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (TDBINTEGER 4),
 
 **Varsayılan değerler:** `KATEGORI` = 0, `ONCELIK` = 0, `STATUS` = 0
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLKKCARISTOKMUAYENE
 
 Cari, stok ve muayene eşleşmeleri
@@ -670,6 +733,7 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 |---|---|---|
 | `CARIKODU` | [`TBLCASABIT`](02-cari.md#tblcasabit) | CARI_KOD ile eşleşir |
 | `STOKKODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | STOK_KODU ile eşleşir |
+| `OPKODU` | [`TBLOPERATIONS_KATALOG`](20-mrp.md#tbloperations_katalog) | OPKODU ile eşleşir |
 
 ## TBLKKHAREKET
 
@@ -711,6 +775,12 @@ ISO 2859 miktar kodları
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+
 ## TBLKKSEVIYE
 
 ISO 2859 muayene seviyeleri
@@ -728,6 +798,12 @@ ISO 2859 muayene seviyeleri
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
 
 ## TBLKKSTANDART_ISO
 

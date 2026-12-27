@@ -266,6 +266,12 @@ Stok kartına yazılan notlar
 |---|---|
 | `TBLSTOKBIL_FKEY` | `STOK_KODU` ‡ |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLSTOKDP
 
 Depo tanımları
@@ -352,6 +358,13 @@ Stok kod 1 tanımları
 
 **Varsayılan değerler:** `SUBE_KODU` = -1
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLSTOKKOD2
 
 Stok kod 2 tanımları
@@ -387,6 +400,13 @@ Stok kod 2 tanımları
 | `TBLSTOKKOD2_FKEY2` | `SUBE_KODU` |
 
 **Varsayılan değerler:** `SUBE_KODU` = -1
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLSTOKKOD3
 
@@ -424,6 +444,13 @@ Stok kod 3 tanımları
 
 **Varsayılan değerler:** `SUBE_KODU` = -1
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLSTOKKOD4
 
 Stok kod 4 tanımları
@@ -459,6 +486,13 @@ Stok kod 4 tanımları
 | `TBLSTOKKOD4_FKEY2` | `SUBE_KODU` |
 
 **Varsayılan değerler:** `SUBE_KODU` = -1
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLSTOKKOD5
 
@@ -496,6 +530,13 @@ Stok kod 5 tanımları
 
 **Varsayılan değerler:** `SUBE_KODU` = -1
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLSTOKFIATKOD
 
 Özel fiyat kodları
@@ -528,6 +569,12 @@ Stok kod 5 tanımları
 | `TBLSTOKFIATKOD_FKEY` | `ISLETME_KODU` |
 
 **Varsayılan değerler:** `ALT_UST` = 'A', `KARMARJI` = 0, `SATISFIATKDVDAHIL` = 'H'
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
 
 ## TBLSTOKFIAT
 
@@ -704,6 +751,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C
 
 **Varsayılan değerler:** `MIK_HANE` = 0
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+
 ## TBLSTOKPH
 
 Depo bazında stok bakiyeleri (sistem günceller)
@@ -799,6 +852,13 @@ Stok grup kodları
 | `TBLSTGRUP_FKEY2` | `SUBE_KODU` |
 
 **Varsayılan değerler:** `SUBE_KODU` = -1
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLSTGRUP2
 
@@ -960,6 +1020,12 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 | `TBLSTBIRIM_FKEY` | `ISLETME_KODU` |
 
 **Varsayılan değerler:** `BRUTAGIRLIK` = 0, `NETAGIRLIK` = 0, `PAYDA` = 1, `YUKSEKLIK` = 0, `BOY` = 0, `EN` = 0, `PAY` = 1
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
 
 ## TBLOZELKOD1
 
@@ -1140,6 +1206,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C
 |---|---|
 | `TBLSERIPARAM_FKEY` | `ISLETME_KODU` |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+
 ## TBLSERITRA
 
 Stok hareketlerine bağlı seri hareketleri
@@ -1241,6 +1313,12 @@ Seri numarası üretim kayıtları
 | Ad | Alanlar |
 |---|---|
 | `TBLSERINUM_FKEY` | `SUBE_KODU` |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLSAYIMPRM
 
@@ -1444,6 +1522,12 @@ ABC sınıfı tanımları
 
 **Varsayılan değerler:** `KATSAYI` = 0, `TUTAR` = 0
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+
 ## TBLREPPARAM
 
 Sipariş önerisi parametreleri
@@ -1474,6 +1558,12 @@ Sipariş önerisi parametreleri
 | `TBLREPPARAM_FKEY` | `ISLETME_KODU` |
 
 **Varsayılan değerler:** `BOLEN` = 0, `FIYAT` = 0, `HES_GERI_GUN` = 0, `YAR_GERI_GUN` = 0
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
 
 ## TBLSTOK_MADABC
 
@@ -1877,6 +1967,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 
 **Varsayılan değerler:** `DEGERTIP` = 0
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+
 ## TBLESNOZTRA
 
 Esnek yapılandırma özellik değerleri
@@ -1999,6 +2095,13 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 | `TBLESNYAPMASFKEY1` | `ISLETME_KODU` |
 | `TBLESNYAPMASFKEY2` | `REVIZYAPKOD` |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLESNYAPNUM
 
 Yapılandırma başlangıç numaraları
@@ -2038,6 +2141,13 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 | `TBLESNYAPNUM_FKEY1` | `ISLETME_KODU` |
 
 **Varsayılan değerler:** `AKTIF` = 'E', `BASLANGICNUMARASI` = 0, `F_YEDEK5` = 0, `F_YEDEK6` = 0, `SONNUMARA` = 0, `UZUNLUK` = 0, `SD` = 'S'
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
 
 ## TBLESNYAPPROF
 
@@ -2209,6 +2319,12 @@ Barkod tasarımı genel bilgileri
 
 **Varsayılan değerler:** `ETIKET_EN` = 0, `ETIKET_BOY` = 0, `ETIKET_SAYISI` = -1, `PARCA_ET_BOS` = 0, `PARCA_ET_BOY` = 0, `SATIR_BOSLUK` = 0, `SUTUN_BOSLUK` = 0
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+
 ## TBLBARKODPRM
 
 Barkod parametreleri
@@ -2245,6 +2361,12 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4`
 |---|---|
 | `TBLBARKODPRM_FKEY` | `ISLETME_KODU` |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+
 ## TBLFIATGRUP
 
 Fiyat grupları
@@ -2276,6 +2398,13 @@ Fiyat grupları
 | `TBLFIATGRUP_FKEY2` | `SUBE_KODU` |
 
 **Varsayılan değerler:** `SUBE_KODU` = -1
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLSTOKURE
 
@@ -2452,6 +2581,13 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 | `TBLHIZMETMALIYETFISTRA_FKEY1` | `MASINCKEYNO` |
 | `TBLHIZMETMALIYETFISTRA_FKEY2` | `STHARINCKEYNO` |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `MASINCKEYNO` | [`TBLHIZMETMALIYETFISMAS`](#tblhizmetmaliyetfismas) | INCKEYNO ile eşleşir |
+| `STHARINCKEYNO` | [`TBLSTHAR`](#tblsthar) | INCKEYNO ile eşleşir |
+
 ## TBLHIZMETMALIYETMAS
 
 Hizmet maliyet tanımları
@@ -2535,6 +2671,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 | `TBLHIZMETMALIYETSTHARFISTRA_FKEY1` | `MASINCKEYNO` |
 | `TBLHIZMETMALIYETSTHARFISTRA_FKEY2` | `STHARINCKEYNO` |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `STHARINCKEYNO` | [`TBLSTHAR`](#tblsthar) | INCKEYNO ile eşleşir |
+
 ## TBLHIZMETMALIYETTRA
 
 Hizmet maliyet detayları
@@ -2562,6 +2704,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 | Ad | Alanlar |
 |---|---|
 | `TBLHIZMETMALIYETTRA_FKEY1` | `MASINCKEYNO` |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `MASINCKEYNO` | [`TBLHIZMETMALIYETMAS`](#tblhizmetmaliyetmas) | INCKEYNO ile eşleşir |
 
 ## TBLHIZMETPRIMTANIM
 
@@ -2686,6 +2834,12 @@ Hizmet primi kotaları
 |---|---|
 | `TBLHIZMETTUTARKAPSAMTRA_FKEY1` | `MASINCKEYNO` |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `MASINCKEYNO` | [`TBLHIZMETTUTARKAPSAMMAS`](#tblhizmettutarkapsammas) | INCKEYNO ile eşleşir |
+
 ## TBLASORTIMAS
 
 Asorti tanımları
@@ -2707,6 +2861,12 @@ Asorti tanımları
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `D_YEDEK7` (TDBDATETIME 8), `D_YEDEK8` (TDBDATETIME 8), `V_YEDEK10` (varchar 50), `V_YEDEK11` (varchar 50)
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
 
 ## TBLASORTITRA
 
@@ -2761,6 +2921,13 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (int 4), `I_YEDEK2` (int 4), `F_YEDEK1` (decimal 13), `F_YEDEK2` (decimal 13), `D_YEDEK1` (datetime 8), `D_YEDEK2` (datetime 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLREPALNISH
 

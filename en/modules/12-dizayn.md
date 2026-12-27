@@ -28,6 +28,12 @@ Module designs
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLDIZAYNSABIT
 
 Fields of the document design
@@ -41,6 +47,12 @@ Fields of the document design
 | `DIZAYNTIPI` | TDBINTEGER | 4 | Design type |
 | `DZNADI` | varchar | 8 | Design name |
 | `DZNACIK` | varchar | 50 | Design description |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
 
 ## TBLDZNBASIMLOG
 
@@ -65,6 +77,12 @@ Design print logs
 | `KAYITYAPANKUL` | TDBNETSISKUL | 12 | User who created the record |
 | `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
 | `HATA` | varchar | 255 | Error |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
 
 ## TBLDIZAYNGENEL
 

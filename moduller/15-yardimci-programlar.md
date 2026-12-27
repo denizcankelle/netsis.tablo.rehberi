@@ -71,6 +71,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 |---|---|
 | `NSD_FKEY` | `SUBE_KODU` |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLSUBELER
 
 Şube tanımları
@@ -112,6 +118,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `I
 
 **Varsayılan değerler:** `AKTIF` = 'E'
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](#tblisletmeler) | ISLETME_KODU ile eşleşir |
+
 ## TBLPAKETDBPARAM
 
 Diğer paketlerle veritabanı bağlantıları
@@ -151,6 +163,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `S
 |---|---|
 | `TBLPAKETDBPARAM_FKEY` | `ISLETME_KODU` |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](#tblisletmeler) | ISLETME_KODU ile eşleşir |
+
 ## TBLPRGPRM
 
 SMS servisi parametreleri
@@ -184,6 +202,12 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (int 4), `YEDEK4` 
 |---|---|
 | `TBLPRGPRM_FK` | `SUBE_KODU` |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLPRGENETPRM
 
 e-Netsis parametreleri
@@ -209,6 +233,12 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (int 4), `YEDEK4` 
 | İndeks | Alanlar | Benzersiz | Tür |
 |---|---|---|---|
 | `PRGOZELPRM_PKEY` | `SUBE_KODU`, `ANAHTAR` | evet | clustered |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLNDIBAGLANTI
 
@@ -245,6 +275,13 @@ Yedek alanlar: `F_YEDEK1` (TDBFLOAT 13), `C_YEDEK1` (char 1), `S_YEDEK1` (varcha
 |---|---|
 | `FK_ISLETME_KODU` | `ISLETME_KODU` |
 | `FK_SUBE_KODU` | `SUBE_KODU` |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](#tblisletmeler) | ISLETME_KODU ile eşleşir |
+| `SUBE_KODU` | [`TBLSUBELER`](#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLSABLONMAS
 
@@ -293,6 +330,12 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 | `TBLSABLONMAS_FKEY` | `SUBE_KODU` |
 
 **Varsayılan değerler:** `CIKISSIPKONT` = 'H', `DOSWIN` = 'N', `FULLTRAN` = 'H', `HAREKET_TURU` = 'A', `IMEXPORTTYPE` = 0, `IMPORT` = 'H', `ISLEMKES` = 'H', `LOGGOSTER` = 'H', `SIPIRSCREATE` = 'H', `STARTROW` = -1, `YEDEK3` = 0, `YEDEK4` = 0, `YEDEK7` = 0, `YEDEK8` = 0
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLSABLONTRA
 
@@ -375,6 +418,12 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (int 4), `YEDEK4` 
 
 **Varsayılan değerler:** `DURUM` = 1, `GONDERILDIGITARIH` = getdate()
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLSMSTRA
 
 SMS gönderim satırları
@@ -413,6 +462,13 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 |---|---|
 | `TBLSMSTRA_FKEY1` | `INCKEYNO` |
 | `TBLSMSTRA_FKEY2` | `SUBE_KODU` |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `MASINCKEYNO` | [`TBLSMSMAS`](#tblsmsmas) | INCKEYNO ile eşleşir |
+| `SUBE_KODU` | [`TBLSUBELER`](#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLISLETMELER
 
@@ -477,6 +533,12 @@ Gönderilmeyi bekleyen e-postalar
 |---|---|
 | `TBLEPOSTAKUYRUK_FKEY` | `ISLETME_KODU` |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](#tblisletmeler) | ISLETME_KODU ile eşleşir |
+
 ## TBLENETKULRAP
 
 e-Netsis raporlarının kullanıcı yetkileri
@@ -503,6 +565,12 @@ e-Netsis raporlarının kullanıcı yetkileri
 | `ENETKULRAP_PKEY` | `SUBE_KODU`, `KULLANICI_NO`, `DOSYAADI` | evet | clustered |
 
 **Varsayılan değerler:** `ERISIM` = 'E'
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLENETOZELDURUM
 
@@ -539,6 +607,12 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK3` (int 4), `IYEDE
 |---|---|
 | `TBLENETOZELDURUM_FKEY` | `SUBE_KODU` |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLENETPORTLETMAS
 
 e-Netsis portal tanımları
@@ -571,6 +645,12 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (int 4), `YEDEK4` 
 | Ad | Alanlar |
 |---|---|
 | `TBLENETPORTLET_FKEY` | `SUBE_KODU` |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLSMSPHONELIST
 
@@ -607,6 +687,12 @@ SMS telefon listeleri
 |---|---|
 | `FK_TBLSMSPHONELIST_TBLSUBELER` | `SUBE_KODU` |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLPAKETMAS
 
 Paket (ambalaj) tanımları
@@ -637,6 +723,13 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (TDBDATETIME
 | İndeks | Alanlar | Benzersiz | Tür |
 |---|---|---|---|
 | `TBLPAKETMAS_PKEY` | `PAKET_KODU` | evet | clustered |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](#tblsubeler) | SUBE_KODU ile eşleşir |
+| `ISLETME_KODU` | [`TBLISLETMELER`](#tblisletmeler) | ISLETME_KODU ile eşleşir |
 
 ## TBLENETPORTLETTRA
 
@@ -720,6 +813,12 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK3` (int 4), `IYEDE
 |---|---|
 | `TBLENETSIPSABLON_FKEY` | `SUBE_KODU` |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLSAHAACIKLAMA
 
 Cari/muhasebe alan açıklamaları
@@ -738,6 +837,13 @@ Cari/muhasebe alan açıklamaları
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır |  | İşletme kodu |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](#tblsubeler) | SUBE_KODU ile eşleşir |
+| `ISLETME_KODU` | [`TBLISLETMELER`](#tblisletmeler) | ISLETME_KODU ile eşleşir |
 
 ## TBLILETISIMIZINKAYITLARI
 
@@ -767,6 +873,13 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 | `ONLINE_ONAY_ID` | int | 4 | evet |  | E-posta ile alınan onayın numarası |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](#tblsubeler) | SUBE_KODU ile eşleşir |
+| `ISLETME_KODU` | [`TBLISLETMELER`](#tblisletmeler) | ISLETME_KODU ile eşleşir |
+
 ## TBLILETISIMIZINKOD
 
 İletişim izin kodları
@@ -781,6 +894,13 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 | `ACIKLAMA` | varchar | 50 | evet |  | Açıklama |
 | `SUBE_KODU` | TDBSMALLINT | 2 | hayır |  | Şube kodu |
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır |  | İşletme kodu |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](#tblsubeler) | SUBE_KODU ile eşleşir |
+| `ISLETME_KODU` | [`TBLISLETMELER`](#tblisletmeler) | ISLETME_KODU ile eşleşir |
 
 ## TBLKVKK
 
@@ -810,6 +930,13 @@ Kişisel veri (KVKK) onay kayıtları
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 4), `L_YEDEK2` (TDBINTEGER 4), `L_YEDEK3` (TDBINTEGER 4), `L_YEDEK4` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `D_YEDEK3` (TDBDATETIME 8), `D_YEDEK4` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](#tblisletmeler) | ISLETME_KODU ile eşleşir |
+| `SUBE_KODU` | [`TBLSUBELER`](#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLKVKKPARAM
 
 KVKK parametreleri
@@ -833,3 +960,9 @@ KVKK parametreleri
 | `ONAY_KAYNAK_MAIL` | varchar | 60 | evet |  | Onay e-postalarının gönderici adresi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C_YEDEK4` (char 1), `C_YEDEK5` (char 1), `C_YEDEK6` (char 1), `C_YEDEK7` (char 1), `C_YEDEK8` (char 1), `L_YEDEK1` (TDBINTEGER 4), `L_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](#tblisletmeler) | ISLETME_KODU ile eşleşir |

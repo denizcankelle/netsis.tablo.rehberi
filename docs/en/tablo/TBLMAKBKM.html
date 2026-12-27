@@ -55,6 +55,14 @@
 <tr><td><code>STRYEDEK1</code></td><td>Reserved field</td><td>varchar (50)</td></tr>
 <tr><td><code>STRYEDEK2</code></td><td>Reserved field</td><td>varchar (50)</td></tr>
 </tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>SUBE_KODU</code></td><td><a href="TBLSUBELER.html"><code>TBLSUBELER</code></a></td><td>matches SUBE_KODU</td></tr>
+<tr><td><code>BKMSBINCKEYNO</code></td><td><a href="TBLBKMSB.html"><code>TBLBKMSB</code></a></td><td>matches INCKEYNO</td></tr>
+<tr><td><code>SOZINCKEYNO</code></td><td><a href="TBLBKMSOZMAS.html"><code>TBLBKMSOZMAS</code></a></td><td>matches INCKEYNO</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="TBLBKMPLAN.html"><code>TBLBKMPLAN</code></a>, <a href="TBLBKMSOZDET.html"><code>TBLBKMSOZDET</code></a></p>
 <h2>Indexes</h2>
 <table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
 <tr><td><code>TBLMAKBKM_IND_1</code></td><td>BKMSBINCKEYNO, MAKINCKEYNO, SOZINCKEYNO (unique)</td></tr>

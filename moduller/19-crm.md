@@ -262,6 +262,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C
 
 **Varsayılan değerler:** `ADAYFIRSATAYRIEKIP` = 'H', `ADAYGRUPBILPAY` = 'H', `ADAYGIZONDEGER` = 'H', `ADAYKULBAZGIZ` = 'H', `ADAYKAYDUZTIPONDEGER` = 'W', `ADAYKAPATMAGUN` = 0, `ADAYOTOFIYAT` = 'H', `ADAYOLASILIK` = 0, `AKTGIZONDEGER` = 'H', `AKTGRUPBILPAY` = 'H', `AKTKAYDUZTIPONDEGER` = 'W', `AKTKAPATMAGUN` = 0, `AKTKULBAZGIZ` = 'H', `CARINCSAHATAN` = 'H', `DOVIZTAKIBI` = 'H', `DOVIZTIPI` = 0, `DOVIZ_CEVRIM` = 0, `FIRSATGRUPBILPAY` = 'H', `FIRSATKULBAZGIZ` = 'H', `FIRSATGIZONDEGER` = 'H', `FIRSATKAYDUZTIPONDEGER` = 'W', `FIRSATOTOFIYAT` = 'H', `FIRSATKAPATMAGUN` = 0, `FIRSATOLASILIK` = 0, `GUNUGECMISACIKSKYCOLOR` = 0, `GUNUGECMEMISACIKSKYCOLOR` = 0, `GUNUGECMISKAPALISKYCOLOR` = 0, `GUNUGECMEMISKAPALISKYCOLOR` = 0, `GUNUGECMISSKYCOLOR` = 0, `GUNUGECMEMISSKYCOLOR` = 0, `HARSATORGTAK` = 'H', `HEDEFORAN1` = 0, `HEDEFORAN2` = 0, `HEDEFORAN3` = 0, `HEDEFORAN4` = 0, `HEDEFORAN5` = 0, `HEDEFORAN6` = 0, `HEDEFORAN7` = 0, `HEDEFORAN8` = 0, `HEDEFORAN9` = 0, `HEDEFORAN10` = 0, `HEDEFORAN11` = 0, `HEDEFORAN12` = 0, `IADEKONTROL` = 'H', `KOTASISTEMI` = 'H', `MALIYILBASMI` = 'E', `OTOFIRSAT` = 'H', `OTOSIP` = 'H', `SIPOTOFIYAT` = 'H', `SKYAKTSERIVAR` = 'H', `SKYCEVAPSUREGUN` = 0, `SKYKODSERIVAR` = 'H', `TEKSEVHEDEF` = 'H', `TOPACIKSKYCOLOR` = 0, `TOPKAPALISKYCOLOR` = 0, `TOPSKYCOLOR` = 0
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+
 ## TBLCRMANK
 
 Anketler
@@ -337,6 +343,13 @@ Yedek alanlar: `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `F_YEDEK1` (TDB
 | `TBLCRMANKICERIKGRUP_FKEY1` | `SUBE_KODU` |
 | `TBLCRMANKICERIKGRUP_FKEY2` | `ISLETME_KODU` |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+
 ## TBLCRMANKGRUP
 
 Anket kategorileri
@@ -371,6 +384,13 @@ Yedek alanlar: `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `F_YEDEK1` (TDB
 |---|---|
 | `TBLCRMANKGRUP_FKEY1` | `SUBE_KODU` |
 | `TBLCRMANKGRUP_FKEY2` | `ISLETME_KODU` |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
 
 ## TBLCRMANKICERIK
 
@@ -424,6 +444,13 @@ Yedek alanlar: `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `F_YEDEK1` (TDB
 | `TBLCRMANKICERIK_FKEY3` | `GRUPKODU` |
 
 **Varsayılan değerler:** `AGIRLIK` = 0, `CEVAPTIPI` = 1, `DURUM` = 'U', `KATEGORITIPI` = 1, `ONAYNUM` = 0, `ONAYTIPI` = 'A'
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLCRMANKSECENEK
 
@@ -636,6 +663,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBSMALLINT
 | `TBLCRMANKCEVAPTRA_FKEY2` | `ICERIKKODU` |
 | `TBLCRMANKCEVAPTRA_FKEY3` | `ICERIKKODU`, `SECENEKKODU` |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ANKCEVMASINCKEYNO` | [`TBLCRMANKCEVAPMAS`](#tblcrmankcevapmas) | INCKEYNO ile eşleşir |
+
 ## TBLCRMCASABIT
 
 Cari kartın CRM ek alanları
@@ -771,6 +804,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 | `TBLCRMFIRSATKRITER_FKEY1` | `ISLETME_KODU` |
 
 **Varsayılan değerler:** `NULLKONTROL` = 'H'
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
 
 ## TBLCRMFIRSATURUN
 
@@ -920,6 +959,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 |---|---|
 | `TBLCRMKAYIPNEDEN_FKEY1` | `ISLETME_KODU` |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+
 ## TBLCRMKISIT
 
 CRM kısıtları
@@ -1048,6 +1093,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 
 **Varsayılan değerler:** `BEKLENENBUTCE` = 0, `DOVBEKLENENBUTCE` = 0, `DOVGERCEKBUTCE` = 0, `DOVIZTIPI` = 0, `DOVPLANBUTCE` = 0, `DURUM` = 'G', `GERCEKBUTCE` = 0, `PLANBUTCE` = 0
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLCRMPAZAKTTIP
 
 Pazarlama aktivite türleri
@@ -1081,6 +1132,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 | Ad | Alanlar |
 |---|---|
 | `TBLCRMPAZAKTTIP_FKEY1` | `ISLETME_KODU` |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
 
 ## TBLCRMPAZALTAKT
 
@@ -1124,6 +1181,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 | `TBLCRMPAZALTAKT_FKEY2` | `SUBE_KODU`, `KULLANICI_NO` |
 | `TBLCRMPAZALTAKT_FKEY3` | `SUBE_KODU` |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLCRMSABLON
 
 CRM şablonları
@@ -1156,6 +1219,12 @@ CRM şablonları
 | Ad | Alanlar |
 |---|---|
 | `TBLCRMSABLON_FKEY3` | `SUBE_KODU` |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLCRMSATAKT
 
@@ -1256,6 +1325,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 |---|---|
 | `TBLCRMSATAKTTIP_FKEY1` | `ISLETME_KODU` |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+
 ## TBLCRMSATASAMASI
 
 Satış aşamaları
@@ -1289,6 +1364,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 | Ad | Alanlar |
 |---|---|
 | `TBLCRMSATASAMASI_FKEY1` | `ISLETME_KODU` |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
 
 ## TBLCRMSKYSABIT
 
@@ -1411,6 +1492,12 @@ Yedek alanlar: `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `F_YEDEK1` (TDB
 |---|---|
 | `TBLCRMSKYTEMSILCI_FKEY` | `SUBE_KODU`, `MUSTERITEMSILCISI` |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLCRMSKYAKTTIP
 
 Şikâyet aktivite türleri
@@ -1445,6 +1532,13 @@ Yedek alanlar: `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `F_YEDEK1` (TDB
 |---|---|
 | `TBLCRMSKYAKTTIP_FKEY1` | `ISLETME_KODU` |
 | `TBLCRMSKYAKTTIP_FKEY2` | `SUBE_KODU` |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLCRMSIKAYETDELEGE
 
@@ -1486,6 +1580,12 @@ Yedek alanlar: `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `F_YEDEK1` (TDB
 | `TBLCRMSIKAYETDELEGE_FKEY2` | `DURUMKODU` |
 
 **Varsayılan değerler:** `TARIH` = getdate()
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLCRMSKYAKT
 
@@ -1536,6 +1636,12 @@ Yedek alanlar: `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `F_YEDEK1` (TDB
 | `TBLCRMSKYAKT_FKEY4` | `SUBE_KODU`, `MUSTERITEMSILCISI` |
 
 **Varsayılan değerler:** `DURUMU` = 'A', `SURETIPI` = 1, `TARIH` = getdate(), `SURE` = 0
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLCRMSKYAKTEK
 
@@ -1597,6 +1703,13 @@ Yedek alanlar: `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `F_YEDEK1` (TDB
 | `TBLCRMSKYDURUM_FKEY1` | `ISLETME_KODU` |
 | `TBLCRMSKYDURUM_FKEY2` | `SUBE_KODU` |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLCRMSKYGRUP
 
 Şikâyet grupları
@@ -1631,6 +1744,13 @@ Yedek alanlar: `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `F_YEDEK1` (TDB
 |---|---|
 | `TBLCRMSKYGRUP_FKEY1` | `SUBE_KODU` |
 | `TBLCRMSKYGRUP_FKEY2` | `ISLETME_KODU` |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
 
 ## TBLCRMYENIALAN
 
@@ -1671,6 +1791,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 | Ad | Alanlar |
 |---|---|
 | `TBLCRMYENIALAN_FKEY1` | `ISLETME_KODU` |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
 
 ## TBLCRMYENIALANDEGER
 

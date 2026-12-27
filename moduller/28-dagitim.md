@@ -168,6 +168,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 |---|---|
 | `TBLDGBOLSBT_ISKODU_FKEY1` | `ISLETME_KODU` |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+
 ## TBLDAGCARIDAGITIM
 
 Carinin dağıtım bilgileri
@@ -296,6 +302,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 |---|---|
 | `TBLDGNEDENKOD_ISKODU_FKEY1` | `ISLETME_KODU` |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+
 ## TBLDAGYUKLEMEGRUP
 
 Yükleme grupları
@@ -329,6 +341,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 |---|---|
 | `TBLDGYUKGRUP_ISKODU_FKEY1` | `ISLETME_KODU` |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+
 ## TBLDAGSTOKGRUP
 
 Dağıtım grupları
@@ -360,6 +378,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 | Ad | Alanlar |
 |---|---|
 | `TBLDGSTOKGRUP_ISKODU_FKEY1` | `ISLETME_KODU` |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
 
 ## TBLDAGSTDAGITIM
 
@@ -788,6 +812,12 @@ Yükleme ve belge numaraları
 
 **Varsayılan değerler:** `NUMARA` = 0
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLDAGPLASZIYARET
 
 Plasiyer ziyaretleri
@@ -962,6 +992,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 
 **Varsayılan değerler:** `STATUS` = 0
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLDAGFUNCHISTXML
 
 Fonksiyon geçmişinin XML içerikleri
@@ -993,6 +1029,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 | Ad | Alanlar |
 |---|---|
 | `TBLDAGFUNCHISTXML_FK1` | `HISTINCKEYNO` |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `HISTINCKEYNO` | [`TBLDAGFUNCHIST`](#tbldagfunchist) | INCKEYNO ile eşleşir |
 
 ## TBLDAGPENETRASYON
 
@@ -1161,6 +1203,12 @@ Dağıtım kayıtları
 
 **Varsayılan değerler:** `MIKTAR` = 0, `ORAN` = 0
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+
 ## TBLDAGROTAGRUPLARI
 
 Rota grupları
@@ -1194,6 +1242,13 @@ Yedek alanlar: `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `F_YEDEK1` (TDB
 |---|---|
 | `TBLDAGROTAGRUPLARI_FKEY1` | `SUBE_KODU` |
 | `TBLDAGROTAGRUPLARI_FKEY2` | `ISLETME_KODU` |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
 
 ## TBLDAGROTASABIT
 

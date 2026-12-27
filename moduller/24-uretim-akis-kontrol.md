@@ -46,6 +46,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 
 **Varsayılan değerler:** `AKTIF` = 'E', `AKTIVITETIPI` = 0
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+
 ## TBLUAKARIZASABIT
 
 Üretim akış arıza tanımları
@@ -82,6 +88,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 | `TBLUAKARIZASABIT_FKEY` | `ISLETME_KODU` |
 
 **Varsayılan değerler:** `AKTIF` = 'E', `SUREDAHIL` = 'E'
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
 
 ## TBLUAKPARAM
 
@@ -122,6 +134,12 @@ Yedek alanlar: `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK3` 
 | Ad | Alanlar |
 |---|---|
 | `TBLUAKARIZASABIT_FKEY` | `ISLETME_KODU` |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
 
 ## TBLUAKMAS
 
@@ -179,6 +197,8 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 | `ISEMRINO` | [`TBLISEMRI`](10-uretim.md#tblisemri) | ISEMRINO ile eşleşir |
 | `STOKKODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | STOK_KODU ile eşleşir |
 | `PROJEKODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | PROJE_KODU ile eşleşir |
+| `OPKODU` | [`TBLOPERATIONS_KATALOG`](20-mrp.md#tbloperations_katalog) | OPKODU ile eşleşir |
+| `STOKURS_INCKEYNO` | [`TBLSTOKURS`](10-uretim.md#tblstokurs) | INCKEYNO ile eşleşir |
 
 **İndeksler**
 

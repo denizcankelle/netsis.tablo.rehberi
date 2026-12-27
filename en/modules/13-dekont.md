@@ -26,6 +26,12 @@ Voucher series and numbers
 | `SERI_NO` | varchar | 2 | Serial number |
 | `DEKONT_NO` | TDBINTEGER | 4 | Voucher number |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLDAMGASOZ
 
 Stamp tax rates and amounts
@@ -131,6 +137,12 @@ Voucher parameters
 | `YEDEK9` | char | 1 | Reserved field |
 | `YEDEK10` | char | 1 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+
 ## TBLDEKOTRA
 
 Voucher lines
@@ -214,6 +226,12 @@ Income tax withholding details of general vouchers
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+
 ## TBLDEKSERI
 
 Voucher series
@@ -253,6 +271,12 @@ Voucher headers
 | `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLDEKOTRAEK
 
 Additional information of voucher lines
@@ -289,3 +313,9 @@ Additional information of voucher lines
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |

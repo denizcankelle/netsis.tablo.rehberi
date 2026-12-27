@@ -64,6 +64,13 @@ Maintenance templates
 | `STRYEDEK1` | varchar | 50 | Reserved field |
 | `STRYEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLBKMDURUM
 
 Maintenance status codes
@@ -94,6 +101,13 @@ Maintenance status codes
 | `STRYEDEK1` | varchar | 50 | Reserved field |
 | `STRYEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLBKMTIP
 
 Maintenance types
@@ -123,6 +137,13 @@ Maintenance types
 | `STRYEDEK1` | varchar | 50 | Reserved field |
 | `STRYEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLBKMSOZTIP
 
 Maintenance contract types
@@ -151,6 +172,13 @@ Maintenance contract types
 | `DYEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `STRYEDEK1` | varchar | 50 | Reserved field |
 | `STRYEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
 
 ## TBLBKMSBSTOK
 
@@ -322,6 +350,12 @@ Maintenance job (procedure) definitions
 | `DYEDEK3` | TDBDATETIME | 8 | Reserved field |
 | `DYEDEK4` | TDBDATETIME | 8 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BKMTIPINCKEYNO` | [`TBLBKMTIP`](#tblbkmtip) | matches INCKEYNO |
+
 ## TBLBKMSOZMAS
 
 Maintenance contracts
@@ -407,6 +441,13 @@ Maintenance requests and orders
 | `DYEDEK3` | TDBDATETIME | 8 | Reserved field |
 | `DYEDEK4` | TDBDATETIME | 8 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+| `DRMINCKEYNO` | [`TBLBKMDURUM`](#tblbkmdurum) | matches INCKEYNO |
+
 ## TBLBKMTRA
 
 Completed maintenance records
@@ -439,6 +480,14 @@ Completed maintenance records
 | `STRYEDEK1` | varchar | 50 | Reserved field |
 | `STRYEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+| `TLPINCKEYNO` | [`TBLBKMTALEP`](#tblbkmtalep) | matches INCKEYNO |
+| `BKMSBINCKEYNO` | [`TBLBKMSB`](#tblbkmsb) | matches INCKEYNO |
+
 ## TBLBKMPLAN
 
 Maintenance plans created
@@ -466,6 +515,13 @@ Maintenance plans created
 | `DYEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `STRYEDEK1` | varchar | 50 | Reserved field |
 | `STRYEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+| `MAKBKMINCKEYNO` | [`TBLMAKBKM`](#tblmakbkm) | matches INCKEYNO |
 
 ## TBLMAKBKM
 
@@ -510,6 +566,14 @@ Machine and maintenance procedure mappings
 | `STRYEDEK1` | varchar | 50 | Reserved field |
 | `STRYEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+| `BKMSBINCKEYNO` | [`TBLBKMSB`](#tblbkmsb) | matches INCKEYNO |
+| `SOZINCKEYNO` | [`TBLBKMSOZMAS`](#tblbkmsozmas) | matches INCKEYNO |
+
 ## TBLMAKMSRMAS
 
 Machine expense codes
@@ -537,6 +601,13 @@ Machine expense codes
 | `DYEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `STRYEDEK1` | varchar | 50 | Reserved field |
 | `STRYEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
 
 ## TBLMAKSARF
 
@@ -603,6 +674,13 @@ Machine expense coefficients
 | `STRYEDEK1` | varchar | 50 | Reserved field |
 | `STRYEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+| `MSRINCKEYNO` | [`TBLMAKMSRMAS`](#tblmakmsrmas) | matches INCKEYNO |
+
 ## TBLMAKINE_TAKVIM
 
 Machine maintenance calendar
@@ -641,6 +719,12 @@ Numbers of maintenance documents
 | `STRYEDEK1` | varchar | 50 | Reserved field |
 | `STRYEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLMAKMALIYET
 
 Machine costs
@@ -668,6 +752,13 @@ Machine costs
 | `DYEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `STRYEDEK1` | varchar | 50 | Reserved field |
 | `STRYEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+| `MSRINCKEYNO` | [`TBLMAKMSRMAS`](#tblmakmsrmas) | matches INCKEYNO |
 
 ## TBLBKMSBISDETAY
 
@@ -814,6 +905,13 @@ Inspection records of maintenance requests
 | `D_YEDEK3` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK4` | TDBDATETIME | 8 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLBKMSOZDET
 
 Maintenance contract details
@@ -839,3 +937,10 @@ Maintenance contract details
 | `DYEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `STRYEDEK1` | varchar | 50 | Reserved field |
 | `STRYEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SOZMASINCKEYNO` | [`TBLBKMSOZMAS`](#tblbkmsozmas) | matches INCKEYNO |
+| `MAKBKMINCKEYNO` | [`TBLMAKBKM`](#tblmakbkm) | matches INCKEYNO |

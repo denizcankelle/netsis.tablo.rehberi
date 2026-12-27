@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLSICILAY table: Monthly carried over and waived amounts of the employee | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLSICILAY: Monthly carried over and waived amounts of the employee. Descriptions and types of its 6 fields: ISYERI, SICILNO, YIL, AY.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLSICILAY.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLSICILAY.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLSICILAY.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLSICILAY", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLSICILAY.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m31">Payroll</a></nav>
+<h1><code>TBLSICILAY</code> table</h1>
+<p>Monthly carried over and waived amounts of the employee. Part of the Payroll module in the Logo Netsis database.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ISYERI</code></td><td>Workplace code</td><td></td></tr>
+<tr><td><code>SICILNO</code></td><td>Employee number</td><td>varchar (15)</td></tr>
+<tr><td><code>YIL</code></td><td>Payroll year</td><td></td></tr>
+<tr><td><code>AY</code></td><td>Payroll month</td><td></td></tr>
+<tr><td><code>AYICI</code></td><td>Payroll run within the month; 0 for the month-end run</td><td></td></tr>
+<tr><td><code>HESAPKODU</code></td><td>Pay calculation code</td><td></td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>ISYERI, SICILNO</code></td><td><a href="TBLSICIL.html"><code>TBLSICIL</code></a></td><td>matches ISYERI + SICILNO</td></tr>
+<tr><td><code>ISYERI, YIL, AY, AYICI, HESAPKODU</code></td><td><a href="TBLHESAPDET.html"><code>TBLHESAPDET</code></a></td><td>matches ISYERI + YIL + AY + AYICI + HESAPKODU</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/32-bordro.md#tblsicilay">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLSICILAY.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

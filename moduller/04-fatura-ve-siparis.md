@@ -267,6 +267,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `I
 
 **Varsayılan değerler:** `F_YEDEK1` = 0, `F_YEDEK2` = 0, `F_YEDEK3` = 0, `F_YEDEK4` = 0, `I_YEDEK1` = 0, `I_YEDEK2` = 0, `I_YEDEK3` = 0, `KAYITTARIHI` = getdate(), `UPDATEKODU` = 'Y'
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLSEVKTRA
 
 Sevk ve yükleme emri satırları
@@ -757,6 +763,8 @@ Hızlı tahsilat kayıtları
 |---|---|---|
 | `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | PROJE_KODU ile eşleşir |
 | `PLASIYER_KODU` | [`TBLCARIPLASIYER`](02-cari.md#tblcariplasiyer) | PLASIYER_KODU ile eşleşir |
+| `KRTSOZMASINCKEYNO` | [`TBLKRTSOZMAS`](09-banka.md#tblkrtsozmas) | INCKEYNO ile eşleşir |
+| `KRTSOZTRAINCKEYNO` | [`TBLKRTSOZTRA`](09-banka.md#tblkrtsoztra) | INCKEYNO ile eşleşir |
 
 **İndeksler**
 
@@ -915,6 +923,13 @@ Yedek alanlar: `C_YEDEK1` (char 1), `S_YEDEK1` (varchar 8), `F_YEDEK1` (TDBFLOAT
 
 **Varsayılan değerler:** `BIRIMMALIYET` = 0, `DARASI` = 0, `F_YEDEK1` = 0, `ISTIHABADEDI` = 0
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+
 ## TBLFATUNO
 
 Fatura, irsaliye ve sipariş numaraları
@@ -938,6 +953,12 @@ Fatura, irsaliye ve sipariş numaraları
 | `TBLFATUNO_IND_2` | `TIP` | hayır | nonclustered |
 
 **Varsayılan değerler:** `NUMARA` = 0
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLFATUEK
 
@@ -1025,6 +1046,12 @@ Fatura serileri
 | Ad | Alanlar |
 |---|---|
 | `TBLFATUSERI_FKEY` | `SUBE_KODU` |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLFATUVADE
 
@@ -1672,6 +1699,13 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK3` (char 1), `C_YEDEK2` (char 1), `C
 | `TBLKALEMDETAY_IND2` | `SUBE_KODU` | hayır | nonclustered |
 | `TBLKALEMDETAY_PKEY` | `INCKEYNO` | evet | clustered |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+| `STOKURS_INCKEYNO` | [`TBLSTOKURS`](10-uretim.md#tblstokurs) | INCKEYNO ile eşleşir |
+
 ## TBLFASTREPORTDATA
 
 FastReport verileri
@@ -1704,6 +1738,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (TDBDATETIME
 | Ad | Alanlar |
 |---|---|
 | `TBLFASTREPORTDATA_FKEY1` | `DIZAYNID` |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLKAMYONSOFOR
 
@@ -1770,6 +1810,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (TDBDATETIME
 | Ad | Alanlar |
 |---|---|
 | `TBLFASTREPORTDIZAYN_FKEY1` | `DIZAYNID` |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLEFATURA
 
@@ -1929,6 +1975,13 @@ e-Fatura üst bilgileri
 
 Yedek alanlar: `YEDEK11` (varchar 250), `YEDEK12` (varchar 250), `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `EFATINCKEYNO` | [`TBLEFATURA`](#tblefatura) | INCKEYNO ile eşleşir |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLFATUIRSEK
 
 Belgenin indirilecek KDV ek bilgileri
@@ -1995,6 +2048,12 @@ e-Fatura parametreleri
 | `CARISABLON` | char | 1 | evet |  | Carinin e-İrsaliye şablonu kullanılsın |
 | `IRSKABUL` | char | 1 | evet |  | Kabul yanıtı gelmeyen irsaliye faturalanmasın |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLEARSIV
 
 e-Arşiv faturaları
@@ -2049,6 +2108,12 @@ e-Arşiv parametreleri
 | `COKLUBIRIM` | char | 1 | evet |  | Çoklu ölçü birimi kullanılsın |
 | `EFATTEVKOD` | TDBINTEGER | 4 | evet |  | e-Fatura tevkifat kodu |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLEARSIVLOG
 
 e-Arşiv gönderim logları
@@ -2066,6 +2131,12 @@ e-Arşiv gönderim logları
 | `KAYIT_TARIHI` | datetime | 8 | hayır |  | Kayıt tarihi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (datetime 8), `D_YEDEK2` (datetime 8), `F_YEDEK1` (decimal 13), `F_YEDEK2` (decimal 13), `I_YEDEK1` (int 4), `I_YEDEK2` (int 4), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLEFATKALEM
 
@@ -2115,6 +2186,7 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (TDBDATETIME
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `STOK_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | STOK_KODU ile eşleşir |
+| `EFATMASINC` | [`TBLEFATMAS`](#tblefatmas) | INCKEYNO ile eşleşir |
 
 ## TBLEFATKALEMDELIVERY
 
@@ -2129,6 +2201,12 @@ e-Fatura ihracat teslimat detayları
 | `DLVSHPTRAHNDACTID` | varchar | 20 | hayır |  | Paket (kap) numarası |
 | `DLVSHPTRAHNDACTQUANTITY` | TDBFLOAT | 13 | hayır |  | Paket (kap) adedi |
 | `DLVSHPTRAHNDACTPCKTYPCODE` | varchar | 10 | hayır |  | Paket (kap) tipi kodu |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `EFATMASINC` | [`TBLEFATMAS`](#tblefatmas) | INCKEYNO ile eşleşir |
 
 ## TBLEFATKALEMNOTES
 
@@ -2145,6 +2223,12 @@ e-Fatura kalem notları
 | `CAPTION` | varchar | 50 | evet |  | Başlık |
 | `DESCRIPTION` | varchar | 50 | evet |  | Açıklama |
 | `NOTE` | varchar | -1 | evet |  | Not |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `EFATMASINC` | [`TBLEFATMAS`](#tblefatmas) | INCKEYNO ile eşleşir |
 
 ## TBLEFATKALEMTAX
 
@@ -2168,6 +2252,12 @@ e-Fatura kalem vergileri
 | `TAXTYPECODE` | varchar | 50 | evet |  | Vergi türü kodu |
 | `TAXEXEMPTIONREASONCODE` | int | 4 | evet |  | KDV istisna kodu |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `EFATMASINC` | [`TBLEFATMAS`](#tblefatmas) | INCKEYNO ile eşleşir |
+
 ## TBLEFATKISIT
 
 Gelen e-fatura kısıtları
@@ -2187,6 +2277,12 @@ Gelen e-fatura kısıtları
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `D_YEDEK7` (TDBDATETIME 8), `D_YEDEK8` (TDBDATETIME 8), `V_YEDEK10` (varchar 50), `V_YEDEK11` (varchar 50)
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLEFATMASTAX
 
@@ -2209,6 +2305,12 @@ e-Fatura genel vergi toplamları
 | `TAXTYPECODE` | varchar | 50 | evet |  | Vergi türü kodu |
 | `TAXEXEMPTIONREASONCODE` | int | 4 | evet |  | KDV istisna kodu |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `EFATMASINC` | [`TBLEFATMAS`](#tblefatmas) | INCKEYNO ile eşleşir |
+
 ## TBLEFATNOTES
 
 e-Fatura notları
@@ -2223,6 +2325,12 @@ e-Fatura notları
 | `DESCRIPTION` | varchar | 50 | evet |  | Açıklama |
 | `NOTE` | varchar | -1 | evet |  | Not |
 | `INCKEYNO` | TDBINTEGER | 4 | hayır |  | Otomatik artan kayıt numarası |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `EFATMASINC` | [`TBLEFATMAS`](#tblefatmas) | INCKEYNO ile eşleşir |
 
 ## TBLEFATOZELKOD
 
@@ -2252,6 +2360,12 @@ e-Belge serileri ve birim kodları
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLEFATUNO
 
 e-Belgelerde son kullanılan numaralar
@@ -2264,6 +2378,12 @@ e-Belgelerde son kullanılan numaralar
 | `SERI` | char | 3 | evet |  | Seri |
 | `TIP` | char | 1 | hayır |  | Tip |
 | `NUMARA` | TDBBELGENO | 15 | evet |  | Belge numarası |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLTEVKIFATKOD
 
@@ -2351,6 +2471,12 @@ Elektronik atık (e-atık) kayıtları
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 4), `L_YEDEK2` (TDBINTEGER 4), `L_YEDEK3` (TDBINTEGER 4), `L_YEDEK4` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `D_YEDEK3` (TDBDATETIME 8), `D_YEDEK4` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLEIRSABLON
 
 e-İrsaliye ek bilgi şablonları
@@ -2391,6 +2517,13 @@ e-İrsaliye ek bilgi şablonları
 | `ISLETME_KODU` | TDBSMALLINT | 2 | hayır |  | İşletme kodu |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
 
 ## TBLEIRSEK
 
@@ -2516,6 +2649,13 @@ e-İrsaliye başlıkları; gönderici ve alıcı bilgileri
 | `PROFILEID` | tinyint | 1 | evet |  | e-Fatura senaryosu (0 temel, 1 ticari) |
 | `SUBE_KODU` | TDBSMALLINT | 2 | evet |  | Şube kodu |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `EFATINCKEYNO` | [`TBLEFATURA`](#tblefatura) | INCKEYNO ile eşleşir |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLEIRSNOTES
 
 e-İrsaliye notları
@@ -2545,6 +2685,12 @@ e-İrsaliye serileri
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLEIRSYANITNO
 
 e-İrsaliyeye gelen yanıtlar
@@ -2557,6 +2703,12 @@ e-İrsaliyeye gelen yanıtlar
 | `SERI` | char | 3 | evet |  | Seri |
 | `TIP` | char | 1 | hayır |  | Tip |
 | `NUMARA` | varchar | 16 | evet |  | Belge numarası |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLHALMASRAFEK
 

@@ -45,6 +45,12 @@ Modül dizaynları
 
 **Varsayılan değerler:** `KAYITTARIHI` = getdate(), `LOGTUTULSUN` = 'H', `MODULID` = 0
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLDIZAYNSABIT
 
 Belge dizaynı alanları
@@ -78,6 +84,12 @@ Belge dizaynı alanları
 |---|---|
 | `TBLDIZAYNSABIT_FKEY` | `SUBE_KODU` |
 | `TBLDIZAYNSABIT_FKEY2` | `ISLETME_KODU` ‡ |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLDZNBASIMLOG
 
@@ -121,6 +133,12 @@ Dizayn basım logları
 | `TBLDZNBASIMLOG_FKEYSUBE` | `SUBE_KODU` |
 
 **Varsayılan değerler:** `KAYITTARIHI` = getdate(), `TARIH` = getdate()
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLDIZAYNGENEL
 

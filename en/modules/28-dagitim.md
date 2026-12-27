@@ -142,6 +142,12 @@ Distribution regions
 | `S_YEDEK1` | varchar | 8 | Reserved field |
 | `S_YEDEK2` | varchar | 8 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+
 ## TBLDAGCARIDAGITIM
 
 Distribution information of accounts
@@ -250,6 +256,12 @@ Distribution reason codes
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+
 ## TBLDAGYUKLEMEGRUP
 
 Loading groups
@@ -276,6 +288,12 @@ Loading groups
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+
 ## TBLDAGSTOKGRUP
 
 Distribution groups
@@ -300,6 +318,12 @@ Distribution groups
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
 
 ## TBLDAGSTDAGITIM
 
@@ -676,6 +700,12 @@ Loading and document numbers
 | `TIP` | char | 1 | Type |
 | `NUMARA` | TDBBELGENO | 15 | Document number |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLDAGPLASZIYARET
 
 Salesperson visits
@@ -820,6 +850,12 @@ Execution history of distribution functions
 | `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLDAGFUNCHISTXML
 
 XML contents of the function history
@@ -849,6 +885,12 @@ XML contents of the function history
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK3` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK4` | TDBDATETIME | 8 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `HISTINCKEYNO` | [`TBLDAGFUNCHIST`](#tbldagfunchist) | matches INCKEYNO |
 
 ## TBLDAGPENETRASYON
 
@@ -976,6 +1018,12 @@ Distribution records
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
 | `MIKTARGETIRSQL` | TDBMEMO | 16 | Query to get the quantity † |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+
 ## TBLDAGROTAGRUPLARI
 
 Route groups
@@ -1002,6 +1050,13 @@ Route groups
 | `I_YEDEK2` | TDBSMALLINT | 2 | Reserved field |
 | `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
 
 ## TBLDAGROTASABIT
 

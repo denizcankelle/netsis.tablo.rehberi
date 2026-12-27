@@ -41,6 +41,12 @@ Dekont seri ve numaraları
 | `TBLDEKONO_FK` | `SUBE_KODU` |
 | `TBLDEKONO_FK1` | `SERI_NO` |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLDAMGASOZ
 
 Damga vergisi oran ve tutarları
@@ -168,6 +174,12 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4`
 |---|---|
 | `TBLDEKOPRM_FKEY` | `ISLETME_KODU` |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+
 ## TBLDEKOTRA
 
 Dekont satırları
@@ -278,6 +290,12 @@ Genel dekontta stopaj bilgileri
 |---|---|
 | `TBLDEKPRM_FKEY` | `ISLETME_KODU` |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+
 ## TBLDEKSERI
 
 Dekont serileri
@@ -335,6 +353,12 @@ Yedek alanlar: `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50), `F_YEDEK1` (TDB
 
 **Varsayılan değerler:** `DEGISTI` = 0, `MUH` = 0
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLDEKOTRAEK
 
 Dekont satırlarının ek bilgileri
@@ -381,3 +405,9 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 |---|---|
 | `TBLDEKOTRAEK_FKEY1` | `SUBE_KODU`, `DEKSERI_NO`, `DEKDEKONT_NO`, `DEKSIRA_NO` |
 | `TBLDEKOTRAEK_FKEY2` | `SUBE_KODU` |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |

@@ -75,6 +75,11 @@
 <tr><td><code>PROFILEID</code></td><td>E-invoice scenario (0 basic, 1 commercial)</td><td>tinyint (1)</td></tr>
 <tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>TDBSMALLINT (2)</td></tr>
 </tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>EFATINCKEYNO</code></td><td><a href="TBLEFATURA.html"><code>TBLEFATURA</code></a></td><td>matches INCKEYNO</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td><a href="TBLSUBELER.html"><code>TBLSUBELER</code></a></td><td>matches SUBE_KODU</td></tr>
+</tbody></table>
 <p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/04-fatura-ve-siparis.md#tbleirsmas">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>

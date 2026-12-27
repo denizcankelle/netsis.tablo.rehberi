@@ -43,6 +43,12 @@ Row-based security definitions
 | `V_YEDEK10` | varchar | 50 | Reserved field |
 | `V_YEDEK11` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLKULEMAIL
 
 User e-mail definitions
@@ -58,6 +64,13 @@ User e-mail definitions
 | `SMSKULID` | varchar | 100 | User the SMS is sent to |
 | `NOTIF_SSO_USERID` | varchar | 100 | SSO ID of the user to be notified |
 | `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
 
 ## TBLKULLANHAKP
 
@@ -86,6 +99,12 @@ User module permissions
 | `YEDEK4` | char | 1 | Reserved field |
 | `YEDEK5` | TDBDATETIME | 8 | Reserved field |
 | `YEDEK6` | TDBDATETIME | 8 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
 
 ## TBLKULLANP
 
@@ -146,6 +165,12 @@ Users
 | `YEDEK5` | TDBINTEGER | 4 | Reserved field |
 | `YEDEK6` | TDBDATETIME | 8 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLKULLANPROGP
 
 User program permissions
@@ -174,6 +199,12 @@ User program permissions
 | `YEDEK4` | char | 1 | Reserved field |
 | `YEDEK5` | TDBDATETIME | 8 | Reserved field |
 | `YEDEK6` | TDBDATETIME | 8 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
 
 ## TBLKULPARAM
 
@@ -211,6 +242,12 @@ User parameters
 | `YEDEK9` | TDBSMALLINT | 2 | Reserved field |
 | `YEDEK10` | TDBSMALLINT | 2 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLKULLANENET
 
 Security question information of e-Netsis users
@@ -237,6 +274,12 @@ Security question information of e-Netsis users
 | `D_YEDEK8` | TDBDATETIME | 8 | Reserved field |
 | `V_YEDEK10` | varchar | 50 | Reserved field |
 | `V_YEDEK11` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
 
 ## TBLKOLONGUVENLIK
 
@@ -269,6 +312,12 @@ Valid values per column
 | `V_YEDEK10` | varchar | 50 | Reserved field |
 | `V_YEDEK11` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLLOCKEDDATAMAS
 
 Locked documents
@@ -295,6 +344,13 @@ Locked documents
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
 
 ## TBLLOCKEDDATAYETKILILER
 

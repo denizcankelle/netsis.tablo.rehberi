@@ -224,6 +224,12 @@ Notes written on the stock card
 | `SUBE_KODU` | TDBSTOKKOD | 35 | Branch code |
 | `BILGI` | TDBMEMO | 16 | Stock note |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLSTOKDP
 
 Warehouse definitions
@@ -275,6 +281,13 @@ Stock code 1 definitions
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLSTOKKOD2
 
 Stock code 2 definitions
@@ -291,6 +304,13 @@ Stock code 2 definitions
 | `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
 
 ## TBLSTOKKOD3
 
@@ -309,6 +329,13 @@ Stock code 3 definitions
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLSTOKKOD4
 
 Stock code 4 definitions
@@ -325,6 +352,13 @@ Stock code 4 definitions
 | `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
 
 ## TBLSTOKKOD5
 
@@ -343,6 +377,13 @@ Stock code 5 definitions
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLSTOKFIATKOD
 
 Special price codes
@@ -358,6 +399,12 @@ Special price codes
 | `KARMARJI` | TDBFLOAT | 13 | Profit margin (%) |
 | `ALT_UST` | char | 1 | Lower/upper price (A lower, U upper) |
 | `SATISFIATKDVDAHIL` | char | 1 | Whether the sales price includes VAT (E yes, H no) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
 
 ## TBLSTOKFIAT
 
@@ -481,6 +528,12 @@ Stock module parameters
 | `C_YEDEK9` | char | 1 | Reserved field |
 | `C_YEDEK10` | char | 1 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+
 ## TBLSTOKPH
 
 Stock balances per warehouse (updated by the system)
@@ -547,6 +600,13 @@ Stock group codes
 | `KAYITTARIHI` | TDBDATETIME | 8 | Record creation date |
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
 
 ## TBLSTGRUP2
 
@@ -674,6 +734,12 @@ Units of measure
 | `YEDEK9` | varchar | 50 | Reserved field |
 | `YEDEK10` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+
 ## TBLOZELKOD1
 
 Special code 1 definitions
@@ -794,6 +860,12 @@ Serial tracking parameters
 | `C_YEDEK6` | varchar | 20 | Reserved field |
 | `C_YEDEK7` | TDBSMALLINT | 2 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+
 ## TBLSERITRA
 
 Serial movements linked to stock movements
@@ -859,6 +931,12 @@ Serial number generation records
 | `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
 | `BASLANGIC` | varchar | 35 | Serial start |
 | `ARTAN` | varchar | 35 | Quantity used from the serial |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
 
 ## TBLSAYIMPRM
 
@@ -992,6 +1070,12 @@ ABC class definitions
 | `TUTAR` | TDBFLOAT | 13 | Amount |
 | `KATSAYI` | TDBFLOAT | 13 | Coefficient |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+
 ## TBLREPPARAM
 
 Order suggestion parameters
@@ -1006,6 +1090,12 @@ Order suggestion parameters
 | `YAR_GERI_GUN` | TDBSMALLINT | 2 | Days to look back for new stock items |
 | `HES_GERI_GUN` | TDBSMALLINT | 2 | Days to look back for average usage |
 | `BOLEN` | TDBSMALLINT | 2 | Divisor in the average calculation |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
 
 ## TBLSTOK_MADABC
 
@@ -1303,6 +1393,12 @@ Flexible configuration features
 | `V_YEDEK10` | varchar | 50 | Reserved field |
 | `V_YEDEK11` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+
 ## TBLESNOZTRA
 
 Flexible configuration feature values
@@ -1406,6 +1502,13 @@ Product configuration definitions
 | `V_YEDEK10` | varchar | 50 | Reserved field |
 | `V_YEDEK11` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLESNYAPNUM
 
 Configuration starting numbers
@@ -1436,6 +1539,13 @@ Configuration starting numbers
 | `D_YEDEK8` | TDBDATETIME | 8 | Reserved field |
 | `V_YEDEK10` | varchar | 50 | Reserved field |
 | `V_YEDEK11` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
 
 ## TBLESNYAPPROF
 
@@ -1567,6 +1677,12 @@ General information of the barcode design
 | `CARISTOKTIP` | char | 1 | Account/stock type |
 | `OUTPUT` | text | 16 | Output template |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+
 ## TBLBARKODPRM
 
 Barcode parameters
@@ -1596,6 +1712,12 @@ Barcode parameters
 | `YEDEK8` | TDBFLOAT | 13 | Reserved field |
 | `YEDEK9` | TDBFLOAT | 13 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+
 ## TBLFIATGRUP
 
 Price groups
@@ -1608,6 +1730,13 @@ Price groups
 | `FGRUP` | varchar | 15 | Price group |
 | `GACIKLAMA` | varchar | 50 | Group description |
 | `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
 
 ## TBLSTOKURE
 
@@ -1749,6 +1878,13 @@ Service cost slip lines
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `MASINCKEYNO` | [`TBLHIZMETMALIYETFISMAS`](#tblhizmetmaliyetfismas) | matches INCKEYNO |
+| `STHARINCKEYNO` | [`TBLSTHAR`](#tblsthar) | matches INCKEYNO |
+
 ## TBLHIZMETMALIYETMAS
 
 Service cost definitions
@@ -1814,6 +1950,12 @@ Stock movement links of service costs
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STHARINCKEYNO` | [`TBLSTHAR`](#tblsthar) | matches INCKEYNO |
+
 ## TBLHIZMETMALIYETTRA
 
 Service cost details
@@ -1841,6 +1983,12 @@ Service cost details
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `MASINCKEYNO` | [`TBLHIZMETMALIYETMAS`](#tblhizmetmaliyetmas) | matches INCKEYNO |
 
 ## TBLHIZMETPRIMTANIM
 
@@ -1938,6 +2086,12 @@ Service bonus quotas
 | `ISKONTO` | TDBFLOAT | 13 | Discount rate |
 | `GRUPHESAPSIFIRLANSIN` | char | 1 | Reset the group calculation |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `MASINCKEYNO` | [`TBLHIZMETTUTARKAPSAMMAS`](#tblhizmettutarkapsammas) | matches INCKEYNO |
+
 ## TBLASORTIMAS
 
 Assortment definitions
@@ -1967,6 +2121,12 @@ Assortment definitions
 | `D_YEDEK8` | TDBDATETIME | 8 | Reserved field |
 | `V_YEDEK10` | varchar | 50 | Reserved field |
 | `V_YEDEK11` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
 
 ## TBLASORTITRA
 
@@ -2041,6 +2201,13 @@ Feature price list definitions
 | `D_YEDEK2` | datetime | 8 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
 
 ## TBLREPALNISH
 

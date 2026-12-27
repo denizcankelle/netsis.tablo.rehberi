@@ -175,6 +175,12 @@ Grand totals of the 12-month vendor analysis
 | `GENELTOPMIK` | TDBFLOAT | 13 | Grand total quantity |
 | `GENELTOPNET` | TDBFLOAT | 13 | Grand total amount |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+
 ## TBLMUSCIRO
 
 Customer turnover analysis
@@ -237,6 +243,12 @@ Grand totals of the customer turnover analysis
 | `F_YEDEK5` | TDBFLOAT | 13 | Reserved field |
 | `F_YEDEK6` | TDBFLOAT | 13 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+
 ## TBLSATCIRO
 
 Vendor turnover analysis
@@ -296,6 +308,12 @@ Grand totals of the vendor turnover analysis
 | `F_YEDEK4` | TDBFLOAT | 13 | Reserved field |
 | `F_YEDEK5` | TDBFLOAT | 13 | Reserved field |
 | `F_YEDEK6` | TDBFLOAT | 13 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
 
 ## TBLTIPDETAY
 
@@ -467,6 +485,13 @@ Production analysis data by serial
 | `MAMUL_INCKEY` | TDBINTEGER | 4 | Sequence number of the finished product in TBLSERITRA |
 | `HAM_INCKEY` | TDBINTEGER | 4 | Sequence number of the raw material in TBLSERITRA |
 | `INCKEYNO` | TDBINTEGER | 4 | Auto-increment record number |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
 
 ## TBLPLANLAMA_RAPORU_DETAY
 
@@ -690,6 +715,12 @@ Grand totals of the 12-month purchase analysis
 | `GENELTOPMIK` | TDBFLOAT | 13 | Grand total quantity |
 | `GENELTOPNET` | TDBFLOAT | 13 | Grand total amount |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+
 ## TBLDETANAL
 
 Item/customer discount analysis
@@ -854,6 +885,12 @@ Detailed cost analysis
 | `CUROAYNAKDIG4ORT` | TDBFLOAT | 13 | Foreign currency transferred average of other expense 4 for the month |
 | `CUROAYNAKDIG5ORT` | TDBFLOAT | 13 | Foreign currency transferred average of other expense 5 for the month |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+
 ## TBLFINANSTEMP
 
 Finance report data
@@ -879,6 +916,12 @@ Finance report data
 | `TAHMIN_DONEM` | TDBSMALLINT | 2 | Forecast period † |
 | `TAHMIN_YIL` | TDBSMALLINT | 2 | Forecast year † |
 | `TAHMIN_AKTIF` | char | 1 | Is the forecast active (E yes, H no) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
 
 ## TBLMAL12
 
@@ -984,6 +1027,12 @@ Grand totals of the 12-month item analysis
 | `S_YEDEK1` | varchar | 15 | Reserved field |
 | `S_YEDEK2` | varchar | 25 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+
 ## TBLMALCIRO
 
 Turnover and sales analysis by item
@@ -1031,6 +1080,12 @@ Grand totals of the item turnover analysis
 | `BRUTSAT_TOP` | TDBFLOAT | 13 | Gross sales total |
 | `NETSAT_TOP` | TDBFLOAT | 13 | Net sales total |
 | `IADESAT_TOP` | TDBFLOAT | 13 | Sales return total |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
 
 ## TBLIMALAT
 
@@ -1167,6 +1222,13 @@ Saved report drafts
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
 
 ## TBLRAPORTASLAKVARSAYILAN
 

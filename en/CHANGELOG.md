@@ -2,6 +2,13 @@
 
 [← Home](README.md) · [Türkçe](../DEGISIKLIKLER.md)
 
+## 1.9.0 (2026-12-27)
+
+- Two new modules: Payroll (96 tables) and Human Resources (292 tables). 1,315 tables in total
+- Key fields and relations of 13 payroll tables: employee card, personal file, timesheet, leave, withholding return and others
+- Table relations grew from 278 to 613 tables and from 850 to 1,318 links
+- 9 new table names: marketplace items, tax returns, access requests and others
+
 ## 1.8.0 (2026-12-25)
 
 - Relations were added to the table pages: 850 links in 278 tables. They were worked out from the data type of the field (such as `TDBSTOKKOD`) and its description

@@ -54,6 +54,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 | `TBLNFDMAS_FKEY1` | `SUBE_KODU`, `KULLANICI_NO` |
 | `TBLNFDMAS_FKEY2` | `SUBE_KODU` |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLNFDTRA
 
 Form bazı güvenlik alanları
@@ -465,6 +471,12 @@ Dosya imzalama logları
 
 **Varsayılan değerler:** `ZAMAN` = getdate()
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLKODHARICHAR
 
 Hariç tutulan şube kayıtları
@@ -490,6 +502,12 @@ Hariç tutulan şube kayıtları
 | Ad | Alanlar |
 |---|---|
 | `TBLKODHARICHAR_FKEY` | `SUBE_KODU` |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLKODTANIMMAS
 

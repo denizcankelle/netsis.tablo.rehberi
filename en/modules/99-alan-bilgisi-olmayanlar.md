@@ -1,6 +1,6 @@
 # No field information
 
-[← Home](../README.md) · [Türkçe](../../moduller/99-alan-bilgisi-olmayanlar.md) · 211 tables
+[← Home](../README.md) · [Türkçe](../../moduller/99-alan-bilgisi-olmayanlar.md) · 220 tables
 
 | Table | Description |
 |---|---|
@@ -87,7 +87,6 @@
 | [`TBLMRPKAPASITEDETAY`](#tblmrpkapasitedetay) | MRP capacity details * |
 | [`TBLMRPSIP_DETAIL_BAGDATA`](#tblmrpsip_detail_bagdata) | MRP order detail links * |
 | [`TBLMRPSIP_INCKEYNO`](#tblmrpsip_inckeyno) | MRP order record numbers * |
-| [`TBLMUHTASAR`](#tblmuhtasar) | Withholding tax return data * |
 | [`TBLMUHTASAR_TABLO3`](#tblmuhtasar_tablo3) | Withholding tax return table 3 data * |
 | [`TBLMULTILANGUAGEDESC`](#tblmultilanguagedesc) | Multilingual descriptions * |
 | [`TBLMUPLANUFRS`](#tblmuplanufrs) | IFRS equivalents of the chart of accounts * |
@@ -145,6 +144,16 @@
 | [`TBLUSTISEMRI`](#tblustisemri) | Parent work orders * |
 | [`TEMP_MUHAGEC`](#temp_muhagec) | Temporary data for accounting integration * |
 | [`TEMPCIZELGEHATAKONTROL`](#tempcizelgehatakontrol) | Temporary data for the schedule error check * |
+| [`TBLFASTREPORT`](#tblfastreport) | Visual design records |
+| [`TBLCARISAHATABLOESLEME`](#tblcarisahatabloesleme) | Table mapping of fields added to the customer module |
+| [`TBLKULLANHAKTALEP`](#tblkullanhaktalep) | User requests for access rights |
+| [`TBLBEYANNAME`](#tblbeyanname) | Tax return records |
+| [`TBLPAZARYERISTOK`](#tblpazaryeristok) | Items to be listed on online marketplaces and their extra properties |
+| [`TBLPAZARYERIESNEKSTOK`](#tblpazaryeriesnekstok) | Configurable items to be listed on online marketplaces |
+| [`TBLEFATCARI`](#tblefatcari) | List of accounts registered for e-Invoice * |
+| [`TBLSIPAMASSAHAEK`](#tblsipamassahaek) | User fields added to the order header * |
+| [`TBLSIPATRASAHAEK`](#tblsipatrasahaek) | User fields added to the order line * |
+| [`TBLFATUIRSEKTEVKIFAT`](#tblfatuirsektevkifat) | Additional tax withholding details of invoices and delivery notes * |
 | [`MGASORTI`](#mgasorti) | NETPOS table |
 | [`MGASORTIDETAY`](#mgasortidetay) | NETPOS table |
 | [`MGBANKAKART`](#mgbankakart) | NETPOS table |
@@ -548,10 +557,6 @@ MRP order detail links *
 
 MRP order record numbers *
 
-## TBLMUHTASAR
-
-Withholding tax return data *
-
 ## TBLMUHTASAR_TABLO3
 
 Withholding tax return table 3 data *
@@ -779,6 +784,46 @@ Temporary data for accounting integration *
 ## TEMPCIZELGEHATAKONTROL
 
 Temporary data for the schedule error check *
+
+## TBLFASTREPORT
+
+Visual design records
+
+## TBLCARISAHATABLOESLEME
+
+Table mapping of fields added to the customer module
+
+## TBLKULLANHAKTALEP
+
+User requests for access rights
+
+## TBLBEYANNAME
+
+Tax return records
+
+## TBLPAZARYERISTOK
+
+Items to be listed on online marketplaces and their extra properties
+
+## TBLPAZARYERIESNEKSTOK
+
+Configurable items to be listed on online marketplaces
+
+## TBLEFATCARI
+
+List of accounts registered for e-Invoice *
+
+## TBLSIPAMASSAHAEK
+
+User fields added to the order header *
+
+## TBLSIPATRASAHAEK
+
+User fields added to the order line *
+
+## TBLFATUIRSEKTEVKIFAT
+
+Additional tax withholding details of invoices and delivery notes *
 
 ## MGASORTI
 

@@ -24,6 +24,10 @@
 <tr><td><code>SERI_NO</code></td><td>Serial number</td><td>varchar (2)</td></tr>
 <tr><td><code>DEKONT_NO</code></td><td>Voucher number</td><td>TDBINTEGER (4)</td></tr>
 </tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>SUBE_KODU</code></td><td><a href="TBLSUBELER.html"><code>TBLSUBELER</code></a></td><td>matches SUBE_KODU</td></tr>
+</tbody></table>
 <h2>Indexes</h2>
 <table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
 <tr><td><code>TBLDEKONO_PK</code></td><td>SUBE_KODU, SERI_NO (unique)</td></tr>

@@ -60,6 +60,13 @@ Foreign trade payment types
 | `I_YEDEK1` | TDBINTEGER | 4 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+
 ## TBLIHRODEMEACIK
 
 Foreign trade payment descriptions
@@ -82,6 +89,12 @@ Foreign trade payment descriptions
 | `F_YEDEK1` | TDBFLOAT | 13 | Reserved field |
 | `I_YEDEK1` | TDBINTEGER | 4 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
 
 ## TBLIHRGUMRUKMAS
 
@@ -111,6 +124,13 @@ Customs offices
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+
 ## TBLIHRKONTEYNIRTIP
 
 Container types
@@ -138,6 +158,13 @@ Container types
 | `I_YEDEK2` | TDBINTEGER | 4 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
 
 ## TBLIHRKASE
 
@@ -204,6 +231,12 @@ Inward processing (DIIB) and investment incentive certificates
 | `F_YEDEK2` | TDBFLOAT | 13 | Reserved field |
 | `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
 
 ## TBLIHRMASRAFTIP
 
@@ -442,6 +475,12 @@ Export declaration lines
 | `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLIHRDOSYAMAS
 
 Export files
@@ -534,6 +573,12 @@ Export customs declarations
 | `S_YEDEK3` | varchar | 255 | Reserved field |
 | `S_YEDEK4` | varchar | 255 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLIHRKONSIMENTO
 
 Export bills of lading
@@ -605,6 +650,12 @@ Logs of canceled export documents
 | `I_YEDEK2` | TDBINTEGER | 4 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
 
 ## TBLIHRMASRAFDEKONT
 
@@ -816,6 +867,12 @@ Import declaration lines
 | `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLITHDEBITCREDIT
 
 Import debit/credit note records
@@ -851,6 +908,12 @@ Import debit/credit note records
 | `I_YEDEK2` | TDBINTEGER | 4 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
 
 ## TBLITHDOSYAMAS
 
@@ -984,6 +1047,12 @@ Import customs declarations
 | `F_YEDEK2` | TDBFLOAT | 13 | Reserved field |
 | `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
 
 ## TBLITHKONSIMENTO
 
@@ -1212,6 +1281,12 @@ Import payments
 | `I_YEDEK2` | TDBINTEGER | 4 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
 
 ## TBLPROFORMAMAS
 

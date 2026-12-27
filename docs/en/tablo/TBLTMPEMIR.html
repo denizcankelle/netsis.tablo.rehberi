@@ -26,6 +26,11 @@
 <tr><td><code>TUTAR</code></td><td>Amount</td><td>TDBFLOAT (13)</td></tr>
 <tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>TDBSMALLINT (2)</td></tr>
 </tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>ODEINCKEYNO</code></td><td><a href="TBLODEEMIR.html"><code>TBLODEEMIR</code></a></td><td>matches INCKEYNO</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td><a href="TBLSUBELER.html"><code>TBLSUBELER</code></a></td><td>matches SUBE_KODU</td></tr>
+</tbody></table>
 <h2>Indexes</h2>
 <table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
 <tr><td><code>TBLTMPEMIR_IND1</code></td><td>SUBE_KODU, HARINCKEYNO (unique)</td></tr>

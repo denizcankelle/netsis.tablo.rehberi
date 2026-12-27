@@ -50,6 +50,13 @@ Balanced scorecard models
 | `YEDEK9` | varchar | 50 | Reserved field |
 | `YEDEK10` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLBSCVIZYONMAS
 
 Balanced scorecard visions
@@ -76,6 +83,12 @@ Balanced scorecard visions
 | `YEDEK8` | TDBDATETIME | 8 | Reserved field |
 | `YEDEK9` | varchar | 50 | Reserved field |
 | `YEDEK10` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `MODELINCKEYNO` | [`TBLBSCMODELMAS`](#tblbscmodelmas) | matches INCKEYNO |
 
 ## TBLBSCMISYONMAS
 
@@ -104,6 +117,12 @@ Balanced scorecard missions
 | `YEDEK9` | varchar | 50 | Reserved field |
 | `YEDEK10` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `VIZYONINCKEYNO` | [`TBLBSCVIZYONMAS`](#tblbscvizyonmas) | matches INCKEYNO |
+
 ## TBLBSCSTRATEJIMAS
 
 Balanced scorecard strategies
@@ -130,6 +149,12 @@ Balanced scorecard strategies
 | `YEDEK8` | TDBDATETIME | 8 | Reserved field |
 | `YEDEK9` | varchar | 50 | Reserved field |
 | `YEDEK10` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `MODELINCKEYNO` | [`TBLBSCMODELMAS`](#tblbscmodelmas) | matches INCKEYNO |
 
 ## TBLBSCPERSPEKTIFMAS
 
@@ -158,6 +183,12 @@ Balanced scorecard perspectives
 | `YEDEK8` | TDBDATETIME | 8 | Reserved field |
 | `YEDEK9` | varchar | 50 | Reserved field |
 | `YEDEK10` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `MODELINCKEYNO` | [`TBLBSCMODELMAS`](#tblbscmodelmas) | matches INCKEYNO |
 
 ## TBLBSCPERSPEKTIFTRA
 
@@ -193,6 +224,12 @@ Perspective details
 | `YEDEK13` | TDBDATETIME | 8 | Reserved field |
 | `YEDEK14` | TDBDATETIME | 8 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PERSPEKTIFINCKEYNO` | [`TBLBSCPERSPEKTIFMAS`](#tblbscperspektifmas) | matches INCKEYNO |
+
 ## TBLBSCAMACMAS
 
 Balanced scorecard objectives
@@ -222,6 +259,14 @@ Balanced scorecard objectives
 | `YEDEK8` | TDBDATETIME | 8 | Reserved field |
 | `YEDEK9` | varchar | 50 | Reserved field |
 | `YEDEK10` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `MISYONINCKEYNO` | [`TBLBSCMISYONMAS`](#tblbscmisyonmas) | matches INCKEYNO |
+| `STRATEJIINCKEYNO` | [`TBLBSCSTRATEJIMAS`](#tblbscstratejimas) | matches INCKEYNO |
+| `PERSPEKTIFMASINCKEYNO` | [`TBLBSCPERSPEKTIFMAS`](#tblbscperspektifmas) | matches INCKEYNO |
 
 ## TBLBSCOLCUMMAS
 
@@ -258,6 +303,12 @@ Balanced scorecard measures
 | `YEDEK9` | varchar | 50 | Reserved field |
 | `YEDEK10` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `AMACINCKEYNO` | [`TBLBSCAMACMAS`](#tblbscamacmas) | matches INCKEYNO |
+
 ## TBLBSCOLCUMTRA
 
 Range values of the measures
@@ -289,6 +340,13 @@ Range values of the measures
 | `YEDEK12` | TDBDATETIME | 8 | Reserved field |
 | `YEDEK13` | TDBDATETIME | 8 | Reserved field |
 | `YEDEK14` | TDBDATETIME | 8 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PERSPEKTIFTRAINCKEYNO` | [`TBLBSCPERSPEKTIFTRA`](#tblbscperspektiftra) | matches INCKEYNO |
+| `OLCUMINCKEYNO` | [`TBLBSCOLCUMMAS`](#tblbscolcummas) | matches INCKEYNO |
 
 ## TBLNPMRELMAS
 
@@ -329,6 +387,13 @@ Process records
 | `DYEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `SYEDEK1` | varchar | 50 | Reserved field |
 | `SYEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
 
 ## TBLNPMRELDET
 
@@ -416,6 +481,12 @@ Process management logs
 | `SYEDEK1` | varchar | 50 | Reserved field |
 | `SYEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLNPMNODEINFO
 
 Macros and scripts in the process
@@ -484,6 +555,12 @@ Process access rights
 | `DYEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `SYEDEK1` | varchar | 50 | Reserved field |
 | `SYEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
 
 ## TBLBSCOLCUMHISTORY
 

@@ -223,6 +223,12 @@ Scale parameters
 | `YEDEK19` | TDBFLOAT | 13 | Reserved field |
 | `YEDEK20` | TDBFLOAT | 13 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLPOSODEME
 
 POS payment types

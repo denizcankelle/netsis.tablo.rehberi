@@ -90,6 +90,7 @@ Cash transactions
 | `PLASIYER_KODU` | [`TBLCARIPLASIYER`](02-cari.md#tblcariplasiyer) | matches PLASIYER_KODU |
 | `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
 | `BFORMCARIKODU` | [`TBLCASABIT`](02-cari.md#tblcasabit) | matches CARI_KOD |
+| `KRTSOZMASINCKEYNO` | [`TBLKRTSOZMAS`](09-banka.md#tblkrtsozmas) | matches INCKEYNO |
 
 ## TBLKASAMAS
 

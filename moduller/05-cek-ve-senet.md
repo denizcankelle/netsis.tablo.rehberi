@@ -60,6 +60,12 @@ Yedek alanlar: `YEDEK` (varchar 25)
 |---|---|
 | `TBLKAMBBSEN_FKEY1` | `SUBE_KODU` |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLBCEK
 
 Borç çekleri
@@ -185,6 +191,12 @@ Borç çeki numara değişiklikleri
 |---|---|
 | `TBLBCEKNO_FKEY` | `SUBE_KODU` |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLBCEKPAR
 
 Borç çeki parametreleri
@@ -233,6 +245,12 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4`
 | `TBLBCEKPAR_FKEY` | `ISLETME_KODU` |
 
 **Varsayılan değerler:** `BORD_SAYUZ` = 0, `S_PORAN` = 0
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
 
 ## TBLCEKSENLOG
 
@@ -391,6 +409,12 @@ Borç senedi numara değişiklikleri
 |---|---|
 | `TBLBSENNO_FKEY` | `SUBE_KODU` |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLBSENPAR
 
 Borç senedi parametreleri
@@ -439,6 +463,12 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4`
 | `TBLBSENPAR_FKEY` | `ISLETME_KODU` |
 
 **Varsayılan değerler:** `BORD_SAYUZ` = 0, `S_PORAN` = 0
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
 
 ## TBLBORDROMAS
 
@@ -706,6 +736,12 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4`
 
 **Varsayılan değerler:** `BORD_SAYUZ` = 0, `S_PORAN` = 0
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+
 ## TBLMSENTAKPRM
 
 Taksitli satış parametreleri
@@ -893,6 +929,12 @@ Müşteri çeki numara değişiklikleri
 |---|---|
 | `TBLMCEKNO_FKEY` | `SUBE_KODU` |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLMCEKPAR
 
 Müşteri çeki parametreleri
@@ -942,6 +984,12 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4`
 
 **Varsayılan değerler:** `BORD_SAYUZ` = 0, `S_PORAN` = 0
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+
 ## TBLKAMBBCEK
 
 Kambiyo defteri: borç çekleri
@@ -969,6 +1017,12 @@ Yedek alanlar: `YEDEK` (varchar 25)
 | Ad | Alanlar |
 |---|---|
 | `TBLKAMBBCEK_FKEY` | `SUBE_KODU` |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLKARALISTE
 
@@ -1023,6 +1077,12 @@ Yedek alanlar: `YEDEK` (varchar 25)
 |---|---|
 | `TBLKAMBMCEK_FKEY1` | `SUBE_KODU` |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLMSENNO
 
 Müşteri senedi numara değişiklikleri
@@ -1052,6 +1112,12 @@ Müşteri senedi numara değişiklikleri
 |---|---|
 | `TBLMSENNO_FKEY` | `SUBE_KODU` |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLKAMBMSEN
 
 Kambiyo defteri: müşteri senetleri
@@ -1079,6 +1145,12 @@ Yedek alanlar: `YEDEK` (varchar 25)
 | Ad | Alanlar |
 |---|---|
 | `TBLKAMBMSEN_FKEY1` | `SUBE_KODU` |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLFAIZORAN
 
@@ -1109,6 +1181,12 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (varchar 10), `YEDEK3` (TDBSMALLINT 2
 | `TBLFAIZORAN_FKEY` | `ISLETME_KODU` |
 
 **Varsayılan değerler:** `YEDEK3` = 0, `YEDEK4` = 0, `FAIZ` = 0
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
 
 ## TBLMSENPARCA
 

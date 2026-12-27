@@ -634,6 +634,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 |---|---|
 | `TBLBNKKSTTIP_FKEY` | `ISLETME_KODU` |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+
 ## TBLBNKKSTMAS
 
 Banka kesinti tanımları
@@ -732,6 +738,7 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 | `NETHESKODU` | [`TBLBNKHESSABIT`](#tblbnkhessabit) | NETHESKODU ile eşleşir |
 | `PLASIYERKODU` | [`TBLCARIPLASIYER`](02-cari.md#tblcariplasiyer) | PLASIYER_KODU ile eşleşir |
 | `PROJEKODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | PROJE_KODU ile eşleşir |
+| `BNKKSTINCKEYNO` | [`TBLBNKKSTMAS`](#tblbnkkstmas) | INCKEYNO ile eşleşir |
 
 **İndeksler**
 
@@ -887,6 +894,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 | Ad | Alanlar |
 |---|---|
 | `TBLBNKKURUMMAS_FKEY` | `SUBE_KODU` |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLBNKLOGTRA
 
@@ -1085,6 +1098,7 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 |---|---|---|
 | `MUHKODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | HESAP_KODU ile eşleşir |
 | `PROJEKODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | PROJE_KODU ile eşleşir |
+| `BNKKSTINCKEYNO` | [`TBLBNKKSTMAS`](#tblbnkkstmas) | INCKEYNO ile eşleşir |
 
 **İndeksler**
 
@@ -1191,6 +1205,12 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 | `TBLBNKONLINEFONKFK2` | `BANKAKODU` |
 
 **Varsayılan değerler:** `ONLINEDESTEK` = 'H'
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
 
 ## TBLBNKONLOTMODEME
 
@@ -1304,6 +1324,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 | `TBLBNKONLOTMTRANS_FKEY` | `SUBE_KODU` |
 | `TBLBNKONLOTMTRANS_FKEY2` | `BANKAKODU`, `KURUM`, `ABONENO` |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLBNKTEMTRA
 
 Teminat mektubu komisyon hareketleri
@@ -1403,6 +1429,13 @@ Online ödeme emirleri için geçici kayıtlar
 
 **Varsayılan değerler:** `TUTAR` = 0
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ODEINCKEYNO` | [`TBLODEEMIR`](02-cari.md#tblodeemir) | INCKEYNO ile eşleşir |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLKRTMAS
 
 Kredi kartı tanımları
@@ -1486,6 +1519,13 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 | `TBLKRTSOZKST_FKEY` | `KRTSOZTRAINCKEYNO` |
 | `TBLKRTSOZKST_FKEY2` | `BNKKSTINCKEYNO` |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KRTSOZTRAINCKEYNO` | [`TBLKRTSOZTRA`](#tblkrtsoztra) | INCKEYNO ile eşleşir |
+| `BNKKSTINCKEYNO` | [`TBLBNKKSTMAS`](#tblbnkkstmas) | INCKEYNO ile eşleşir |
+
 ## TBLKRTSOZMAS
 
 Bankayla kart sözleşmeleri
@@ -1535,6 +1575,14 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 
 **Varsayılan değerler:** `KILIT` = 'H'
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KRTMASINCKEYNO` | [`TBLKRTMAS`](#tblkrtmas) | INCKEYNO ile eşleşir |
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLKRTSOZTRA
 
 Kart sözleşmesi detayları
@@ -1579,6 +1627,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 
 **Varsayılan değerler:** `BLOKAJGUNILAVEGUN` = 0, `BLOKAJGUN` = 0, `TAHSILATSEKLI` = 0, `TAKSITBAS` = 0, `TAKSITBIT` = 0, `VADEATLAMA` = 0, `VADEGUNILAVEGUN` = 0, `VADEGUN` = 0
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `KRTSOZMASINCKEYNO` | [`TBLKRTSOZMAS`](#tblkrtsozmas) | INCKEYNO ile eşleşir |
+
 ## TBLKRTTIP
 
 Kredi kartı tipleri
@@ -1616,6 +1670,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 |---|---|
 | `TBLKRTTIP_FKEY` | `ISLETME_KODU` |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+
 ## TBLKRTTHSLT
 
 Kredi kartı tahsilatları
@@ -1652,6 +1712,7 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 |---|---|---|
 | `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | PROJE_KODU ile eşleşir |
 | `PLASIYERKODU` | [`TBLCARIPLASIYER`](02-cari.md#tblcariplasiyer) | PLASIYER_KODU ile eşleşir |
+| `BNKKSTINCKEYNO` | [`TBLBNKKSTMAS`](#tblbnkkstmas) | INCKEYNO ile eşleşir |
 
 **İndeksler**
 
@@ -1702,6 +1763,14 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 |---|---|
 | `TBLKRTTHSLTEK_FKEY1` | `SUBE_KODU` |
 | `TBLKRTTHSLTEK_FKEY2` | `KRTTHSLTINCKEYNO` |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+| `KRTTHSLTINCKEYNO` | [`TBLKRTTHSLT`](#tblkrtthslt) | INCKEYNO ile eşleşir |
+| `BNKHESTRAINCKEYNO` | [`TBLBNKHESTRA`](#tblbnkhestra) | INCKEYNO ile eşleşir |
 
 ## TBLBNKODEPLAN
 
@@ -1777,6 +1846,12 @@ Online bankacılık parametreleri
 
 **Varsayılan değerler:** `ISLETME_KODU` = 1
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+
 ## TBLONLINEBANKLOG
 
 Online bankacılık logları
@@ -1815,6 +1890,13 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 |---|---|
 | `TBLONLINEBANKLOG_FKEY_1` | `ISLETME_KODU` |
 | `TBLONLINEBANKLOG_FKEY_2` | `SUBE_KODU` |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLSWIFTPARAM
 
@@ -1886,6 +1968,12 @@ MT940 eşleştirme kuralları
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLSWIFTISLEMKODKURAL
 
 MT940 işlem kodu–kural eşleşmeleri
@@ -1932,6 +2020,13 @@ MT940 ekstre başlıkları
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | evet |  | Son düzeltme tarihi |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLSWIFTDOCTRA
 
@@ -2024,6 +2119,13 @@ Banka dosya deseni başlıkları
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLBNKDESENTRA
 
 Banka dosya deseni detayları
@@ -2060,6 +2162,12 @@ Banka dosya deseni detayları
 | `SCRIPTKULLANIM` | char | 1 | evet |  | Betik kullanım |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `D_YEDEK3` (TDBDATETIME 8), `D_YEDEK4` (TDBDATETIME 8)
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `MASINCKEYNO` | [`TBLBNKDESENMAS`](#tblbnkdesenmas) | INCKEYNO ile eşleşir |
 
 ## TBLFONSABIT
 
@@ -2193,6 +2301,13 @@ Doğrudan borçlandırma (DBS) fatura satırları
 | `AKIBETDESEN_KODU` | varchar | 35 | evet |  | Bankadan gelen sonuç dosyasının desen kodu |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBSMALLINT 2), `I_YEDEK2` (TDBSMALLINT 2), `I_YEDEK3` (TDBSMALLINT 2), `I_YEDEK4` (TDBSMALLINT 2), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (TDBFLOAT 13), `F_YEDEK4` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `D_YEDEK3` (TDBDATETIME 8), `D_YEDEK4` (TDBDATETIME 8)
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+| `MASINCKEYNO` | [`TBLDBSFATURAMAS`](#tbldbsfaturamas) | INCKEYNO ile eşleşir |
 
 ## TBLDBSFATURAMAS
 

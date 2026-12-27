@@ -242,6 +242,13 @@ Accounting reference codes
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLMUHMAS
 
 Accounting slip headers
@@ -273,6 +280,12 @@ Accounting slip headers
 | `YEDEK7` | char | 1 | Reserved field |
 | `YEDEK8` | TDBINTEGER | 4 | Reserved field |
 | `YEDEK9` | TDBDATETIME | 8 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
 
 ## TBLMUHFIS
 
@@ -382,6 +395,13 @@ Chart of accounts
 | `YEDEK8` | TDBSMALLINT | 2 | Reserved field |
 | `YEDEK9` | TDBINTEGER | 4 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+
 ## TBLMUPLANEK
 
 Additional information of the chart of accounts
@@ -451,6 +471,12 @@ Project cards
 | `DYEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `STRYEDEK1` | varchar | 50 | Reserved field |
 | `STRYEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
 
 ## TBLPROJEEK
 
@@ -532,6 +558,12 @@ User-defined fields of projects
 | `V_YEDEK10` | varchar | 50 | Reserved field |
 | `V_YEDEK11` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+
 ## TBLPROJEYENIALANTABLO
 
 Table mappings of the additional project fields
@@ -588,6 +620,13 @@ Project detail report templates
 | `SYEDEK1` | varchar | 50 | Reserved field |
 | `SYEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLPRJKUMULETRA
 
 Cumulative report template details
@@ -626,6 +665,13 @@ Cumulative report template details
 | `TYEDEK3` | TDBDATETIME | 8 | Reserved field |
 | `TYEDEK4` | TDBDATETIME | 8 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLPRJKUMULEMAS
 
 Project cumulative report templates
@@ -658,6 +704,13 @@ Project cumulative report templates
 | `DYEDEK2` | datetime | 8 | Reserved field |
 | `SYEDEK1` | varchar | 50 | Reserved field |
 | `SYEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
 
 ## TBLPROJEYENIALANDEGER
 
@@ -790,6 +843,12 @@ Printing records of the official journal
 | `IASKUMULEA12` | TDBFLOAT | 13 | Cumulative credit of month 12 (IAS) |
 | `IASYEVMIYE12` | TDBINTEGER | 4 | Last journal number of month 12 (IAS) |
 | `IASYEVCEKTAR12` | TDBDATETIME | 8 | Journal print date of month 12 (IAS) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
 
 ## TBLMUPLANSUBE
 
@@ -976,6 +1035,13 @@ Temporary data for the project cumulative report
 | `TYEDEK3` | TDBDATETIME | 8 | Reserved field |
 | `TYEDEK4` | TDBDATETIME | 8 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLMUHACIK
 
 Predefined slip descriptions
@@ -987,6 +1053,12 @@ Predefined slip descriptions
 | `ISLETME_KODU` | TDBSMALLINT | 2 | Enterprise code |
 | `AID` | TDBINTEGER | 4 | Record number |
 | `ACIKLAMA` | varchar | 50 | Description |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
 
 ## TBLMUGRUP
 
@@ -1000,6 +1072,12 @@ Accounting group codes
 | `GRUP_KOD` | varchar | 8 | Group code |
 | `GRUP_ISIM` | varchar | 50 | Group name |
 | `INGILIZCE_ISIM` | varchar | 50 | English name |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
 
 ## TBLBFORMU
 
@@ -1023,6 +1101,12 @@ B form lines
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
 | `TCKIMLIKNO` | varchar | 15 | National ID number |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
 
 ## TBLBFORMMAS
 
@@ -1143,6 +1227,13 @@ Taxpayer and preparer information of the B form
 | `EDEFTERDONEMAYBASI` | char | 1 | Start of the e-ledger period |
 | `EDEFTERBELGEKONTROL` | char | 1 | Lock documents of months with an e-ledger |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLBEYANBASIM
 
 Tax return printing parameters
@@ -1170,6 +1261,12 @@ Tax return printing parameters
 | `F_YEDEK2` | TDBFLOAT | 13 | Reserved field |
 | `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
 
 ## TBLKDVBEYAN
 
@@ -1384,6 +1481,12 @@ VAT summary parameters
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+
 ## TBLINDKDVLOG
 
 Deductible VAT logs
@@ -1410,6 +1513,13 @@ Deductible VAT logs
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
 
 ## TBLINDKDVPRM
 
@@ -1444,6 +1554,12 @@ Deductible VAT parameters
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
 
 ## TBLVERGIDAIRESI
 
@@ -1488,6 +1604,12 @@ Tax Procedure Law (VUK) 431 parameters
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+
 ## TBLEDEFTER
 
 E-ledger information
@@ -1530,6 +1652,13 @@ E-ledger information
 | `D_YEDEK1` | datetime | 8 | Reserved field |
 | `D_YEDEK2` | datetime | 8 | Reserved field |
 | `D_YEDEK3` | datetime | 8 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
 
 ## TBLKDV1ISLEMTUR
 
@@ -1597,6 +1726,12 @@ Source information of the slip (for the e-ledger)
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
 
 ## TBLMUHTASARBELGETUR
 
@@ -1707,3 +1842,10 @@ Certifying accountant data on the B form
 | `B_YEDEK1` | TDBBYTE | 1 | Reserved field |
 | `I_YEDEK1` | TDBSMALLINT | 2 | Reserved field |
 | `L_YEDEK1` | TDBINTEGER | 4 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |

@@ -125,6 +125,12 @@ Cost operation order
 | `YEDEK7` | char | 1 | Reserved field |
 | `YEDEK8` | char | 1 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+
 ## TBLMALISARF
 
 Raw material consumption
@@ -399,6 +405,12 @@ Cost information entries
 | `YEDEK11` | TDBSMALLINT | 2 | Reserved field |
 | `YEDEK12` | TDBSMALLINT | 2 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+
 ## TBLMALITEMP
 
 Temporary data for the cost calculation *
@@ -549,3 +561,9 @@ Color codes of the detailed cost analysis
 | `TIP` | char | 1 | Type |
 | `KOD` | varchar | 20 | Code |
 | `RENK` | varchar | 20 | Color code |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |

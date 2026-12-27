@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TBLSICIZIN table: Employee leave records | Logo Netsis</title>
+<meta name="description" content="Logo Netsis table TBLSICIZIN: Employee leave records. Descriptions and types of its 7 fields: ISYERI, SICILNO, NEDENKODU, BASTAR, BITTAR, ISGUNU.">
+<link rel="canonical" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLSICIZIN.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/netsis.tablo.rehberi/tablo/TBLSICIZIN.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLSICIZIN.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Netsis Table Guide", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TBLSICIZIN", "item": "https://denizcankelle.github.io/netsis.tablo.rehberi/en/tablo/TBLSICIZIN.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Netsis Table Guide</a> / <a href="../tablolar.html#m31">Payroll</a></nav>
+<h1><code>TBLSICIZIN</code> table</h1>
+<p>Employee leave records. Part of the Payroll module in the Logo Netsis database.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ISYERI</code></td><td>Workplace code</td><td></td></tr>
+<tr><td><code>SICILNO</code></td><td>Employee number</td><td>varchar (15)</td></tr>
+<tr><td><code>NEDENKODU</code></td><td>Leave reason code, one letter</td><td></td></tr>
+<tr><td><code>BASTAR</code></td><td>Leave start date</td><td>datetime</td></tr>
+<tr><td><code>BITTAR</code></td><td>Leave end date</td><td>datetime</td></tr>
+<tr><td><code>ISGUNU</code></td><td>Number of working days in the leave</td><td></td></tr>
+<tr><td><code>HAFTATATILI</code></td><td>Weekly rest days within the leave</td><td></td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>ISYERI, SICILNO</code></td><td><a href="TBLSICIL.html"><code>TBLSICIL</code></a></td><td>matches ISYERI + SICILNO</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/netsis.tablo.rehberi/blob/main/en/modules/32-bordro.md#tblsicizin">Open on GitHub</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* table description, † field description inferred only from the name. ‡ the field name in the index is not in the field list of the table. Not official Logo documentation; check in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/netsis.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TBLSICIZIN.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

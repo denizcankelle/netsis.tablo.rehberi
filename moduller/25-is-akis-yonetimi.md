@@ -49,6 +49,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 
 **Varsayılan değerler:** `PATHTIPI` = 'H'
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLWORKPATHTRA
 
 İş akışı adımları
@@ -88,6 +94,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 | `TBLWORKPATHTRAFKEY2` | `SUBE_KODU`, `KULLANICI_NO` ‡ |
 
 **Varsayılan değerler:** `TAKVIMEBAKILSIN` = 'H', `SURE` = 0
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLWORKFLOWTRA
 
@@ -141,6 +153,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 
 **Varsayılan değerler:** `DBOPTYPE` = 'I', `DURUMU` = 'B'
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLWORKPATHOPERATOR
 
 İş akışı operatörleri
@@ -176,3 +194,9 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 | `TBLWORKPATHOPERATORPKEY` | `SUBE_KODU`, `MASPATHCODE`, `MASUSERCODE`, `STATUS` | evet | clustered |
 
 **Varsayılan değerler:** `DELEGATIONTYPE` = 0, `DELEGATEDUSER` = -1, `EMAIL` = 'H', `EMAILTYPE` = 0, `EMAILRECEIVER` = -1, `EMAILDESIGN` = 'H', `MASUSERCODE` = -1
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |

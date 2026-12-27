@@ -55,6 +55,14 @@
 <tr><td><code>STRYEDEK1</code></td><td>Yedek alan</td><td>varchar (50)</td></tr>
 <tr><td><code>STRYEDEK2</code></td><td>Yedek alan</td><td>varchar (50)</td></tr>
 </tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>SUBE_KODU</code></td><td><a href="TBLSUBELER.html"><code>TBLSUBELER</code></a></td><td>SUBE_KODU ile eşleşir</td></tr>
+<tr><td><code>BKMSBINCKEYNO</code></td><td><a href="TBLBKMSB.html"><code>TBLBKMSB</code></a></td><td>INCKEYNO ile eşleşir</td></tr>
+<tr><td><code>SOZINCKEYNO</code></td><td><a href="TBLBKMSOZMAS.html"><code>TBLBKMSOZMAS</code></a></td><td>INCKEYNO ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="TBLBKMPLAN.html"><code>TBLBKMPLAN</code></a>, <a href="TBLBKMSOZDET.html"><code>TBLBKMSOZDET</code></a></p>
 <h2>İndeksler</h2>
 <table><thead><tr><th>İndeks</th><th>Alanlar</th></tr></thead><tbody>
 <tr><td><code>TBLMAKBKM_IND_1</code></td><td>BKMSBINCKEYNO, MAKINCKEYNO, SOZINCKEYNO (benzersiz)</td></tr>

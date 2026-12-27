@@ -80,6 +80,13 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (TDBINTEGER 4),
 
 **Varsayılan değerler:** `BKMTIPI` = 0
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLBKMDURUM
 
 Bakım durum kodları
@@ -124,6 +131,13 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (TDBINTEGER 4),
 
 **Varsayılan değerler:** `AKTIF` = 'E', `ISDEFAULT` = 'H'
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLBKMTIP
 
 Bakım tipleri
@@ -167,6 +181,13 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (TDBINTEGER 4),
 
 **Varsayılan değerler:** `AKTIF` = 'E'
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLBKMSOZTIP
 
 Bakım sözleşmesi tipleri
@@ -209,6 +230,13 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (TDBINTEGER 4),
 | `TBLBKMSOZTIP_FKEY2` | `SUBE_KODU` |
 
 **Varsayılan değerler:** `GARANTIMI` = 'E'
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLBKMSBSTOK
 
@@ -399,6 +427,12 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (TDBINTEGER 4),
 |---|---|
 | `TBLBKMSBIS_FKEY1` | `BKMTIPINCKEYNO` |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `BKMTIPINCKEYNO` | [`TBLBKMTIP`](#tblbkmtip) | INCKEYNO ile eşleşir |
+
 ## TBLBKMSOZMAS
 
 Bakım sözleşmeleri
@@ -517,6 +551,13 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (TDBINTEGER 4),
 
 **Varsayılan değerler:** `DURUMU` = -1, `TLPBASTAR` = getdate()
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+| `DRMINCKEYNO` | [`TBLBKMDURUM`](#tblbkmdurum) | INCKEYNO ile eşleşir |
+
 ## TBLBKMTRA
 
 Gerçekleşen bakım kayıtları
@@ -565,6 +606,14 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (TDBINTEGER 4),
 
 **Varsayılan değerler:** `BASTAR` = getdate(), `BITTAR` = getdate(), `UPDATE_KODU` = 'H'
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+| `TLPINCKEYNO` | [`TBLBKMTALEP`](#tblbkmtalep) | INCKEYNO ile eşleşir |
+| `BKMSBINCKEYNO` | [`TBLBKMSB`](#tblbkmsb) | INCKEYNO ile eşleşir |
+
 ## TBLBKMPLAN
 
 Oluşturulan bakım planları
@@ -606,6 +655,13 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (TDBINTEGER 4),
 | `TBLBKMPLAN_FKEY2` | `MAKBKMINCKEYNO` |
 
 **Varsayılan değerler:** `BASTAR` = getdate(), `BITTAR` = getdate()
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+| `MAKBKMINCKEYNO` | [`TBLMAKBKM`](#tblmakbkm) | INCKEYNO ile eşleşir |
 
 ## TBLMAKBKM
 
@@ -670,6 +726,14 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (TDBINTEGER 4),
 
 **Varsayılan değerler:** `AKTIF` = 'E', `BKMBASTAR` = getdate(), `BKMSURETIPI` = 'S', `BKMSURESI` = 0, `SIKLIKSURETIPI` = 'G', `SIKLIKSURESI` = 0
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+| `BKMSBINCKEYNO` | [`TBLBKMSB`](#tblbkmsb) | INCKEYNO ile eşleşir |
+| `SOZINCKEYNO` | [`TBLBKMSOZMAS`](#tblbkmsozmas) | INCKEYNO ile eşleşir |
+
 ## TBLMAKMSRMAS
 
 Makine masraf kodları
@@ -708,6 +772,13 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (TDBINTEGER 4),
 |---|---|
 | `TBLMAKMSRMAS_FKEY1` | `ISLETME_KODU` |
 | `TBLMAKMSRMAS_FKEY2` | `SUBE_KODU` |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLMAKSARF
 
@@ -802,6 +873,13 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (TDBINTEGER 4),
 
 **Varsayılan değerler:** `YUZDE` = 0
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+| `MSRINCKEYNO` | [`TBLMAKMSRMAS`](#tblmakmsrmas) | INCKEYNO ile eşleşir |
+
 ## TBLMAKINE_TAKVIM
 
 Makine bakım takvimi
@@ -853,6 +931,12 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `CYEDEK3` (char 1), `CYED
 
 **Varsayılan değerler:** `NUMARA` = 0
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLMAKMALIYET
 
 Makine maliyetleri
@@ -892,6 +976,13 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (TDBINTEGER 4),
 | `TBLMAKMALIYET_FKEY3` | `MSRINCKEYNO` |
 
 **Varsayılan değerler:** `TUTAR` = 0
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+| `MSRINCKEYNO` | [`TBLMAKMSRMAS`](#tblmakmsrmas) | INCKEYNO ile eşleşir |
 
 ## TBLBKMSBISDETAY
 
@@ -1072,6 +1163,13 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBSMALLINT
 
 **Varsayılan değerler:** `ONAY_DURUM` = 0
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLBKMSOZDET
 
 Bakım sözleşmesi detayları
@@ -1107,3 +1205,10 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (TDBINTEGER 4),
 |---|---|
 | `TBLBKMSOZDET_FKEY1` | `SOZMASINCKEYNO` |
 | `TBLBKMSOZDET_FKEY2` | `MAKBKMINCKEYNO` |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SOZMASINCKEYNO` | [`TBLBKMSOZMAS`](#tblbkmsozmas) | INCKEYNO ile eşleşir |
+| `MAKBKMINCKEYNO` | [`TBLMAKBKM`](#tblmakbkm) | INCKEYNO ile eşleşir |

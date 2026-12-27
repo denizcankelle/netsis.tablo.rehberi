@@ -310,6 +310,13 @@ Muhasebe referans kodları
 | `TBLMUHAREF_FKEY1` | `SUBE_KODU` |
 | `TBLMUHAREF_FKEY2` | `ISLETME_KODU` |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLMUHMAS
 
 Muhasebe fiş başlıkları
@@ -350,6 +357,12 @@ Yedek alanlar: `YEDEK1` (varchar 8), `YEDEK2` (varchar 8), `YEDEK3` (varchar 8),
 | Ad | Alanlar |
 |---|---|
 | `TBLMUHMAS_FKEY` | `SUBE_KODU` |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLMUHFIS
 
@@ -494,6 +507,13 @@ Yedek alanlar: `YEDEK1` (varchar 8), `YEDEK2` (varchar 8), `YEDEK3` (TDBFLOAT 13
 
 **Varsayılan değerler:** `ONAYNUM` = 0, `ONAYTIPI` = 'A'
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+
 ## TBLMUPLANEK
 
 Hesap planı ek bilgileri
@@ -596,6 +616,12 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (TDBINTEGER 4),
 | Ad | Alanlar |
 |---|---|
 | `TBLPROJE1_FKEY` | `ISLETME_KODU` |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
 
 ## TBLPROJEEK
 
@@ -705,6 +731,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 |---|---|
 | `TBLPROJEYENIALAN_FKEY1` | `ISLETME_KODU` |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+
 ## TBLPROJEYENIALANTABLO
 
 Proje ek alanlarının tablo eşleşmeleri
@@ -780,6 +812,13 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (int 4), `IYEDE
 | `TBLPRJDETAYSABLONFKEY1` | `ISLETME_KODU` |
 | `TBLPRJDETAYSABLONFKEY2` | `SUBE_KODU` |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLPRJKUMULETRA
 
 Kümüle rapor şablonu detayları
@@ -824,6 +863,13 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (int 4), `IYEDE
 | `TBLPRJKUMULETRA_FKEY2` | `SUBE_KODU` |
 | `TBLPRJKUMULETRAFKEY1` | `RAPORKOD` |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLPRJKUMULEMAS
 
 Proje kümüle rapor şablonları
@@ -867,6 +913,13 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (int 4), `IYEDE
 |---|---|
 | `TBLPRJKUMULEMAS_FKEY1` | `ISLETME_KODU` |
 | `TBLPRJKUMULEMAS_FKEY2` | `SUBE_KODU` |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLPROJEYENIALANDEGER
 
@@ -1022,6 +1075,12 @@ Resmî yevmiye defteri basım kayıtları
 | `TBLMUHARES_FKEY` | `SUBE_KODU` |
 
 **Varsayılan değerler:** `IASKUMULEB01` = 0, `IASKUMULEA01` = 0, `IASKUMULEB02` = 0, `IASKUMULEA02` = 0, `IASKUMULEB03` = 0, `IASKUMULEA03` = 0, `IASKUMULEB04` = 0, `IASKUMULEA04` = 0, `IASKUMULEB05` = 0, `IASKUMULEA05` = 0, `IASKUMULEB06` = 0, `IASKUMULEA06` = 0, `IASKUMULEB07` = 0, `IASKUMULEA07` = 0, `IASKUMULEB08` = 0, `IASKUMULEA08` = 0, `IASKUMULEB09` = 0, `IASKUMULEA09` = 0, `IASKUMULEB10` = 0, `IASKUMULEA10` = 0, `IASKUMULEB11` = 0, `IASKUMULEA11` = 0, `IASKUMULEB12` = 0, `IASKUMULEA12` = 0, `IASYEVMIYE01` = 0, `IASYEVMIYE02` = 0, `IASYEVMIYE03` = 0, `IASYEVMIYE04` = 0, `IASYEVMIYE05` = 0, `IASYEVMIYE06` = 0, `IASYEVMIYE07` = 0, `IASYEVMIYE08` = 0, `IASYEVMIYE09` = 0, `IASYEVMIYE10` = 0, `IASYEVMIYE11` = 0, `IASYEVMIYE12` = 0, `KUMULEB01` = 0, `KUMULEA01` = 0, `KUMULEB02` = 0, `KUMULEA02` = 0, `KUMULEB03` = 0, `KUMULEA03` = 0, `KUMULEB04` = 0, `KUMULEA04` = 0, `KUMULEB05` = 0, `KUMULEA05` = 0, `KUMULEB06` = 0, `KUMULEA06` = 0, `KUMULEB07` = 0, `KUMULEA07` = 0, `KUMULEB08` = 0, `KUMULEA08` = 0, `KUMULEB09` = 0, `KUMULEA09` = 0, `KUMULEB10` = 0, `KUMULEA10` = 0, `KUMULEB11` = 0, `KUMULEA11` = 0, `KUMULEB12` = 0, `KUMULEA12` = 0, `YEVMIYE01` = 0, `YEVMIYE02` = 0, `YEVMIYE03` = 0, `YEVMIYE04` = 0, `YEVMIYE05` = 0, `YEVMIYE06` = 0, `YEVMIYE07` = 0, `YEVMIYE08` = 0, `YEVMIYE09` = 0, `YEVMIYE10` = 0, `YEVMIYE11` = 0, `YEVMIYE12` = 0
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLMUPLANSUBE
 
@@ -1244,6 +1303,13 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (int 4), `IYEDE
 | `TBLPRJKUMULE_FKEY2` | `SUBE_KODU` |
 | `TMPPRJKUMULE_FKEY1` | `RAPORKOD`, `SIRANO` |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLMUHACIK
 
 Hazır fiş açıklamaları
@@ -1273,6 +1339,12 @@ Hazır fiş açıklamaları
 |---|---|
 | `TBLMUHACIK_FKEY` | `ISLETME_KODU` |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+
 ## TBLMUGRUP
 
 Muhasebe grup kodları
@@ -1300,6 +1372,12 @@ Muhasebe grup kodları
 | Ad | Alanlar |
 |---|---|
 | `TBLMUGRUP_FKEY` | `ISLETME_KODU` |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
 
 ## TBLBFORMU
 
@@ -1344,6 +1422,12 @@ B formu satırları
 | `TBLBFORMU_FKEY1` | `ISLETME_KODU` |
 
 **Varsayılan değerler:** `BELGESAYISI` = 0, `SIRANO` = 0, `TUTAR` = 0
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
 
 ## TBLBFORMMAS
 
@@ -1464,6 +1548,13 @@ B formu mükellef ve düzenleyen bilgileri
 | `EDEFTERDONEMAYBASI` | char | 1 | evet |  | e-Defter dönem başlangıcı |
 | `EDEFTERBELGEKONTROL` | char | 1 | evet |  | e-Defteri oluşturulan ayın belgeleri değiştirilemesin |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLBEYANBASIM
 
 Vergi beyannamesi basım parametreleri
@@ -1500,6 +1591,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `L_YEDEK1` (TDBINTEGER 
 | Ad | Alanlar |
 |---|---|
 | `TBLBEYANBASIM_FKEY` | `ISLETME_KODU` |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
 
 ## TBLKDVBEYAN
 
@@ -1736,6 +1833,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C
 |---|---|
 | `TBLKDVICMALPRM_FKEY1` | `ISLETME_KODU` |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+
 ## TBLINDKDVLOG
 
 İndirilecek KDV logları
@@ -1771,6 +1874,13 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 
 |---|---|
 | `TBLINDKDVLOG_FKEY1` | `ISLETME_KODU` |
 | `TBLINDKDVLOG_FKEY2` | `SUBE_KODU` |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLINDKDVPRM
 
@@ -1812,6 +1922,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C
 
 **Varsayılan değerler:** `KDVLIMATRAH` = 'E'
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+
 ## TBLVERGIDAIRESI
 
 Vergi daireleri
@@ -1845,6 +1961,12 @@ VUK 431 parametreleri
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C_YEDEK4` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+
 ## TBLEDEFTER
 
 e-Defter bilgileri
@@ -1874,6 +1996,13 @@ e-Defter bilgileri
 | `ONAY_PCNAME` | varchar | 100 | evet |  | Onaylayan bilgisayar |
 
 Yedek alanlar: `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 1000), `S_YEDEK3` (varchar 50), `F_YEDEK1` (float 8), `F_YEDEK2` (float 8), `F_YEDEK3` (float 8), `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `I_YEDEK1` (smallint 2), `I_YEDEK2` (smallint 2), `I_YEDEK3` (smallint 2), `D_YEDEK1` (datetime 8), `D_YEDEK2` (datetime 8), `D_YEDEK3` (datetime 8)
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLKDV1ISLEMTUR
 
@@ -1933,6 +2062,12 @@ Fişin kaynak bilgileri (e-Defter için)
 | `KAYNAKDOVKUR` | varchar | 100 | evet |  | Kur kaynağı |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLMUHTASARBELGETUR
 
@@ -2038,3 +2173,10 @@ B formunda tam tasdik düzenleyen bilgileri
 | `TTSTARIHI` | TDBDATETIME | 8 | evet |  | Tam tasdik sözleşmesinin tarihi |
 
 Yedek alanlar: `S_YEDEK1` (varchar 15), `S_YEDEK2` (varchar 15), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `B_YEDEK1` (TDBBYTE 1), `I_YEDEK1` (TDBSMALLINT 2), `L_YEDEK1` (TDBINTEGER 4)
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |

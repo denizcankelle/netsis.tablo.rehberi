@@ -70,6 +70,12 @@ Decimal place settings
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](#tblsubeler) | matches SUBE_KODU |
+
 ## TBLSUBELER
 
 Branch definitions
@@ -100,6 +106,12 @@ Branch definitions
 | `F_YEDEK2` | TDBFLOAT | 13 | Reserved field |
 | `S_YEDEK1` | varchar | 15 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](#tblisletmeler) | matches ISLETME_KODU |
 
 ## TBLPAKETDBPARAM
 
@@ -134,6 +146,12 @@ Database links to other packages
 | `T_YEDEK1` | TDBBYTE | 1 | Reserved field |
 | `T_YEDEK2` | TDBBYTE | 1 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](#tblisletmeler) | matches ISLETME_KODU |
+
 ## TBLPRGPRM
 
 SMS service parameters
@@ -161,6 +179,12 @@ SMS service parameters
 | `YEDEK9` | varchar | 50 | Reserved field |
 | `YEDEK10` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](#tblsubeler) | matches SUBE_KODU |
+
 ## TBLPRGENETPRM
 
 e-Netsis parameters
@@ -187,6 +211,12 @@ e-Netsis parameters
 | `YEDEK9` | varchar | 50 | Reserved field |
 | `YEDEK10` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](#tblsubeler) | matches SUBE_KODU |
+
 ## TBLNDIBAGLANTI
 
 NDI connection definitions
@@ -211,6 +241,13 @@ NDI connection definitions
 | `S_YEDEK2` | varchar | 50 | Reserved field |
 | `I_YEDEK1` | TDBINTEGER | 4 | Reserved field |
 | `I_YEDEK2` | TDBSMALLINT | 2 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](#tblisletmeler) | matches ISLETME_KODU |
+| `SUBE_KODU` | [`TBLSUBELER`](#tblsubeler) | matches SUBE_KODU |
 
 ## TBLSABLONMAS
 
@@ -247,6 +284,12 @@ Data transfer templates
 | `YEDEK8` | TDBFLOAT | 13 | Reserved field |
 | `YEDEK9` | varchar | 100 | Reserved field |
 | `YEDEK10` | varchar | 100 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](#tblsubeler) | matches SUBE_KODU |
 
 ## TBLSABLONTRA
 
@@ -301,6 +344,12 @@ Headers of sent SMS messages
 | `YEDEK9` | varchar | 50 | Reserved field |
 | `YEDEK10` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](#tblsubeler) | matches SUBE_KODU |
+
 ## TBLSMSTRA
 
 SMS sending lines
@@ -334,6 +383,13 @@ SMS sending lines
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK3` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK4` | TDBDATETIME | 8 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `MASINCKEYNO` | [`TBLSMSMAS`](#tblsmsmas) | matches INCKEYNO |
+| `SUBE_KODU` | [`TBLSUBELER`](#tblsubeler) | matches SUBE_KODU |
 
 ## TBLISLETMELER
 
@@ -373,6 +429,12 @@ E-mails waiting to be sent
 | `DOSYALAR` | varchar | 255 | Files |
 | `MESAJ` | TDBMEMO | 16 | E-mail content |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](#tblisletmeler) | matches ISLETME_KODU |
+
 ## TBLENETKULRAP
 
 User permissions for e-Netsis reports
@@ -389,6 +451,12 @@ User permissions for e-Netsis reports
 | `KAYITTARIHI` | datetime | 8 | Record creation date |
 | `DUZELTMEYAPANKUL` | varchar | 12 | Last modified by |
 | `DUZELTMETARIHI` | datetime | 8 | Last modification date |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](#tblsubeler) | matches SUBE_KODU |
 
 ## TBLENETOZELDURUM
 
@@ -419,6 +487,12 @@ e-Netsis exception definitions
 | `SYEDEK9` | varchar | 50 | Reserved field |
 | `SYEDEK10` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](#tblsubeler) | matches SUBE_KODU |
+
 ## TBLENETPORTLETMAS
 
 e-Netsis portal definitions
@@ -446,6 +520,12 @@ e-Netsis portal definitions
 | `YEDEK9` | varchar | 50 | Reserved field |
 | `YEDEK10` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](#tblsubeler) | matches SUBE_KODU |
+
 ## TBLSMSPHONELIST
 
 SMS phone lists
@@ -463,6 +543,12 @@ SMS phone lists
 | `KAYITTARIHI` | datetime | 8 | Record creation date |
 | `DUZELTMEYAPANKUL` | varchar | 12 | Last modified by |
 | `DUZELTMETARIHI` | datetime | 8 | Last modification date |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](#tblsubeler) | matches SUBE_KODU |
 
 ## TBLPAKETMAS
 
@@ -494,6 +580,13 @@ Package definitions
 | `I_YEDEK2` | TDBINTEGER | 4 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](#tblsubeler) | matches SUBE_KODU |
+| `ISLETME_KODU` | [`TBLISLETMELER`](#tblisletmeler) | matches ISLETME_KODU |
 
 ## TBLENETPORTLETTRA
 
@@ -560,6 +653,12 @@ e-Netsis order templates
 | `SYEDEK9` | varchar | 50 | Reserved field |
 | `SYEDEK10` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](#tblsubeler) | matches SUBE_KODU |
+
 ## TBLSAHAACIKLAMA
 
 Customer-vendor/accounting field descriptions
@@ -586,6 +685,13 @@ Customer-vendor/accounting field descriptions
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](#tblsubeler) | matches SUBE_KODU |
+| `ISLETME_KODU` | [`TBLISLETMELER`](#tblisletmeler) | matches ISLETME_KODU |
 
 ## TBLILETISIMIZINKAYITLARI
 
@@ -615,6 +721,13 @@ Contact consent records
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
 | `ONLINE_ONAY_ID` | int | 4 | ID of the approval received by e-mail |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](#tblsubeler) | matches SUBE_KODU |
+| `ISLETME_KODU` | [`TBLISLETMELER`](#tblisletmeler) | matches ISLETME_KODU |
+
 ## TBLILETISIMIZINKOD
 
 Contact consent codes
@@ -629,6 +742,13 @@ Contact consent codes
 | `ACIKLAMA` | varchar | 50 | Description |
 | `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
 | `ISLETME_KODU` | TDBSMALLINT | 2 | Enterprise code |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](#tblsubeler) | matches SUBE_KODU |
+| `ISLETME_KODU` | [`TBLISLETMELER`](#tblisletmeler) | matches ISLETME_KODU |
 
 ## TBLKVKK
 
@@ -672,6 +792,13 @@ Personal data (KVKK) consent records
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](#tblisletmeler) | matches ISLETME_KODU |
+| `SUBE_KODU` | [`TBLSUBELER`](#tblsubeler) | matches SUBE_KODU |
+
 ## TBLKVKKPARAM
 
 KVKK parameters
@@ -709,3 +836,9 @@ KVKK parameters
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](#tblisletmeler) | matches ISLETME_KODU |

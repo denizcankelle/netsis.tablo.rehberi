@@ -37,6 +37,12 @@ Production flow activities
 | `V_YEDEK10` | varchar | 50 | Reserved field |
 | `V_YEDEK11` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+
 ## TBLUAKARIZASABIT
 
 Production flow failure definitions
@@ -64,6 +70,12 @@ Production flow failure definitions
 | `D_YEDEK8` | TDBDATETIME | 8 | Reserved field |
 | `V_YEDEK10` | varchar | 50 | Reserved field |
 | `V_YEDEK11` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
 
 ## TBLUAKPARAM
 
@@ -98,6 +110,12 @@ Production flow control parameters
 | `D_YEDEK6` | TDBDATETIME | 8 | Reserved field |
 | `V_YEDEK7` | varchar | 50 | Reserved field |
 | `V_YEDEK8` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
 
 ## TBLUAKMAS
 
@@ -159,3 +177,5 @@ Production flow records
 | `ISEMRINO` | [`TBLISEMRI`](10-uretim.md#tblisemri) | matches ISEMRINO |
 | `STOKKODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
 | `PROJEKODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
+| `OPKODU` | [`TBLOPERATIONS_KATALOG`](20-mrp.md#tbloperations_katalog) | matches OPKODU |
+| `STOKURS_INCKEYNO` | [`TBLSTOKURS`](10-uretim.md#tblstokurs) | matches INCKEYNO |

@@ -62,6 +62,13 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 | `TBLBSCMODELMAS_FKEY1` | `ISLETME_KODU` |
 | `TBLBSCMODELMAS_FKEY2` | `SUBE_KODU` |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLBSCVIZYONMAS
 
 Kurumsal karne vizyonları
@@ -99,6 +106,12 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 | Ad | Alanlar |
 |---|---|
 | `TBLBSCVIZYONMAS_FKEY` | `MODELINCKEYNO` |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `MODELINCKEYNO` | [`TBLBSCMODELMAS`](#tblbscmodelmas) | INCKEYNO ile eşleşir |
 
 ## TBLBSCMISYONMAS
 
@@ -138,6 +151,12 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 |---|---|
 | `TBLBSCMISYONMAS_FKEY` | `VIZYONINCKEYNO` |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `VIZYONINCKEYNO` | [`TBLBSCVIZYONMAS`](#tblbscvizyonmas) | INCKEYNO ile eşleşir |
+
 ## TBLBSCSTRATEJIMAS
 
 Kurumsal karne stratejileri
@@ -175,6 +194,12 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 | Ad | Alanlar |
 |---|---|
 | `TBLBSCSTRATEJIMAS_FKEY` | `MODELINCKEYNO` |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `MODELINCKEYNO` | [`TBLBSCMODELMAS`](#tblbscmodelmas) | INCKEYNO ile eşleşir |
 
 ## TBLBSCPERSPEKTIFMAS
 
@@ -214,6 +239,12 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 | Ad | Alanlar |
 |---|---|
 | `TBLBSCPERSPEKTIFMAS_FKEY` | `MODELINCKEYNO` |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `MODELINCKEYNO` | [`TBLBSCMODELMAS`](#tblbscmodelmas) | INCKEYNO ile eşleşir |
 
 ## TBLBSCPERSPEKTIFTRA
 
@@ -255,6 +286,12 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 | Ad | Alanlar |
 |---|---|
 | `TBLBSCPERSPEKTIFTRA_FKEY` | `PERSPEKTIFINCKEYNO` |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `PERSPEKTIFINCKEYNO` | [`TBLBSCPERSPEKTIFMAS`](#tblbscperspektifmas) | INCKEYNO ile eşleşir |
 
 ## TBLBSCAMACMAS
 
@@ -298,6 +335,14 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 | `TBLBSCAMACMAS_FKEY` | `MISYONINCKEYNO` |
 | `TBLBSCAMACMAS_FKEY2` | `STRATEJIINCKEYNO` |
 | `TBLBSCAMACMAS_FKEY3` | `PERSPEKTIFMASINCKEYNO` |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `MISYONINCKEYNO` | [`TBLBSCMISYONMAS`](#tblbscmisyonmas) | INCKEYNO ile eşleşir |
+| `STRATEJIINCKEYNO` | [`TBLBSCSTRATEJIMAS`](#tblbscstratejimas) | INCKEYNO ile eşleşir |
+| `PERSPEKTIFMASINCKEYNO` | [`TBLBSCPERSPEKTIFMAS`](#tblbscperspektifmas) | INCKEYNO ile eşleşir |
 
 ## TBLBSCOLCUMMAS
 
@@ -345,6 +390,12 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 |---|---|
 | `TBLBSCOLCUMMAS_FKEY` | `AMACINCKEYNO` |
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `AMACINCKEYNO` | [`TBLBSCAMACMAS`](#tblbscamacmas) | INCKEYNO ile eşleşir |
+
 ## TBLBSCOLCUMTRA
 
 Ölçümlerin aralık değerleri
@@ -381,6 +432,13 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (TDBINTEGER 4), `Y
 |---|---|
 | `TBLBSCOLCUMTRA_FKEY` | `OLCUMINCKEYNO` |
 | `TBLBSCOLCUMTRA_FKEY2` | `PERSPEKTIFTRAINCKEYNO` |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `PERSPEKTIFTRAINCKEYNO` | [`TBLBSCPERSPEKTIFTRA`](#tblbscperspektiftra) | INCKEYNO ile eşleşir |
+| `OLCUMINCKEYNO` | [`TBLBSCOLCUMMAS`](#tblbscolcummas) | INCKEYNO ile eşleşir |
 
 ## TBLNPMRELMAS
 
@@ -435,6 +493,13 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `IYEDEK1` (TDBINTEGER 4),
 | `TBLNPMRELMAS_FK2` | `SUBE_KODU` |
 
 **Varsayılan değerler:** `AUTOPROC` = 'H', `AUTOCYCLE` = 'H', `ISPROCESS` = 'E', `NETPROGNO` = 0, `NETSISDEF` = 'H', `REPLOG` = 'E', `SHOWFULLEX` = 'E'
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLNPMRELDET
 
@@ -541,6 +606,12 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `CYEDEK3` (char 1), `CYED
 
 **Varsayılan değerler:** `RTM` = 1
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLNPMNODEINFO
 
 Süreç içindeki makro ve betikler
@@ -622,6 +693,12 @@ Yedek alanlar: `CYEDEK1` (char 1), `CYEDEK2` (char 1), `CYEDEK3` (char 1), `CYED
 | `TBLNPMKULLAN_FK2` | `NPMRELMASINCKEYNO` |
 
 **Varsayılan değerler:** `ENABLESOUND` = 0, `MENUDISABLE` = 0, `SHOWMSG` = 1
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLBSCOLCUMHISTORY
 

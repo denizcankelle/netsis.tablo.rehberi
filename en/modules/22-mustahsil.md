@@ -101,6 +101,12 @@ Producer receipt numbers
 | `SERI` | char | 1 | Series |
 | `NUMARA` | TDBBELGENO | 15 | Document number |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLMUSTPRM
 
 Producer receipt parameters
@@ -166,6 +172,12 @@ Temporary account data of producer receipts
 | `YEDEK1` | varchar | 50 | Reserved field |
 | `YEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLMUSTAHSIEK
 
 Additional information of producer receipts
@@ -194,6 +206,12 @@ Additional information of producer receipts
 | `D_YEDEK3` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK4` | TDBDATETIME | 8 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLEMUSSERI
 
 E-producer receipt series
@@ -215,6 +233,12 @@ E-producer receipt series
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
 
 ## TBLEMUSTAHSIL
 
@@ -291,6 +315,12 @@ E-producer receipt parameters
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLTEMBAG
 
 Temporary data used in producer receipt entry
@@ -307,3 +337,9 @@ Temporary data used in producer receipt entry
 | `DONEM` | varchar | 50 | Period † |
 | `YEDEK1` | varchar | 50 | Reserved field |
 | `YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |

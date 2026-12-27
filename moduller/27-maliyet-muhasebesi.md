@@ -150,6 +150,12 @@ Yedek alanlar: `YEDEK1` (varchar 15), `YEDEK2` (varchar 15), `YEDEK3` (TDBBYTE 1
 
 **Varsayılan değerler:** `SAFHAADEDI` = 0, `SIRANO` = 0, `SUBENO` = 0, `YEDEK3` = 0, `YEDEK4` = 0, `YEDEK5` = 0, `YEDEK6` = 0, `DEPO` = 0
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+
 ## TBLMALISARF
 
 Hammadde sarfları
@@ -455,6 +461,12 @@ Yedek alanlar: `YEDEK1` (varchar 25), `YEDEK2` (varchar 25), `YEDEK3` (TDBFLOAT 
 
 **Varsayılan değerler:** `AMBALAJ` = 0, `AMBYUZ` = 0, `AMORTISMAN` = 0, `AMORYUZ` = 0, `CURAMORTISMAN` = 0, `CURAMBALAJ` = 0, `CURENERJI` = 0, `CUREXPSATISTUT` = 0, `CURHAMSTUT` = 0, `CURHAMORAN` = 0, `CURIADETUT` = 0, `CURISCILIK` = 0, `CURISCILIK2` = 0, `CURMALGIDER1` = 0, `CURMALGIDER2` = 0, `CURMALGIDER3` = 0, `CURMALFIAT` = 0, `CURMALGIDER4` = 0, `CURMALGIDER5` = 0, `CURORTSFIAT` = 0, `CURORTMAL` = 0, `CURSATIS_TUT` = 0, `CURYARDSER` = 0, `CURYARIMSARF` = 0, `CURYEDEKP` = 0, `ENERJIYUZ` = 0, `ENERJI` = 0, `EXPSATISTUT` = 0, `EXPSATISMIK` = 0, `HAMMIK` = 0, `HAMORAN` = 0, `HAMSTUT` = 0, `HAMYUZ` = 0, `IADEMIK` = 0, `IADETUT` = 0, `ISCILIK` = 0, `ISCILIK2` = 0, `ISCYUZ` = 0, `MALFIAT` = 0, `MALGIDER1_YUZ` = 0, `MALGIDER2_YUZ` = 0, `MALGIDER3_YUZ` = 0, `MALGIDER4_YUZ` = 0, `MALGIDER5_YUZ` = 0, `MALGIDER1` = 0, `MALGIDER2` = 0, `MALGIDER3` = 0, `MALGIDER4` = 0, `MALGIDER5` = 0, `MASRAFYUZ` = 0, `ORTMAL` = 0, `ORTSFIAT` = 0, `SATIS_TUT` = 0, `SATIS_MIK` = 0, `STOK_MIK` = 0, `URETMIK` = 0, `YARDSERYUZ` = 0, `YARDSER` = 0, `YARIMSARF` = 0, `YEDEKPYUZ` = 0, `YEDEKP` = 0, `YEDEK3` = 0, `YEDEK4` = 0, `YEDEK5` = 0, `YEDEK6` = 0, `YEDEK7` = 0, `YEDEK8` = 0, `YEDEK11` = 0, `YEDEK12` = 0
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+
 ## TBLMALITEMP
 
 Maliyet hesabı geçici verileri *
@@ -609,3 +621,9 @@ Detaylı maliyet analizinin renk kodları
 | `TIP` | char | 1 | hayır |  | Tip |
 | `KOD` | varchar | 20 | hayır |  | Kod |
 | `RENK` | varchar | 20 | evet |  | Renk kodu |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |

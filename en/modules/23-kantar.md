@@ -111,3 +111,9 @@ Weighbridge parameters
 | `L_YEDEK2` | TDBINTEGER | 4 | Reserved field |
 | `L_YEDEK3` | TDBINTEGER | 4 | Reserved field |
 | `D_YEDEK1` | TDBDATETIME | 8 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |

@@ -2,6 +2,13 @@
 
 Sürüm numarası: ilk sayı yapı değişince, ikinci sayı içerik eklenince, üçüncü sayı küçük düzeltmelerde artar.
 
+## 1.9.0 (2026-12-27)
+
+- İki yeni modül: Bordro (96 tablo) ve İnsan Kaynakları (292 tablo). Toplam 1.315 tablo
+- 13 bordro tablosunun temel alanları ve bağlantıları eklendi: sicil, özlük, puantaj, izin, muhtasar gibi
+- Tablo ilişkileri 278 tablodan 613 tabloya, 850 bağlantıdan 1.318 bağlantıya çıktı
+- 9 yeni tablo adı: pazaryeri stokları, beyanname, yetki talepleri gibi
+
 ## 1.8.0 (2026-12-25)
 
 - Tablo sayfalarına ilişkiler eklendi: 278 tabloda 850 bağlantı. Alanın veri tipinden (örneğin `TDBSTOKKOD`) ve açıklamasından çıkarıldı

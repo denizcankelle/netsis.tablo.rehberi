@@ -37,6 +37,11 @@ Satır bazı güvenlik tanımları
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 4), `I_YEDEK4` (TDBINTEGER 4), `F_YEDEK5` (TDBFLOAT 13), `F_YEDEK6` (TDBFLOAT 13), `D_YEDEK7` (TDBDATETIME 8), `D_YEDEK8` (TDBDATETIME 8), `V_YEDEK10` (varchar 50), `V_YEDEK11` (varchar 50)
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLKULEMAIL
 
@@ -70,6 +75,13 @@ Kullanıcı e-posta tanımları
 | `TBLKULEMAIL_FKEY` | `ISLETME_KODU` |
 
 **Varsayılan değerler:** `ISLEMTIPI` = 'A'
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLKULLANHAKP
 
@@ -109,6 +121,12 @@ Yedek alanlar: `YEDEK1` (TDBINTEGER 4), `YEDEK2` (TDBINTEGER 4), `YEDEK3` (char 
 |---|---|
 | `TBLKULLANHAKP_FKEY` | `SUBE_KODU`, `KULLANICI_NO` |
 | `TBLKULLANHAKP_FKEY1` | `SUBE_KODU` |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLKULLANP
 
@@ -183,6 +201,12 @@ Yedek alanlar: `YEDEK1` (varchar 8), `YEDEK2` (char 1), `YEDEK3` (TDBBYTE 1), `Y
 
 **Varsayılan değerler:** `ADMINMI` = 'H', `CONNECTION` = 0, `EXPPERIOD` = 0, `GRUPKODU` = -1, `GSIZ_LOGIN_SAYISI` = 0
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLKULLANPROGP
 
 Kullanıcı program yetkileri
@@ -222,6 +246,12 @@ Yedek alanlar: `YEDEK1` (TDBINTEGER 4), `YEDEK2` (TDBINTEGER 4), `YEDEK3` (char 
 |---|---|
 | `TBLKULLANPROGP_FKEY` | `SUBE_KODU`, `KULLANICI_NO`, `MODUL_NO` |
 | `TBLKULLANPROGP_FKEY1` | `SUBE_KODU` |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLKULPARAM
 
@@ -267,6 +297,12 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4`
 
 **Varsayılan değerler:** `GSIZ_LOG_ARA_IP_SURE` = 0, `IZINSIZ_GIRIS` = 'E', `KACGUN` = 0, `KACSAAT` = 0, `LOGIN_KILIT_SURE` = 0, `MAX_GIRIS_SAYI` = 0, `MAX_GSIZ_LOG_SAY` = 0, `MAX_SIFRE_DS` = 0, `MIN_KUL_ISMI` = 0, `MIN_SIFRE_UZ` = 0
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLKULLANENET
 
 e-Netsis kullanıcı güvenlik sorusu bilgileri
@@ -299,6 +335,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 | Ad | Alanlar |
 |---|---|
 | `TBLKULLANENET_FKEY1` | `SUBE_KODU`, `KULLANICI_NO` |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLKOLONGUVENLIK
 
@@ -339,6 +381,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 
 **Varsayılan değerler:** `NULLKONTROLYAPILSINMI` = 'H'
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLLOCKEDDATAMAS
 
 Kilitlenen belgeler
@@ -357,6 +405,13 @@ Kilitlenen belgeler
 | `KILIT_DURUMU` | TDBSMALLINT | 2 | evet |  | Kilit durumu |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLLOCKEDDATAYETKILILER
 

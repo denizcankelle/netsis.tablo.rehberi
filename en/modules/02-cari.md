@@ -200,6 +200,13 @@ Account group codes
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
 | `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLCAGRUP2
 
 Links between accounts and group codes
@@ -308,6 +315,13 @@ Payment plan headers
 | `D_YEDEK6` | TDBDATETIME | 8 | Reserved field |
 | `V_YEDEK7` | varchar | 50 | Reserved field |
 | `V_YEDEK8` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
 
 ## TBLCAODETRA
 
@@ -532,6 +546,13 @@ Account report code 1 definitions
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
 | `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLCARIKOD2
 
 Account report code 2 definitions
@@ -548,6 +569,13 @@ Account report code 2 definitions
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
 | `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
 
 ## TBLCARIKOD3
 
@@ -566,6 +594,13 @@ Account report code 3 definitions
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
 | `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLCARIKOD4
 
 Account report code 4 definitions
@@ -583,6 +618,13 @@ Account report code 4 definitions
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
 | `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLCARIKOD5
 
 Account report code 5 definitions
@@ -599,6 +641,13 @@ Account report code 5 definitions
 | `DUZELTMEYAPANKUL` | TDBNETSISKUL | 12 | Last modified by |
 | `DUZELTMETARIHI` | TDBDATETIME | 8 | Last modification date |
 | `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
 
 ## TBLCARIMEKTUP
 
@@ -669,6 +718,12 @@ Customer/vendor account module parameters
 | `C_YEDEK8` | char | 1 | Reserved field |
 | `C_YEDEK9` | char | 1 | Reserved field |
 | `C_YEDEK10` | char | 1 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
 
 ## TBLCARISK
 
@@ -1311,6 +1366,13 @@ Temporary data for online payment orders
 | `TUTAR` | TDBFLOAT | 13 | Amount |
 | `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ODEINCKEYNO` | [`TBLODEEMIR`](#tblodeemir) | matches INCKEYNO |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLISKONTIP
 
 Discount types
@@ -1356,6 +1418,12 @@ Condition policy definitions
 | `V_YEDEK10` | varchar | 50 | Reserved field |
 | `V_YEDEK11` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+
 ## TBLKOSTIPMAS
 
 Condition types
@@ -1384,6 +1452,13 @@ Condition types
 | `YEDEK8` | TDBDATETIME | 8 | Reserved field |
 | `YEDEK9` | varchar | 50 | Reserved field |
 | `YEDEK10` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
 
 ## TBLKOSULEK
 
@@ -1445,6 +1520,13 @@ Condition headers
 | `KOSTIPKODU` | varchar | 8 | Condition type |
 | `AP` | char | 1 | Whether it is active |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLKOSVADEGUN
 
 Payment term discount values
@@ -1496,6 +1578,13 @@ Payment term discount codes
 | `I_YEDEK1` | TDBSMALLINT | 2 | Reserved field |
 | `L_YEDEK1` | TDBINTEGER | 4 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLDUYURU
 
 Account e-mail announcements
@@ -1507,6 +1596,12 @@ Account e-mail announcements
 | `ISLETME_KODU` | TDBSMALLINT | 2 | Enterprise code |
 | `DUYURU_KOD` | varchar | 8 | Announcement code |
 | `DUYURU_ISIM` | varchar | 30 | Announcement name |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
 
 ## TBLCARIGORUNURLUK
 
@@ -1670,6 +1765,13 @@ E-reconciliation headers
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLEMUTABAKATTRA
 
 E-reconciliation documents
@@ -1743,6 +1845,7 @@ E-reconciliation documents
 | Field | Table | Condition |
 |---|---|---|
 | `CARI_KOD` | [`TBLCASABIT`](#tblcasabit) | matches CARI_KOD |
+| `MASINCKEYNO` | [`TBLEMUTABAKATMAS`](#tblemutabakatmas) | matches INCKEYNO |
 
 ## TBLCARIKUR
 
@@ -1846,6 +1949,12 @@ Branch settings for e-reconciliation
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLNAKITAKISMAS
 
 Cash flow report definitions
@@ -1894,6 +2003,12 @@ Cash flow report definitions
 | `D_YEDEK9` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK10` | TDBDATETIME | 8 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLNAKITAKIS_GELIRGIDERTIP
 
 Income and expense types for the cash flow
@@ -1926,6 +2041,12 @@ Income and expense types for the cash flow
 | `D_YEDEK8` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK9` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK10` | TDBDATETIME | 8 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
 
 ## TBLPOLICEGIDER
 
@@ -2065,6 +2186,12 @@ E-reconciliation parameters
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+
 ## TBLEMUTABAKATTRADETAY
 
 E-reconciliation line details
@@ -2103,3 +2230,9 @@ E-reconciliation line details
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK3` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK4` | TDBDATETIME | 8 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |

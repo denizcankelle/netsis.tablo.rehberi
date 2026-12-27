@@ -254,6 +254,12 @@ Shipping and loading order headers
 | `T_YEDEK1` | TDBDATETIME | 8 | Reserved field |
 | `T_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLSEVKTRA
 
 Shipping and loading order lines
@@ -709,6 +715,8 @@ Quick collection records
 |---|---|---|
 | `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
 | `PLASIYER_KODU` | [`TBLCARIPLASIYER`](02-cari.md#tblcariplasiyer) | matches PLASIYER_KODU |
+| `KRTSOZMASINCKEYNO` | [`TBLKRTSOZMAS`](09-banka.md#tblkrtsozmas) | matches INCKEYNO |
+| `KRTSOZTRAINCKEYNO` | [`TBLKRTSOZTRA`](09-banka.md#tblkrtsoztra) | matches INCKEYNO |
 
 ## TBLNAKLIYE
 
@@ -820,6 +828,13 @@ Transport vehicles
 | `S_YEDEK1` | varchar | 8 | Reserved field |
 | `F_YEDEK1` | TDBFLOAT | 13 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+
 ## TBLFATUNO
 
 Invoice, delivery note and order numbers
@@ -832,6 +847,12 @@ Invoice, delivery note and order numbers
 | `SERI` | char | 1 | Series |
 | `TIP` | char | 1 | Type |
 | `NUMARA` | TDBBELGENO | 15 | Document number |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
 
 ## TBLFATUEK
 
@@ -897,6 +918,12 @@ Invoice series
 | `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
 | `TIP` | TDBSMALLINT | 2 | Type |
 | `DEFSERI` | char | 1 | Default series |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
 
 ## TBLFATUVADE
 
@@ -1486,6 +1513,13 @@ Export invoice line details
 | `D_YEDEK3` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK4` | TDBDATETIME | 8 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+| `STOKURS_INCKEYNO` | [`TBLSTOKURS`](10-uretim.md#tblstokurs) | matches INCKEYNO |
+
 ## TBLFASTREPORTDATA
 
 FastReport data
@@ -1512,6 +1546,12 @@ FastReport data
 | `I_YEDEK2` | TDBINTEGER | 4 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
 
 ## TBLKAMYONSOFOR
 
@@ -1566,6 +1606,12 @@ FastReport designs
 | `I_YEDEK2` | TDBINTEGER | 4 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
 
 ## TBLEFATURA
 
@@ -1761,6 +1807,13 @@ E-invoice header information
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `EFATINCKEYNO` | [`TBLEFATURA`](#tblefatura) | matches INCKEYNO |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLFATUIRSEK
 
 Additional deductible VAT information of the document
@@ -1835,6 +1888,12 @@ E-invoice parameters
 | `CARISABLON` | char | 1 | Use the e-delivery note template of the account |
 | `IRSKABUL` | char | 1 | Do not invoice delivery notes without an acceptance |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLEARSIV
 
 E-archive invoices
@@ -1899,6 +1958,12 @@ E-archive parameters
 | `COKLUBIRIM` | char | 1 | Use multiple units of measure |
 | `EFATTEVKOD` | TDBINTEGER | 4 | E-invoice withholding code |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLEARSIVLOG
 
 E-archive sending logs
@@ -1924,6 +1989,12 @@ E-archive sending logs
 | `I_YEDEK2` | int | 4 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
 
 ## TBLEFATKALEM
 
@@ -1981,6 +2052,7 @@ E-invoice lines
 | Field | Table | Condition |
 |---|---|---|
 | `STOK_KODU` | [`TBLSTSABIT`](03-stok.md#tblstsabit) | matches STOK_KODU |
+| `EFATMASINC` | [`TBLEFATMAS`](#tblefatmas) | matches INCKEYNO |
 
 ## TBLEFATKALEMDELIVERY
 
@@ -1995,6 +2067,12 @@ E-invoice export delivery details
 | `DLVSHPTRAHNDACTID` | varchar | 20 | Package number |
 | `DLVSHPTRAHNDACTQUANTITY` | TDBFLOAT | 13 | Number of packages |
 | `DLVSHPTRAHNDACTPCKTYPCODE` | varchar | 10 | Package type code |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `EFATMASINC` | [`TBLEFATMAS`](#tblefatmas) | matches INCKEYNO |
 
 ## TBLEFATKALEMNOTES
 
@@ -2011,6 +2089,12 @@ E-invoice line notes
 | `CAPTION` | varchar | 50 | Title |
 | `DESCRIPTION` | varchar | 50 | Description |
 | `NOTE` | varchar | -1 | Note |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `EFATMASINC` | [`TBLEFATMAS`](#tblefatmas) | matches INCKEYNO |
 
 ## TBLEFATKALEMTAX
 
@@ -2033,6 +2117,12 @@ E-invoice line taxes
 | `NAME` | varchar | 150 | Tax name |
 | `TAXTYPECODE` | varchar | 50 | Tax type code |
 | `TAXEXEMPTIONREASONCODE` | int | 4 | VAT exemption code |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `EFATMASINC` | [`TBLEFATMAS`](#tblefatmas) | matches INCKEYNO |
 
 ## TBLEFATKISIT
 
@@ -2062,6 +2152,12 @@ Incoming e-invoice constraints
 | `V_YEDEK10` | varchar | 50 | Reserved field |
 | `V_YEDEK11` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLEFATMASTAX
 
 E-invoice total taxes
@@ -2083,6 +2179,12 @@ E-invoice total taxes
 | `TAXTYPECODE` | varchar | 50 | Tax type code |
 | `TAXEXEMPTIONREASONCODE` | int | 4 | VAT exemption code |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `EFATMASINC` | [`TBLEFATMAS`](#tblefatmas) | matches INCKEYNO |
+
 ## TBLEFATNOTES
 
 E-invoice notes
@@ -2097,6 +2199,12 @@ E-invoice notes
 | `DESCRIPTION` | varchar | 50 | Description |
 | `NOTE` | varchar | -1 | Note |
 | `INCKEYNO` | TDBINTEGER | 4 | Auto-increment record number |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `EFATMASINC` | [`TBLEFATMAS`](#tblefatmas) | matches INCKEYNO |
 
 ## TBLEFATOZELKOD
 
@@ -2134,6 +2242,12 @@ E-document series and unit codes
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLEFATUNO
 
 Last numbers used on e-documents
@@ -2146,6 +2260,12 @@ Last numbers used on e-documents
 | `SERI` | char | 3 | Series |
 | `TIP` | char | 1 | Type |
 | `NUMARA` | TDBBELGENO | 15 | Document number |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
 
 ## TBLTEVKIFATKOD
 
@@ -2262,6 +2382,12 @@ Electronic waste records
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLEIRSABLON
 
 Templates for extra e-delivery note data
@@ -2310,6 +2436,13 @@ Templates for extra e-delivery note data
 | `I_YEDEK2` | TDBINTEGER | 4 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
 
 ## TBLEIRSEK
 
@@ -2435,6 +2568,13 @@ E-delivery note headers; sender and recipient data
 | `PROFILEID` | tinyint | 1 | E-invoice scenario (0 basic, 1 commercial) |
 | `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `EFATINCKEYNO` | [`TBLEFATURA`](#tblefatura) | matches INCKEYNO |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLEIRSNOTES
 
 E-delivery note remarks
@@ -2472,6 +2612,12 @@ E-delivery note series
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLEIRSYANITNO
 
 Responses to e-delivery notes
@@ -2484,6 +2630,12 @@ Responses to e-delivery notes
 | `SERI` | char | 3 | Series |
 | `TIP` | char | 1 | Type |
 | `NUMARA` | varchar | 16 | Document number |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
 
 ## TBLHALMASRAFEK
 

@@ -237,6 +237,12 @@ Yedek alanlar: `YEDEK1` (char 1), `YEDEK2` (char 1), `YEDEK3` (char 1), `YEDEK4`
 
 **Varsayılan değerler:** `DEPARTMAN` = 1, `SATFIYTUR` = 1, `STKODBARKOD` = 1, `TERAZITIPI` = 0, `YEDEK11` = 0, `YEDEK12` = 0, `YEDEK13` = 0, `YEDEK14` = 0, `YEDEK15` = 0
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
+
 ## TBLPOSODEME
 
 POS ödeme tipleri

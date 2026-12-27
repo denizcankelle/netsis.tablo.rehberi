@@ -80,6 +80,12 @@ Transaction type definitions
 | `YEDEK5` | TDBSMALLINT | 2 | Reserved field |
 | `YEDEK6` | TDBSMALLINT | 2 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+
 ## TBLFATUISK
 
 Discount G/L accounts by special code 2

@@ -49,6 +49,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 
 **Varsayılan değerler:** `F_YEDEK5` = 0, `F_YEDEK6` = 0, `I_YEDEK3` = 0, `I_YEDEK4` = 0
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+
 ## TBLDEPDURUM
 
 Hücre bazında depo durumu
@@ -126,6 +132,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 | `TBLDEPHACIMGRP_FKEY2` | `ISLETME_KODU` |
 
 **Varsayılan değerler:** `F_YEDEK5` = 0, `F_YEDEK6` = 0, `KAPASITE` = 0
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
 
 ## TBLDEPHAR
 
@@ -220,6 +232,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `I_YEDEK3` (TDBINTEGER 
 
 **Varsayılan değerler:** `F_YEDEK5` = 0, `F_YEDEK6` = 0, `HUCREADEDI` = 0, `YUKSEKLIK` = 0, `BOY` = 0, `EN` = 0
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+
 ## TBLDEPMAS
 
 Depo hücre tanımları
@@ -302,6 +320,12 @@ Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C
 | `TBLDEPPARAM_FKEY` | `SUBE_KODU` |
 
 **Varsayılan değerler:** `BAKIYEZORLANSIN` = 'H', `BRUTNET_TAKIBI` = 'H', `F_YEDEK7` = 0, `F_YEDEK8` = 0, `HUCREMALGRUBUKONT` = 'H', `I_YEDEK5` = 0, `I_YEDEK6` = 0, `IRSKAYIT_TUTSUN` = 'H', `KAPASITEKONTROLU` = 'H', `SERIFATURADAMI` = 'H', `URUNHACIMKONTROLU` = 'H'
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLDEPSAYIM
 

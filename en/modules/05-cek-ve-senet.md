@@ -45,6 +45,12 @@ Bills ledger: own promissory notes
 | `SONTAR` | TDBDATETIME | 8 | End date |
 | `YEDEK` | varchar | 25 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLBCEK
 
 Own checks
@@ -138,6 +144,12 @@ Own check number changes
 | `ALB_NO` | varchar | 15 | Receipt payroll slip number |
 | `VERB_NO` | varchar | 15 | Issue payroll slip number |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLBCEKPAR
 
 Own check parameters
@@ -178,6 +190,12 @@ Own check parameters
 | `YEDEK8` | char | 1 | Reserved field |
 | `YEDEK9` | char | 1 | Reserved field |
 | `YEDEK10` | char | 1 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
 
 ## TBLCEKSENLOG
 
@@ -296,6 +314,12 @@ Own promissory note number changes
 | `ALB_NO` | varchar | 15 | Receipt payroll slip number |
 | `VERB_NO` | varchar | 15 | Issue payroll slip number |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLBSENPAR
 
 Own promissory note parameters
@@ -336,6 +360,12 @@ Own promissory note parameters
 | `YEDEK8` | char | 1 | Reserved field |
 | `YEDEK9` | char | 1 | Reserved field |
 | `YEDEK10` | char | 1 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
 
 ## TBLBORDROMAS
 
@@ -551,6 +581,12 @@ Customer promissory note parameters
 | `YEDEK9` | char | 1 | Reserved field |
 | `YEDEK10` | char | 1 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+
 ## TBLMSENTAKPRM
 
 Installment sales parameters
@@ -696,6 +732,12 @@ Customer check number changes
 | `ALB_NO` | TDBBELGENO | 15 | Receipt payroll slip number |
 | `VERB_NO` | TDBBELGENO | 15 | Issue payroll slip number |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLMCEKPAR
 
 Customer check parameters
@@ -737,6 +779,12 @@ Customer check parameters
 | `YEDEK9` | char | 1 | Reserved field |
 | `YEDEK10` | char | 1 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+
 ## TBLKAMBBCEK
 
 Bills ledger: own checks
@@ -749,6 +797,12 @@ Bills ledger: own checks
 | `ILKTAR` | TDBDATETIME | 8 | Start date |
 | `SONTAR` | TDBDATETIME | 8 | End date |
 | `YEDEK` | varchar | 25 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
 
 ## TBLKARALISTE
 
@@ -778,6 +832,12 @@ Bills ledger: customer checks
 | `SONTAR` | TDBDATETIME | 8 | End date |
 | `YEDEK` | varchar | 25 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLMSENNO
 
 Customer promissory note number changes
@@ -792,6 +852,12 @@ Customer promissory note number changes
 | `ALB_NO` |  |  | Receipt payroll slip number |
 | `VERB_NO` |  |  | Issue payroll slip number |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLKAMBMSEN
 
 Bills ledger: customer promissory notes
@@ -804,6 +870,12 @@ Bills ledger: customer promissory notes
 | `ILKTAR` | TDBDATETIME | 8 | Start date |
 | `SONTAR` | TDBDATETIME | 8 | End date |
 | `YEDEK` | varchar | 25 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
 
 ## TBLFAIZORAN
 
@@ -820,6 +892,12 @@ Promissory note interest rates
 | `YEDEK2` | varchar | 10 | Reserved field |
 | `YEDEK3` | TDBSMALLINT | 2 | Reserved field |
 | `YEDEK4` | TDBFLOAT | 13 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
 
 ## TBLMSENPARCA
 

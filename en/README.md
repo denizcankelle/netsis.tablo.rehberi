@@ -2,7 +2,7 @@
 
 # Netsis Table Guide
 
-A reference to the SQL Server database of Logo Netsis, a Turkish ERP system, organized by module. It covers the field lists, types, keys, indexes and default values of 707 tables.
+A reference to the SQL Server database of Logo Netsis, a Turkish ERP system, organized by module. It covers the field lists, types, keys, indexes and default values of 720 tables.
 
 > **Note:** The table and field descriptions were prepared with the help of AI. This project is not official Logo Yazılım documentation and may contain errors. Tables may change by version; check them in your own database before use.
 
@@ -43,8 +43,10 @@ A reference to the SQL Server database of Logo Netsis, a Turkish ERP system, org
 | [Machine Maintenance](modules/29-makine-bakim.md) | 24 |
 | [Process Management](modules/30-surec-yonetimi.md) | 15 |
 | [Foreign Trade](modules/31-dis-ticaret.md) | 32 |
+| [Payroll](modules/32-bordro.md) | 96 |
+| [Human Resources](modules/33-insan-kaynaklari.md) | 292 |
 
-211 tables without a field list: [list](modules/99-alan-bilgisi-olmayanlar.md)
+220 tables without a field list: [list](modules/99-alan-bilgisi-olmayanlar.md). The Payroll module has the key fields of its 13 main tables; the other tables in that module and the Human Resources tables have only a name and a description.
 
 ## Other files
 
@@ -69,6 +71,8 @@ AI tools such as Claude can read table and field names straight from this guide:
 ## Source of comparison
 
 Missing table and field names were compared with the schema in [bahadirdogru/netsis-documentation-examples](https://github.com/bahadirdogru/netsis-documentation-examples) (AGPL 3.0). Only names and types were taken; the descriptions were written for this guide.
+
+The names of the Payroll and Human Resources tables come from the list on the [Evoset](https://www.evoset.com.tr/netsis-bordro-ve-hr-tablo-aciklamalari/) website; the descriptions were written for this guide. The fields of 13 payroll tables come from the repository above.
 
 ## Turkish terms
 

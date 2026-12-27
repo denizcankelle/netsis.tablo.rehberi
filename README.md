@@ -2,7 +2,7 @@
 
 # Netsis Tabloları
 
-Logo Netsis veritabanındaki tablolar için modüllere ayrılmış Türkçe başvuru kaynağı. 707 tablonun alan listesi, tipleri, anahtarları, indeksleri ve varsayılan değerleri burada.
+Logo Netsis veritabanındaki tablolar için modüllere ayrılmış Türkçe başvuru kaynağı. 720 tablonun alan listesi, tipleri, anahtarları, indeksleri ve varsayılan değerleri burada.
 
 > **Not:** Tablo ve alan açıklamaları yapay zekâ yardımıyla hazırlanmıştır. Bu proje Logo Yazılım'ın resmî dokümanı değildir ve hata içerebilir. Tablolar sürüme göre değişebilir; kullanmadan önce kendi veritabanınızda kontrol edin.
 
@@ -41,8 +41,10 @@ Logo Netsis veritabanındaki tablolar için modüllere ayrılmış Türkçe baş
 | [Makine Bakım](moduller/29-makine-bakim.md) | 24 |
 | [Süreç Yönetimi](moduller/30-surec-yonetimi.md) | 15 |
 | [Dış Ticaret](moduller/31-dis-ticaret.md) | 32 |
+| [Bordro](moduller/32-bordro.md) | 96 |
+| [İnsan Kaynakları](moduller/33-insan-kaynaklari.md) | 292 |
 
-Alan listesi olmayan 211 tablo: [liste](moduller/99-alan-bilgisi-olmayanlar.md)
+Alan listesi olmayan 220 tablo: [liste](moduller/99-alan-bilgisi-olmayanlar.md). Bordro modülünde 13 ana tablonun temel alanları var; bu modüldeki öbür tabloların ve İnsan Kaynakları tablolarının yalnızca adı ve açıklaması yazılı.
 
 ## Diğer dosyalar
 
@@ -78,6 +80,8 @@ Claude gibi yapay zekâ araçları tablo ve alan adlarını doğrudan bu rehberd
 ## Karşılaştırma kaynağı
 
 Eksik tablo ve alan adları [bahadirdogru/netsis-documentation-examples](https://github.com/bahadirdogru/netsis-documentation-examples) (AGPL 3.0) deposundaki şemayla karşılaştırıldı. Yalnızca adlar ve tipler alındı; açıklamalar bu rehber için yazıldı.
+
+Bordro ve İnsan Kaynakları tablolarının adları [Evoset](https://www.evoset.com.tr/netsis-bordro-ve-hr-tablo-aciklamalari/) sitesindeki listeden alındı; açıklamalar bu rehber için yazıldı. 13 bordro tablosunun alanları yukarıdaki depodan alındı.
 
 ## Katkı
 

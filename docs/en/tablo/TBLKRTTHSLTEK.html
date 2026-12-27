@@ -41,6 +41,12 @@
 <tr><td><code>YEDEK15</code></td><td>Reserved field</td><td>varchar (50)</td></tr>
 <tr><td><code>YEDEK16</code></td><td>Reserved field</td><td>varchar (50)</td></tr>
 </tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>SUBE_KODU</code></td><td><a href="TBLSUBELER.html"><code>TBLSUBELER</code></a></td><td>matches SUBE_KODU</td></tr>
+<tr><td><code>KRTTHSLTINCKEYNO</code></td><td><a href="TBLKRTTHSLT.html"><code>TBLKRTTHSLT</code></a></td><td>matches INCKEYNO</td></tr>
+<tr><td><code>BNKHESTRAINCKEYNO</code></td><td><a href="TBLBNKHESTRA.html"><code>TBLBNKHESTRA</code></a></td><td>matches INCKEYNO</td></tr>
+</tbody></table>
 <h2>Indexes</h2>
 <table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
 <tr><td><code>TBLKRTTHSLTEK_IND_1</code></td><td>KRTTHSLTINCKEYNO, BNKHESTRAINCKEYNO (unique)</td></tr>

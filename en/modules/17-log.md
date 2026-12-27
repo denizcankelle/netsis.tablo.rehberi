@@ -39,6 +39,12 @@ Netsis transaction logs
 | `KEY5` | varchar | 255 | Document key 5 |
 | `KEY6` | varchar | 255 | Document key 6 |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLLOGPARAM
 
 Log module parameters
@@ -77,6 +83,12 @@ Log module parameters
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLLOGKULTABLOLAR
 
 Tables that are logged
@@ -110,6 +122,12 @@ Tables that are logged
 | `D_YEDEK4` | TDBDATETIME | 8 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
 
 ## TBLNETSISLOG_MAPPING
 

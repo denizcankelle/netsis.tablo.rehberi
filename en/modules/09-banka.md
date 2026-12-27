@@ -561,6 +561,12 @@ Bank deduction types
 | `V_YEDEK1` | varchar | 50 | Reserved field |
 | `V_YEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+
 ## TBLBNKKSTMAS
 
 Bank deduction definitions
@@ -659,6 +665,7 @@ Bank account transactions
 | `NETHESKODU` | [`TBLBNKHESSABIT`](#tblbnkhessabit) | matches NETHESKODU |
 | `PLASIYERKODU` | [`TBLCARIPLASIYER`](02-cari.md#tblcariplasiyer) | matches PLASIYER_KODU |
 | `PROJEKODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
+| `BNKKSTINCKEYNO` | [`TBLBNKKSTMAS`](#tblbnkkstmas) | matches INCKEYNO |
 
 ## TBLBNKHESTRASIRA
 
@@ -758,6 +765,12 @@ Institution information per bank
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
 
 ## TBLBNKLOGTRA
 
@@ -946,6 +959,7 @@ Deductions arising from loan collections
 |---|---|---|
 | `MUHKODU` | [`TBLMUPLAN`](08-muhasebe.md#tblmuplan) | matches HESAP_KODU |
 | `PROJEKODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
+| `BNKKSTINCKEYNO` | [`TBLBNKKSTMAS`](#tblbnkkstmas) | matches INCKEYNO |
 
 ## TBLBNKODEEMIR
 
@@ -1018,6 +1032,12 @@ Online banking functions
 | `YEDEK8` | TDBDATETIME | 8 | Reserved field |
 | `YEDEK9` | varchar | 50 | Reserved field |
 | `YEDEK10` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
 
 ## TBLBNKONLOTMODEME
 
@@ -1116,6 +1136,12 @@ Online automatic transfer records
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLBNKTEMTRA
 
 Letter of guarantee commission transactions
@@ -1193,6 +1219,13 @@ Temporary records for online payment orders
 | `TUTAR` | TDBFLOAT | 13 | Amount |
 | `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ODEINCKEYNO` | [`TBLODEEMIR`](02-cari.md#tblodeemir) | matches INCKEYNO |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLKRTMAS
 
 Credit card definitions
@@ -1254,6 +1287,13 @@ Card contract deductions
 | `V_YEDEK1` | varchar | 50 | Reserved field |
 | `V_YEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KRTSOZTRAINCKEYNO` | [`TBLKRTSOZTRA`](#tblkrtsoztra) | matches INCKEYNO |
+| `BNKKSTINCKEYNO` | [`TBLBNKKSTMAS`](#tblbnkkstmas) | matches INCKEYNO |
+
 ## TBLKRTSOZMAS
 
 Card contracts with banks
@@ -1286,6 +1326,14 @@ Card contracts with banks
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `V_YEDEK1` | varchar | 50 | Reserved field |
 | `V_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KRTMASINCKEYNO` | [`TBLKRTMAS`](#tblkrtmas) | matches INCKEYNO |
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
 
 ## TBLKRTSOZTRA
 
@@ -1320,6 +1368,12 @@ Card contract details
 | `V_YEDEK1` | varchar | 50 | Reserved field |
 | `V_YEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `KRTSOZMASINCKEYNO` | [`TBLKRTSOZMAS`](#tblkrtsozmas) | matches INCKEYNO |
+
 ## TBLKRTTIP
 
 Credit card types
@@ -1346,6 +1400,12 @@ Credit card types
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `V_YEDEK1` | varchar | 50 | Reserved field |
 | `V_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
 
 ## TBLKRTTHSLT
 
@@ -1387,6 +1447,7 @@ Credit card collections
 |---|---|---|
 | `PROJE_KODU` | [`TBLPROJE`](08-muhasebe.md#tblproje) | matches PROJE_KODU |
 | `PLASIYERKODU` | [`TBLCARIPLASIYER`](02-cari.md#tblcariplasiyer) | matches PLASIYER_KODU |
+| `BNKKSTINCKEYNO` | [`TBLBNKKSTMAS`](#tblbnkkstmas) | matches INCKEYNO |
 
 ## TBLKRTTHSLTEK
 
@@ -1416,6 +1477,14 @@ Additional information of credit card collections
 | `YEDEK14` | TDBDATETIME | 8 | Reserved field |
 | `YEDEK15` | varchar | 50 | Reserved field |
 | `YEDEK16` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+| `KRTTHSLTINCKEYNO` | [`TBLKRTTHSLT`](#tblkrtthslt) | matches INCKEYNO |
+| `BNKHESTRAINCKEYNO` | [`TBLBNKHESTRA`](#tblbnkhestra) | matches INCKEYNO |
 
 ## TBLBNKODEPLAN
 
@@ -1472,6 +1541,12 @@ Online banking parameters
 | `ANAHTAR` | varchar | 50 | Document and sequence number key |
 | `DEGER` | TDBMEMO | 16 | Value |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+
 ## TBLONLINEBANKLOG
 
 Online banking logs
@@ -1500,6 +1575,13 @@ Online banking logs
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
 
 ## TBLSWIFTPARAM
 
@@ -1597,6 +1679,12 @@ MT940 matching rules
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLSWIFTISLEMKODKURAL
 
 MT940 transaction code and rule mappings
@@ -1659,6 +1747,13 @@ MT940 statement headers
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
 
 ## TBLSWIFTDOCTRA
 
@@ -1779,6 +1874,13 @@ Bank file pattern headers
 | `S_YEDEK1` | varchar | 50 | Reserved field |
 | `S_YEDEK2` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | matches ISLETME_KODU |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLBNKDESENTRA
 
 Bank file pattern details
@@ -1827,6 +1929,12 @@ Bank file pattern details
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK3` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK4` | TDBDATETIME | 8 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `MASINCKEYNO` | [`TBLBNKDESENMAS`](#tblbnkdesenmas) | matches INCKEYNO |
 
 ## TBLFONSABIT
 
@@ -1988,6 +2096,13 @@ Direct debit system (DBS) invoice lines
 | `D_YEDEK2` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK3` | TDBDATETIME | 8 | Reserved field |
 | `D_YEDEK4` | TDBDATETIME | 8 | Reserved field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+| `MASINCKEYNO` | [`TBLDBSFATURAMAS`](#tbldbsfaturamas) | matches INCKEYNO |
 
 ## TBLDBSFATURAMAS
 

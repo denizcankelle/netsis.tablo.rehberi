@@ -44,6 +44,12 @@ Form-based security definitions
 | `V_YEDEK10` | varchar | 50 | Reserved field |
 | `V_YEDEK11` | varchar | 50 | Reserved field |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLNFDTRA
 
 Form-based security fields
@@ -436,6 +442,12 @@ File signing logs
 | `IMZAVERSION` | TDBBYTE | 1 | Signature version |
 | `IMZA` | image | 16 | Signature |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
+
 ## TBLKODHARICHAR
 
 Excluded branch records
@@ -447,6 +459,12 @@ Excluded branch records
 | `TABLENAME` | varchar | 50 | Table name |
 | `SUBE_KODU` | TDBSMALLINT | 2 | Branch code |
 | `KOD` | varchar | 35 | Code |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | matches SUBE_KODU |
 
 ## TBLKODTANIMMAS
 

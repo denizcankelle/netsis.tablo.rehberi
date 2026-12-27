@@ -91,7 +91,6 @@ Bu tabloların adı biliniyor ama alan listesi hiçbir açık kaynakta bulunamad
 | `TBLMRPKAPASITEDETAY` | MRP kapasite detayları * |
 | `TBLMRPSIP_DETAIL_BAGDATA` | MRP sipariş detay bağlantıları * |
 | `TBLMRPSIP_INCKEYNO` | MRP sipariş kayıt numaraları * |
-| `TBLMUHTASAR` | Muhtasar beyanname verileri * |
 | `TBLMUHTASAR_TABLO3` | Muhtasar beyanname 3. tablo verileri * |
 | `TBLMULTILANGUAGEDESC` | Çok dilli açıklamalar * |
 | `TBLMUPLANUFRS` | Muhasebe hesap planının UFRS karşılıkları * |
@@ -149,6 +148,16 @@ Bu tabloların adı biliniyor ama alan listesi hiçbir açık kaynakta bulunamad
 | `TBLUSTISEMRI` | Üst iş emirleri * |
 | `TEMP_MUHAGEC` | Muhasebe entegrasyonunun geçici verileri * |
 | `TEMPCIZELGEHATAKONTROL` | Çizelge hata kontrolünün geçici verileri * |
+| `TBLFASTREPORT` | Görsel dizayn kayıtları |
+| `TBLCARISAHATABLOESLEME` | Cari modülünde sonradan açılan alanların tablo eşlemesi |
+| `TBLKULLANHAKTALEP` | Kullanıcıların yetki talepleri |
+| `TBLBEYANNAME` | Beyanname kayıtları |
+| `TBLPAZARYERISTOK` | E-ticaret pazaryerlerinde yayımlanacak stoklar ve ek özellikleri |
+| `TBLPAZARYERIESNEKSTOK` | Pazaryerlerinde yayımlanacak esnek yapılandırmalı stoklar |
+| `TBLEFATCARI` | e-Fatura kullanıcısı carilerin listesi * |
+| `TBLSIPAMASSAHAEK` | Sipariş başlığına eklenen kullanıcı alanları * |
+| `TBLSIPATRASAHAEK` | Sipariş satırına eklenen kullanıcı alanları * |
+| `TBLFATUIRSEKTEVKIFAT` | Fatura ve irsaliyenin tevkifat ek bilgileri * |
 
 ## NETPOS
 

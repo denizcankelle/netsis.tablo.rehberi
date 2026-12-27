@@ -229,6 +229,12 @@ Satıcı 12 aylık analizinin genel toplamları
 
 **Varsayılan değerler:** `GENELTOPMIK` = 0, `GENELTOPNET` = 0
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+
 ## TBLMUSCIRO
 
 Müşteri ciro analizi
@@ -317,6 +323,12 @@ Yedek alanlar: `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (T
 
 **Varsayılan değerler:** `TOPLAM_BRUT` = 0, `TOPLAM_NET` = 0, `TOPLAM_IADE` = 0
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+
 ## TBLSATCIRO
 
 Satıcı ciro analizi
@@ -404,6 +416,12 @@ Yedek alanlar: `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (T
 | `TBLSATDUMY_FKEY` | `ISLETME_KODU` |
 
 **Varsayılan değerler:** `TOPLAM_BRUT` = 0, `TOPLAM_NET` = 0, `TOPLAM_IADE` = 0
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
 
 ## TBLTIPDETAY
 
@@ -619,6 +637,13 @@ Serili üretim analizi verileri
 |---|---|
 | `TBLURETSERI_FKEY` | `ISLETME_KODU` |
 | `TBLURETSERI_FKEY1` | `SUBE_KODU` |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLPLANLAMA_RAPORU_DETAY
 
@@ -931,6 +956,12 @@ Yedek alanlar: `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (T
 
 **Varsayılan değerler:** `GENELTOPMIK` = 0, `GENELTOPNET` = 0
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+
 ## TBLDETANAL
 
 Mal/müşteri iskonto analizi
@@ -1129,6 +1160,12 @@ Detaylı maliyet analizi
 
 **Varsayılan değerler:** `AMBORT` = 0, `AMORTORT` = 0, `CURAMORTORT` = 0, `CURAMBORT` = 0, `CURDEVDUZORT` = 0, `CURDEVIRDUZ` = 0, `CURDIGER1ORT` = 0, `CURDIGER2ORT` = 0, `CURDIGER3ORT` = 0, `CURDIGER4ORT` = 0, `CURDIGER5ORT` = 0, `CURENERJIORT` = 0, `CURHAMORT` = 0, `CURISCORT` = 0, `CURNAKISCORT` = 0, `CURNAKHAMORT` = 0, `CURNAKENERJIORT` = 0, `CURNAKAMORTORT` = 0, `CURNAKYARDSERORT` = 0, `CURNAKYEDEKPORT` = 0, `CURNAKAMBALAJORT` = 0, `CURNAKDIG1ORT` = 0, `CURNAKDIG2ORT` = 0, `CURNAKDIG3ORT` = 0, `CURNAKDIG4ORT` = 0, `CURNAKDIG5ORT` = 0, `CURNAKISCTUT` = 0, `CURNAKHAMTUT` = 0, `CURNAKENERTUT` = 0, `CURNAKAMORTUT` = 0, `CURNAKYARDSTUT` = 0, `CURNAKYEDEKPTUT` = 0, `CURNAKAMBTUT` = 0, `CURNAKDIG1TUT` = 0, `CURNAKDIG2TUT` = 0, `CURNAKDIG3TUT` = 0, `CURNAKDIG4TUT` = 0, `CURNAKDIG5TUT` = 0, `CUROAYNAKISCORT` = 0, `CUROAYNAKHAMORT` = 0, `CUROAYNAKENERJIORT` = 0, `CUROAYNAKAMORTORT` = 0, `CUROAYNAKYARDSERORT` = 0, `CUROAYNAKYEDEKPORT` = 0, `CUROAYNAKAMBALAJORT` = 0, `CUROAYNAKDIG1ORT` = 0, `CUROAYNAKDIG2ORT` = 0, `CUROAYNAKDIG3ORT` = 0, `CUROAYNAKDIG4ORT` = 0, `CUROAYNAKDIG5ORT` = 0, `CURYARDSERORT` = 0, `CURYARORT` = 0, `CURYEDEKPORT` = 0, `DEVDUZORT` = 0, `DEVIRBAK` = 0, `DEVIRDUZ` = 0, `DIGER1ORT` = 0, `DIGER2ORT` = 0, `DIGER3ORT` = 0, `DIGER4ORT` = 0, `DIGER5ORT` = 0, `ENERJIORT` = 0, `HAMORT` = 0, `ISCORT` = 0, `NAKAMORTUT` = 0, `NAKAMBTUT` = 0, `NAKAMORTORT` = 0, `NAKAMBALAJORT` = 0, `NAKDIG1ORT` = 0, `NAKDIG2ORT` = 0, `NAKDIG3ORT` = 0, `NAKDIG4ORT` = 0, `NAKDIG5ORT` = 0, `NAKDIG1TUT` = 0, `NAKDIG2TUT` = 0, `NAKDIG3TUT` = 0, `NAKDIG4TUT` = 0, `NAKDIG5TUT` = 0, `NAKENERTUT` = 0, `NAKENERJIORT` = 0, `NAKHAMTUT` = 0, `NAKHAMORT` = 0, `NAKISCTUT` = 0, `NAKISCORT` = 0, `NAKYARDSTUT` = 0, `NAKYARDSERORT` = 0, `NAKYEDEKPTUT` = 0, `NAKYEDEKPORT` = 0, `OAYNAKISCORT` = 0, `OAYNAKHAMORT` = 0, `OAYNAKENERJIORT` = 0, `OAYNAKAMORTORT` = 0, `OAYNAKYARDSERORT` = 0, `OAYNAKYEDEKPORT` = 0, `OAYNAKAMBALAJORT` = 0, `OAYNAKDIG1ORT` = 0, `OAYNAKDIG2ORT` = 0, `OAYNAKDIG3ORT` = 0, `OAYNAKDIG4ORT` = 0, `OAYNAKDIG5ORT` = 0, `URETMIK` = 0, `YARDSERORT` = 0, `YARORT` = 0, `YEDEKPORT` = 0
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+
 ## TBLFINANSTEMP
 
 Finansman raporu verileri
@@ -1172,6 +1209,12 @@ Finansman raporu verileri
 | `TBLFINANSTEMP_FKEY` | `SUBE_KODU` |
 
 **Varsayılan değerler:** `DEGIS_TUTAR` = 0, `DOVIZ_TIPI` = 0, `DOVIZ_TUTAR` = 0, `NEGATIF_TUTAR` = 0, `POZITIF_TUTAR` = 0, `SUBTIP` = 0, `TIP` = 0
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLMAL12
 
@@ -1297,6 +1340,12 @@ Yedek alanlar: `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `F_YEDEK3` (T
 
 **Varsayılan değerler:** `TOPCIKMIK` = 0, `TOPCIKNET` = 0, `TOPGIRMIK` = 0, `TOPGIRNET` = 0
 
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+
 ## TBLMALCIRO
 
 Mal bazında ciro ve satış analizi
@@ -1378,6 +1427,12 @@ Mal ciro analizinin genel toplamları
 | `TBLMALDUMY_FKEY` | `ISLETME_KODU` |
 
 **Varsayılan değerler:** `BRUTAL_TOP` = 0, `BRUTSAT_TOP` = 0, `IADEAL_TOP` = 0, `IADESAT_TOP` = 0, `NETAL_TOP` = 0, `NETSAT_TOP` = 0, `DUMY` = 1
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
 
 ## TBLIMALAT
 
@@ -1543,6 +1598,13 @@ Saklanan rapor taslakları
 | `RAPORUNA_EKLENEN_PROGNO` | TDBSMALLINT | 2 | evet |  | Eklendiği programın numarası |
 
 Yedek alanlar: `C_YEDEK1` (char 1), `C_YEDEK2` (char 1), `C_YEDEK3` (char 1), `C_YEDEK4` (char 1), `I_YEDEK1` (TDBINTEGER 4), `I_YEDEK2` (TDBINTEGER 4), `F_YEDEK1` (TDBFLOAT 13), `F_YEDEK2` (TDBFLOAT 13), `D_YEDEK1` (TDBDATETIME 8), `D_YEDEK2` (TDBDATETIME 8), `S_YEDEK1` (varchar 50), `S_YEDEK2` (varchar 50)
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `ISLETME_KODU` | [`TBLISLETMELER`](15-yardimci-programlar.md#tblisletmeler) | ISLETME_KODU ile eşleşir |
+| `SUBE_KODU` | [`TBLSUBELER`](15-yardimci-programlar.md#tblsubeler) | SUBE_KODU ile eşleşir |
 
 ## TBLRAPORTASLAKVARSAYILAN
 

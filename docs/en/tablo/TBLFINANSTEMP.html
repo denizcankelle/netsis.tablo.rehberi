@@ -38,6 +38,10 @@
 <tr><td><code>TAHMIN_YIL</code></td><td>Forecast year †</td><td>TDBSMALLINT (2)</td></tr>
 <tr><td><code>TAHMIN_AKTIF</code></td><td>Is the forecast active (E yes, H no)</td><td>char (1)</td></tr>
 </tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>SUBE_KODU</code></td><td><a href="TBLSUBELER.html"><code>TBLSUBELER</code></a></td><td>matches SUBE_KODU</td></tr>
+</tbody></table>
 <h2>Indexes</h2>
 <table><thead><tr><th>Index</th><th>Fields</th></tr></thead><tbody>
 <tr><td><code>TBLFINANSTEMP_PKEY</code></td><td>SUBE_KODU, TARIH, TIP, SUBTIP, INCKEYNO (unique)</td></tr>
